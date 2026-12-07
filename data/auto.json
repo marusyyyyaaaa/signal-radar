@@ -1,59 +1,59 @@
 {
-"updated": "2026-12-07 15:27 UTC",
+"updated": "2026-12-07 15:29 UTC",
 "sources": {
 "openFDA recalls": {
 "found": 85,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:26 UTC"
+"checked": "2026-12-07 15:28 UTC"
 },
 "openFDA 510(k)": {
 "found": 34,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:26 UTC"
+"checked": "2026-12-07 15:28 UTC"
 },
 "CISA ICS": {
 "found": 60,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:26 UTC"
+"checked": "2026-12-07 15:28 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 116,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:26 UTC"
+"checked": "2026-12-07 15:28 UTC"
 },
 "NIH SBIR": {
 "found": 1,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:26 UTC"
+"checked": "2026-12-07 15:28 UTC"
 },
 "SEC Form D": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-07 15:26 UTC"
+"checked": "2026-12-07 15:28 UTC"
 },
 "TED awards": {
 "found": 115,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:26 UTC"
+"checked": "2026-12-07 15:28 UTC"
 },
 "Google News": {
-"found": 421,
-"new": 3,
+"found": 418,
+"new": 0,
 "ok": true,
-"checked": "2026-12-07 15:27 UTC"
+"checked": "2026-12-07 15:29 UTC"
 },
 "Clutch partners": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-07 15:27 UTC"
+"checked": "2026-12-07 15:29 UTC"
 }
 },
 "errors": [
@@ -3882,7 +3882,7 @@
 "source": "news",
 "auto": true,
 "news": true,
-"domain": "Bloomberg.com",
+"domain": "Bloomberg",
 "firstSeen": "2026-12-07"
 },
 {
@@ -5731,7 +5731,7 @@
 "signal": "funding",
 "date": "2026-12-04",
 "detail": "Exclusive: VC firm Dawn Capital scraps plans for next fund",
-"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40VF96NWk0LW9BZXRFRHJwVXU1LWwwZjAxclhCc1k5RnZ3c25ULUVQQVlvb1ZIZW1VUFlDZjBlNEoyWXhnVlVvbm95d2VTT3RieUd3MWlpaldBTUx1QUJacVMxX3RKM0drVGVYTmhqWTRlNEdaWUE?oc=5",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwejJ2MC1vV19GZl9BMWhUMEhkRjVSVm14c0xMdmZnUktuSkNhVmtwdjJKclk3RUo5Zkd3R3VRR2ZMSFFkX2FKM1IweUtGekQzWEpMekV2MDQxWVd5OGFPVnA3QTRlOVJtZV9ZOE1aWlYwWk5WNzRj?oc=5",
 "angle": "Новый фонд: партнёрство по командам для портфеля",
 "score": 51,
 "size": "",
@@ -9729,14 +9729,14 @@
 "signal": "regulation",
 "date": "2026-12-01",
 "detail": "TRT vs. DAIO: Which Semiconductor Equipment Stock Is a Better Buy Now?",
-"url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOFpVbVljZF9wZTFyZDRfcDZYN2VCRHBUcDZlekF0TXZjVFY5OTlMaURIZzNEcVp5bVFaRld4eWxMbEJqLUZ1RUxmZDByaUJKSmNYa18xYU1Ubld2TUlqUjBpQTBLZDZZVllZMkxDV0pkaGpSR0JLT3F0Vzc5OV9lTHdfN1p4b3JMTm8zVV91RDFiTFVqazM1a1ZNbTFjQ1Q0ZVpkX2p5YmRtWWVhTTlyWnJJMUdFVm9vc3BHQlBJV3Zfb0dCaWhsSFRnLVZtU1BVMV9YdHdnVVBMbFJReG5zVm44YVdqQXM?oc=5",
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaU9kOWxkdlBNZnBnNnpEbS1WdS0wT2lTYlhwaGgtNFBvMzdNU3JJUFZ5S0xOU1dNREJnM0VnMHg5VHRvWWJsTTJPTHBRVWI3QnpWQTJqUTU2OVI3YU1sVlJtYlJKTm1HcUgySlBCcURLWUNhLUVQcU11TjJ5SjdndTc3dG5vTldMTUxmcWFOc2NwZkNQa0NqSXN2MmlMYmJ1RHpzZVkwM0RxdVllRXc4bHZxUE82SlVyM3IxZzlrRjc?oc=5",
 "angle": "CRA: Embedded & CRA review (SBOM, vulnerability handling, secure updates)",
 "score": 48,
 "size": "",
 "source": "news",
 "auto": true,
 "news": true,
-"domain": "The Globe and Mail",
+"domain": "TradingView",
 "firstSeen": "2026-12-07"
 },
 {
@@ -9765,14 +9765,14 @@
 "signal": "product",
 "date": "2026-12-01",
 "detail": "Suntech Launches ST6952 Solar-Powered Asset Tracker for Non-Powered Assets",
-"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTy1kdVFkckdiaUpMbVR3aW1nTW5wNDRBcVd2SHRjVThWbFZxLVNSOVg4d2RkNG13bDM3NjcySjU0dVlfZktlRzJyWTRDWjFyNDN4VHZ0VGFrRzg4d3BaUTJkRW1SMVVvLXJyUW8zV0lKMi1vQnVMcXZOYkNXRGlIX25rcHJiRjh4cy0yRUY2ejJTS2dEUmNmUFhtYjRWeWtkdlBfR0s5X0lFbUU2VHhtcUxIQUdpMnpaY0xOUmY5cXhSOG1lNVJnNWlkOGtvenc?oc=5",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSDgyNFg1WlFxSEJZYmV0MkliVFNtVWQyNEZmMXZlbV93aGpFOFZDTFFDQld4MjlvekkySGRZNmFiOVVYUmRmVi1tY3l4eGFHTHZTVjJPSFVYWmg5N0NDZFF0QWJ4UGxHeGhqQ1FhMWdBR2tWOXRxNjBESVNNQjRkSnc3V3pnRmtveHJoQnpFN09QeGVMNnI5OGloZk4xTE1NUnJWN3V5bWxIRHlGR05vbnYxeWpOR2ZodDBqYkQ1R1Nhb2c?oc=5",
 "angle": "Новый connected-продукт: firmware, Qt-экраны, OTA, fleet telemetry",
 "score": 48,
 "size": "",
 "source": "news",
 "auto": true,
 "news": true,
-"domain": "The Courier-Journal",
+"domain": "Ventura County Star",
 "firstSeen": "2026-12-07"
 },
 {
