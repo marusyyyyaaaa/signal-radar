@@ -25,21 +25,15 @@ def get(url):
 
 def pdf_booths(src):
     reader = PdfReader(io.BytesIO(get(src["url"])))
-    on, out = False, []
+    out = []
     for page in reader.pages:
-        text = page.extract_text() or ""
-        if not on and src["start"].lower() in text.lower() and BOOTH.search(text.split("\n")[-1] if text else ""):
-            on = True
-        elif not on and src["start"].lower() in text.lower():
-            on = True
-        if not on:
+        lines = [l.strip() for l in (page.extract_text() or "").split("\n")]
+        hits = [BOOTH.match(l) for l in lines]
+        hits = [m for m in hits if m and len(m.group(1)) > 1 and not m.group(1).lower().startswith(("hall", "halle", "page"))]
+        if len(hits) < 12:  # exhibitor-list pages carry dozens of "Company  hall-booth" lines; skip TOC and floor plans
             continue
-        if src["stop"].lower() in text.lower() and out:
-            break
-        for line in text.split("\n"):
-            m = BOOTH.match(line.strip())
-            if m and len(m.group(1)) > 1 and not m.group(1).lower().startswith(("hall", "halle", "page")):
-                out.append({"company": m.group(1).strip(" .·"), "role": src["role"], "booth": m.group(2)})
+        for m in hits:
+            out.append({"company": m.group(1).strip(" .·"), "role": src["role"], "booth": m.group(2)})
     seen, uniq = set(), []
     for o in out:
         k = o["company"].lower()
