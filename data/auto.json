@@ -1,59 +1,59 @@
 {
-"updated": "2026-12-07 15:20 UTC",
+"updated": "2026-12-07 15:24 UTC",
 "sources": {
 "openFDA recalls": {
 "found": 85,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:19 UTC"
+"checked": "2026-12-07 15:24 UTC"
 },
 "openFDA 510(k)": {
 "found": 34,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:19 UTC"
+"checked": "2026-12-07 15:24 UTC"
 },
 "CISA ICS": {
 "found": 60,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:19 UTC"
+"checked": "2026-12-07 15:24 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 116,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:19 UTC"
+"checked": "2026-12-07 15:24 UTC"
 },
 "NIH SBIR": {
 "found": 1,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:19 UTC"
+"checked": "2026-12-07 15:24 UTC"
 },
 "SEC Form D": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-07 15:19 UTC"
+"checked": "2026-12-07 15:24 UTC"
 },
 "TED awards": {
 "found": 115,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:19 UTC"
+"checked": "2026-12-07 15:24 UTC"
 },
 "Google News": {
 "found": 418,
-"new": 7,
+"new": 0,
 "ok": true,
-"checked": "2026-12-07 15:20 UTC"
+"checked": "2026-12-07 15:24 UTC"
 },
 "Clutch partners": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-07 15:20 UTC"
+"checked": "2026-12-07 15:24 UTC"
 }
 },
 "errors": [
@@ -3882,7 +3882,7 @@
 "source": "news",
 "auto": true,
 "news": true,
-"domain": "Bloomberg",
+"domain": "Bloomberg.com",
 "firstSeen": "2026-12-07"
 },
 {
@@ -4354,6 +4354,24 @@
 "firstSeen": "2026-12-07"
 },
 {
+"id": "news:standard-chartered-restores-digital-banking-services-in-some",
+"company": "",
+"seg": "fintech",
+"icp": "FIN-1",
+"signal": "outage",
+"date": "2026-12-07",
+"detail": "Standard Chartered restores digital banking services in some countries after outage",
+"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNckxCeTNvZXhHT295ejhicEZBdDZCb2FlVmJJZFFTQVZkNVU1UE5CdXZHUHhXdlB6ZFM1eFFHX1JNWkZybWJPQzBuUXIzTHhkRjYzWGMxb2hSX1VfMjg2MlBVUTd1V2JnLXJ4UWwtSi1MWDlfdmpBZEE2cFpZcGlLbG4xcnJUWmI0cmJ2X3lWUVVIYW9FVURCS2xlVDhUZmM0SGd3T21wRmljWnBFeDdnMmlpY0lza19pLVdaOE1aOGZkNi1zN2NidVZn?oc=5",
+"angle": "Сбой: аудит устойчивости и модернизация",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Reuters",
+"firstSeen": "2026-12-07"
+},
+{
 "id": "news:espresso-ceo-says-pqsb-could-move-99-6-of-bitc",
 "company": "",
 "seg": "fintech",
@@ -4477,24 +4495,6 @@
 "auto": true,
 "news": true,
 "domain": "Pulse 2.0",
-"firstSeen": "2026-12-07"
-},
-{
-"id": "news:standard-chartered-restores-digital-banking-services-in-some",
-"company": "",
-"seg": "fintech",
-"icp": "FIN-1",
-"signal": "outage",
-"date": "2026-12-06",
-"detail": "Standard Chartered restores digital banking services in some countries after outage",
-"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNckxCeTNvZXhHT295ejhicEZBdDZCb2FlVmJJZFFTQVZkNVU1UE5CdXZHUHhXdlB6ZFM1eFFHX1JNWkZybWJPQzBuUXIzTHhkRjYzWGMxb2hSX1VfMjg2MlBVUTd1V2JnLXJ4UWwtSi1MWDlfdmpBZEE2cFpZcGlLbG4xcnJUWmI0cmJ2X3lWUVVIYW9FVURCS2xlVDhUZmM0SGd3T21wRmljWnBFeDdnMmlpY0lza19pLVdaOE1aOGZkNi1zN2NidVZn?oc=5",
-"angle": "Сбой: аудит устойчивости и модернизация",
-"score": 54,
-"size": "",
-"source": "news",
-"auto": true,
-"news": true,
-"domain": "Reuters",
 "firstSeen": "2026-12-07"
 },
 {
