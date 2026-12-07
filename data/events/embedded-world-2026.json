@@ -233,7 +233,8 @@
 "booth": "2-552"
 },
 {
-"company": "Alpha Design AI",
+"company": "Alpha Design",
+"country": "AI",
 "role": "exhibitor",
 "booth": "5-293"
 },
@@ -558,7 +559,8 @@
 "booth": "5-382"
 },
 {
-"company": "AXELERA AI",
+"company": "AXELERA",
+"country": "AI",
 "role": "exhibitor",
 "booth": "5-237"
 },
@@ -1018,7 +1020,8 @@
 "booth": "3-255"
 },
 {
-"company": "Condor AI",
+"company": "Condor",
+"country": "AI",
 "role": "exhibitor",
 "booth": "3-639"
 },
@@ -1038,7 +1041,8 @@
 "booth": "3-153"
 },
 {
-"company": "Contextual AI",
+"company": "Contextual",
+"country": "AI",
 "role": "exhibitor",
 "booth": "5-383"
 },
@@ -1288,7 +1292,8 @@
 "booth": "1-350"
 },
 {
-"company": "Display LC",
+"company": "Display",
+"country": "LC",
 "role": "exhibitor",
 "booth": "1-357"
 },
@@ -1623,7 +1628,8 @@
 "booth": "4-451"
 },
 {
-"company": "Embedded AI",
+"company": "Embedded",
+"country": "AI",
 "role": "exhibitor",
 "booth": "5-110"
 },
@@ -2233,7 +2239,8 @@
 "booth": "4-461"
 },
 {
-"company": "H2Loop AI",
+"company": "H2Loop",
+"country": "AI",
 "role": "exhibitor",
 "booth": "2-412c"
 },
@@ -3068,7 +3075,8 @@
 "booth": "2-412b"
 },
 {
-"company": "Luffy AI",
+"company": "Luffy",
+"country": "AI",
 "role": "exhibitor",
 "booth": "2-412f"
 },
@@ -3188,7 +3196,8 @@
 "booth": "3-559"
 },
 {
-"company": "MEMORENCE AI",
+"company": "MEMORENCE",
+"country": "AI",
 "role": "exhibitor",
 "booth": "3-439"
 },
@@ -3358,7 +3367,8 @@
 "booth": "3-635"
 },
 {
-"company": "ModelCat AI",
+"company": "ModelCat",
+"country": "AI",
 "role": "exhibitor",
 "booth": "2-412d"
 },
@@ -4708,7 +4718,8 @@
 "booth": "4A-628"
 },
 {
-"company": "sodge IT",
+"company": "sodge",
+"country": "IT",
 "role": "exhibitor",
 "booth": "5-379"
 },
@@ -5706,11 +5717,6 @@
 "company": "embeff GmbH",
 "role": "exhibitor",
 "booth": "2-639d"
-},
-{
-"company": "emgarde UG",
-"role": "exhibitor",
-"booth": "2-632"
 },
 {
 "company": "es:saar GmbH",

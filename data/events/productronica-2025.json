@@ -1,0 +1,6774 @@
+{
+"event": "productronica",
+"year": 2025,
+"participants": [
+{
+"company": "Company",
+"role": "exhibitor"
+},
+{
+"company": "2Connect BV",
+"role": "exhibitor"
+},
+{
+"company": "2D Pilot Line",
+"role": "exhibitor"
+},
+{
+"company": "40-30",
+"role": "exhibitor"
+},
+{
+"company": "4JMSolutions Ltd",
+"role": "exhibitor"
+},
+{
+"company": "6TL",
+"role": "exhibitor"
+},
+{
+"company": "AAC Kabelbearbeitungssysteme GmbH",
+"role": "exhibitor"
+},
+{
+"company": "AAT ASTON GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ABchimie",
+"role": "exhibitor"
+},
+{
+"company": "AB Electronic Devices, S.L.U.",
+"role": "exhibitor"
+},
+{
+"company": "Accelonix Group",
+"role": "exhibitor"
+},
+{
+"company": "ACCRETECH (Europe) GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Accuera",
+"role": "exhibitor"
+},
+{
+"company": "Acculogic GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ACE Dragon Corp. Dr. Storage",
+"role": "exhibitor"
+},
+{
+"company": "ACEM - Association of Electronics Companies in Moldova",
+"role": "exhibitor"
+},
+{
+"company": "Achat Engineering GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ACI Laser GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ACM Research Inc.",
+"role": "exhibitor"
+},
+{
+"company": "acp systems AG",
+"role": "exhibitor"
+},
+{
+"company": "ACS Holdings Limited",
+"role": "exhibitor"
+},
+{
+"company": "ACS Motion Control, Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "AD2P-SD - MOL Solutions France",
+"role": "exhibitor"
+},
+{
+"company": "Adaptsys Group",
+"role": "exhibitor"
+},
+{
+"company": "ADEKA Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Adelhelm Kunststoffbeschichtungen GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Adelis Associates Pte Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Adenso Industrial Services GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Adeon Technologies BV",
+"role": "exhibitor"
+},
+{
+"company": "AdoptSMT Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ADT - Advanced Dicing Technologies Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "ADT Fuchs GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Advanced Engineering Industrie Automation GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Advanced Semiconductor Equipment Technology Singapore",
+"role": "exhibitor"
+},
+{
+"company": "Advantek GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Advantest Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Advantiv Technologies Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Aegis Software",
+"role": "exhibitor"
+},
+{
+"company": "Aehr Test Systems",
+"role": "exhibitor"
+},
+{
+"company": "AEMtec GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Aerotech GmbH",
+"role": "exhibitor"
+},
+{
+"company": "AES motomation GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Ätztechnik Herz GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "AF industries GmbH",
+"role": "exhibitor"
+},
+{
+"company": "AGC Multi Material Europe SASU",
+"role": "exhibitor"
+},
+{
+"company": "Agfa Gevaert NV",
+"role": "exhibitor"
+},
+{
+"company": "Agileo Automation",
+"role": "exhibitor"
+},
+{
+"company": "AGRU Kunststofftechnik Gesellschaft m.b.H.",
+"role": "exhibitor"
+},
+{
+"company": "ahk Service & Solutions GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Aicello-Harke GmbH",
+"role": "exhibitor"
+},
+{
+"company": "AIM Solder",
+"role": "exhibitor"
+},
+{
+"company": "Airco Systems",
+"role": "exhibitor"
+},
+{
+"company": "Air Products SA NV",
+"role": "exhibitor"
+},
+{
+"company": "Airspace Technologies Inc.",
+"role": "exhibitor"
+},
+{
+"company": "Wuxi AIRSTORM Intelligence Equipment Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "AIZOTH Inc.",
+"role": "exhibitor"
+},
+{
+"company": "Akoneer",
+"role": "exhibitor"
+},
+{
+"company": "Akrion Technologies Inc.",
+"role": "exhibitor"
+},
+{
+"company": "AKTANTIS",
+"role": "exhibitor"
+},
+{
+"company": "aku.automation GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Alcochem Hygiene",
+"role": "exhibitor"
+},
+{
+"company": "Aleader Europe Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Alfamation S.p.A.",
+"role": "exhibitor"
+},
+{
+"company": "Algocraft Srl",
+"role": "exhibitor"
+},
+{
+"company": "algorismic gmbh",
+"role": "exhibitor"
+},
+{
+"company": "AlixLabs AB",
+"role": "exhibitor"
+},
+{
+"company": "Allresist GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Alltemated, Inc.",
+"role": "exhibitor"
+},
+{
+"company": "ALMIT GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Alsico",
+"role": "exhibitor"
+},
+{
+"company": "ALTEN Polska",
+"role": "exhibitor"
+},
+{
+"company": "ALTIX",
+"role": "exhibitor"
+},
+{
+"company": "Alumina Systems GmbH",
+"role": "exhibitor"
+},
+{
+"company": "AMADYNE GmbH",
+"role": "exhibitor"
+},
+{
+"company": "amcoss GmbH Business Unit \"components\"",
+"role": "exhibitor"
+},
+{
+"company": "amcoss GmbH Business Unit \"systems\"",
+"role": "exhibitor"
+},
+{
+"company": "AMFLO Fluid Systems & Components Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "AMTEC.PRO d.o.o.",
+"role": "exhibitor"
+},
+{
+"company": "Amtest Associates Limited",
+"role": "exhibitor"
+},
+{
+"company": "Anadolu Ileri Uretim Teknolojileri A.S.",
+"role": "exhibitor"
+},
+{
+"company": "ANDA",
+"role": "exhibitor"
+},
+{
+"company": "Annealsys",
+"role": "exhibitor"
+},
+{
+"company": "ANS answer elektronik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Apollo Seiko Europe B.V.",
+"role": "exhibitor"
+},
+{
+"company": "AP&S International GmbH",
+"role": "exhibitor"
+},
+{
+"company": "APS Techgroup GmbH",
+"role": "exhibitor"
+},
+{
+"company": "APT Advanced Polymer Tubing GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Aralyse",
+"role": "exhibitor"
+},
+{
+"company": "Arcadia Srl",
+"role": "exhibitor"
+},
+{
+"company": "Arch Systems",
+"role": "exhibitor"
+},
+{
+"company": "ARENA2036 e.V. c/o Transformations-Hub Leitungssatz",
+"role": "exhibitor"
+},
+{
+"company": "arias GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Arizona Commerce Authority",
+"role": "exhibitor"
+},
+{
+"company": "Arlon Electronic Materials",
+"role": "exhibitor"
+},
+{
+"company": "ARMOR Smart Films SAS",
+"role": "exhibitor"
+},
+{
+"company": "Arno Fuchs GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ARNOLD GRUPPE",
+"role": "exhibitor"
+},
+{
+"company": "ART-Tronix BV",
+"role": "exhibitor"
+},
+{
+"company": "Asahi Diamond Industrial Germany GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Asian Valve Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "ASML",
+"role": "exhibitor"
+},
+{
+"company": "ASMPT",
+"role": "exhibitor"
+},
+{
+"company": "ASSCON Systemtechnik-Elektronik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "assemblean GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ASSEMBLIFY GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ASTER Technologies",
+"role": "exhibitor"
+},
+{
+"company": "Astra Technologies UK LLP",
+"role": "exhibitor"
+},
+{
+"company": "Astrodyne TDI Corporate HQ",
+"role": "exhibitor"
+},
+{
+"company": "ASTRON Electronic GmbH",
+"role": "exhibitor"
+},
+{
+"company": "AST (Shenzhen) Intelligent Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "ASYRIL SA",
+"role": "exhibitor"
+},
+{
+"company": "ASYS GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ATEcare Service GmbH & Co.KG",
+"role": "exhibitor"
+},
+{
+"company": "Atecom Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "ATG Electronics srl SB",
+"role": "exhibitor"
+},
+{
+"company": "atg Luther & Maelzer GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ATLAS Dry Cabinets",
+"role": "exhibitor"
+},
+{
+"company": "Atlas Ward Polska Sp. z o.o.",
+"role": "exhibitor"
+},
+{
+"company": "ATN Automatisierungstechnik Niemeier GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ATN Automatisierungstechnik Niemeier GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Atom Mühendislik San. Ve Tic. A.S.",
+"role": "exhibitor"
+},
+{
+"company": "MKS Atotech",
+"role": "exhibitor"
+},
+{
+"company": "Shenzhen ATTEN Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "ATT Systems GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ATV AutomatisierungsTechnik Voigt GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ATX Hardware GmbH West",
+"role": "exhibitor"
+},
+{
+"company": "AUREL S.p.A.",
+"role": "exhibitor"
+},
+{
+"company": "AUSMOSYS",
+"role": "exhibitor"
+},
+{
+"company": "Autotronik-SMT GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Axelera AI B.V.",
+"role": "exhibitor"
+},
+{
+"company": "Axxon Europe B.V.",
+"role": "exhibitor"
+},
+{
+"company": "AYK Elektronik San ve Dis Tic Ltd Sti",
+"role": "exhibitor"
+},
+{
+"company": "Azbil Europe NV",
+"role": "exhibitor"
+},
+{
+"company": "Azista Industries Pvt Ltd",
+"role": "exhibitor"
+},
+{
+"company": "B4 CREATION SARL",
+"role": "exhibitor"
+},
+{
+"company": "Bach Resistor Ceramics GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Bahner Elektronik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Shenzhen BAKON Electronic Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Ball Wave Inc.",
+"role": "exhibitor"
+},
+{
+"company": "Balthazar Labs B.V.",
+"role": "exhibitor"
+},
+{
+"company": "Banner Industries of NE, Inc.",
+"role": "exhibitor"
+},
+{
+"company": "Bayern Innovativ GmbH",
+"role": "exhibitor"
+},
+{
+"company": "bayme vbm - Die bayerischen Metall- und Elektroarbeitgeber",
+"role": "exhibitor"
+},
+{
+"company": "BBC Cellpack Technology AG",
+"role": "exhibitor"
+},
+{
+"company": "BBW Lasertechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "bdtronic GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Beckhoff Automation GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Becktronic GmbH",
+"role": "exhibitor"
+},
+{
+"company": "BEC Robotics",
+"role": "exhibitor"
+},
+{
+"company": "bee produced GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Beijing CGB technology Co.,Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "BENMAYOR S.A.",
+"role": "exhibitor"
+},
+{
+"company": "Berliner Nanotest und Design GmbH",
+"role": "exhibitor"
+},
+{
+"company": "BERNSTEIN Werkzeugfabrik Steinrücke GmbH",
+"role": "exhibitor"
+},
+{
+"company": "BeRoTek GmbH",
+"role": "exhibitor"
+},
+{
+"company": "BESI BE Semiconductor Industries N.V.",
+"role": "exhibitor"
+},
+{
+"company": "Bestac Advanced Material Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "BESTec-etp Freiburg GmbH",
+"role": "exhibitor"
+},
+{
+"company": "BG INGENIERIE",
+"role": "exhibitor"
+},
+{
+"company": "BIBUS GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Bilfinger Life Science",
+"role": "exhibitor"
+},
+{
+"company": "BJZ GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "BKB Precision",
+"role": "exhibitor"
+},
+{
+"company": "Blech-Tec GmbH",
+"role": "exhibitor"
+},
+{
+"company": "BMT Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Bodycote Specialist Technologies Deutschland GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Boffotto Semiconductor (Hong Kong) Limited",
+"role": "exhibitor"
+},
+{
+"company": "BOGE Kompressoren Otto Boge GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Boschman technologies BV",
+"role": "exhibitor"
+},
+{
+"company": "Bosch Manufacturing Solutions | BMG",
+"role": "exhibitor"
+},
+{
+"company": "Bosch Rexroth AG",
+"role": "exhibitor"
+},
+{
+"company": "BOSSMEN Inc.",
+"role": "exhibitor"
+},
+{
+"company": "BOS Technology GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Bostik SA",
+"role": "exhibitor"
+},
+{
+"company": "Bosung Eng Co., Ltd",
+"role": "exhibitor"
+},
+{
+"company": "Botron Company",
+"role": "exhibitor"
+},
+{
+"company": "Bott GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Jiangxi BOYU Electronics Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Jiangsu BOZHIWANG Automation Equipment Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "BPM Microsystems Inc.",
+"role": "exhibitor"
+},
+{
+"company": "BRADY GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Brandenburgische Kondensatoren Technologie GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Braxton Manufacturing Co., Inc.",
+"role": "exhibitor"
+},
+{
+"company": "Brecon Cleanroom Systems BV",
+"role": "exhibitor"
+},
+{
+"company": "Brewer Science, Inc.",
+"role": "exhibitor"
+},
+{
+"company": "BRIDGE SRL",
+"role": "exhibitor"
+},
+{
+"company": "Brno University of Technology",
+"role": "exhibitor"
+},
+{
+"company": "Bronkhorst High Tech B.V.",
+"role": "exhibitor"
+},
+{
+"company": "Brooks Automation",
+"role": "exhibitor"
+},
+{
+"company": "Brooks Automation, Inc.",
+"role": "exhibitor"
+},
+{
+"company": "Brooks Instrument GmbH",
+"role": "exhibitor"
+},
+{
+"company": "BROQUETAS, S.L",
+"role": "exhibitor"
+},
+{
+"company": "Bruker Nano Surfaces & Metrology",
+"role": "exhibitor"
+},
+{
+"company": "BSC Solder Systems OHG",
+"role": "exhibitor"
+},
+{
+"company": "BSW TECH SRL",
+"role": "exhibitor"
+},
+{
+"company": "BTU International Inc.",
+"role": "exhibitor"
+},
+{
+"company": "Buchner GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "budatec GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Bühler Alzenau GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Robert Bürkle GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Bumax AB",
+"role": "exhibitor"
+},
+{
+"company": "Bungard Elektronik GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Busch Vacuum Solutions",
+"role": "exhibitor"
+},
+{
+"company": "BUSCH Microsystems GmbH",
+"role": "exhibitor"
+},
+{
+"company": "cab Produkttechnik GmbH & Co KG",
+"role": "exhibitor"
+},
+{
+"company": "CABLEX Group",
+"role": "exhibitor"
+},
+{
+"company": "camLine GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Camtek Germany GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Canon Europa N.V.",
+"role": "exhibitor"
+},
+{
+"company": "CanTops",
+"role": "exhibitor"
+},
+{
+"company": "Zhuji CANU Automation Equipment Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Carten Controls",
+"role": "exhibitor"
+},
+{
+"company": "Shenzhen CAZN Electronic Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "CCI Eurolam GmbH",
+"role": "exhibitor"
+},
+{
+"company": "CCI vK GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "C.C.P. Contact Probes Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "CEDATEC srl",
+"role": "exhibitor"
+},
+{
+"company": "Celestica International Inc",
+"role": "exhibitor"
+},
+{
+"company": "Cellios GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Ce-Mat GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Cencorp Automation Oy",
+"role": "exhibitor"
+},
+{
+"company": "Ceramdis GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ceramitec",
+"role": "exhibitor"
+},
+{
+"company": "CeramTec GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Ceratec Technical Ceramics",
+"role": "exhibitor"
+},
+{
+"company": "CeTaQ GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Ceyon Telinventory Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "CFAN Instrument Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "CGS - Computer Gesteuerte Systeme GmbH",
+"role": "exhibitor"
+},
+{
+"company": "CheckSum LLC",
+"role": "exhibitor"
+},
+{
+"company": "Chengdu Precision Rong Creation Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Chenglian Kaida Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Chipdesign Germany",
+"role": "exhibitor"
+},
+{
+"company": "chipsconnect GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Chips Joint Undertaking",
+"role": "exhibitor"
+},
+{
+"company": "Christian Koenen Group",
+"role": "exhibitor"
+},
+{
+"company": "Chroma ATE Europe B.V.",
+"role": "exhibitor"
+},
+{
+"company": "Chroma Germany GmbH",
+"role": "exhibitor"
+},
+{
+"company": "CI ELECTRONICS",
+"role": "exhibitor"
+},
+{
+"company": "CIF",
+"role": "exhibitor"
+},
+{
+"company": "CIMS",
+"role": "exhibitor"
+},
+{
+"company": "CISEL srl",
+"role": "exhibitor"
+},
+{
+"company": "CKD Corporation",
+"role": "exhibitor"
+},
+{
+"company": "ClassOne Technology",
+"role": "exhibitor"
+},
+{
+"company": "ClassOne Equipment",
+"role": "exhibitor"
+},
+{
+"company": "Clean Control Tech Corporation",
+"role": "exhibitor"
+},
+{
+"company": "cleanroom.de GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Cleanroom Technology Austria",
+"role": "exhibitor"
+},
+{
+"company": "CLIP Logistyka Sp. z o.o.",
+"role": "exhibitor"
+},
+{
+"company": "C-MAC Electronics Solutions",
+"role": "exhibitor"
+},
+{
+"company": "CMK",
+"role": "exhibitor"
+},
+{
+"company": "cms electronics gmbh",
+"role": "exhibitor"
+},
+{
+"company": "CMTX CO LTD",
+"role": "exhibitor"
+},
+{
+"company": "CNW - Courier Network",
+"role": "exhibitor"
+},
+{
+"company": "Hangzhou COBETTER Filtration Equipment Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Cogiscan",
+"role": "exhibitor"
+},
+{
+"company": "Cognex Germany, Inc.",
+"role": "exhibitor"
+},
+{
+"company": "COLANDIS GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Comercial Química Massó S.A.",
+"role": "exhibitor"
+},
+{
+"company": "Comet AG",
+"role": "exhibitor"
+},
+{
+"company": "Comet Yxlon GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Com.Int.El srl",
+"role": "exhibitor"
+},
+{
+"company": "CompControl GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Competent Crimping Machinery Pvt Ltd",
+"role": "exhibitor"
+},
+{
+"company": "Componeers GmbH",
+"role": "exhibitor"
+},
+{
+"company": "comprei Reinraum Handel und Schulungs GesmbH",
+"role": "exhibitor"
+},
+{
+"company": "Compumet AG",
+"role": "exhibitor"
+},
+{
+"company": "Condair GmbH",
+"role": "exhibitor"
+},
+{
+"company": "confovis GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ConSYtronic GmbH",
+"role": "exhibitor"
+},
+{
+"company": "CONTROLAR",
+"role": "exhibitor"
+},
+{
+"company": "Core Insight, Inc.",
+"role": "exhibitor"
+},
+{
+"company": "Cosylab d.d.",
+"role": "exhibitor"
+},
+{
+"company": "C-PAK Pte. Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "cps Programmier-Service GmbH",
+"role": "exhibitor"
+},
+{
+"company": "CRC Clean Room Consulting GmbH",
+"role": "exhibitor"
+},
+{
+"company": "CRC ENGINEERING",
+"role": "exhibitor"
+},
+{
+"company": "Creative Technology Corporation",
+"role": "exhibitor"
+},
+{
+"company": "Dalian Creditchem Semiconductor Materials Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Critical Manufacturing",
+"role": "exhibitor"
+},
+{
+"company": "Critical Manufacturing",
+"role": "exhibitor"
+},
+{
+"company": "CRM SYNERGIES",
+"role": "exhibitor"
+},
+{
+"company": "CRS Prüftechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "C+S Chlorgas GmbH",
+"role": "exhibitor"
+},
+{
+"company": "CS CLEAN SOLUTIONS GmbH",
+"role": "exhibitor"
+},
+{
+"company": "C-tec Cable technologies GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "C-Tech Systems B.V.",
+"role": "exhibitor"
+},
+{
+"company": "cts GmbH competence for technical solutions",
+"role": "exhibitor"
+},
+{
+"company": "Curti Costruzioni Meccaniche S.p.A.",
+"role": "exhibitor"
+},
+{
+"company": "CXTech - Zhejiang Changxin Electronic Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "cyberTECHNOLOGIES GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Cybord",
+"role": "exhibitor"
+},
+{
+"company": "Da-Chung Contact Probes Enterprises Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Daeshin MC Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Dafine Engineering OÜ",
+"role": "exhibitor"
+},
+{
+"company": "Daifuku Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Daikin Chemical Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Dannie.cc - UAB DANNIE LT",
+"role": "exhibitor"
+},
+{
+"company": "DAS Environmental Expert GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Data I/O GmbH",
+"role": "exhibitor"
+},
+{
+"company": "DAV Tech Srl",
+"role": "exhibitor"
+},
+{
+"company": "db-matik AG",
+"role": "exhibitor"
+},
+{
+"company": "DCT Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "DCT Czech s.r.o.",
+"role": "exhibitor"
+},
+{
+"company": "DediProg Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "DELO Industrial Adhesives",
+"role": "exhibitor"
+},
+{
+"company": "Delta Electronics, Inc.",
+"role": "exhibitor"
+},
+{
+"company": "DELTEC GROUP GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Delvitech SA",
+"role": "exhibitor"
+},
+{
+"company": "Demak s.r.l.",
+"role": "exhibitor"
+},
+{
+"company": "Demirel Crimp Technik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "demotronic GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Denkei Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Department of Trade and Industry Philippines",
+"role": "exhibitor"
+},
+{
+"company": "Desco Europe",
+"role": "exhibitor"
+},
+{
+"company": "Design&Engineering",
+"role": "exhibitor"
+},
+{
+"company": "Despatch",
+"role": "exhibitor"
+},
+{
+"company": "DEVA Electronics",
+"role": "exhibitor"
+},
+{
+"company": "DHL Group",
+"role": "exhibitor"
+},
+{
+"company": "Dianduo (M) Sdn. Bhd.",
+"role": "exhibitor"
+},
+{
+"company": "Diener electronic GmbH & Co. KG Plasma- Vacuum- & Parylene Solutions",
+"role": "exhibitor"
+},
+{
+"company": "Digitaltest GmbH",
+"role": "exhibitor"
+},
+{
+"company": "DISCO HI-TEC EUROPE GmbH",
+"role": "exhibitor"
+},
+{
+"company": "DIS Technology Inc.",
+"role": "exhibitor"
+},
+{
+"company": "Divmac - Projectos, Automatismos e Periféricos",
+"role": "exhibitor"
+},
+{
+"company": "DJK Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "DKK-TOA Corporation",
+"role": "exhibitor"
+},
+{
+"company": "DMC Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Dockweiler AG",
+"role": "exhibitor"
+},
+{
+"company": "DongGuan HaiPai Automation Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Dongguan Hayawin Electronic Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Dongguan ICT Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Dongguan Ruixin Automation Equipment Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Dongguan Youqin Electronics Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Dongguan Zhimao Automation Equipment Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Doog Inc.",
+"role": "exhibitor"
+},
+{
+"company": "dosmatix GmbH",
+"role": "exhibitor"
+},
+{
+"company": "DOU YEE Enterprises Pte. Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "DP Patterning AB",
+"role": "exhibitor"
+},
+{
+"company": "DPV Elektronik-Service GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Drees & Sommer SE",
+"role": "exhibitor"
+},
+{
+"company": "DROP AG",
+"role": "exhibitor"
+},
+{
+"company": "Dr. Schutz GmbH",
+"role": "exhibitor"
+},
+{
+"company": "DR YIELD software & solutions GmbH",
+"role": "exhibitor"
+},
+{
+"company": "DS Fibertech",
+"role": "exhibitor"
+},
+{
+"company": "DSG-Canusa GmbH",
+"role": "exhibitor"
+},
+{
+"company": "DSV – Global Transport and Logistics (ex. Schenker)",
+"role": "exhibitor"
+},
+{
+"company": "DUALIS GmbH IT Solution",
+"role": "exhibitor"
+},
+{
+"company": "D&X Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Dynachem - Automatic Lamination Technologies",
+"role": "exhibitor"
+},
+{
+"company": "DYNAMIC Systems GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Dynexis Private Limited",
+"role": "exhibitor"
+},
+{
+"company": "EASTONTECH - Wenzhou East World Automation Equipment Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "EBARA Precision Machinery  Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Ebruzen Textile",
+"role": "exhibitor"
+},
+{
+"company": "ECD Electronic Controls Design Inc.",
+"role": "exhibitor"
+},
+{
+"company": "ECM Technologies",
+"role": "exhibitor"
+},
+{
+"company": "ECO Energen Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Ecopmin Hungary Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "ECS Cleaning Solutions GmbH",
+"role": "exhibitor"
+},
+{
+"company": "edacentrum GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Edwards Vacuum",
+"role": "exhibitor"
+},
+{
+"company": "Effegi Elettronica srl",
+"role": "exhibitor"
+},
+{
+"company": "e-Flex SMT Microsystems Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "E+H Metrology GmbH",
+"role": "exhibitor"
+},
+{
+"company": "EIIT - A Controlar company",
+"role": "exhibitor"
+},
+{
+"company": "EINNOSYS Technologies LLP",
+"role": "exhibitor"
+},
+{
+"company": "EIPC",
+"role": "exhibitor"
+},
+{
+"company": "EJOT SE & Co.KG",
+"role": "exhibitor"
+},
+{
+"company": "EKK Eagle America Inc.",
+"role": "exhibitor"
+},
+{
+"company": "EKRA Automatisierungssysteme GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Ekson Otomasyon Teknolojileri A.S",
+"role": "exhibitor"
+},
+{
+"company": "ELABO GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ELANTAS Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Electra Polymers Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Electrodesign Gimo Aktiebolag",
+"role": "exhibitor"
+},
+{
+"company": "Electronica srl",
+"role": "exhibitor"
+},
+{
+"company": "Electron Mec S.r.l.",
+"role": "exhibitor"
+},
+{
+"company": "Elektra Solar GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ELEMENT 3-5 GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Elemental Scientific, Inc.",
+"role": "exhibitor"
+},
+{
+"company": "ELES Semiconductor Equipment",
+"role": "exhibitor"
+},
+{
+"company": "Elga Europe S.r.l.",
+"role": "exhibitor"
+},
+{
+"company": "ELMOTEC GmbH Schwäbisch Hall",
+"role": "exhibitor"
+},
+{
+"company": "ELOPAR GROUP",
+"role": "exhibitor"
+},
+{
+"company": "ELPRO, s.r.o.",
+"role": "exhibitor"
+},
+{
+"company": "ELTECH",
+"role": "exhibitor"
+},
+{
+"company": "Eltex-Elektrostatik-GmbH",
+"role": "exhibitor"
+},
+{
+"company": "EMC Elite Electronic Material Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "EMDEP TestBoards",
+"role": "exhibitor"
+},
+{
+"company": "Emil Otto Flux- und Oberflächentechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "EMM&DI SAS",
+"role": "exhibitor"
+},
+{
+"company": "EMP - European Market Partner BV",
+"role": "exhibitor"
+},
+{
+"company": "EMS SCOUT matthias holsten e² consulting GmbH",
+"role": "exhibitor"
+},
+{
+"company": "EM-Technik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "EMUS, UAB",
+"role": "exhibitor"
+},
+{
+"company": "Energy Full Electronics Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "ENGMATEC GmbH",
+"role": "exhibitor"
+},
+{
+"company": "E&N Montage GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ENSEMBLE 3 - Centre of Excellence",
+"role": "exhibitor"
+},
+{
+"company": "Ensinger GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Entegris GmbH",
+"role": "exhibitor"
+},
+{
+"company": "EO Technics Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "ePAK International",
+"role": "exhibitor"
+},
+{
+"company": "EPP / Konradin-Verlag Robert Kohlhammer GmbH",
+"role": "exhibitor"
+},
+{
+"company": "EP Rožnov, a.s.",
+"role": "exhibitor"
+},
+{
+"company": "eps worldwide private limited",
+"role": "exhibitor"
+},
+{
+"company": "EQ Global Inc.",
+"role": "exhibitor"
+},
+{
+"company": "EQUANS",
+"role": "exhibitor"
+},
+{
+"company": "Equip-Test",
+"role": "exhibitor"
+},
+{
+"company": "Eraytroniks Company Limited",
+"role": "exhibitor"
+},
+{
+"company": "erfi Ernst Fischer GmbH Co.KG",
+"role": "exhibitor"
+},
+{
+"company": "ERGOKOMFORT GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Ernst & Engbring GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Ersa GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "ERS electronic GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Esamber Electronic Science Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Dr. Eschke Elektronik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ESD-Protect | ESD-Akademie",
+"role": "exhibitor"
+},
+{
+"company": "ESE Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "ESEMDA EMS",
+"role": "exhibitor"
+},
+{
+"company": "ESmartLINK Technology Pte. Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "esmo AG",
+"role": "exhibitor"
+},
+{
+"company": "ESSEGI AUTOMATION S.r.l.",
+"role": "exhibitor"
+},
+{
+"company": "Essemtec AG",
+"role": "exhibitor"
+},
+{
+"company": "Estonian Electronics Industries Association",
+"role": "exhibitor"
+},
+{
+"company": "esz AG calibration & metrology",
+"role": "exhibitor"
+},
+{
+"company": "ETL Prüftechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Eugen G. Leuze Verlag GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "EU Innovation Cluster",
+"role": "exhibitor"
+},
+{
+"company": "Eumetrys SAS",
+"role": "exhibitor"
+},
+{
+"company": "Euris GmbH",
+"role": "exhibitor"
+},
+{
+"company": "eurolaser GmbH",
+"role": "exhibitor"
+},
+{
+"company": "european economics",
+"role": "exhibitor"
+},
+{
+"company": "Europlacer",
+"role": "exhibitor"
+},
+{
+"company": "Eurostat",
+"role": "exhibitor"
+},
+{
+"company": "EUTECT GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Evapco Europe BV",
+"role": "exhibitor"
+},
+{
+"company": "Evatec Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "EV Group (EVG)",
+"role": "exhibitor"
+},
+{
+"company": "Evosys Laser GmbH",
+"role": "exhibitor"
+},
+{
+"company": "EVS International Sales Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "exateq GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Excelitas Deutschland GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ExcelTech Consulting (Pvt) Ltd",
+"role": "exhibitor"
+},
+{
+"company": "EXELSIUS",
+"role": "exhibitor"
+},
+{
+"company": "EXELSIUS",
+"role": "exhibitor"
+},
+{
+"company": "Exentec",
+"role": "exhibitor"
+},
+{
+"company": "Extension Electromechanical Equipment (HK) Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Extra-Eye",
+"role": "exhibitor"
+},
+{
+"company": "Exzellenzcluster PhoenixD / Leibniz Universität Hannover",
+"role": "exhibitor"
+},
+{
+"company": "Fabmatics GmbH",
+"role": "exhibitor"
+},
+{
+"company": "FACC - Zhuhai Zhixin Automation Technology",
+"role": "exhibitor"
+},
+{
+"company": "Factronix GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Faeth GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Falkenrich GmbH FALCONBRITE ABRASIVES",
+"role": "exhibitor"
+},
+{
+"company": "Famecs Corporation",
+"role": "exhibitor"
+},
+{
+"company": "Shenzhen FAROAD Intelligent Equipment Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "FAST Chemtech",
+"role": "exhibitor"
+},
+{
+"company": "Fastmicro B.V.",
+"role": "exhibitor"
+},
+{
+"company": "Dr. Fritz Faulhaber GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "FED Fachverband Elektronik-Design e.V.",
+"role": "exhibitor"
+},
+{
+"company": "Feinhütte Halsbrücke GmbH",
+"role": "exhibitor"
+},
+{
+"company": "FEINMETALL GmbH",
+"role": "exhibitor"
+},
+{
+"company": "FELDER GMBH Löttechnik",
+"role": "exhibitor"
+},
+{
+"company": "Fenix Automation S.r.l.",
+"role": "exhibitor"
+},
+{
+"company": "Ferrotec Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Festo SE & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Festo Didactic SE",
+"role": "exhibitor"
+},
+{
+"company": "Festo SE & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Festo Vertrieb GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "FINE Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Finetech GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "FINN Test Electronics",
+"role": "exhibitor"
+},
+{
+"company": "FITOK GmbH",
+"role": "exhibitor"
+},
+{
+"company": "FIXTEST Prüfmittelbau GmbH",
+"role": "exhibitor"
+},
+{
+"company": "F & K DELVOTEC Bondtechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "F & K DELVOTEC Bondtechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "F & K Physiktechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Flanders Invest & Trade",
+"role": "exhibitor"
+},
+{
+"company": "Flanders Semiconductors",
+"role": "exhibitor"
+},
+{
+"company": "Flexciton",
+"role": "exhibitor"
+},
+{
+"company": "FlexLink Systems GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Fluorten srl",
+"role": "exhibitor"
+},
+{
+"company": "FMSX Smart Technology (Dongguan) Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "FOBA Laser Marking + Engraving | ALLTEC Angewandte Laserlicht Technologie GmbH",
+"role": "exhibitor"
+},
+{
+"company": "FOCUSSIA",
+"role": "exhibitor"
+},
+{
+"company": "Focus Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Föhrenbach Application Tooling NV",
+"role": "exhibitor"
+},
+{
+"company": "Forge Nano",
+"role": "exhibitor"
+},
+{
+"company": "Fortemix s.r.o.",
+"role": "exhibitor"
+},
+{
+"company": "FPC s.r.o.",
+"role": "exhibitor"
+},
+{
+"company": "Fraunhofer Institute for Electronic Nano Systems ENAS",
+"role": "exhibitor"
+},
+{
+"company": "Fraunhofer-Institut für Fertigungstechnik und Angewandte Materialforschung IFAM",
+"role": "exhibitor"
+},
+{
+"company": "Fraunhofer-Institut für Keramische Technologien und Systeme IKTS",
+"role": "exhibitor"
+},
+{
+"company": "Fraunhofer-Institut für Mikroelektronische Schaltungen und Systeme IMS",
+"role": "exhibitor"
+},
+{
+"company": "Fraunhofer IPMS",
+"role": "exhibitor"
+},
+{
+"company": "Fraunhofer IZM",
+"role": "exhibitor"
+},
+{
+"company": "Future Packaging Linie – Fraunhofer IZM",
+"role": "exhibitor"
+},
+{
+"company": "Fraunhofer IZM ASSID",
+"role": "exhibitor"
+},
+{
+"company": "Frisimos Technologies GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Fritsch GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Fritz Giebler GmbH",
+"role": "exhibitor"
+},
+{
+"company": "F&S BONDTEC Semiconductor GmbH",
+"role": "exhibitor"
+},
+{
+"company": "FSM AG",
+"role": "exhibitor"
+},
+{
+"company": "FTDevice Technology Co., Ltd",
+"role": "exhibitor"
+},
+{
+"company": "FUCHS LUBRICANTS GERMANY GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Fujian Golden Dragon Rare-Earth Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "FUJI EUROPE CORPORATION GmbH",
+"role": "exhibitor"
+},
+{
+"company": "FUJI EUROPE CORPORATION GmbH",
+"role": "exhibitor"
+},
+{
+"company": "FUJIFILM Electronic Materials (Europe) N.V.",
+"role": "exhibitor"
+},
+{
+"company": "Fujikin (Deutschland) GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Shenzhen FUMECLEAR Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Taiwan Fylin Industrial Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "G.3 Precision Mechanical Workshop S.n.c. di Gamba W. & C.",
+"role": "exhibitor"
+},
+{
+"company": "Gardien Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Gauss Labs Inc.",
+"role": "exhibitor"
+},
+{
+"company": "GBS Electronic Solutions GmbH",
+"role": "exhibitor"
+},
+{
+"company": "GBS metrology GmbH",
+"role": "exhibitor"
+},
+{
+"company": "GCE Speciality",
+"role": "exhibitor"
+},
+{
+"company": "GCT GmbH",
+"role": "exhibitor"
+},
+{
+"company": "GEFASOFT Automatisierung und Software GmbH",
+"role": "exhibitor"
+},
+{
+"company": "GEMÜ, Gebr. Müller Apparatebau GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Gem Vision Technology (S) Pte Ltd",
+"role": "exhibitor"
+},
+{
+"company": "GEN3",
+"role": "exhibitor"
+},
+{
+"company": "GenISys GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Gerflor",
+"role": "exhibitor"
+},
+{
+"company": "Germany Trade and Invest - Gesellschaft für Außenwirtschaft und Standortmarketing mbH",
+"role": "exhibitor"
+},
+{
+"company": "Getech Automation Pte. Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "GfG Gesellschaft für Gerätebau mbH",
+"role": "exhibitor"
+},
+{
+"company": "GF Industry and Infrastructure Flow Solutions",
+"role": "exhibitor"
+},
+{
+"company": "GFPD GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Gigahertz Optik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Glenbrook Technologies, Inc.",
+"role": "exhibitor"
+},
+{
+"company": "Glint Materials",
+"role": "exhibitor"
+},
+{
+"company": "Global Electronics Association Europe (GEA)",
+"role": "exhibitor"
+},
+{
+"company": "Global Management Logic AG",
+"role": "exhibitor"
+},
+{
+"company": "globalPoint ICS GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Global SMT & Packaging",
+"role": "exhibitor"
+},
+{
+"company": "Global Standard Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Glogar GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Glory Faith (Hong Kong) PCB Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "GLW GmbH",
+"role": "exhibitor"
+},
+{
+"company": "GMS Konnektor Ve Makina Sanayi Ticaret A.S.",
+"role": "exhibitor"
+},
+{
+"company": "Goal Searchers Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "GÖPEL electronic GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Göttle GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "W. L. Gore & Associates GmbH",
+"role": "exhibitor"
+},
+{
+"company": "GPS Prüftechnik Rhein/Main GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Shenzhen GRANDTOP Electronics Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "GreaTech Substrate Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Gredmann Taiwan Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Greene Tweed",
+"role": "exhibitor"
+},
+{
+"company": "Green Excel Poland Sp. z o.o.",
+"role": "exhibitor"
+},
+{
+"company": "Green Intelligent Equipment (Shenzhen) Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "GreenSource Engineering Sp. z o.o.",
+"role": "exhibitor"
+},
+{
+"company": "Green Technology Investments LLC. - GTI",
+"role": "exhibitor"
+},
+{
+"company": "Griftools Kft.",
+"role": "exhibitor"
+},
+{
+"company": "GRINTIMATE Precision Industry Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "GRITEC AG",
+"role": "exhibitor"
+},
+{
+"company": "Groz-Beckert KG",
+"role": "exhibitor"
+},
+{
+"company": "Gruner Serbian doo",
+"role": "exhibitor"
+},
+{
+"company": "GS Electronic GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "GSI Europe - Import + Export GmbH",
+"role": "exhibitor"
+},
+{
+"company": "GST Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "GTI Technologies Inc.",
+"role": "exhibitor"
+},
+{
+"company": "Guangdong World Precision Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Guangzhou Leichen Intelligent Equipment Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Rudolf Gutbrod GmbH",
+"role": "exhibitor"
+},
+{
+"company": "GVB GmbH - Solutions in Glass",
+"role": "exhibitor"
+},
+{
+"company": "Gyromatic Innovation Pte Ltd",
+"role": "exhibitor"
+},
+{
+"company": "habemus! electronic + transfer GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Haberer ProTEC GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Hacint Intelligence Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Haefely AG",
+"role": "exhibitor"
+},
+{
+"company": "Haiku Tech",
+"role": "exhibitor"
+},
+{
+"company": "Hakko Corporation",
+"role": "exhibitor"
+},
+{
+"company": "Hamamatsu Photonics Deutschland GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Hammerlit GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Zhejiang HANGKE Instrument Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Hannusch Industrieelektronik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Hanwha Semitech",
+"role": "exhibitor"
+},
+{
+"company": "haprotec GmbH system-automation",
+"role": "exhibitor"
+},
+{
+"company": "Harima Chemicals Group / Harimatec Czech",
+"role": "exhibitor"
+},
+{
+"company": "Harms & Wende GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Harms & Wende QST GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Hary Manufacturing Inc.",
+"role": "exhibitor"
+},
+{
+"company": "Shenzhen HB Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "HCLTech",
+"role": "exhibitor"
+},
+{
+"company": "HEATWISE SDN. BHD.",
+"role": "exhibitor"
+},
+{
+"company": "HEB industrie-elektronik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Hedrich GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Hefei Ecriee-Tamura Electric Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Heidelberg Instruments Mikrotechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Helbling Technik AG",
+"role": "exhibitor"
+},
+{
+"company": "Heller Industries Inc.",
+"role": "exhibitor"
+},
+{
+"company": "HellermannTyton GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Hengli Eletek Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Henkel AG & Co. KGaA",
+"role": "exhibitor"
+},
+{
+"company": "hera Laborsysteme GmbH",
+"role": "exhibitor"
+},
+{
+"company": "HERMLE Additive Manufacturing",
+"role": "exhibitor"
+},
+{
+"company": "Hermos AG",
+"role": "exhibitor"
+},
+{
+"company": "Herrmann Ultraschalltechnik GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Herzog GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Hesse GmbH",
+"role": "exhibitor"
+},
+{
+"company": "HGTECH",
+"role": "exhibitor"
+},
+{
+"company": "HighLine Technology GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Dalian HIGH PURITY Chemical Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Hightec Systems Corporation",
+"role": "exhibitor"
+},
+{
+"company": "Hine Automation, LLC",
+"role": "exhibitor"
+},
+{
+"company": "HIOKI EUROPE GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Erhard Hippe KG",
+"role": "exhibitor"
+},
+{
+"company": "Xiamen HIPRECISE Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Hitachi Energy Ltd Semiconductors",
+"role": "exhibitor"
+},
+{
+"company": "Hitachi Power Solutions Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "HIWIN GmbH",
+"role": "exhibitor"
+},
+{
+"company": "HKAA Industrial Co. Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Hochschule Kaiserslautern",
+"role": "exhibitor"
+},
+{
+"company": "Hoenle Adhesives GmbH (ehemals Panacol-Elosol GmbH)",
+"role": "exhibitor"
+},
+{
+"company": "Hokkaido University",
+"role": "exhibitor"
+},
+{
+"company": "Holland High Tech",
+"role": "exhibitor"
+},
+{
+"company": "Honeystone Limited",
+"role": "exhibitor"
+},
+{
+"company": "Honeywell",
+"role": "exhibitor"
+},
+{
+"company": "Wuhu HONGJING Electronics Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "HORIBA Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "HORO Dr. Hofmann GmbH",
+"role": "exhibitor"
+},
+{
+"company": "HPRAY Clean System Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Hprobe",
+"role": "exhibitor"
+},
+{
+"company": "HPTec GmbH",
+"role": "exhibitor"
+},
+{
+"company": "HT-EUREP Messtechnik Vertriebs GmbH",
+"role": "exhibitor"
+},
+{
+"company": "HTT High Tech Trade GmbH",
+"role": "exhibitor"
+},
+{
+"company": "HTV ALTER TECHNOLOGY GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Hubei Sinophorus Electronic Materials Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Peter HUBER Kältemaschinenbau SE",
+"role": "exhibitor"
+},
+{
+"company": "HÜBERS Verfahrenstechnik Maschinenbau GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Hüthig Medien GmbH",
+"role": "exhibitor"
+},
+{
+"company": "HumiSeal Europe Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Hummink",
+"role": "exhibitor"
+},
+{
+"company": "IAB Reinraum-Produkte GmbH",
+"role": "exhibitor"
+},
+{
+"company": "IBEST Industries Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "IBL-Löttechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "IBL-Löttechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "IBS (Ion Beam Services)",
+"role": "exhibitor"
+},
+{
+"company": "ic-automation GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Iconic Devices Pvt Ltd",
+"role": "exhibitor"
+},
+{
+"company": "Ideal-tek SA",
+"role": "exhibitor"
+},
+{
+"company": "IDTechEx",
+"role": "exhibitor"
+},
+{
+"company": "Iemme SpA",
+"role": "exhibitor"
+},
+{
+"company": "ifm electronic GmbH",
+"role": "exhibitor"
+},
+{
+"company": "IGOS-MN Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "igus® GmbH",
+"role": "exhibitor"
+},
+{
+"company": "IHI Ionbond AG",
+"role": "exhibitor"
+},
+{
+"company": "IHP GmbH - Innovations for High Performance Microelectronics / Leibniz-Institut für innovative Mikroelektronik",
+"role": "exhibitor"
+},
+{
+"company": "Ikeuchi Europe",
+"role": "exhibitor"
+},
+{
+"company": "ILSHIN Technology Co., Ltd",
+"role": "exhibitor"
+},
+{
+"company": "IMM electronics GmbH",
+"role": "exhibitor"
+},
+{
+"company": "IMPEX Leiterplatten GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Indium Corporation",
+"role": "exhibitor"
+},
+{
+"company": "Indubond Technologies SL",
+"role": "exhibitor"
+},
+{
+"company": "Industry Consulting Strobl GmbH & Co. KG.",
+"role": "exhibitor"
+},
+{
+"company": "INERTEC Löttechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "INFICON",
+"role": "exhibitor"
+},
+{
+"company": "Infotech AG",
+"role": "exhibitor"
+},
+{
+"company": "Infraserv Vakuumservice GmbH",
+"role": "exhibitor"
+},
+{
+"company": "InfraTec GmbH Infrarotsensorik und Messtechnik",
+"role": "exhibitor"
+},
+{
+"company": "INGENIQS",
+"role": "exhibitor"
+},
+{
+"company": "INGUN Prüfmittelbau GmbH",
+"role": "exhibitor"
+},
+{
+"company": "INMATEC Gase Technologie GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "InnoCoat GmbH",
+"role": "exhibitor"
+},
+{
+"company": "INNODYS",
+"role": "exhibitor"
+},
+{
+"company": "InnoLas Semiconductor GmbH",
+"role": "exhibitor"
+},
+{
+"company": "INNOMELT Spain",
+"role": "exhibitor"
+},
+{
+"company": "INNOVACERA",
+"role": "exhibitor"
+},
+{
+"company": "Innovation DIC Chemitronics Inc.",
+"role": "exhibitor"
+},
+{
+"company": "Innowave Tech Pte Ltd",
+"role": "exhibitor"
+},
+{
+"company": "Inovační centrum Ústeckého kraje, z.s.",
+"role": "exhibitor"
+},
+{
+"company": "Inovaxe Corporation",
+"role": "exhibitor"
+},
+{
+"company": "Inovaxe Corporation",
+"role": "exhibitor"
+},
+{
+"company": "Inseto",
+"role": "exhibitor"
+},
+{
+"company": "Inspectis AB",
+"role": "exhibitor"
+},
+{
+"company": "Institute of Scientific Instruments, Czech Academy of Sciences",
+"role": "exhibitor"
+},
+{
+"company": "Intego GmbH",
+"role": "exhibitor"
+},
+{
+"company": "intelligent fluids GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Interflux® Electronics N.V.",
+"role": "exhibitor"
+},
+{
+"company": "InTest EMS Products",
+"role": "exhibitor"
+},
+{
+"company": "InTest Thermal Solutions",
+"role": "exhibitor"
+},
+{
+"company": "IntlVac Thin Film Inc.",
+"role": "exhibitor"
+},
+{
+"company": "Inventec Performance Chemicals",
+"role": "exhibitor"
+},
+{
+"company": "Invest in Pomerania",
+"role": "exhibitor"
+},
+{
+"company": "Invest Moldova Agency",
+"role": "exhibitor"
+},
+{
+"company": "Invest Region Leipzig GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ioTech",
+"role": "exhibitor"
+},
+{
+"company": "I PRECISION Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "IPTE Factory Automation NV",
+"role": "exhibitor"
+},
+{
+"company": "IRNAS d.o.o.",
+"role": "exhibitor"
+},
+{
+"company": "ISDI GmbH",
+"role": "exhibitor"
+},
+{
+"company": "isel Germany GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ISO-ELEKTRA GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Isola Composite France SAS",
+"role": "exhibitor"
+},
+{
+"company": "IST Integrated Service Technology Inc.",
+"role": "exhibitor"
+},
+{
+"company": "iTAC Software AG",
+"role": "exhibitor"
+},
+{
+"company": "I.T.C. Intercircuit GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Iteco Trading Srl",
+"role": "exhibitor"
+},
+{
+"company": "ITEQ Corporation",
+"role": "exhibitor"
+},
+{
+"company": "ITW EAE, a division of Illinois Tool Works, Inc.",
+"role": "exhibitor"
+},
+{
+"company": "ITW Contamination Control",
+"role": "exhibitor"
+},
+{
+"company": "IWAKI Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Shenzhen JAGUAR AUTOMATION Equipment Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Japan Automatic Machine Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Japan Unix Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "JATeQ - Antonio Jovanchev",
+"role": "exhibitor"
+},
+{
+"company": "JBC Soldering, S.L.",
+"role": "exhibitor"
+},
+{
+"company": "JBDIANET LLP",
+"role": "exhibitor"
+},
+{
+"company": "Jenny Science AG",
+"role": "exhibitor"
+},
+{
+"company": "Jeol (Germany) GmbH",
+"role": "exhibitor"
+},
+{
+"company": "JFP Microtechnic",
+"role": "exhibitor"
+},
+{
+"company": "Shanghai JHEAT Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Jiangsu Fulling Motor Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Jiangsu Jinggong Semicon Equipment Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Jiva Materials Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Johnstech International",
+"role": "exhibitor"
+},
+{
+"company": "JOKARI GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "JOT Automation",
+"role": "exhibitor"
+},
+{
+"company": "J-solution Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "JSR Micro NV",
+"role": "exhibitor"
+},
+{
+"company": "JST",
+"role": "exhibitor"
+},
+{
+"company": "JTA Equipment Technology",
+"role": "exhibitor"
+},
+{
+"company": "JTAG Technologies",
+"role": "exhibitor"
+},
+{
+"company": "JUKI Automation Systems GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Jung Sung Tech Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Junkosha Inc.",
+"role": "exhibitor"
+},
+{
+"company": "KAESER KOMPRESSOREN SE",
+"role": "exhibitor"
+},
+{
+"company": "Kaijo Shibuya Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Kaikai Quartz Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Kanekita Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Kanematsu Corporation",
+"role": "exhibitor"
+},
+{
+"company": "Kanigen Works Benelux",
+"role": "exhibitor"
+},
+{
+"company": "Kanken Techno Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Kardex",
+"role": "exhibitor"
+},
+{
+"company": "Andreas KARL GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "KARO Electronics Vertriebs GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Kasakura Metec Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Kashiyama Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Katowice Special Economic Zone (Katowicka Specjalna Strefa Ekonomiczna S.A. – KSSE)",
+"role": "exhibitor"
+},
+{
+"company": "Katronik Group GmbH",
+"role": "exhibitor"
+},
+{
+"company": "KAWASUMI SEISAKUSYO Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "KBC Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "KEGON AG",
+"role": "exhibitor"
+},
+{
+"company": "KEINATH Electronic GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Keiron",
+"role": "exhibitor"
+},
+{
+"company": "KEK GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Kelington Engineering (Germany) GmbH",
+"role": "exhibitor"
+},
+{
+"company": "KEYENCE DEUTSCHLAND GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Keysight Technologies Deutschland GmbH",
+"role": "exhibitor"
+},
+{
+"company": "KIC",
+"role": "exhibitor"
+},
+{
+"company": "KIGEiT - Krajowa Izba Gospodarcza Elektroniki i Telekomunikacji",
+"role": "exhibitor"
+},
+{
+"company": "Kinalisoft, s.r.o. Industrial automation for electronic manufacturers",
+"role": "exhibitor"
+},
+{
+"company": "Kingboard Laminates Holding Ltd",
+"role": "exhibitor"
+},
+{
+"company": "King Industries, Inc.",
+"role": "exhibitor"
+},
+{
+"company": "Zhejiang KinTN Intelligent Equipment Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "KISCO (Deutschland) GmbH",
+"role": "exhibitor"
+},
+{
+"company": "KIST + ESCHERICH GmbH",
+"role": "exhibitor"
+},
+{
+"company": "KITEC microelectronic technologie GmbH",
+"role": "exhibitor"
+},
+{
+"company": "KITZ SCT Corporation",
+"role": "exhibitor"
+},
+{
+"company": "KK Elektrotechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "KLA Corporation",
+"role": "exhibitor"
+},
+{
+"company": "Shanghai KLEBER New Material Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "KML Linear Motion Technology GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Koh Young Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Koh Young Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "KOKI Company Limited",
+"role": "exhibitor"
+},
+{
+"company": "Kokusai Semiconductor Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "kolb Cleaning Technology GmbH",
+"role": "exhibitor"
+},
+{
+"company": "HANS KOLB Wellpappe GmbH & Co. KG KOLB Coated Products",
+"role": "exhibitor"
+},
+{
+"company": "Komax Group",
+"role": "exhibitor"
+},
+{
+"company": "adaptronic Prüftechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "DiIT GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Komax SLE GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Schleuniger AG",
+"role": "exhibitor"
+},
+{
+"company": "Cirris, Inc.",
+"role": "exhibitor"
+},
+{
+"company": "KombiTec GmbH Systems for automation and welding",
+"role": "exhibitor"
+},
+{
+"company": "KoMiCo Technology Taiwan",
+"role": "exhibitor"
+},
+{
+"company": "Konrad GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Kontron AIS GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Koob Testsystems GmbH",
+"role": "exhibitor"
+},
+{
+"company": "KOSMEK Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Kretz + Wahl Gebäudetechnik GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Krüger & Gothe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "KRIEG Industriegeräte GmbH",
+"role": "exhibitor"
+},
+{
+"company": "KRONOS Mechatronics GmbH",
+"role": "exhibitor"
+},
+{
+"company": "KRÜGER-Werke GmbH",
+"role": "exhibitor"
+},
+{
+"company": "KSM Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "K. S. Terminals Inc.",
+"role": "exhibitor"
+},
+{
+"company": "k-tech Konstruktion Automation Produktion GmbH",
+"role": "exhibitor"
+},
+{
+"company": "K-TECH Electronic Vertriebs GmbH",
+"role": "exhibitor"
+},
+{
+"company": "KTS Kabelbaum Test Sistemleri A.S.",
+"role": "exhibitor"
+},
+{
+"company": "H. Kufferath GmbH Prüf- und Vorrichtungstechnik",
+"role": "exhibitor"
+},
+{
+"company": "KUKA Deutschland GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Kulicke & Soffa Pte. Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "JP Kummer Semiconductor Technology GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Kurt J. Lesker Company GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Kurtz Ersa Semicon GmbH",
+"role": "exhibitor"
+},
+{
+"company": "KYZEN",
+"role": "exhibitor"
+},
+{
+"company": "LAB14 GmbH",
+"role": "exhibitor"
+},
+{
+"company": "LAB Motion Systems",
+"role": "exhibitor"
+},
+{
+"company": "Labtone Test Equipment Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Lackwerke Peters GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Lafonte.eu s.r.l.",
+"role": "exhibitor"
+},
+{
+"company": "Lakes Precision Inc.",
+"role": "exhibitor"
+},
+{
+"company": "Lam Research",
+"role": "exhibitor"
+},
+{
+"company": "LaserJob GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Laser Systems & Solutions of Europe",
+"role": "exhibitor"
+},
+{
+"company": "Lasertech Chemical Machining Group",
+"role": "exhibitor"
+},
+{
+"company": "LAUDA DR. R. Wobser GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Maschinenfabrik Lauffer GmbH & Co.KG",
+"role": "exhibitor"
+},
+{
+"company": "C.M. Jose LAZPIUR S.L.U",
+"role": "exhibitor"
+},
+{
+"company": "LEBERT Software Engineering GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Leeno Industrial Inc.",
+"role": "exhibitor"
+},
+{
+"company": "Shanghai LEENOL Industrial Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Legnica Special Economic Zone (LSEZ)",
+"role": "exhibitor"
+},
+{
+"company": "LEG Thüringen",
+"role": "exhibitor"
+},
+{
+"company": "Leitec Test Solutions GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Leiton GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Walter Lemmen GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Levitronix GmbH",
+"role": "exhibitor"
+},
+{
+"company": "LHMT GmbH",
+"role": "exhibitor"
+},
+{
+"company": "LHMT GmbH",
+"role": "exhibitor"
+},
+{
+"company": "LICO Electronics GmbH",
+"role": "exhibitor"
+},
+{
+"company": "LIDROTEC GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Shandong LIGUAN Microelectronics Equipment Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "LiloTree",
+"role": "exhibitor"
+},
+{
+"company": "Limata GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Linde Electronics GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Lindenbridge Inc",
+"role": "exhibitor"
+},
+{
+"company": "Linesight",
+"role": "exhibitor"
+},
+{
+"company": "LINGL Schweißtechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Lingva S",
+"role": "exhibitor"
+},
+{
+"company": "LINTEC Advanced Technologies (Europe) GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Lintec Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Liquid Instruments",
+"role": "exhibitor"
+},
+{
+"company": "LitePoint",
+"role": "exhibitor"
+},
+{
+"company": "LNEYA Thermo Refrigeration Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Lodz Special Economic Zone",
+"role": "exhibitor"
+},
+{
+"company": "Longhill",
+"role": "exhibitor"
+},
+{
+"company": "Longmax Industries Limited",
+"role": "exhibitor"
+},
+{
+"company": "Loughborough Surface Analysis Ltd",
+"role": "exhibitor"
+},
+{
+"company": "LouwersHanique",
+"role": "exhibitor"
+},
+{
+"company": "LPKF Laser & Electronics SE",
+"role": "exhibitor"
+},
+{
+"company": "LPKF Laser & Electronics SE",
+"role": "exhibitor"
+},
+{
+"company": "LPMS International Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "LS Laser Systems GmbH",
+"role": "exhibitor"
+},
+{
+"company": "LTHD Corporation SRL",
+"role": "exhibitor"
+},
+{
+"company": "LTLAB",
+"role": "exhibitor"
+},
+{
+"company": "Lumberg Connect GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Luminovo GmbH",
+"role": "exhibitor"
+},
+{
+"company": "LUMIPLAS",
+"role": "exhibitor"
+},
+{
+"company": "LuoYang ZaiXianSaiSi Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Lutronic GmbH",
+"role": "exhibitor"
+},
+{
+"company": "MacDermid Alpha Electronics Solutions",
+"role": "exhibitor"
+},
+{
+"company": "Mach3Lab S.r.l.",
+"role": "exhibitor"
+},
+{
+"company": "Machine Vision Products, Inc.",
+"role": "exhibitor"
+},
+{
+"company": "MADDE",
+"role": "exhibitor"
+},
+{
+"company": "MAFU Robotics GmbH",
+"role": "exhibitor"
+},
+{
+"company": "MAGER S.r.l.",
+"role": "exhibitor"
+},
+{
+"company": "Magic-ray Technology",
+"role": "exhibitor"
+},
+{
+"company": "Magnetic Innovations B.V.",
+"role": "exhibitor"
+},
+{
+"company": "Magntek Electronics GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Malvern Panalytical B.V.",
+"role": "exhibitor"
+},
+{
+"company": "Mancini Enterprise S.r.l.",
+"role": "exhibitor"
+},
+{
+"company": "MANN+HUMMEL Molecular GmbH",
+"role": "exhibitor"
+},
+{
+"company": "marco Systemanalyse und Entwicklung GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Marpesa Engineering",
+"role": "exhibitor"
+},
+{
+"company": "Martin-Mexser - Mexel Servicios Sa de CV",
+"role": "exhibitor"
+},
+{
+"company": "Marubeni International (Europe) GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Mass GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Matesy GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Matthias Wetzel INDUSTRIEBESCHRIFTUNGEN GmbH",
+"role": "exhibitor"
+},
+{
+"company": "MAV PRÜFTECHNIK GmbH",
+"role": "exhibitor"
+},
+{
+"company": "MB Automation GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "MBtech",
+"role": "exhibitor"
+},
+{
+"company": "MCD Elektronik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "MCRT GmbH",
+"role": "exhibitor"
+},
+{
+"company": "M.C.T. S.R.L.",
+"role": "exhibitor"
+},
+{
+"company": "Measurlabs",
+"role": "exhibitor"
+},
+{
+"company": "Mecal s.r.l.",
+"role": "exhibitor"
+},
+{
+"company": "Mecalbi Engineering Solutions, Lda",
+"role": "exhibitor"
+},
+{
+"company": "Mecalectro",
+"role": "exhibitor"
+},
+{
+"company": "Mecatronic s.r.l.",
+"role": "exhibitor"
+},
+{
+"company": "MEC Europe NV",
+"role": "exhibitor"
+},
+{
+"company": "Mechatronic Systemtechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Mechatronika Sp.j.",
+"role": "exhibitor"
+},
+{
+"company": "MEC Industries",
+"role": "exhibitor"
+},
+{
+"company": "Mega Heaters (Pvt) Ltd",
+"role": "exhibitor"
+},
+{
+"company": "Megatech GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Mega Valve & Fitting Pte Ltd",
+"role": "exhibitor"
+},
+{
+"company": "Meilhaus Electronic GmbH",
+"role": "exhibitor"
+},
+{
+"company": "MEK Europe BV",
+"role": "exhibitor"
+},
+{
+"company": "Meliori Polymer Engineering",
+"role": "exhibitor"
+},
+{
+"company": "Meltex Inc",
+"role": "exhibitor"
+},
+{
+"company": "memsstar Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Mendizza",
+"role": "exhibitor"
+},
+{
+"company": "MERCK",
+"role": "exhibitor"
+},
+{
+"company": "merconics GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "MERGEN GmbH",
+"role": "exhibitor"
+},
+{
+"company": "MESH Robotics Ltd",
+"role": "exhibitor"
+},
+{
+"company": "Metakem GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Métaux Blancs Ouvrés (MBO)",
+"role": "exhibitor"
+},
+{
+"company": "Meteor AG",
+"role": "exhibitor"
+},
+{
+"company": "Metronelec",
+"role": "exhibitor"
+},
+{
+"company": "Dieter Metz GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Metzner Maschinenbau GmbH",
+"role": "exhibitor"
+},
+{
+"company": "MG-Products BV",
+"role": "exhibitor"
+},
+{
+"company": "MGR Electro Srl",
+"role": "exhibitor"
+},
+{
+"company": "MIB GmbH Messtechnik und Industrieberatung",
+"role": "exhibitor"
+},
+{
+"company": "MicroCare UK Ltd",
+"role": "exhibitor"
+},
+{
+"company": "MicroChemicals GmbH",
+"role": "exhibitor"
+},
+{
+"company": "MicroContact AG",
+"role": "exhibitor"
+},
+{
+"company": "Microcontrol Electronic S.r.l.",
+"role": "exhibitor"
+},
+{
+"company": "Micro Control Company",
+"role": "exhibitor"
+},
+{
+"company": "MicroCraft K. K.",
+"role": "exhibitor"
+},
+{
+"company": "Micro Electric International (Pvt) Ltd",
+"role": "exhibitor"
+},
+{
+"company": "MICRO.ELECTRONICS PT",
+"role": "exhibitor"
+},
+{
+"company": "MICRO-EPSILON Messtechnik GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Micron Technical Textiles",
+"role": "exhibitor"
+},
+{
+"company": "Micro Power Engineering (Pvt) Ltd",
+"role": "exhibitor"
+},
+{
+"company": "micro resist technology GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Micro System Integration Center, Tohoku University",
+"role": "exhibitor"
+},
+{
+"company": "MICROTEST",
+"role": "exhibitor"
+},
+{
+"company": "Microtest SpA",
+"role": "exhibitor"
+},
+{
+"company": "Microtronic, Inc.",
+"role": "exhibitor"
+},
+{
+"company": "Microtronic Microelectronic Vertriebs GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Mikrodust AB",
+"role": "exhibitor"
+},
+{
+"company": "Milara GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Minimax Fire Solutions International GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Ministry of Industry and Trade of the Czech Republic",
+"role": "exhibitor"
+},
+{
+"company": "Ministry of Industry and Trade of the Czech Republic",
+"role": "exhibitor"
+},
+{
+"company": "Mirtec GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Mitsubishi Chemical Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Mitsui Kinzoku",
+"role": "exhibitor"
+},
+{
+"company": "Mitutoyo Deutschland GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Mitutoyo Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "MIVA Technologies GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Miyagi Prefectural Government",
+"role": "exhibitor"
+},
+{
+"company": "mkf GmbH",
+"role": "exhibitor"
+},
+{
+"company": "MKS Instruments Deutschland GmbH",
+"role": "exhibitor"
+},
+{
+"company": "MK Versuchsanlagen GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "mmt GmbH | Meffert Microwave Technology",
+"role": "exhibitor"
+},
+{
+"company": "MODI Modular Digits GmbH",
+"role": "exhibitor"
+},
+{
+"company": "modus high-tech electronics GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Morion Nanotechnology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "MOTECO",
+"role": "exhibitor"
+},
+{
+"company": "M-O-T Mikro- und Oberflächentechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "MP Elektronik Technologie s.r.o.",
+"role": "exhibitor"
+},
+{
+"company": "MPI Corporation",
+"role": "exhibitor"
+},
+{
+"company": "MPK Kemmer DTECH GmbH",
+"role": "exhibitor"
+},
+{
+"company": "MPS Micro Precision Systems AG",
+"role": "exhibitor"
+},
+{
+"company": "MRS Electronic GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "MSC Polymer AG",
+"role": "exhibitor"
+},
+{
+"company": "MSP Corporation (A Division of TSI Incorporated)",
+"role": "exhibitor"
+},
+{
+"company": "MSTECH Europe",
+"role": "exhibitor"
+},
+{
+"company": "mta robotics AG",
+"role": "exhibitor"
+},
+{
+"company": "MTM Ruhrzinn GmbH",
+"role": "exhibitor"
+},
+{
+"company": "MUEGGE GmbH",
+"role": "exhibitor"
+},
+{
+"company": "MULTI COMPONENTS GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Murata Machinery, Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Musashi Engineering Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Musashi Engineering Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "MVTec Software GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Mycroft Mind, a.s.",
+"role": "exhibitor"
+},
+{
+"company": "Mycronic AB",
+"role": "exhibitor"
+},
+{
+"company": "Nagase ChemteX America LLC - Nagase ChemteX America Corporation (formerly EMS)",
+"role": "exhibitor"
+},
+{
+"company": "NAMICS Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Nanjing Binzhenghong Instrument Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Nanjing Dian Huai Electronic Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Nanjing Pego Measurement and Control Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "nanoFaktur GmbH",
+"role": "exhibitor"
+},
+{
+"company": "NanoFocus AG",
+"role": "exhibitor"
+},
+{
+"company": "Nano-Join GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Nanoscribe GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "NanoSen GmbH",
+"role": "exhibitor"
+},
+{
+"company": "NANOSTONE Pte. Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Nanosurf AG",
+"role": "exhibitor"
+},
+{
+"company": "Nanotech Digital GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Nan Ya Plastics Corp. Electronics Materials Div.",
+"role": "exhibitor"
+},
+{
+"company": "NA Solutions Ltd",
+"role": "exhibitor"
+},
+{
+"company": "Nearfield Instruments",
+"role": "exhibitor"
+},
+{
+"company": "Neotel Technology Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Neumo GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Neura Robotics GmbH",
+"role": "exhibitor"
+},
+{
+"company": "NEUROPUBLIC S.A.",
+"role": "exhibitor"
+},
+{
+"company": "NeVo GmbH",
+"role": "exhibitor"
+},
+{
+"company": "NewBaseCam Ltd",
+"role": "exhibitor"
+},
+{
+"company": "New Cosmos - BIE",
+"role": "exhibitor"
+},
+{
+"company": "NexGen Wafer System GmbH",
+"role": "exhibitor"
+},
+{
+"company": "nextEDGE Technology K.K.",
+"role": "exhibitor"
+},
+{
+"company": "NEXTIN, Inc.",
+"role": "exhibitor"
+},
+{
+"company": "NGK Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Niche Fluoropolymer Products",
+"role": "exhibitor"
+},
+{
+"company": "Niching Industrial Corporation",
+"role": "exhibitor"
+},
+{
+"company": "Nicotra Gebhardt GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Nidec Drive Technology Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Nikon Metrology GmbH",
+"role": "exhibitor"
+},
+{
+"company": "NIKON Precision Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Ningbo Yunde Materials Incorporation",
+"role": "exhibitor"
+},
+{
+"company": "NI (now part of Emerson)",
+"role": "exhibitor"
+},
+{
+"company": "Nippon Electric Glass Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Nippon Gases",
+"role": "exhibitor"
+},
+{
+"company": "Nippon Thompson Europe B.V.",
+"role": "exhibitor"
+},
+{
+"company": "NMTronics (India) Pvt Ltd",
+"role": "exhibitor"
+},
+{
+"company": "NOFFZ Technologies GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Nordson Deutschland GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Nordson Electronic Solutions (Asymtek)",
+"role": "exhibitor"
+},
+{
+"company": "Nordson Electronics Solutions",
+"role": "exhibitor"
+},
+{
+"company": "Nordson Test & Inspection GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Notion Systems GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Notion Systems GmbH",
+"role": "exhibitor"
+},
+{
+"company": "NOVAIR",
+"role": "exhibitor"
+},
+{
+"company": "Nova Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Jiangyin NOVAPLAS Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "NOVASEN",
+"role": "exhibitor"
+},
+{
+"company": "Novel Technology Transfer GmbH",
+"role": "exhibitor"
+},
+{
+"company": "NOVOMATIC Hungária Kft",
+"role": "exhibitor"
+},
+{
+"company": "NOXON Automation GmbH + Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "NPI Solutions (Singapore) (Pte.) Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "NTS",
+"role": "exhibitor"
+},
+{
+"company": "Nuova Simach S.r.l.",
+"role": "exhibitor"
+},
+{
+"company": "Nutek Europe B.V.",
+"role": "exhibitor"
+},
+{
+"company": "NXQ Neutronix Quintel",
+"role": "exhibitor"
+},
+{
+"company": "NXTGEN Hightech",
+"role": "exhibitor"
+},
+{
+"company": "NY Creates",
+"role": "exhibitor"
+},
+{
+"company": "Obducat Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ODU GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Odyssey Europe B.V.",
+"role": "exhibitor"
+},
+{
+"company": "OE-A Organic and Printed Electronics Association",
+"role": "exhibitor"
+},
+{
+"company": "OEG GmbH",
+"role": "exhibitor"
+},
+{
+"company": "OES Technologies",
+"role": "exhibitor"
+},
+{
+"company": "OGP Messtechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "OiTec Oy",
+"role": "exhibitor"
+},
+{
+"company": "Jiangsu OKFLON Precision Manufacturing Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "OKins Electronics Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "OK International Ltd. Metcal / Techcon",
+"role": "exhibitor"
+},
+{
+"company": "OLAMEF S.r.l.",
+"role": "exhibitor"
+},
+{
+"company": "Omni Devices",
+"role": "exhibitor"
+},
+{
+"company": "Omron Europe B.V. - Inspection Systems Division Europe",
+"role": "exhibitor"
+},
+{
+"company": "On-Nano International GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Onto Innovation",
+"role": "exhibitor"
+},
+{
+"company": "ONTOS Equipment Systems",
+"role": "exhibitor"
+},
+{
+"company": "Zhejiang OPAL QUARTZ Tech Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Optilia Inspection Systems AB",
+"role": "exhibitor"
+},
+{
+"company": "OptiMel Schmelzgußtechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "OPTIMUM datamanagement solutions GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Optim Wafer Services",
+"role": "exhibitor"
+},
+{
+"company": "Orbital Fabrications",
+"role": "exhibitor"
+},
+{
+"company": "Orbitalum Tools GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Ortner Reinraumtechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Otto Künnecke GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Hermann Otto GmbH OTTO-CHEMIE",
+"role": "exhibitor"
+},
+{
+"company": "Oxford Instruments GmbH",
+"role": "exhibitor"
+},
+{
+"company": "PACE-Tec GmbH",
+"role": "exhibitor"
+},
+{
+"company": "PACE Worldwide",
+"role": "exhibitor"
+},
+{
+"company": "PacTech - Packaging Technologies GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Paggen Werkzeugtechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "PAILOT GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Palitronica",
+"role": "exhibitor"
+},
+{
+"company": "Panasonic Connect - Factory Solutions Europe",
+"role": "exhibitor"
+},
+{
+"company": "Panduit",
+"role": "exhibitor"
+},
+{
+"company": "Park Systems Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "PARMI Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Particle Measuring Systems Germany GmbH",
+"role": "exhibitor"
+},
+{
+"company": "PassionIOT Intelligent Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "pb tec solutions GmbH",
+"role": "exhibitor"
+},
+{
+"company": "PBT Works s.r.o.",
+"role": "exhibitor"
+},
+{
+"company": "PCB Piezotronics GmbH",
+"role": "exhibitor"
+},
+{
+"company": "PDF Solutions (was Cimetrix by PDF Solutions)",
+"role": "exhibitor"
+},
+{
+"company": "PDR Rework",
+"role": "exhibitor"
+},
+{
+"company": "PEER Group Inc.",
+"role": "exhibitor"
+},
+{
+"company": "PEMTRON Corporation",
+"role": "exhibitor"
+},
+{
+"company": "Pentagal Chemie und Maschinenbau GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Pentamaster Instrumentation Sdn. Bhd.",
+"role": "exhibitor"
+},
+{
+"company": "Permag",
+"role": "exhibitor"
+},
+{
+"company": "PE-Systems GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Lackwerke Peters GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "PFARR Stanztechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Pfeiffer Vacuum GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Phoenix SMT S.r.l.",
+"role": "exhibitor"
+},
+{
+"company": "Photonics Systems GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Photronics UK LTD",
+"role": "exhibitor"
+},
+{
+"company": "PIA Automation Amberg GmbH",
+"role": "exhibitor"
+},
+{
+"company": "PIBRA - Industrial Solutions, SA",
+"role": "exhibitor"
+},
+{
+"company": "Piciesse Elettronica srl",
+"role": "exhibitor"
+},
+{
+"company": "Pickering Group",
+"role": "exhibitor"
+},
+{
+"company": "Piemonte Agency - Ceipiemonte SCPA",
+"role": "exhibitor"
+},
+{
+"company": "PIEMONTE - ITALY",
+"role": "exhibitor"
+},
+{
+"company": "Piergiacomi Sud Srl",
+"role": "exhibitor"
+},
+{
+"company": "piezosystem jena GmbH",
+"role": "exhibitor"
+},
+{
+"company": "PIK-AS Austria GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Pillarhouse International Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "PINK GmbH Thermosysteme",
+"role": "exhibitor"
+},
+{
+"company": "pinkRF B.V.",
+"role": "exhibitor"
+},
+{
+"company": "PINPLATE",
+"role": "exhibitor"
+},
+{
+"company": "PLANOPTIK AG",
+"role": "exhibitor"
+},
+{
+"company": "Plansee SE",
+"role": "exhibitor"
+},
+{
+"company": "Plasma Parylene Systems GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Plasma-Therm, LLC",
+"role": "exhibitor"
+},
+{
+"company": "Plasmatreat GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Plasmatreat GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Plasticon Composites GmbH",
+"role": "exhibitor"
+},
+{
+"company": "plasway-Technologies GmbH",
+"role": "exhibitor"
+},
+{
+"company": "PLURITEC SRL",
+"role": "exhibitor"
+},
+{
+"company": "PM B.V.",
+"role": "exhibitor"
+},
+{
+"company": "PMT Global GmbH",
+"role": "exhibitor"
+},
+{
+"company": "PMT-Partikel Messtechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "POG Präzisionsoptik Gera GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Pola e Massa SRL",
+"role": "exhibitor"
+},
+{
+"company": "Polar Instruments (Europe) Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Polish Investment and Trade Agency",
+"role": "exhibitor"
+},
+{
+"company": "PolyFluor Plastics BV",
+"role": "exhibitor"
+},
+{
+"company": "POLYTEC GmbH",
+"role": "exhibitor"
+},
+{
+"company": "POLYTEC GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Polyteknik AS",
+"role": "exhibitor"
+},
+{
+"company": "Polyver GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Pomeranian Special Economic Zone",
+"role": "exhibitor"
+},
+{
+"company": "Pophen",
+"role": "exhibitor"
+},
+{
+"company": "Poron Schweißtechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "AICEP - Portugal Trade & Invest",
+"role": "exhibitor"
+},
+{
+"company": "POSAS GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Powatec GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Pozzetta",
+"role": "exhibitor"
+},
+{
+"company": "PPI Systems Inc.",
+"role": "exhibitor"
+},
+{
+"company": "PPM - Pforzheimer Präzisions Mechanik GmbH + Co.KG",
+"role": "exhibitor"
+},
+{
+"company": "PPT-SK spol. s r.o.",
+"role": "exhibitor"
+},
+{
+"company": "Precision Polymer Engineering Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Precitec Optronik GmbH / 3D Metrology",
+"role": "exhibitor"
+},
+{
+"company": "Prey Limited",
+"role": "exhibitor"
+},
+{
+"company": "P&R Gerätetechnik GmbH Schwedt",
+"role": "exhibitor"
+},
+{
+"company": "Shandong PRIME-REL Electronic Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Printed Circuit Engineering Association (PCEA)",
+"role": "exhibitor"
+},
+{
+"company": "PROCOMER",
+"role": "exhibitor"
+},
+{
+"company": "productronica Startup Area",
+"role": "exhibitor"
+},
+{
+"company": "PRO.EFF GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Projektron GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ProMik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "PROPELEC S.L.",
+"role": "exhibitor"
+},
+{
+"company": "ProSys Inc.",
+"role": "exhibitor"
+},
+{
+"company": "Guangdong PTI Intelligent Equipment Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "PTR HARTMANN GmbH",
+"role": "exhibitor"
+},
+{
+"company": "PTS SARL",
+"role": "exhibitor"
+},
+{
+"company": "PTW Europa GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Puerstinger High Purity Systems GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Purbest Technology Chengdu Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Puritech Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "PVA",
+"role": "exhibitor"
+},
+{
+"company": "PVA TePla AG",
+"role": "exhibitor"
+},
+{
+"company": "PVA Vision GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Q5D Technologies Limited",
+"role": "exhibitor"
+},
+{
+"company": "Qestit Systems",
+"role": "exhibitor"
+},
+{
+"company": "Qingdao Titan Lansheng Trading Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Qmax Test Equipments Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Qnity Electronics, Inc. (formerly DuPont Electronics)",
+"role": "exhibitor"
+},
+{
+"company": "DuPont Electronics - now Qnity Electronics, Inc.",
+"role": "exhibitor"
+},
+{
+"company": "QP Technologies",
+"role": "exhibitor"
+},
+{
+"company": "Quantica GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Quartztec Europe Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Quaser s.r.l.",
+"role": "exhibitor"
+},
+{
+"company": "Quasys AG",
+"role": "exhibitor"
+},
+{
+"company": "QUASYS GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Quick Automation Technology (Dongguan) Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Quins",
+"role": "exhibitor"
+},
+{
+"company": "R2D Automation",
+"role": "exhibitor"
+},
+{
+"company": "Radius Machining OÜ",
+"role": "exhibitor"
+},
+{
+"company": "Raith GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Ramatech Systems AG",
+"role": "exhibitor"
+},
+{
+"company": "Ramgraber Semiconductor Equipment GmbH",
+"role": "exhibitor"
+},
+{
+"company": "RAMPF Advanced Polymers GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "RAMPF Holding GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "RAMPF Production Systems GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "ranatec AB",
+"role": "exhibitor"
+},
+{
+"company": "Rapidise Inc",
+"role": "exhibitor"
+},
+{
+"company": "R&D Elektronik GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "RECIF Technologies",
+"role": "exhibitor"
+},
+{
+"company": "Reeco",
+"role": "exhibitor"
+},
+{
+"company": "Reel Company GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Rehm Thermal Systems GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Reinhardt GmbH",
+"role": "exhibitor"
+},
+{
+"company": "REINHARDT System- und Messelectronic GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Reinraumzelt GmbH",
+"role": "exhibitor"
+},
+{
+"company": "RENA Technologies GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Renner GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Rennsteig Werkzeuge GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Reser Robot Technology",
+"role": "exhibitor"
+},
+{
+"company": "Resitco GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Resquant",
+"role": "exhibitor"
+},
+{
+"company": "RF Global Solutions Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "RG Elektrotechnologie GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Rhenium Alloys, Inc.",
+"role": "exhibitor"
+},
+{
+"company": "RHP-Technology GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Ricardo & Barbosa",
+"role": "exhibitor"
+},
+{
+"company": "Riebesam GmbH & Co.KG",
+"role": "exhibitor"
+},
+{
+"company": "Shenzhen RIGHT-TEK Laser Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "RIKEN KEIKI",
+"role": "exhibitor"
+},
+{
+"company": "Rimatek srl",
+"role": "exhibitor"
+},
+{
+"company": "Risho Kogyo Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "R. Rittmeyer GmbH, Feintechnik",
+"role": "exhibitor"
+},
+{
+"company": "Robotas Technologies Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Robovision",
+"role": "exhibitor"
+},
+{
+"company": "Robtools SMT Sp. z o.o.",
+"role": "exhibitor"
+},
+{
+"company": "Rocka Solutions",
+"role": "exhibitor"
+},
+{
+"company": "Rocka Solutions",
+"role": "exhibitor"
+},
+{
+"company": "Röchling Industrial SE & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "RÖSNICK GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Rogers Corporation",
+"role": "exhibitor"
+},
+{
+"company": "ROHDE & SCHWARZ GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Rollon GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Roots Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Rorze Engineering GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ROTAREX",
+"role": "exhibitor"
+},
+{
+"company": "Erich Rothe GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "RoviSys Europe",
+"role": "exhibitor"
+},
+{
+"company": "Rubröder GmbH Factory Automation",
+"role": "exhibitor"
+},
+{
+"company": "Rui Yin (HK) Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "S3 Alliance GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Wirtschaftsförderung Sachsen GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Saki Corporation",
+"role": "exhibitor"
+},
+{
+"company": "Saki Europe s.r.o.",
+"role": "exhibitor"
+},
+{
+"company": "Salland Engineering B.V.",
+"role": "exhibitor"
+},
+{
+"company": "Salvia Group GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Samco Inc.",
+"role": "exhibitor"
+},
+{
+"company": "Samec Macchine SRL",
+"role": "exhibitor"
+},
+{
+"company": "Sanso Electric Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Santek srl",
+"role": "exhibitor"
+},
+{
+"company": "SANWA Engineering Corp.",
+"role": "exhibitor"
+},
+{
+"company": "SANXO-Systems Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "City of Sapporo",
+"role": "exhibitor"
+},
+{
+"company": "SAS Softec GmbH",
+"role": "exhibitor"
+},
+{
+"company": "SAT (Sense Advanced Technology) Electronic Vertriebs GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Satte Precision Metal (Suzhou) Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "SATTE SPRING Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "SAW COMPONENTS Dresden GmbH",
+"role": "exhibitor"
+},
+{
+"company": "sbp | sandmair boehler partners GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "SBT Ultrasonic Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "SBT Ultrasonic Technology (Germany) GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ScanCAD International Inc.",
+"role": "exhibitor"
+},
+{
+"company": "Scanditron Sverige AB",
+"role": "exhibitor"
+},
+{
+"company": "Scanditron Finland Oy",
+"role": "exhibitor"
+},
+{
+"company": "Scanditron Poland",
+"role": "exhibitor"
+},
+{
+"company": "Schärer+Kunz GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Schäfer Gruppe",
+"role": "exhibitor"
+},
+{
+"company": "SCHILLER AUTOMATION GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Schindler & Schill GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Dr.-Ing. Max Schlötter GmbH & Co.KG",
+"role": "exhibitor"
+},
+{
+"company": "J. Schmalz GmbH",
+"role": "exhibitor"
+},
+{
+"company": "SCHMID Group | Gebr. SCHMID GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Dipl.-Ing. Wilhelm Schmidt GmbH Containers for critical fluids",
+"role": "exhibitor"
+},
+{
+"company": "Schmoll America Inc.",
+"role": "exhibitor"
+},
+{
+"company": "Schmoll Maschinen GmbH",
+"role": "exhibitor"
+},
+{
+"company": "SCHNEEBERGER GmbH",
+"role": "exhibitor"
+},
+{
+"company": "SCHROEDER + BAUER Werkzeugbau Stanztechnik GmbH + Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "SCH Services Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Schüchl Maschinenbau",
+"role": "exhibitor"
+},
+{
+"company": "SchuhEder Consulting | Career Area",
+"role": "exhibitor"
+},
+{
+"company": "Career Area",
+"role": "exhibitor"
+},
+{
+"company": "SCHUNK Electronic Solutions GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Schunk Sonosystems GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Schunk Xycarb Technology B.V.",
+"role": "exhibitor"
+},
+{
+"company": "Schweizer Electronic AG",
+"role": "exhibitor"
+},
+{
+"company": "scia Systems GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Science Probe",
+"role": "exhibitor"
+},
+{
+"company": "Scienscope International",
+"role": "exhibitor"
+},
+{
+"company": "Scientech GmbH",
+"role": "exhibitor"
+},
+{
+"company": "SCI Semiconductor",
+"role": "exhibitor"
+},
+{
+"company": "SCREEN SPE Germany GmbH",
+"role": "exhibitor"
+},
+{
+"company": "SCS GmbH Werkzeug- & Vorrichtungsbau",
+"role": "exhibitor"
+},
+{
+"company": "Henan SEDEKE Industrial Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "SEGGER Microcontroller GmbH",
+"role": "exhibitor"
+},
+{
+"company": "SEGIBIZ Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "SEHO Systems GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Seica Spa",
+"role": "exhibitor"
+},
+{
+"company": "Seica Automation S.r.l.",
+"role": "exhibitor"
+},
+{
+"company": "Seika Sangyo GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Seiken Co., Ltd",
+"role": "exhibitor"
+},
+{
+"company": "SEIWA Optical Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Sekisui Chemical Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Selecs GmbH",
+"role": "exhibitor"
+},
+{
+"company": "SEMI Europe",
+"role": "exhibitor"
+},
+{
+"company": "SEMI Executive Forum",
+"role": "exhibitor"
+},
+{
+"company": "Semilab Semiconductor Physics Laboratory",
+"role": "exhibitor"
+},
+{
+"company": "SEMI Lounge",
+"role": "exhibitor"
+},
+{
+"company": "SEMI Networking Lounge",
+"role": "exhibitor"
+},
+{
+"company": "Semishare Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "SEMI Start-Up Showcase",
+"role": "exhibitor"
+},
+{
+"company": "SEMI TechARENA",
+"role": "exhibitor"
+},
+{
+"company": "SEMO",
+"role": "exhibitor"
+},
+{
+"company": "SEMPA SYSTEMS GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Senju Metal Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Sensofar",
+"role": "exhibitor"
+},
+{
+"company": "SENTECH Instruments GmbH",
+"role": "exhibitor"
+},
+{
+"company": "SET FLIP-CHIP BONDERS",
+"role": "exhibitor"
+},
+{
+"company": "S.F.E GROUP France SAS",
+"role": "exhibitor"
+},
+{
+"company": "SG Automotive d.o.o",
+"role": "exhibitor"
+},
+{
+"company": "SGS Institut Fresenius GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Shandong Ke Luo Wei Ying Material Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Shanghai InnoMax Technology",
+"role": "exhibitor"
+},
+{
+"company": "Shanghai Laiao Electronic Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Shanghai MKS Material Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Shanghai Sun Automotive Harness Test System Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "sharemundo holding GmbH",
+"role": "exhibitor"
+},
+{
+"company": "SH electronics Fertigungs- und Vertriebs GmbH",
+"role": "exhibitor"
+},
+{
+"company": "SHELLBACK Semiconductor Technology",
+"role": "exhibitor"
+},
+{
+"company": "Xinxiang SHENGDA Filtration Technique Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Shengyi Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Shenzhen Desen Precision Machine Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Shenzhen Hanly Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Shenzhen Haonuoyu Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Shenzhen HTGD Intelligent Equipment Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Shenzhen KHJ Technology Co., Ltd",
+"role": "exhibitor"
+},
+{
+"company": "Shenzhen Linquan Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Shenzhen Long Star New Power Automation Equipment Co., Ltd",
+"role": "exhibitor"
+},
+{
+"company": "Shenzhen Right Automation Equipment Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Shenzhen SAM Electronic Equipment Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Shenzhen Silver Basis Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Shenzhen Zhizhan Electronics Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Shenzhen Zhuomao Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "SHIELD PONY SRL",
+"role": "exhibitor"
+},
+{
+"company": "Shaanxi SHINHOM Enterprise Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "SHiNKO Europe AG",
+"role": "exhibitor"
+},
+{
+"company": "ShinMaywa Industries, Ltd. Europe Office",
+"role": "exhibitor"
+},
+{
+"company": "SIAMC Advanced Materials Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Siconnex",
+"role": "exhibitor"
+},
+{
+"company": "SICO Technology GmbH",
+"role": "exhibitor"
+},
+{
+"company": "SIEGERT WAFER GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Siemens AG",
+"role": "exhibitor"
+},
+{
+"company": "SIGASI",
+"role": "exhibitor"
+},
+{
+"company": "Sigma Engineering AB",
+"role": "exhibitor"
+},
+{
+"company": "SIIX Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "SilcoTek GmbH",
+"role": "exhibitor"
+},
+{
+"company": "The Silesia Region - Śląskie Urząd Marszałkowski",
+"role": "exhibitor"
+},
+{
+"company": "Silicar Semiconductor Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Shanghai Silicology Scientific & Trading Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "SILICON ALPS Cluster GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Silicon Austria Labs GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Silicon Saxony e. V.",
+"role": "exhibitor"
+},
+{
+"company": "Simaco Elettromeccanica S.r.l.",
+"role": "exhibitor"
+},
+{
+"company": "Simco-Ion, Technology Group",
+"role": "exhibitor"
+},
+{
+"company": "SIMONA AG",
+"role": "exhibitor"
+},
+{
+"company": "Simplex Technology Srl",
+"role": "exhibitor"
+},
+{
+"company": "Dongguan SINDIN Precision Instrument Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Sindlhauser Materials GmbH",
+"role": "exhibitor"
+},
+{
+"company": "SINERGO",
+"role": "exhibitor"
+},
+{
+"company": "Singulus Technologies AG",
+"role": "exhibitor"
+},
+{
+"company": "Sioux Technologies GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Siroco SA",
+"role": "exhibitor"
+},
+{
+"company": "Sisprod, Sistemas de Produção Electrónica, Lda",
+"role": "exhibitor"
+},
+{
+"company": "SiSTEM Technology Ltd",
+"role": "exhibitor"
+},
+{
+"company": "SKL Tech Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "SmarAct Automation GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "SmarAct GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Smarteam Technology Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Smartlink-SMT",
+"role": "exhibitor"
+},
+{
+"company": "Smart Maintenance Pavilion",
+"role": "exhibitor"
+},
+{
+"company": "SmartRep GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Smart Systems Hub GmbH",
+"role": "exhibitor"
+},
+{
+"company": "smartTec GmbH",
+"role": "exhibitor"
+},
+{
+"company": "SMC Deutschland GmbH",
+"role": "exhibitor"
+},
+{
+"company": "SMDassembly.com / PrintTec B.V.",
+"role": "exhibitor"
+},
+{
+"company": "SMD Baltic Ltd",
+"role": "exhibitor"
+},
+{
+"company": "SMG Schmeing GmbH & Co.KG",
+"role": "exhibitor"
+},
+{
+"company": "SMH Technologies Srl",
+"role": "exhibitor"
+},
+{
+"company": "SMT Equipment Trade Ou",
+"role": "exhibitor"
+},
+{
+"company": "SMT Maschinen- und Vertriebs GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "SMT Renting AB",
+"role": "exhibitor"
+},
+{
+"company": "SMT Today Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "SMTXtra",
+"role": "exhibitor"
+},
+{
+"company": "Suzhou SOEM Semiconductor Equipment Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "SOFITRAL Electronics",
+"role": "exhibitor"
+},
+{
+"company": "Softlog Systems (2006) Ltd",
+"role": "exhibitor"
+},
+{
+"company": "Sojitz Machinery Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Solder Chemistry / Indium Advanced Materials GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Solderstar",
+"role": "exhibitor"
+},
+{
+"company": "Solectrix GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Solunio GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Solutions on Silicon BV",
+"role": "exhibitor"
+},
+{
+"company": "Somar GmbH a Company of DZTESTER Electronics Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Sono-Tek",
+"role": "exhibitor"
+},
+{
+"company": "SOURCETRONIC GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Space Solutions Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Spacetek Technology AG",
+"role": "exhibitor"
+},
+{
+"company": "SPEA GmbH",
+"role": "exhibitor"
+},
+{
+"company": "SPEA GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Specialty Coating Systems",
+"role": "exhibitor"
+},
+{
+"company": "SPECS Surface Nano Analysis GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Spectron Gas Control Systems GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Spetec GmbH",
+"role": "exhibitor"
+},
+{
+"company": "SPM AG",
+"role": "exhibitor"
+},
+{
+"company": "SPP Technologies Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Spraying Systems Europe BV",
+"role": "exhibitor"
+},
+{
+"company": "SPS-Group b.v.",
+"role": "exhibitor"
+},
+{
+"company": "SPT Roth Ltd",
+"role": "exhibitor"
+},
+{
+"company": "STANNOL GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Starck Technology",
+"role": "exhibitor"
+},
+{
+"company": "Stars Microelectronics (Thailand) Public Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "START International",
+"role": "exhibitor"
+},
+{
+"company": "Statech Systems AG",
+"role": "exhibitor"
+},
+{
+"company": "StaticTec.com / PrintTec B.V.",
+"role": "exhibitor"
+},
+{
+"company": "S-Team Lab",
+"role": "exhibitor"
+},
+{
+"company": "S-TEC GmbH Maschinen- und Sonderanlagenbau",
+"role": "exhibitor"
+},
+{
+"company": "S-Tech Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Richard Stenzhorn GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Stepan GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Stoellinger Mechatronik e.U.",
+"role": "exhibitor"
+},
+{
+"company": "STP Group",
+"role": "exhibitor"
+},
+{
+"company": "Stratus Automation",
+"role": "exhibitor"
+},
+{
+"company": "Stratus Vision GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Straub-Verpackungen GmbH",
+"role": "exhibitor"
+},
+{
+"company": "STREICHER, spol. s r.o. Plzeň",
+"role": "exhibitor"
+},
+{
+"company": "STREICHER, spol. s r.o. Plzeň",
+"role": "exhibitor"
+},
+{
+"company": "STRUNK Connect GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Hubert Stüken GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Sumitomo Heavy Industries Ion Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Sumitomo (SHI) Cryogenics of Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Sun Chemical",
+"role": "exhibitor"
+},
+{
+"company": "Suneast Intelligent Equipment Technology (Shenzhen) Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Sunrise Robotics",
+"role": "exhibitor"
+},
+{
+"company": "Suntec Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "SURAGUS GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Surfx Technologies LLC",
+"role": "exhibitor"
+},
+{
+"company": "SurplusGLOBAL, Inc.",
+"role": "exhibitor"
+},
+{
+"company": "SUSS MicroTec Solutions GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Suzhou Baicon Sensor Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Suzhou Dezhi Electronics Co., Ltd. - DZTester",
+"role": "exhibitor"
+},
+{
+"company": "SVCS Process Innovation s.r.o.",
+"role": "exhibitor"
+},
+{
+"company": "SVCS s.r.o.",
+"role": "exhibitor"
+},
+{
+"company": "Swagelok / B.E.S.T. Fluidsysteme GmbH",
+"role": "exhibitor"
+},
+{
+"company": "SW Automatisierung",
+"role": "exhibitor"
+},
+{
+"company": "SWCC Corporation",
+"role": "exhibitor"
+},
+{
+"company": "Shenzhen SWIFT Automation Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Swissmem",
+"role": "exhibitor"
+},
+{
+"company": "SWS-Packaging GmbH",
+"role": "exhibitor"
+},
+{
+"company": "SYNERGY-PE Sdn Bhd",
+"role": "exhibitor"
+},
+{
+"company": "Hebei SYNLIGHT Semiconductor Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "SYS TEC electronic AG",
+"role": "exhibitor"
+},
+{
+"company": "Systech Europe GmbH",
+"role": "exhibitor"
+},
+{
+"company": "SYSTEMA GmbH",
+"role": "exhibitor"
+},
+{
+"company": "System General Ltd. Taiwan Branch",
+"role": "exhibitor"
+},
+{
+"company": "Systemtechnik Hölzer GmbH",
+"role": "exhibitor"
+},
+{
+"company": "SYSTRONIC Produktionstechnologie GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "TADCO Inc.",
+"role": "exhibitor"
+},
+{
+"company": "TAGARNO",
+"role": "exhibitor"
+},
+{
+"company": "Taiyo America",
+"role": "exhibitor"
+},
+{
+"company": "TAMURA ELSOLD GmbH",
+"role": "exhibitor"
+},
+{
+"company": "TA.TEC Consulting GmbH",
+"role": "exhibitor"
+},
+{
+"company": "TBK Technisches Büro Kullik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "T.C Electronics Solution Vietnam (TCE) - Vietnamese EMS Company",
+"role": "exhibitor"
+},
+{
+"company": "Teamster OÜ",
+"role": "exhibitor"
+},
+{
+"company": "TECAM GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Tech Group AS",
+"role": "exhibitor"
+},
+{
+"company": "Techma gpm",
+"role": "exhibitor"
+},
+{
+"company": "TECHNAX SAS",
+"role": "exhibitor"
+},
+{
+"company": "Technic France",
+"role": "exhibitor"
+},
+{
+"company": "Techno Horizon Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "TECHNOLAM GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Techvalley Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "TechWorks",
+"role": "exhibitor"
+},
+{
+"company": "Tecno Incollaggi SRL",
+"role": "exhibitor"
+},
+{
+"company": "Tecnolab SRL",
+"role": "exhibitor"
+},
+{
+"company": "tecnotron elektronik gmbh",
+"role": "exhibitor"
+},
+{
+"company": "TE Connectivity Germany GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Teesing",
+"role": "exhibitor"
+},
+{
+"company": "TEGRA IC",
+"role": "exhibitor"
+},
+{
+"company": "Teknek",
+"role": "exhibitor"
+},
+{
+"company": "Teknek - ITW Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "TEKON Prüftechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Tekscend Photomask Germany GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Telsonic GmbH",
+"role": "exhibitor"
+},
+{
+"company": "TELTEC International GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Tempress",
+"role": "exhibitor"
+},
+{
+"company": "Teradyne Inc.",
+"role": "exhibitor"
+},
+{
+"company": "tesa SE",
+"role": "exhibitor"
+},
+{
+"company": "Tessvida Technologies Pte. Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Testing Technologies srl",
+"role": "exhibitor"
+},
+{
+"company": "TEST-OK BV",
+"role": "exhibitor"
+},
+{
+"company": "Test Research, Inc. (TRI)",
+"role": "exhibitor"
+},
+{
+"company": "THALES SESO SAS",
+"role": "exhibitor"
+},
+{
+"company": "THE GREEN BRIDGE Ingenieurgesellschaft mbH",
+"role": "exhibitor"
+},
+{
+"company": "Thermco Systems Ltd",
+"role": "exhibitor"
+},
+{
+"company": "Thermo Electric",
+"role": "exhibitor"
+},
+{
+"company": "Thermoeye",
+"role": "exhibitor"
+},
+{
+"company": "THOR Europe Srl",
+"role": "exhibitor"
+},
+{
+"company": "Thyracont Vacuum Instruments GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Shanxi TIANCHENG Semiconductor Material Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Tianjin Sunke Digital Control Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Guangdong TIANYU Semiconductor Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Tichawa Vision GmbH",
+"role": "exhibitor"
+},
+{
+"company": "TimeLine Business Solutions Group, Zentrale: Gebauer GmbH",
+"role": "exhibitor"
+},
+{
+"company": "time:matters GmbH",
+"role": "exhibitor"
+},
+{
+"company": "TIP Composite Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "T.I.P.S. Messtechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "TIRA GmbH",
+"role": "exhibitor"
+},
+{
+"company": "TLT Electronics",
+"role": "exhibitor"
+},
+{
+"company": "TME Germany GmbH",
+"role": "exhibitor"
+},
+{
+"company": "TME Group",
+"role": "exhibitor"
+},
+{
+"company": "TME - Transfer Multisort Elektronik Sp. z o.o.",
+"role": "exhibitor"
+},
+{
+"company": "TOELLNER Electronic Instrumente GmbH",
+"role": "exhibitor"
+},
+{
+"company": "TOFWERK",
+"role": "exhibitor"
+},
+{
+"company": "Tohoku-MicroTec Co., Ltd",
+"role": "exhibitor"
+},
+{
+"company": "Tokimeku Pte Ltd",
+"role": "exhibitor"
+},
+{
+"company": "Tokyo Electron Europe Limited",
+"role": "exhibitor"
+},
+{
+"company": "Tokyo Ohka Kogyo Co., Ltd. Europe Branch",
+"role": "exhibitor"
+},
+{
+"company": "Tomoegawa corporation",
+"role": "exhibitor"
+},
+{
+"company": "Changzhou TONGHUI Electronic Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "TOPLINE",
+"role": "exhibitor"
+},
+{
+"company": "Toray Engineering Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Totech Europe",
+"role": "exhibitor"
+},
+{
+"company": "Toyobo MC",
+"role": "exhibitor"
+},
+{
+"company": "TOYOTATU Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "TPT Wire Bonder GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Trelleborg Sealing Solutions Germany GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Tremol SMD Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Dr. Tresky AG",
+"role": "exhibitor"
+},
+{
+"company": "Tresky GmbH",
+"role": "exhibitor"
+},
+{
+"company": "TRESTON Deutschland GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Trio Engineering Company Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Tronitec GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Tronstol",
+"role": "exhibitor"
+},
+{
+"company": "Trotec Laser Deutschland GmbH",
+"role": "exhibitor"
+},
+{
+"company": "TRUMPF SE + Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Trymax Semiconductor Equipment",
+"role": "exhibitor"
+},
+{
+"company": "TSI Incorporated",
+"role": "exhibitor"
+},
+{
+"company": "TÜV SÜD Product Service GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Turck Beierfeld GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Ucamco NV",
+"role": "exhibitor"
+},
+{
+"company": "UJP PRAHA a.s.",
+"role": "exhibitor"
+},
+{
+"company": "Uli Automation Technology (Shanghai) Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "ULMA Embedded Solutions",
+"role": "exhibitor"
+},
+{
+"company": "Ulmer GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ULT AG air quality",
+"role": "exhibitor"
+},
+{
+"company": "Dongguan ULUO Electronic Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "ULVAC GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Umicore Thin Film Products AG",
+"role": "exhibitor"
+},
+{
+"company": "Unibright Technology",
+"role": "exhibitor"
+},
+{
+"company": "Unicomp Technology",
+"role": "exhibitor"
+},
+{
+"company": "UNIMOTION GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Unisers AG",
+"role": "exhibitor"
+},
+{
+"company": "UniSiC Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "UNIT4 GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "UniTemp GmbH",
+"role": "exhibitor"
+},
+{
+"company": "UNITES Systems a.s.",
+"role": "exhibitor"
+},
+{
+"company": "UNI-TREND Technology EU GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Universal Instruments Corp.",
+"role": "exhibitor"
+},
+{
+"company": "Univertical LLC",
+"role": "exhibitor"
+},
+{
+"company": "UV Technology Shenzhen Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "uwe electronic GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Vacree Technologies Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Valex",
+"role": "exhibitor"
+},
+{
+"company": "Vanstron Automation Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Var Group GmbH",
+"role": "exhibitor"
+},
+{
+"company": "VARIALUX GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Varisco&Co",
+"role": "exhibitor"
+},
+{
+"company": "VAT Group",
+"role": "exhibitor"
+},
+{
+"company": "Vayo Technology",
+"role": "exhibitor"
+},
+{
+"company": "VCAM International Sdn. Bhd JIEHUIDUO",
+"role": "exhibitor"
+},
+{
+"company": "VCcount by VisiConsult X-ray Systems & Solutions GmbH",
+"role": "exhibitor"
+},
+{
+"company": "VDMA Services GmbH",
+"role": "exhibitor"
+},
+{
+"company": "VD MAIS",
+"role": "exhibitor"
+},
+{
+"company": "VDMA Special Exhibit",
+"role": "exhibitor"
+},
+{
+"company": "Veeco GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Velomax Systems Pte. Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Ventec International Group",
+"role": "exhibitor"
+},
+{
+"company": "Venus Advising SL",
+"role": "exhibitor"
+},
+{
+"company": "Veoneer France Safety Systems SAS",
+"role": "exhibitor"
+},
+{
+"company": "veonis Technologies GmbH",
+"role": "exhibitor"
+},
+{
+"company": "VERMES Microdispensing GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Vieweg GmbH Dosier- und Mischtechnik",
+"role": "exhibitor"
+},
+{
+"company": "Shanghai VIGOUR Technologies Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Viking Corp Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Vinston Machinery Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Viscom SE",
+"role": "exhibitor"
+},
+{
+"company": "Viscom SE",
+"role": "exhibitor"
+},
+{
+"company": "ViscoTec Pumpen- u. Dosiertechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Vision4Quality GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Vision & Control GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Vision Engineering Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Visitech Lithography AS",
+"role": "exhibitor"
+},
+{
+"company": "Vistec Electron Beam GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Visus Technology AB",
+"role": "exhibitor"
+},
+{
+"company": "ViTrox Technologies Sdn. Bhd.",
+"role": "exhibitor"
+},
+{
+"company": "VKS",
+"role": "exhibitor"
+},
+{
+"company": "Vliesstoff Kasper GmbH",
+"role": "exhibitor"
+},
+{
+"company": "VON ARDENNE GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Virginia Panel Corporation (VPC)",
+"role": "exhibitor"
+},
+{
+"company": "VSB-TUO",
+"role": "exhibitor"
+},
+{
+"company": "VSL Mehrwegverpackungssysteme GmbH",
+"role": "exhibitor"
+},
+{
+"company": "V-TEK, Inc.",
+"role": "exhibitor"
+},
+{
+"company": "Hangzhou VULCAN New Material Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "VX Instruments GmbH",
+"role": "exhibitor"
+},
+{
+"company": "VX Test Solutions GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Wafer Fab Solutions Ltd",
+"role": "exhibitor"
+},
+{
+"company": "Wagner GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Wanzl GmbH & Co. KGaA",
+"role": "exhibitor"
+},
+{
+"company": "Wolfgang Warmbier GmbH & Co. KG Systeme gegen Elektrostatik",
+"role": "exhibitor"
+},
+{
+"company": "Shenzhen WATERUN Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Watlow Electric Manufacturing Company",
+"role": "exhibitor"
+},
+{
+"company": "WATS by Virinco AS",
+"role": "exhibitor"
+},
+{
+"company": "Watt-Laser",
+"role": "exhibitor"
+},
+{
+"company": "Watty Corporation",
+"role": "exhibitor"
+},
+{
+"company": "WAXCO Line S.L.",
+"role": "exhibitor"
+},
+{
+"company": "Waygate Technologies",
+"role": "exhibitor"
+},
+{
+"company": "WECO Electrical Connectors Inc.",
+"role": "exhibitor"
+},
+{
+"company": "WEETECH GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Weidinger GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Weiss Technik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Weller Tools GmbH",
+"role": "exhibitor"
+},
+{
+"company": "WEPARON GmbH",
+"role": "exhibitor"
+},
+{
+"company": "WERAP GROUP",
+"role": "exhibitor"
+},
+{
+"company": "Werksitz GmbH W. Milewski",
+"role": "exhibitor"
+},
+{
+"company": "Werner Lieb GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Werner Lieb GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Werner Reitz GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Werth Messtechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Werum Software & Systems AG",
+"role": "exhibitor"
+},
+{
+"company": "Westkone Oy",
+"role": "exhibitor"
+},
+{
+"company": "WETEC GmbH & Co.KG",
+"role": "exhibitor"
+},
+{
+"company": "WEVO-CHEMIE GmbH",
+"role": "exhibitor"
+},
+{
+"company": "WEZAG GmbH & Co. KG",
+"role": "exhibitor"
+},
+{
+"company": "Will-Fill",
+"role": "exhibitor"
+},
+{
+"company": "Winkler AG",
+"role": "exhibitor"
+},
+{
+"company": "WIRETEC GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Wirmec srl",
+"role": "exhibitor"
+},
+{
+"company": "Werner Wirth GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Wirtschaftskammer Kärnten Außenwirtschaft und EU",
+"role": "exhibitor"
+},
+{
+"company": "Wise Srl",
+"role": "exhibitor"
+},
+{
+"company": "Shaanxi WISMAN High Voltage Power Supply Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Hans Mustermann AG",
+"role": "exhibitor"
+},
+{
+"company": "WNIE | What's New in Electronics and Global Industry Focus",
+"role": "exhibitor"
+},
+{
+"company": "Wonik Ips Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Wooam Super Polymer Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "WOOPTIX",
+"role": "exhibitor"
+},
+{
+"company": "Workerbase GmbH",
+"role": "exhibitor"
+},
+{
+"company": "W-Tech",
+"role": "exhibitor"
+},
+{
+"company": "wtronic electronic production gmbh",
+"role": "exhibitor"
+},
+{
+"company": "Wuntaix Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Wuxi AJ Anti-Static Intelligence Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "XACT-PCB Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Xceat Solutions GmbH",
+"role": "exhibitor"
+},
+{
+"company": "XENON Automatisierungstechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "XETAR GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Xiamen Innovacera Advanced Materials Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Xi'an Beicheng Electronics Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "XIVER",
+"role": "exhibitor"
+},
+{
+"company": "Xplain Data GmbH",
+"role": "exhibitor"
+},
+{
+"company": "XTPL S.A.",
+"role": "exhibitor"
+},
+{
+"company": "X-Treme Series Auto Dry Cabinets by EMT Electronics",
+"role": "exhibitor"
+},
+{
+"company": "Dongguan XY New Material Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "XYZTEC B.V.",
+"role": "exhibitor"
+},
+{
+"company": "Yalosys AG",
+"role": "exhibitor"
+},
+{
+"company": "Yamaha Robotics",
+"role": "exhibitor"
+},
+{
+"company": "Yamato Seiki Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Yamauchi Corp. N.V.",
+"role": "exhibitor"
+},
+{
+"company": "YASKAWA Europe Technology Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "YES (Yield Engineering Systems Inc)",
+"role": "exhibitor"
+},
+{
+"company": "yieldWerx",
+"role": "exhibitor"
+},
+{
+"company": "Zhejiang Dongguan YIZE Mould Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "YJ Link Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "YOKOWO EUROPE GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Yole Group",
+"role": "exhibitor"
+},
+{
+"company": "YSystems Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Kunshan YUANHAN Electronic Equipment Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "YuanHe Mechanical Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Zeal Clean Supplies",
+"role": "exhibitor"
+},
+{
+"company": "Zebra Technologies",
+"role": "exhibitor"
+},
+{
+"company": "Zeda Intelligent Equipment (Guangdong) Co., Ltd",
+"role": "exhibitor"
+},
+{
+"company": "Carl Zeiss Microscopy",
+"role": "exhibitor"
+},
+{
+"company": "Carl Zeiss Digital Innovation GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Carl Zeiss Industrielle Messtechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Zeltwanger Maschinenbau GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ZESTRON Europe  ...a Business Division of Dr. O.K. Wack Chemie GmbH",
+"role": "exhibitor"
+},
+{
+"company": "ZES ZIMMER Electronic Systems GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Zevac AG",
+"role": "exhibitor"
+},
+{
+"company": "ZEVATRON Löttechnik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Zhejiang CrystalYond Semiconductor Co., Ltd",
+"role": "exhibitor"
+},
+{
+"company": "Zhejiang Dron Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Zhejiang Liufang Semiconductor Technology Co., Ltd",
+"role": "exhibitor"
+},
+{
+"company": "ZheJiang Wazam New Materials Co., Ltd",
+"role": "exhibitor"
+},
+{
+"company": "Zhonghuan Advanced Semiconductor Technology Co., Ltd.",
+"role": "exhibitor"
+},
+{
+"company": "Zierick Manufacturing Corp.",
+"role": "exhibitor"
+},
+{
+"company": "Zillion Tek Co., Ltd",
+"role": "exhibitor"
+},
+{
+"company": "Zipper-Technik GmbH",
+"role": "exhibitor"
+},
+{
+"company": "znt Zentren für Neue Technologien GmbH",
+"role": "exhibitor"
+},
+{
+"company": "znt Zentren für Neue Technologien GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Zoller + Fröhlich GmbH",
+"role": "exhibitor"
+},
+{
+"company": "Zoppas Industries Heating Element Technologies",
+"role": "exhibitor"
+},
+{
+"company": "ZVEI e. V. Verband der Elektro- und Digitalindustrie",
+"role": "exhibitor"
+}
+],
+"sources": [
+"https://exhibitors.productronica.com/download/informationmaterial/xls_productronica_Export_2025_en/productronica_export_2025_en.xlsx"
+],
+"updated": "2026-12-07"
+}

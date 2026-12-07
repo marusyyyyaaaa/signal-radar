@@ -12,8 +12,26 @@
 "year": 2026,
 "file": "data/events/embedded-world-2026.json",
 "counts": {
-"exhibitor": 1171,
+"exhibitor": 1170,
 "speaker": 72
+}
+}
+],
+"medteclive": [
+{
+"year": 2026,
+"file": "data/events/medteclive-2026.json",
+"counts": {
+"exhibitor": 262
+}
+}
+],
+"productronica": [
+{
+"year": 2025,
+"file": "data/events/productronica-2025.json",
+"counts": {
+"exhibitor": 1691
 }
 }
 ]

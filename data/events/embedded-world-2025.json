@@ -68,7 +68,8 @@
 "booth": "4-625"
 },
 {
-"company": "Acconeer AB",
+"company": "Acconeer",
+"country": "AB",
 "role": "exhibitor",
 "booth": "3A-211"
 },
@@ -83,7 +84,8 @@
 "booth": "4-153"
 },
 {
-"company": "ACORDE Technologies SA",
+"company": "ACORDE Technologies",
+"country": "SA",
 "role": "exhibitor",
 "booth": "4-358"
 },
@@ -98,7 +100,8 @@
 "booth": "1-611"
 },
 {
-"company": "ACTRON AG",
+"company": "ACTRON",
+"country": "AG",
 "role": "exhibitor",
 "booth": "1-277"
 },
@@ -138,7 +141,8 @@
 "booth": "1-560"
 },
 {
-"company": "Advanced Algorithms 4 Radar, SL",
+"company": "Advanced Algorithms 4 Radar,",
+"country": "SL",
 "role": "exhibitor",
 "booth": "2-412"
 },
@@ -153,7 +157,8 @@
 "booth": "3-333"
 },
 {
-"company": "Advantech Europe BV",
+"company": "Advantech Europe",
+"country": "BV",
 "role": "exhibitor",
 "booth": "3-339"
 },
@@ -228,7 +233,8 @@
 "booth": "4-112b"
 },
 {
-"company": "altec CS",
+"company": "altec",
+"country": "CS",
 "role": "exhibitor",
 "booth": "1-207"
 },
@@ -513,7 +519,8 @@
 "booth": "3-450"
 },
 {
-"company": "Avassa Systems AB",
+"company": "Avassa Systems",
+"country": "AB",
 "role": "exhibitor",
 "booth": "5-182"
 },
@@ -543,7 +550,8 @@
 "booth": "2-412"
 },
 {
-"company": "AXELERA AI",
+"company": "AXELERA",
+"country": "AI",
 "role": "exhibitor",
 "booth": "2-440"
 },
@@ -573,7 +581,8 @@
 "booth": "3-652a"
 },
 {
-"company": "Batronix GmbH & Co. KG",
+"company": "Batronix GmbH & Co.",
+"country": "KG",
 "role": "exhibitor",
 "booth": "4-202"
 },
@@ -583,12 +592,14 @@
 "booth": "2-412"
 },
 {
-"company": "Elektronik Bauelemente KG",
+"company": "Elektronik Bauelemente",
+"country": "KG",
 "role": "exhibitor",
 "booth": "1-462"
 },
 {
-"company": "Beckhoff Automation GmbH & Co. KG",
+"company": "Beckhoff Automation GmbH & Co.",
+"country": "KG",
 "role": "exhibitor",
 "booth": "1-130"
 },
@@ -773,7 +784,8 @@
 "booth": "4-160"
 },
 {
-"company": "Deutschland S.A.S. & Co. KG",
+"company": "Deutschland S.A.S. & Co.",
+"country": "KG",
 "role": "exhibitor",
 "booth": "4-508"
 },
@@ -878,7 +890,8 @@
 "booth": "4-654"
 },
 {
-"company": "ClickTouch NV",
+"company": "ClickTouch",
+"country": "NV",
 "role": "exhibitor",
 "booth": "1-347"
 },
@@ -963,7 +976,8 @@
 "booth": "3-260"
 },
 {
-"company": "Conrad Electronic SE",
+"company": "Conrad Electronic",
+"country": "SE",
 "role": "exhibitor",
 "booth": "1-639"
 },
@@ -993,7 +1007,8 @@
 "booth": "5-171"
 },
 {
-"company": "CSEM SA",
+"company": "CSEM",
+"country": "SA",
 "role": "exhibitor",
 "booth": "4-366"
 },
@@ -1058,12 +1073,14 @@
 "booth": "3-437"
 },
 {
-"company": "DATA MODUL AG",
+"company": "DATA MODUL",
+"country": "AG",
 "role": "exhibitor",
 "booth": "1-368"
 },
 {
-"company": "GmbH & Co. KG",
+"company": "GmbH & Co.",
+"country": "KG",
 "role": "exhibitor",
 "booth": "4A-120"
 },
@@ -1253,7 +1270,8 @@
 "booth": "1-177"
 },
 {
-"company": "DMB Technics AG",
+"company": "DMB Technics",
+"country": "AG",
 "role": "exhibitor",
 "booth": "1-356"
 },
@@ -1263,7 +1281,8 @@
 "booth": "1-581"
 },
 {
-"company": "Dolphin Interconnect Solutions AS",
+"company": "Dolphin Interconnect Solutions",
+"country": "AS",
 "role": "exhibitor",
 "booth": "3-140"
 },
@@ -1338,7 +1357,8 @@
 "booth": "1-651"
 },
 {
-"company": "EBV Elektronik GmbH & Co. KG",
+"company": "EBV Elektronik GmbH & Co.",
+"country": "KG",
 "role": "exhibitor",
 "booth": "3A-125"
 },
@@ -1438,7 +1458,8 @@
 "booth": "1-201"
 },
 {
-"company": "EKL AG",
+"company": "EKL",
+"country": "AG",
 "role": "exhibitor",
 "booth": "2-238"
 },
@@ -1468,7 +1489,8 @@
 "booth": "2-412"
 },
 {
-"company": "ElectronAix GmbH & Co. KG",
+"company": "ElectronAix GmbH & Co.",
+"country": "KG",
 "role": "exhibitor",
 "booth": "3-158"
 },
@@ -1553,7 +1575,8 @@
 "booth": "5-475"
 },
 {
-"company": "Embedded Office GmbH & Co. KG",
+"company": "Embedded Office GmbH & Co.",
+"country": "KG",
 "role": "exhibitor",
 "booth": "4-116"
 },
@@ -1668,7 +1691,8 @@
 "booth": "4-559"
 },
 {
-"company": "e-peas SA",
+"company": "e-peas",
+"country": "SA",
 "role": "exhibitor",
 "booth": "4A-301"
 },
@@ -1848,7 +1872,8 @@
 "booth": "3A-416"
 },
 {
-"company": "Fischer Elektronik GmbH & Co. KG",
+"company": "Fischer Elektronik GmbH & Co.",
+"country": "KG",
 "role": "exhibitor",
 "booth": "4A-332"
 },
@@ -1903,7 +1928,8 @@
 "booth": "5-316"
 },
 {
-"company": "Elektrische Bauelemente KG",
+"company": "Elektrische Bauelemente",
+"country": "KG",
 "role": "exhibitor",
 "booth": "2-340"
 },
@@ -1953,7 +1979,8 @@
 "booth": "4-382"
 },
 {
-"company": "FSM AG",
+"company": "FSM",
+"country": "AG",
 "role": "exhibitor",
 "booth": "5-448"
 },
@@ -1988,7 +2015,8 @@
 "booth": "1-552"
 },
 {
-"company": "GAPTEC Electronic GmbH & Co. KG",
+"company": "GAPTEC Electronic GmbH & Co.",
+"country": "KG",
 "role": "exhibitor",
 "booth": "3A-341"
 },
@@ -2048,7 +2076,8 @@
 "booth": "2-400"
 },
 {
-"company": "GLYN GmbH & Co. KG",
+"company": "GLYN GmbH & Co.",
+"country": "KG",
 "role": "exhibitor",
 "booth": "3A-319"
 },
@@ -2148,17 +2177,20 @@
 "booth": "4-111a"
 },
 {
-"company": "Hecker Glastechnik GmbH & Co. KG",
+"company": "Hecker Glastechnik GmbH & Co.",
+"country": "KG",
 "role": "exhibitor",
 "booth": "1-670"
 },
 {
-"company": "HEITEC AG",
+"company": "HEITEC",
+"country": "AG",
 "role": "exhibitor",
 "booth": "5-113"
 },
 {
-"company": "Helbling Technik Wil AG",
+"company": "Helbling Technik Wil",
+"country": "AG",
 "role": "exhibitor",
 "booth": "2-643"
 },
@@ -2238,7 +2270,8 @@
 "booth": "1-578"
 },
 {
-"company": "IAR Systems AB",
+"company": "IAR Systems",
+"country": "AB",
 "role": "exhibitor",
 "booth": "4-506"
 },
@@ -2273,7 +2306,8 @@
 "booth": "1-581"
 },
 {
-"company": "ICsense NV",
+"company": "ICsense",
+"country": "NV",
 "role": "exhibitor",
 "booth": "4-558"
 },
@@ -2293,7 +2327,8 @@
 "booth": "4-636"
 },
 {
-"company": "Ignion SL",
+"company": "Ignion",
+"country": "SL",
 "role": "exhibitor",
 "booth": "3-517"
 },
@@ -2358,12 +2393,14 @@
 "booth": "3A-417"
 },
 {
-"company": "Infineon Technologies AG",
+"company": "Infineon Technologies",
+"country": "AG",
 "role": "exhibitor",
 "booth": "4A-138"
 },
 {
-"company": "infoteam Software AG",
+"company": "infoteam Software",
+"country": "AG",
 "role": "exhibitor",
 "booth": "5-168"
 },
@@ -2373,7 +2410,8 @@
 "booth": "3-328"
 },
 {
-"company": "Innatera Nanosystems BV",
+"company": "Innatera Nanosystems",
+"country": "BV",
 "role": "exhibitor",
 "booth": "3A-430"
 },
@@ -2668,12 +2706,14 @@
 "booth": "3A-303"
 },
 {
-"company": "Klarälvdalens Datakonsult AB",
+"company": "Klarälvdalens Datakonsult",
+"country": "AB",
 "role": "exhibitor",
 "booth": "4-302"
 },
 {
-"company": "Klepsydra Technologies AG",
+"company": "Klepsydra Technologies",
+"country": "AG",
 "role": "exhibitor",
 "booth": "5-475"
 },
@@ -2768,7 +2808,8 @@
 "booth": "1-538"
 },
 {
-"company": "Ligna Energy AB",
+"company": "Ligna Energy",
+"country": "AB",
 "role": "exhibitor",
 "booth": "3-511"
 },
@@ -2838,7 +2879,8 @@
 "booth": "5-175"
 },
 {
-"company": "LPKF Laser & Electronics SE",
+"company": "LPKF Laser & Electronics",
+"country": "SE",
 "role": "exhibitor",
 "booth": "2-100"
 },
@@ -2913,7 +2955,8 @@
 "booth": "5-422a"
 },
 {
-"company": "MB Electronic AG",
+"company": "MB Electronic",
+"country": "AG",
 "role": "exhibitor",
 "booth": "4A-100"
 },
@@ -2973,7 +3016,8 @@
 "booth": "5-189"
 },
 {
-"company": "MetaComputing SA",
+"company": "MetaComputing",
+"country": "SA",
 "role": "exhibitor",
 "booth": "2-412"
 },
@@ -2993,7 +3037,8 @@
 "booth": "3A-135"
 },
 {
-"company": "MicroControl GmbH & Co. KG",
+"company": "MicroControl GmbH & Co.",
+"country": "KG",
 "role": "exhibitor",
 "booth": "1-117"
 },
@@ -3073,7 +3118,8 @@
 "booth": "5-136"
 },
 {
-"company": "Miray Software AG",
+"company": "Miray Software",
+"country": "AG",
 "role": "exhibitor",
 "booth": "4-338"
 },
@@ -3143,7 +3189,8 @@
 "booth": "3A-425"
 },
 {
-"company": "Nanopower Semiconductor AS",
+"company": "Nanopower Semiconductor",
+"country": "AS",
 "role": "exhibitor",
 "booth": "4-460"
 },
@@ -3268,7 +3315,8 @@
 "booth": "4A-310"
 },
 {
-"company": "North Europe 2010 SL",
+"company": "North Europe 2010",
+"country": "SL",
 "role": "exhibitor",
 "booth": "3-107"
 },
@@ -3388,7 +3436,8 @@
 "booth": "5-337"
 },
 {
-"company": "Oratek SA",
+"company": "Oratek",
+"country": "SA",
 "role": "exhibitor",
 "booth": "3A-437"
 },
@@ -3508,7 +3557,8 @@
 "booth": "2-322"
 },
 {
-"company": "GmbH & Co KG",
+"company": "GmbH & Co",
+"country": "KG",
 "role": "exhibitor",
 "booth": "1-434"
 },
@@ -3563,7 +3613,8 @@
 "booth": "4-645"
 },
 {
-"company": "PolyIC GmbH & Co. KG",
+"company": "PolyIC GmbH & Co.",
+"country": "KG",
 "role": "exhibitor",
 "booth": "1-270"
 },
@@ -3603,7 +3654,8 @@
 "booth": "4-107"
 },
 {
-"company": "Proekspert AS",
+"company": "Proekspert",
+"country": "AS",
 "role": "exhibitor",
 "booth": "4-380"
 },
@@ -3658,7 +3710,8 @@
 "booth": "4-138"
 },
 {
-"company": "qbee AS",
+"company": "qbee",
+"country": "AS",
 "role": "exhibitor",
 "booth": "4-616"
 },
@@ -3783,7 +3836,8 @@
 "booth": "4-242"
 },
 {
-"company": "Renata SA",
+"company": "Renata",
+"country": "SA",
 "role": "exhibitor",
 "booth": "4A-620"
 },
@@ -4028,7 +4082,8 @@
 "booth": "5-119"
 },
 {
-"company": "Sensepeek AB",
+"company": "Sensepeek",
+"country": "AB",
 "role": "exhibitor",
 "booth": "4-407"
 },
@@ -4123,7 +4178,8 @@
 "booth": "2-338a"
 },
 {
-"company": "ShortLink AB",
+"company": "ShortLink",
+"country": "AB",
 "role": "exhibitor",
 "booth": "4-651"
 },
@@ -4203,7 +4259,8 @@
 "booth": "3A-211"
 },
 {
-"company": "Sinetiq AB",
+"company": "Sinetiq",
+"country": "AB",
 "role": "exhibitor",
 "booth": "4-358"
 },
@@ -4228,7 +4285,8 @@
 "booth": "3A-138"
 },
 {
-"company": "SKANJAN SL",
+"company": "SKANJAN",
+"country": "SL",
 "role": "exhibitor",
 "booth": "2-412"
 },
@@ -4278,7 +4336,8 @@
 "booth": "5-229"
 },
 {
-"company": "Sony Semicon IL",
+"company": "Sony Semicon",
+"country": "IL",
 "role": "exhibitor",
 "booth": "3-325"
 },
@@ -4343,12 +4402,14 @@
 "booth": "2-655"
 },
 {
-"company": "Sunway Communication AB",
+"company": "Sunway Communication",
+"country": "AB",
 "role": "exhibitor",
 "booth": "4A-501"
 },
 {
-"company": "Super Micro Computer, BV",
+"company": "Super Micro Computer,",
+"country": "BV",
 "role": "exhibitor",
 "booth": "1-208"
 },
@@ -4363,12 +4424,14 @@
 "booth": "1-654"
 },
 {
-"company": "Svenska Grindmatriser AB",
+"company": "Svenska Grindmatriser",
+"country": "AB",
 "role": "exhibitor",
 "booth": "4-368"
 },
 {
-"company": "Swissbit AG",
+"company": "Swissbit",
+"country": "AG",
 "role": "exhibitor",
 "booth": "1-510"
 },
@@ -4393,7 +4456,8 @@
 "booth": "4-222"
 },
 {
-"company": "Synthara AG",
+"company": "Synthara",
+"country": "AG",
 "role": "exhibitor",
 "booth": "2-412"
 },
@@ -4408,7 +4472,8 @@
 "booth": "3-514"
 },
 {
-"company": "SYS TEC electronic AG",
+"company": "SYS TEC electronic",
+"country": "AG",
 "role": "exhibitor",
 "booth": "4-141"
 },
@@ -4543,7 +4608,8 @@
 "booth": "3A-211"
 },
 {
-"company": "u-blox AG",
+"company": "u-blox",
+"country": "AG",
 "role": "exhibitor",
 "booth": "3-319"
 },
@@ -4693,7 +4759,8 @@
 "booth": "1-156"
 },
 {
-"company": "WAGO GmbH & Co. KG",
+"company": "WAGO GmbH & Co.",
+"country": "KG",
 "role": "exhibitor",
 "booth": "1-220"
 },
@@ -4728,7 +4795,8 @@
 "booth": "3-437"
 },
 {
-"company": "Sensortechnik GmbH & Co. KG",
+"company": "Sensortechnik GmbH & Co.",
+"country": "KG",
 "role": "exhibitor",
 "booth": "2-637e"
 },
@@ -4813,7 +4881,8 @@
 "booth": "4-201a"
 },
 {
-"company": "Wortmann AG",
+"company": "Wortmann",
+"country": "AG",
 "role": "exhibitor",
 "booth": "3-445"
 },
@@ -4973,7 +5042,8 @@
 "booth": "5-239"
 },
 {
-"company": "Techci Rhône-Alpes SA",
+"company": "Techci Rhône-Alpes",
+"country": "SA",
 "role": "exhibitor",
 "booth": "3A-227"
 },
@@ -4988,7 +5058,8 @@
 "booth": "5-329"
 },
 {
-"company": "Techship AB",
+"company": "Techship",
+"country": "AB",
 "role": "exhibitor",
 "booth": "3-300"
 },
@@ -5118,7 +5189,8 @@
 "booth": "5-114"
 },
 {
-"company": "Toradex AG",
+"company": "Toradex",
+"country": "AG",
 "role": "exhibitor",
 "booth": "4-240"
 },
@@ -5198,7 +5270,8 @@
 "booth": "2-637f"
 },
 {
-"company": "Wellenzahl GmbH & Co. KG",
+"company": "Wellenzahl GmbH & Co.",
+"country": "KG",
 "role": "exhibitor",
 "booth": "2-637e"
 },

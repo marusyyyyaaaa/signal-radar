@@ -1,0 +1,1582 @@
+{
+"event": "medteclive",
+"year": 2026,
+"participants": [
+{
+"company": "1st Mould GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-532"
+},
+{
+"company": "1zu1 Prototypen GmbH & Co KG",
+"country": "AT",
+"role": "exhibitor",
+"booth": "3-105"
+},
+{
+"company": "3D MicroPrint GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-608"
+},
+{
+"company": "3D-MODEL GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-616"
+},
+{
+"company": "4RealSim",
+"country": "NL",
+"role": "exhibitor",
+"booth": "3-360"
+},
+{
+"company": "Accumold",
+"country": "US",
+"role": "exhibitor",
+"booth": "3-233"
+},
+{
+"company": "AccuPath Group Co., Ltd.",
+"country": "CN",
+"role": "exhibitor",
+"booth": "3-628"
+},
+{
+"company": "ACI Laser GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-603"
+},
+{
+"company": "addSensors GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-450a"
+},
+{
+"company": "Aerotech GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-211"
+},
+{
+"company": "Aitronics Inc.",
+"country": "TW",
+"role": "exhibitor",
+"booth": "3-727"
+},
+{
+"company": "Albatroz Consulting MediTec GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-542"
+},
+{
+"company": "Alfred Konrad Veith GmbH & Co. KG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-444"
+},
+{
+"company": "AL-PRO Gerd Böhm GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-207"
+},
+{
+"company": "apra-plast Kunststoffgehäuse- Systeme GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-534"
+},
+{
+"company": "Aptean Germany GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-430a"
+},
+{
+"company": "Armbruster GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "B&W Engineering und Datensysteme Gmbh",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "Babtec Informationssysteme GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "Baumann GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-307"
+},
+{
+"company": "Bayern Innovativ GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-429"
+},
+{
+"company": "BAYOOSOFT GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-405"
+},
+{
+"company": "BBF Sterilisationsservice GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "BeFC SAS",
+"country": "FR",
+"role": "exhibitor",
+"booth": "3-708"
+},
+{
+"company": "Beijing JR-Intellicom Technology Co., Ltd",
+"country": "CN",
+"role": "exhibitor",
+"booth": "3-455"
+},
+{
+"company": "Benozzi Engineering Srl",
+"country": "IT",
+"role": "exhibitor",
+"booth": "3-348a"
+},
+{
+"company": "Bertrandt AG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-131"
+},
+{
+"company": "BFI Innovation GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-554"
+},
+{
+"company": "BIBUS GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-429"
+},
+{
+"company": "BIOVOX GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-536"
+},
+{
+"company": "BMF GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-430a"
+},
+{
+"company": "Bo-Inno GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-523"
+},
+{
+"company": "Boss Lubricants GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-548"
+},
+{
+"company": "Brecht Feinmechanik GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-120"
+},
+{
+"company": "Brüsch Medical",
+"country": "DK",
+"role": "exhibitor",
+"booth": "3-310"
+},
+{
+"company": "Büchler Reinli + Spitzli AG",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-444"
+},
+{
+"company": "Bystronic Rofin GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-356"
+},
+{
+"company": "BYTEC Medizintechnik GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-228"
+},
+{
+"company": "CAQ AG Factory Systems",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "Carl Stahl Technocables GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "CARNIAFLEX SRL",
+"country": "IT",
+"role": "exhibitor",
+"booth": "3-348c"
+},
+{
+"company": "Carpenter Technology",
+"country": "US",
+"role": "exhibitor",
+"booth": "3-329"
+},
+{
+"company": "CGR INTERNATIONAL",
+"country": "FR",
+"role": "exhibitor",
+"booth": "3-505"
+},
+{
+"company": "Chiron Group Se",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-231"
+},
+{
+"company": "Cicor Group",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-200"
+},
+{
+"company": "Comsol Multiphysics GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-634"
+},
+{
+"company": "COSMO CONSULT SSC GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-430a"
+},
+{
+"company": "Curtiss-Wright Surface Technologies",
+"country": "GB",
+"role": "exhibitor",
+"booth": "3-604"
+},
+{
+"company": "dg technologies GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-458f"
+},
+{
+"company": "DIETZ solutions GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-120"
+},
+{
+"company": "Digital Life Sciences GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-438"
+},
+{
+"company": "DIRECTMED SRL",
+"country": "IT",
+"role": "exhibitor",
+"booth": "3-344e"
+},
+{
+"company": "Dyconex AG",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-406"
+},
+{
+"company": "Eberhard - Gebrüder Eberhard GmbH & Co. KG Präzisionsteile",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-430a"
+},
+{
+"company": "Edmund Optics",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-513"
+},
+{
+"company": "Elektrisola Medical Technologies",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-542"
+},
+{
+"company": "Eline Srl",
+"country": "IT",
+"role": "exhibitor",
+"booth": "3-348b"
+},
+{
+"company": "ELLA-CS, s.r.o.",
+"country": "CZ",
+"role": "exhibitor",
+"booth": "3-402"
+},
+{
+"company": "Elma Schmidbauer GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-521"
+},
+{
+"company": "ElringKlinger Kunststofftechnik GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-311"
+},
+{
+"company": "Emaform AG",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-530"
+},
+{
+"company": "ENCAPLAST SPA",
+"country": "IT",
+"role": "exhibitor",
+"booth": "3-344c"
+},
+{
+"company": "Ensinger GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-340"
+},
+{
+"company": "ESCATEC Mechatronics Ltd",
+"country": "UK",
+"role": "exhibitor",
+"booth": "3-411"
+},
+{
+"company": "ET Elastomer Technik GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-514"
+},
+{
+"company": "Eurofins Medical Device Services",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-212"
+},
+{
+"company": "ekxide IO GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-458a"
+},
+{
+"company": "F&W Frey & Winkler GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-209"
+},
+{
+"company": "FDWF e.V.",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-444"
+},
+{
+"company": "Fibro GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-444"
+},
+{
+"company": "Firefinch Software Ltd",
+"country": "GB",
+"role": "exhibitor",
+"booth": "3-418"
+},
+{
+"company": "FISA Ultraschall GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-306"
+},
+{
+"company": "Fischer System-Mechanik GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "FLEIMA-PLASTIC GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-303"
+},
+{
+"company": "FLURI-PLAST GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-332"
+},
+{
+"company": "Fort Wayne Metals",
+"country": "US",
+"role": "exhibitor",
+"booth": "3-338"
+},
+{
+"company": "Foremount Enterprise Co., Ltd.",
+"country": "TW",
+"role": "exhibitor",
+"booth": "3-636"
+},
+{
+"company": "FORTEC Integrated GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-345"
+},
+{
+"company": "Fraunhofer-Institut für Lasertechnik ILT",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-430a"
+},
+{
+"company": "FREUND ELECTRONIC",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-515"
+},
+{
+"company": "Früh Verpackungstechnik AG",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-518"
+},
+{
+"company": "Galvex GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-506"
+},
+{
+"company": "GBA Medical Device Services GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-313"
+},
+{
+"company": "Gellycle Co., Ltd.",
+"country": "JP",
+"role": "exhibitor",
+"booth": "3-343"
+},
+{
+"company": "Genthner SystemTechnologie",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-238"
+},
+{
+"company": "Gentner GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-541"
+},
+{
+"company": "Gesundheit bei Bayern Innovativ GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-429"
+},
+{
+"company": "GFH GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-401"
+},
+{
+"company": "GIMAC INTERNATIONAL SRL",
+"country": "IT",
+"role": "exhibitor",
+"booth": "3-348e"
+},
+{
+"company": "Gindele GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-407"
+},
+{
+"company": "Glassomer GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-605"
+},
+{
+"company": "Grieshaber GmbH & Co. KG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "Gühring KG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-430a"
+},
+{
+"company": "HA2 Medizintechnik GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-110"
+},
+{
+"company": "Handeln.de GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-428"
+},
+{
+"company": "Hantech Medical Italy S.p.A.",
+"country": "IT",
+"role": "exhibitor",
+"booth": "3-344d"
+},
+{
+"company": "Haufe-Lexware GmbH & Co. KG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-428"
+},
+{
+"company": "Hefei Box Medical Innovation Co., Ltd.",
+"country": "CN",
+"role": "exhibitor",
+"booth": "3-626"
+},
+{
+"company": "Heraeus Amloy Technologies GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-429"
+},
+{
+"company": "High TechBlades GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-450c"
+},
+{
+"company": "HIWIN GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-302"
+},
+{
+"company": "HMS Networks",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-430a"
+},
+{
+"company": "Hobe GmbH | micro tools",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-430a"
+},
+{
+"company": "Hohenstein Laboratories GmbH & Co. KG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-526"
+},
+{
+"company": "HorizonBusinessHub Sp. z o.o.",
+"country": "PL",
+"role": "exhibitor",
+"booth": "3-630"
+},
+{
+"company": "HSINER CO., LTD.",
+"country": "TW",
+"role": "exhibitor",
+"booth": "3-240"
+},
+{
+"company": "Hufschmied Zerspanungssysteme GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-541"
+},
+{
+"company": "Hubert de Backer NV",
+"country": "BE",
+"role": "exhibitor",
+"booth": "3-502"
+},
+{
+"company": "IBF MED - Centrum Ochrony Zdrowia Sp. z o.o.",
+"country": "PL",
+"role": "exhibitor",
+"booth": "3-122"
+},
+{
+"company": "IFTEST AG",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-506"
+},
+{
+"company": "IMG Investitions- und Marketinggesellschaft Sachsen-Anhalt mbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-354"
+},
+{
+"company": "IMM electronics GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-133"
+},
+{
+"company": "IMSTec GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-430a"
+},
+{
+"company": "INDO-MIM Limited",
+"country": "IN",
+"role": "exhibitor",
+"booth": "3-606"
+},
+{
+"company": "Infus Medical (Thailand) Co., LTD",
+"country": "TH",
+"role": "exhibitor",
+"booth": "3-627"
+},
+{
+"company": "Ingenics AG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "INJECTA GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-219"
+},
+{
+"company": "INKUTEC GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-222"
+},
+{
+"company": "IPP Dr. Klügl",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-429"
+},
+{
+"company": "joke Technology GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-342"
+},
+{
+"company": "Jonas & Redmann Automationstechnik GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-112"
+},
+{
+"company": "JÜKE Systemtechnik GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-226"
+},
+{
+"company": "Karl Kühnlein GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-431"
+},
+{
+"company": "KEYENCE DEUTSCHLAND GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-108"
+},
+{
+"company": "KH Medical GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-429"
+},
+{
+"company": "KinTat Rubber Technology Ltd",
+"country": "HK",
+"role": "exhibitor",
+"booth": "3-528"
+},
+{
+"company": "KKS Ultraschall AG",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-406"
+},
+{
+"company": "KMS Automation GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-430a"
+},
+{
+"company": "Körting Nachfolger Wilhelm Steeger",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-635"
+},
+{
+"company": "Konradin Verlag Robert Kohlhammer GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-409"
+},
+{
+"company": "Kubo Tech AG",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-406"
+},
+{
+"company": "KUMAVISION AG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "Kundisch GmbH & Co. KG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "Kunststoff-Netzwerk Franken e. V.",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-541"
+},
+{
+"company": "Kurt Allert GmbH & Co. KG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-330"
+},
+{
+"company": "Kurt Eberle GmbH & Co. KG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-631"
+},
+{
+"company": "Kurtz Ersa Smart Production GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-433"
+},
+{
+"company": "KVH Hartung GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-538"
+},
+{
+"company": "KVT Bielefeld GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "laserKRAFTwerk GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-132"
+},
+{
+"company": "LASIT Laser Deutschland GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-420"
+},
+{
+"company": "Laubscher Präzision AG",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-506"
+},
+{
+"company": "Lee Hydraulische Miniaturkomponenten GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-109"
+},
+{
+"company": "Leghe Leggere Lavorate S.R.L",
+"country": "IT",
+"role": "exhibitor",
+"booth": "3-344a"
+},
+{
+"company": "LGI Logistics Group International GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "Lidershop Sp. z o.o.",
+"country": "PL",
+"role": "exhibitor",
+"booth": "3-630"
+},
+{
+"company": "LIVGEMINI SRL",
+"country": "IT",
+"role": "exhibitor",
+"booth": "3-136"
+},
+{
+"company": "LLT Applikation GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-339"
+},
+{
+"company": "Lorit Consultancy",
+"country": "AT",
+"role": "exhibitor",
+"booth": "3-418"
+},
+{
+"company": "LPW Reinigungssysteme GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "Lumanaa GmbH & Co. KG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-458e"
+},
+{
+"company": "M&M Software GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "M.A.i GmbH & Co. KG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-100"
+},
+{
+"company": "MATRIX GmbH Spannsysteme und Produktionsautomatisierung",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-312"
+},
+{
+"company": "Mawatec AG",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-406"
+},
+{
+"company": "MB Medical Braider",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-242"
+},
+{
+"company": "MDE SRL",
+"country": "IT",
+"role": "exhibitor",
+"booth": "3-348d"
+},
+{
+"company": "mdc medical device certification GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-314"
+},
+{
+"company": "mecora Medizintechnik GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-237"
+},
+{
+"company": "Mediagnost Kft.",
+"country": "HU",
+"role": "exhibitor",
+"booth": "3-235"
+},
+{
+"company": "MedicalMountains GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "MEDIPACK AG",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-201"
+},
+{
+"company": "Metecon GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "Meusburger Georg GmbH & Co KG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-444"
+},
+{
+"company": "Microdul AG",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-503"
+},
+{
+"company": "MicroLumen, Inc.",
+"country": "US",
+"role": "exhibitor",
+"booth": "3-210"
+},
+{
+"company": "Mikron Germany GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "MTME - MedTech Media Europe",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-642"
+},
+{
+"company": "MTT GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "Nakamo AG",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-406"
+},
+{
+"company": "nano360 Sp. z o.o.",
+"country": "PL",
+"role": "exhibitor",
+"booth": "3-630"
+},
+{
+"company": "NETZSCH-Gerätebau GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-541"
+},
+{
+"company": "NewTec GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-600"
+},
+{
+"company": "Nijdra Group BV",
+"country": "NL",
+"role": "exhibitor",
+"booth": "3-610"
+},
+{
+"company": "NMI Naturwissenschaftliches und Medizinisches Institut",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-430a"
+},
+{
+"company": "Notz Metall AG",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-406"
+},
+{
+"company": "novineon CRO",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "Novoplast Schlauchtechnik GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-303"
+},
+{
+"company": "OEB SRL",
+"country": "IT",
+"role": "exhibitor",
+"booth": "3-344f"
+},
+{
+"company": "OSCOMED GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-437"
+},
+{
+"company": "Paul Büetiger AG",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "PeakAvenue GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "PEKU Folien GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "Pergler Media",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-444"
+},
+{
+"company": "PETEK Reinraumtechnik GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-541"
+},
+{
+"company": "Pharca GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-458c"
+},
+{
+"company": "phg Peter Hengstler GmbH + Co. KG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-229"
+},
+{
+"company": "Photonics Systems GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-134"
+},
+{
+"company": "PKT Präzisions-Kunststoff-Teile GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-232"
+},
+{
+"company": "POLAND VENTURES Sp. z o.o.",
+"country": "PL",
+"role": "exhibitor",
+"booth": "3-640"
+},
+{
+"company": "PPM - Pforzheimer Präzisions Mechanik GmbH + Co. KG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-550"
+},
+{
+"company": "Precitrame Machines SA",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-309"
+},
+{
+"company": "PreOx.RS GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-215"
+},
+{
+"company": "ProByLas AG",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-416"
+},
+{
+"company": "ProContur GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-133"
+},
+{
+"company": "PROMESS",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "Psilkon GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-215"
+},
+{
+"company": "QAD Inc",
+"country": "US",
+"role": "exhibitor",
+"booth": "3-639"
+},
+{
+"company": "QOSINA",
+"country": "US",
+"role": "exhibitor",
+"booth": "3-400"
+},
+{
+"company": "QT9 Software Ltd",
+"country": "IE",
+"role": "exhibitor",
+"booth": "3-135"
+},
+{
+"company": "RAUMEDIC AG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-341"
+},
+{
+"company": "Rivercyte GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-450b"
+},
+{
+"company": "S. Franzen Söhne GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-237"
+},
+{
+"company": "salesforce.com Germany GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-413"
+},
+{
+"company": "SAMAPLAST AG",
+"country": "CH",
+"role": "exhibitor",
+"booth": "2-406"
+},
+{
+"company": "Scable AG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-450e"
+},
+{
+"company": "Scheuermann und Heilig GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-214"
+},
+{
+"company": "Schilling Marking Systems GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-442"
+},
+{
+"company": "Schwindt Digital GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-541"
+},
+{
+"company": "Sembach GmbH & Co. KG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-429"
+},
+{
+"company": "senetics healthcare group GmbH & Co. KG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-241"
+},
+{
+"company": "Shawpak Ltd",
+"country": "GB",
+"role": "exhibitor",
+"booth": "3-118"
+},
+{
+"company": "Siegfried Hofmann GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-429"
+},
+{
+"company": "Silicon Highway (Ireland) Ltd",
+"country": "IE",
+"role": "exhibitor",
+"booth": "3-539"
+},
+{
+"company": "Sioux Technologies GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-429"
+},
+{
+"company": "SKS AG Kunststoffe & Werkzeugbau",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-213"
+},
+{
+"company": "SMD Baltic",
+"country": "LV",
+"role": "exhibitor",
+"booth": "3-301"
+},
+{
+"company": "Soffico GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-430a"
+},
+{
+"company": "SOGA Gallenbach GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-407"
+},
+{
+"company": "solectrix GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-429"
+},
+{
+"company": "SOLSTEO - Solution Sterilization EO",
+"country": "FR",
+"role": "exhibitor",
+"booth": "3-404"
+},
+{
+"company": "SORTCO",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-239"
+},
+{
+"company": "Speedgoat GmbH",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-140"
+},
+{
+"company": "Staiger Federn",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "Stansomatic A/S",
+"country": "DK",
+"role": "exhibitor",
+"booth": "3-310"
+},
+{
+"company": "Star Steel Precision Works (HK) Ltd",
+"country": "HK",
+"role": "exhibitor",
+"booth": "3-138"
+},
+{
+"company": "Steiger Galvanotechnique SA",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-506"
+},
+{
+"company": "Stephan Schaumstoffe GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-119"
+},
+{
+"company": "StingOrg GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-430a"
+},
+{
+"company": "Sunny Medical",
+"country": "CN",
+"role": "exhibitor",
+"booth": "3-614"
+},
+{
+"company": "STÜKEN MEDICAL",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-412"
+},
+{
+"company": "SySS GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-633"
+},
+{
+"company": "Tastitalia Srl",
+"country": "IT",
+"role": "exhibitor",
+"booth": "3-344b"
+},
+{
+"company": "TEBIT Medical Devices GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-430a"
+},
+{
+"company": "The MathWorks GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-140"
+},
+{
+"company": "Tiefbohrbär GmbH",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-406"
+},
+{
+"company": "Titanex GmbH",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-506"
+},
+{
+"company": "toolcraft AG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-430a"
+},
+{
+"company": "TOTAL PLANNING, SL",
+"country": "ES",
+"role": "exhibitor",
+"booth": "3-328"
+},
+{
+"company": "Transluminal",
+"country": "FR",
+"role": "exhibitor",
+"booth": "3-225"
+},
+{
+"company": "TÜV Rheinland AG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-104"
+},
+{
+"company": "Ultrapolymers Deutschland GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-205"
+},
+{
+"company": "USE-Ing. GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-450d"
+},
+{
+"company": "Vargus Deutschland GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-430a"
+},
+{
+"company": "Vector Informatik GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-430a"
+},
+{
+"company": "VC999 Verpackungssysteme AG VC999 Medical",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-504"
+},
+{
+"company": "VDMA Gemeinschaftsstand",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-430a"
+},
+{
+"company": "VDWF Verband Deutscher Werkzeug- und Formenbauer e.V.",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-444"
+},
+{
+"company": "velixX GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-234"
+},
+{
+"company": "Vision Engineering Ltd. Central Europe",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-602"
+},
+{
+"company": "Wartenfelser GmbH & Co. KG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-444"
+},
+{
+"company": "WEFA MedTec GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "Werz Vakuum-Wärmebehandlung GmbH & Co. KG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-444"
+},
+{
+"company": "Wild & Küpfer AG",
+"country": "CH",
+"role": "exhibitor",
+"booth": "3-424"
+},
+{
+"company": "XENON Automatisierungstechnik GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-106"
+},
+{
+"company": "Z Elektronika Kft.",
+"country": "HU",
+"role": "exhibitor",
+"booth": "3-235"
+},
+{
+"company": "Xiangming Elektromotor GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-325"
+},
+{
+"company": "Zaber Technologies",
+"country": "CA",
+"role": "exhibitor",
+"booth": "3-125"
+},
+{
+"company": "ZECHA Hartmetall- Werkzeugfabrikation GmbH",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-430a"
+},
+{
+"company": "Zeller + Gmelin GmbH & Co. KG",
+"country": "DE",
+"role": "exhibitor",
+"booth": "3-216"
+},
+{
+"company": "Zeus Industrial Products",
+"country": "US",
+"role": "exhibitor",
+"booth": "3-529"
+},
+{
+"company": "ZHP Medical Co., Ltd",
+"country": "CN",
+"role": "exhibitor",
+"booth": "3-629"
+}
+],
+"sources": [
+"https://www.medteclive.com/media/raw/4999d0c917ce78d8ed9fdd560b1caaac351103f90dacad9695c920010ed4e264/2026-05-05_MedtecLIVE%202026_Ausstellerliste_Exhibitor%20list.pdf"
+],
+"updated": "2026-12-07"
+}
