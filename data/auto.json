@@ -1,65 +1,91 @@
 {
-"updated": "2026-12-07 15:29 UTC",
+"updated": "2026-12-07 15:49 UTC",
 "sources": {
 "openFDA recalls": {
 "found": 85,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:28 UTC"
+"checked": "2026-12-07 15:29 UTC"
 },
 "openFDA 510(k)": {
 "found": 34,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:28 UTC"
+"checked": "2026-12-07 15:29 UTC"
 },
 "CISA ICS": {
 "found": 60,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:28 UTC"
+"checked": "2026-12-07 15:29 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 116,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:28 UTC"
+"checked": "2026-12-07 15:29 UTC"
 },
 "NIH SBIR": {
 "found": 1,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:28 UTC"
+"checked": "2026-12-07 15:29 UTC"
 },
 "SEC Form D": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-07 15:28 UTC"
+"checked": "2026-12-07 15:29 UTC"
 },
 "TED awards": {
 "found": 115,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:28 UTC"
+"checked": "2026-12-07 15:30 UTC"
 },
 "Google News": {
-"found": 418,
+"found": 0,
 "new": 0,
-"ok": true,
-"checked": "2026-12-07 15:29 UTC"
+"ok": false,
+"checked": "2026-12-07 15:49 UTC"
 },
 "Clutch partners": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-07 15:29 UTC"
+"checked": "2026-12-07 15:49 UTC"
 }
 },
 "errors": [
-"sec idx 2026-12-07: HTTP Error 403: Forbidden",
-"sec idx 2026-12-04: HTTP Error 403: Forbidden",
 "sec idx 2026-12-03: HTTP Error 403: Forbidden",
+"google news platform/fintech: HTTP Error 503: Service Unavailable",
+"google news regulation/fintech: HTTP Error 503: Service Unavailable",
+"google news funding/fintech: HTTP Error 503: Service Unavailable",
+"google news funding/healthtech: HTTP Error 503: Service Unavailable",
+"google news regulation/healthtech: HTTP Error 503: Service Unavailable",
+"google news funding/healthtech: HTTP Error 503: Service Unavailable",
+"google news regulation/industrial: HTTP Error 503: Service Unavailable",
+"google news product/industrial: HTTP Error 503: Service Unavailable",
+"google news expansion/industrial: HTTP Error 503: Service Unavailable",
+"google news funding/partners: HTTP Error 503: Service Unavailable",
+"google news partner/partners: HTTP Error 503: Service Unavailable",
+"google news partner/partners: HTTP Error 503: Service Unavailable",
+"google news leadership/fintech: HTTP Error 503: Service Unavailable",
+"google news ma/fintech: HTTP Error 503: Service Unavailable",
+"google news outage/fintech: HTTP Error 503: Service Unavailable",
+"google news market_entry/fintech: HTTP Error 503: Service Unavailable",
+"google news warning/healthtech: HTTP Error 503: Service Unavailable",
+"google news breach/healthtech: HTTP Error 503: Service Unavailable",
+"google news leadership/healthtech: HTTP Error 503: Service Unavailable",
+"google news market_entry/healthtech: HTTP Error 503: Service Unavailable",
+"google news ai_launch/healthtech: HTTP Error 503: Service Unavailable",
+"google news leadership/industrial: HTTP Error 503: Service Unavailable",
+"google news fda_recall/industrial: HTTP Error 503: Service Unavailable",
+"google news ma/industrial: HTTP Error 503: Service Unavailable",
+"google news layoffs/partners: HTTP Error 503: Service Unavailable",
+"google news office/partners: HTTP Error 503: Service Unavailable",
+"google news award/partners: HTTP Error 503: Service Unavailable",
+"google news ai_launch/partners: HTTP Error 503: Service Unavailable",
 "Clutch partners: секрет CLUTCH_PASS не задан, мониторинг партнёров пропущен"
 ],
 "items": [
