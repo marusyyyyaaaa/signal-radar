@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# parser rev 3
 """Pull official participant lists of conferences that publish them as files (PDF guides, catalogues)
 and save them as data/events/<event>-<year>.json. Sources that need a person to read the site
 (speaker pages, partner logos) are added by Claude's daily research into the same files."""
