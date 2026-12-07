@@ -6,31 +6,48 @@ official sources, scores them against CHI's ICP matrix and upserts them into
 data/auto.json. Every source is independent: one failing source never stops
 the others. Standard library only.
 """
-import json, os, re, sys, time, datetime as dt, urllib.request, urllib.parse
+import json, os, re, sys, time, gzip, datetime as dt, urllib.request, urllib.parse, urllib.error
 import xml.etree.ElementTree as ET
 from html import unescape
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AUTO = os.path.join(ROOT, "data", "auto.json")
-UA = os.environ.get("SEC_UA", "SignalRadar research bot signal-radar@users.noreply.github.com")
+UA = "Mozilla/5.0 (compatible; SignalRadar/1.0; +https://marusyyyyaaaa.github.io/signal-radar/)"
+SEC_UA = os.environ.get("SEC_UA") or "CHI Software Signal Radar marusyyyyaaaa@users.noreply.github.com"
 TODAY = dt.date.today()
 KEEP_DAYS = 120
 log = []
 
 
-def http(url, data=None, headers=None, timeout=40):
-    h = {"User-Agent": UA, "Accept": "application/json, text/xml, */*"}
+def http(url, data=None, headers=None, timeout=40, empty_on_404=None, retries=1):
+    h = {"User-Agent": UA, "Accept": "application/json, text/xml, */*", "Accept-Encoding": "gzip"}
+    if "sec.gov" in url:
+        h.update({"User-Agent": SEC_UA, "Host": urllib.parse.urlparse(url).netloc})
     h.update(headers or {})
     body = None
     if data is not None:
         body = json.dumps(data).encode()
         h["Content-Type"] = "application/json"
-    req = urllib.request.Request(url, data=body, headers=h)
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read().decode("utf-8", "replace")
+    for attempt in range(retries + 1):
+        req = urllib.request.Request(url, data=body, headers=h)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                raw = r.read()
+                if r.headers.get("Content-Encoding") == "gzip":
+                    raw = gzip.decompress(raw)
+                return raw.decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code == 404 and empty_on_404 is not None:
+                return empty_on_404  # openFDA answers 404 when nothing matches
+            if e.code in (429, 502, 503) and attempt < retries:
+                time.sleep(25)
+                continue
+            raise
 
 
 def jget(url, **kw):
+    if "api.fda.gov" in url:
+        kw.setdefault("empty_on_404", '{"results": []}')
     return json.loads(http(url, **kw))
 
 
@@ -92,7 +109,7 @@ def window(days):
 # ---------------------------------------------------------------- sources
 
 def openfda_recalls():
-    a, b = window(45)
+    a, b = window(120)
     out = []
     for q, sig, ang, base in [
         ("root_cause_description:software", "fda_recall",
@@ -361,13 +378,15 @@ GDELT_QUERIES = [
 ]
 
 
-def gdelt():
+def gdelt(per_run=4):
     out = []
-    for seg, icp, sig, q, ang in GDELT_QUERIES:
+    slot = (dt.datetime.utcnow().hour // 4) % ((len(GDELT_QUERIES) + per_run - 1) // per_run)
+    for seg, icp, sig, q, ang in GDELT_QUERIES[slot * per_run:(slot + 1) * per_run]:
         params = {"query": q + " sourcelang:english", "mode": "artlist", "format": "json",
-                  "maxrecords": "40", "timespan": "3d", "sort": "datedesc"}
+                  "maxrecords": "60", "timespan": "1w", "sort": "datedesc"}
         try:
-            data = jget("https://api.gdeltproject.org/api/v2/doc/doc?" + urllib.parse.urlencode(params))
+            txt = http("https://api.gdeltproject.org/api/v2/doc/doc?" + urllib.parse.urlencode(params), retries=2)
+            data = json.loads(txt) if txt.strip().startswith("{") else {"articles": []}
         except Exception as e:
             log.append(f"gdelt {sig}/{seg}: {e}")
             time.sleep(6)
@@ -382,7 +401,7 @@ def gdelt():
             item["company"] = ""
             item["id"] = "news:" + slug(a.get("url", ""))[:80]
             out.append(item)
-        time.sleep(6)  # GDELT asks for one request every 5 seconds
+        time.sleep(12)  # GDELT asks for one request every 5 seconds; runner IPs are shared
     return out
 
 
