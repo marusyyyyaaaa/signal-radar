@@ -3,319 +3,9 @@
 "year": 2025,
 "participants": [
 {
-"company": "5-215 5-225",
-"role": "exhibitor",
-"booth": "5-253"
-},
-{
-"company": "5-114",
-"role": "exhibitor",
-"booth": "5-168"
-},
-{
-"company": "5-2395-229",
-"role": "exhibitor",
-"booth": "5-245"
-},
-{
-"company": "5-380 5-382",
-"role": "exhibitor",
-"booth": "5-384"
-},
-{
-"company": "5-434 5-436a 5-436b 5-4405-438",
-"role": "exhibitor",
-"booth": "5-448"
-},
-{
-"company": "5-321",
-"role": "exhibitor",
-"booth": "5-343"
-},
-{
-"company": "5-421a",
-"role": "exhibitor",
-"booth": "5-421b"
-},
-{
-"company": "5-173",
-"role": "exhibitor",
-"booth": "5-179"
-},
-{
-"company": "5-219",
-"role": "exhibitor",
-"booth": "5-221"
-},
-{
-"company": "5-112a 5-112b",
-"role": "exhibitor",
-"booth": "5-112c"
-},
-{
-"company": "5-109a",
-"role": "exhibitor",
-"booth": "5-109b"
-},
-{
-"company": "5-310 5-312",
-"role": "exhibitor",
-"booth": "5-314"
-},
-{
-"company": "4A-312 4A-324",
-"role": "exhibitor",
-"booth": "4A-332"
-},
-{
-"company": "4-305",
-"role": "exhibitor",
-"booth": "4-327"
-},
-{
-"company": "4-510",
-"role": "exhibitor",
-"booth": "4-544"
-},
-{
-"company": "4-443 4-4614-417",
-"role": "exhibitor",
-"booth": "4-457"
-},
-{
-"company": "4-203",
-"role": "exhibitor",
-"booth": "4-247"
-},
-{
-"company": "4-141",
-"role": "exhibitor",
-"booth": "4-149"
-},
-{
-"company": "4-505",
-"role": "exhibitor",
-"booth": "4-573"
-},
-{
-"company": "4-638",
-"role": "exhibitor",
-"booth": "4-640b"
-},
-{
-"company": "4-6524-622",
-"role": "exhibitor",
-"booth": "4-632"
-},
-{
-"company": "4-626 4-642",
-"role": "exhibitor",
-"booth": "4-650"
-},
-{
-"company": "4-118",
-"role": "exhibitor",
-"booth": "4-144"
-},
-{
-"company": "3A-340",
-"role": "exhibitor",
-"booth": "3A-338"
-},
-{
-"company": "3A-131",
-"role": "exhibitor",
-"booth": "3A-111"
-},
-{
-"company": "3A-334",
-"role": "exhibitor",
-"booth": "3A-316"
-},
-{
-"company": "3A-439",
-"role": "exhibitor",
-"booth": "3A-437"
-},
-{
-"company": "3A-412",
-"role": "exhibitor",
-"booth": "3A-401"
-},
-{
-"company": "3-349 3-329 3-323",
-"role": "exhibitor",
-"booth": "3-311"
-},
-{
-"company": "3-338",
-"role": "exhibitor",
-"booth": "3-336"
-},
-{
-"company": "3-255",
-"role": "exhibitor",
-"booth": "3-249"
-},
-{
-"company": "3-156",
-"role": "exhibitor",
-"booth": "3-146"
-},
-{
-"company": "3-458",
-"role": "exhibitor",
-"booth": "3-444"
-},
-{
-"company": "3-141",
-"role": "exhibitor",
-"booth": "3-121"
-},
-{
-"company": "3-228",
-"role": "exhibitor",
-"booth": "3-208"
-},
-{
-"company": "3-543",
-"role": "exhibitor",
-"booth": "3-531"
-},
-{
-"company": "3-455",
-"role": "exhibitor",
-"booth": "3-453"
-},
-{
-"company": "3-3513-357 3-343",
-"role": "exhibitor",
-"booth": "3-339"
-},
-{
-"company": "3-257",
-"role": "exhibitor",
-"booth": "3-231"
-},
-{
-"company": "3-627",
-"role": "exhibitor",
-"booth": "3-621"
-},
-{
-"company": "3-651",
-"role": "exhibitor",
-"booth": "3-649"
-},
-{
-"company": "3-657",
-"role": "exhibitor",
-"booth": "3-655"
-},
-{
-"company": "2-441",
-"role": "exhibitor",
-"booth": "2-445"
-},
-{
-"company": "2-238",
-"role": "exhibitor",
-"booth": "2-240"
-},
-{
-"company": "2-6282-626 2-630",
-"role": "exhibitor",
-"booth": "2-640"
-},
-{
-"company": "2-639d2-639a",
-"role": "exhibitor",
-"booth": "2-639c"
-},
-{
-"company": "2-637b",
-"role": "exhibitor",
-"booth": "2-637c"
-},
-{
-"company": "2-338a 2-338b 2-338c",
-"role": "exhibitor",
-"booth": "2-338d"
-},
-{
-"company": "2-338e 2-338f 2-338g",
-"role": "exhibitor",
-"booth": "2-338h"
-},
-{
-"company": "1-1631-155",
-"role": "exhibitor",
-"booth": "1-157"
-},
-{
-"company": "1-422",
-"role": "exhibitor",
-"booth": "1-434"
-},
-{
-"company": "1-306",
-"role": "exhibitor",
-"booth": "1-310"
-},
-{
-"company": "1-652",
-"role": "exhibitor",
-"booth": "1-654"
-},
-{
-"company": "1-4481-440",
-"role": "exhibitor",
-"booth": "1-450"
-},
-{
-"company": "1-630",
-"role": "exhibitor",
-"booth": "1-640"
-},
-{
-"company": "1-129",
-"role": "exhibitor",
-"booth": "1-177"
-},
-{
-"company": "1-115",
-"role": "exhibitor",
-"booth": "1-117"
-},
-{
-"company": "1-410",
-"role": "exhibitor",
-"booth": "1-430"
-},
-{
-"company": "1-126",
-"role": "exhibitor",
-"booth": "1-168"
-},
-{
-"company": "1-254",
-"role": "exhibitor",
-"booth": "1-258"
-},
-{
-"company": "0x2A",
-"role": "exhibitor",
-"booth": "2-412"
-},
-{
 "company": "2J Antennas, s.r.o",
 "role": "exhibitor",
 "booth": "3-422"
-},
-{
-"company": "221e",
-"role": "exhibitor",
-"booth": "5-281"
 },
 {
 "company": "3ASCREEN Corporation",
@@ -1228,11 +918,6 @@
 "booth": "4-500b"
 },
 {
-"company": "CODICO GmbH 3A-211,",
-"role": "exhibitor",
-"booth": "3A-201"
-},
-{
 "company": "Coilcraft",
 "role": "exhibitor",
 "booth": "3-431"
@@ -1721,11 +1406,6 @@
 "company": "Efabless Corporation",
 "role": "exhibitor",
 "booth": "4-626"
-},
-{
-"company": "EFCO Electronics GmbH 3-461,",
-"role": "exhibitor",
-"booth": "1-260"
 },
 {
 "company": "Efficient Computer",
@@ -2338,11 +2018,6 @@
 "booth": "3-429"
 },
 {
-"company": "Germany 5-129,",
-"role": "exhibitor",
-"booth": "5-130"
-},
-{
 "company": "GIGAIPC CO., LTD",
 "role": "exhibitor",
 "booth": "3-443"
@@ -2726,11 +2401,6 @@
 "company": "INTEGRITY Security Services",
 "role": "exhibitor",
 "booth": "4-325"
-},
-{
-"company": "Intel Corporation 5-353,",
-"role": "exhibitor",
-"booth": "5-485"
 },
 {
 "company": "Intelligent Memory EMEA GmbH",
@@ -3438,11 +3108,6 @@
 "booth": "3A-427"
 },
 {
-"company": "MOTEON GmbH 4-410,",
-"role": "exhibitor",
-"booth": "4-205"
-},
-{
 "company": "Mouser Electronics, Inc",
 "role": "exhibitor",
 "booth": "4A-102"
@@ -3643,11 +3308,6 @@
 "booth": "1-211"
 },
 {
-"company": "Germany GmbH 4A-222,",
-"role": "exhibitor",
-"booth": "3A-128"
-},
-{
 "company": "O.C.E. Technology Ltd",
 "role": "exhibitor",
 "booth": "4-123"
@@ -3661,11 +3321,6 @@
 "company": "OED Technologies Inc",
 "role": "exhibitor",
 "booth": "3-153"
-},
-{
-"company": "OEM Secrets 3A-101,",
-"role": "exhibitor",
-"booth": "3A-103"
 },
 {
 "company": "Onation Corporation",
@@ -4048,11 +3703,6 @@
 "booth": "2-111"
 },
 {
-"company": "Qualcomm Technologies Inc.  5-161,",
-"role": "exhibitor",
-"booth": "5-144"
-},
-{
 "company": "Qualinx B.V",
 "role": "exhibitor",
 "booth": "3-211"
@@ -4128,11 +3778,6 @@
 "booth": "4-421"
 },
 {
-"company": "Recom Power GmbH 4A-329,",
-"role": "exhibitor",
-"booth": "3A-211"
-},
-{
 "company": "Red Pitaya d.o.o",
 "role": "exhibitor",
 "booth": "4-242"
@@ -4171,11 +3816,6 @@
 "company": "Township",
 "role": "exhibitor",
 "booth": "1-173"
-},
-{
-"company": "robologs  1-260,",
-"role": "exhibitor",
-"booth": "3-461"
 },
 {
 "company": "Rochester Electronics",
@@ -4388,11 +4028,6 @@
 "booth": "5-119"
 },
 {
-"company": "Semtech (Sierra Wireless) 3-541,",
-"role": "exhibitor",
-"booth": "3-320"
-},
-{
 "company": "Sensepeek AB",
 "role": "exhibitor",
 "booth": "4-407"
@@ -4533,11 +4168,6 @@
 "booth": "2-542"
 },
 {
-"company": "Silicon Labs 4A-128,",
-"role": "exhibitor",
-"booth": "4A-129"
-},
-{
 "company": "Silicon Motion, Inc",
 "role": "exhibitor",
 "booth": "1-385"
@@ -4601,11 +4231,6 @@
 "company": "SKANJAN SL",
 "role": "exhibitor",
 "booth": "2-412"
-},
-{
-"company": "Skyworks Solutions Inc. 3A-538,",
-"role": "exhibitor",
-"booth": "3A-637"
 },
 {
 "company": "Sleeve GmbH",
@@ -4756,11 +4381,6 @@
 "company": "Synantik GmbH",
 "role": "exhibitor",
 "booth": "4-410"
-},
-{
-"company": "Synaptics 4A-259,",
-"role": "exhibitor",
-"booth": "3A-211"
 },
 {
 "company": "SYNERGIE CAD PSC",
@@ -4966,11 +4586,6 @@
 "company": "Vantron Technology, Inc",
 "role": "exhibitor",
 "booth": "3-326"
-},
-{
-"company": "Variscite Ltd. 3A-211,",
-"role": "exhibitor",
-"booth": "4A-342"
 },
 {
 "company": "Vecow Co. Ltd",
@@ -5193,11 +4808,6 @@
 "booth": "4-337"
 },
 {
-"company": "WIZnet Co., Ltd. 1-223,",
-"role": "exhibitor",
-"booth": "3A-140"
-},
-{
 "company": "wolfSSL",
 "role": "exhibitor",
 "booth": "4-201a"
@@ -5403,39 +5013,9 @@
 "booth": "4-314"
 },
 {
-"company": "Telechips Inc",
-"role": "exhibitor",
-"booth": "4-561"
-},
-{
-"company": "Telecom Italia Sparkle",
-"role": "exhibitor",
-"booth": "5-420"
-},
-{
-"company": "Teledyne GmbH",
-"role": "exhibitor",
-"booth": "4-304"
-},
-{
-"company": "Teledyne UK Ltd",
-"role": "exhibitor",
-"booth": "2-644"
-},
-{
 "company": "(Shanghai) Co., Ltd",
 "role": "exhibitor",
 "booth": "3A-440"
-},
-{
-"company": "Telit Communications S.p.A",
-"role": "exhibitor",
-"booth": "3-321"
-},
-{
-"company": "Telsy",
-"role": "exhibitor",
-"booth": "5-289"
 },
 {
 "company": "TenAsys Europe GmbH",
@@ -5461,11 +5041,6 @@
 "company": "TEWS Technologies GmbH",
 "role": "exhibitor",
 "booth": "3-433"
-},
-{
-"company": "Deutschland GmbH 3A-131,",
-"role": "exhibitor",
-"booth": "3A-619"
 },
 {
 "company": "Texim Europe GmbH",
@@ -6001,11 +5576,6 @@
 "company": "Jan Pleskac, TROPIC SQUARE,",
 "role": "exhibitor",
 "booth": "5-373"
-},
-{
-"company": "start-up City, Hall 2, 2-412,",
-"role": "exhibitor",
-"booth": "2-635"
 },
 {
 "company": "Ali Anjaani, Nordic Semiconductor,",
