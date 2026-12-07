@@ -17,6 +17,12 @@ SOURCES = [
 BOOTH = re.compile(r"(\S.*?)\s+((?:\d{1,2}A?|[A-Z]\d?)-\d{1,4}[a-z]?(?:\s*/\s*\d{1,4}[a-z]?)?)\s*$")
 
 
+def good_name(n):
+    n = n.strip()
+    return (len(n) > 1 and re.search(r"[A-Za-z]{2,}", n) and not re.match(r"^[TF]?\s*\+", n)
+            and not re.search(r"\d{1,2}A?-\d{2,4}", n) and not n.lower().startswith(("hall", "halle", "page", "tel", "fax")))
+
+
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=90) as r:
@@ -29,7 +35,7 @@ def pdf_booths(src):
     for page in reader.pages:
         lines = [l.strip() for l in (page.extract_text() or "").split("\n")]
         hits = [BOOTH.match(l) for l in lines]
-        hits = [m for m in hits if m and len(m.group(1)) > 1 and not m.group(1).lower().startswith(("hall", "halle", "page"))]
+        hits = [m for m in hits if m and good_name(m.group(1))]
         if len(hits) < 12:  # exhibitor-list pages carry dozens of "Company  hall-booth" lines; skip TOC and floor plans
             continue
         for m in hits:
