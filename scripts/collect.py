@@ -498,9 +498,43 @@ def news():
     return out
 
 
+def clutch_partners(per_run=45):
+    """Partner monitoring: rotate through priority-A companies of the encrypted Clutch base and look for
+    growth / capacity signals in Google News. Needs the repository secret CLUTCH_PASS; skipped without it."""
+    pw = os.environ.get("CLUTCH_PASS", "")
+    if not pw:
+        log.append("Clutch partners: секрет CLUTCH_PASS не задан, мониторинг партнёров пропущен")
+        return []
+    import base64, hashlib as _h
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    d = os.path.join(ROOT, "data", "clutch")
+    meta = json.load(open(os.path.join(d, "meta.json")))
+    key = _h.pbkdf2_hmac("sha256", pw.encode(), base64.b64decode(meta["salt"]), meta["iterations"], 32)
+    raw = open(os.path.join(d, "index.bin"), "rb").read()
+    ix = json.loads(gzip.decompress(AESGCM(key).decrypt(raw[:12], raw[12:], None)))
+    c = {f: i for i, f in enumerate(ix["fields"])}
+    pool = sorted([r for r in ix["rows"] if r[c["priority"]] == "A"], key=lambda r: r[c["name"]])
+    slot = (TODAY.toordinal() * 6 + dt.datetime.utcnow().hour // 4) % max(1, (len(pool) + per_run - 1) // per_run)
+    growth = re.compile(r"(acquir|merger|raises|funding|invest|opens|new office|delivery cent|expands|hiring|partner|wins|contract|selected|launch|appoint|layoff|restructur)", re.I)
+    out = []
+    for r in pool[slot * per_run:(slot + 1) * per_run]:
+        name = r[c["name"]].split("|")[0].strip()
+        try:
+            for n in gnews(f'"{name}"', days=30, limit=10):
+                if name.split()[0].lower() not in n["title"].lower() or not growth.search(n["title"]):
+                    continue
+                sig = classify(n["title"])
+                out.append(lead("clutch", "partners", "PRT", name, sig if sig != "news" else "partner", n["date"], n["title"], n["url"],
+                                f"Партнёр из базы Clutch (приоритет A, {r[c['country']]}, {r[c['employees']]}): предложить аутстафф или white-label команду", 72))
+        except Exception as e:
+            log.append(f"clutch partner {name}: {e}")
+        time.sleep(1.2)
+    return out
+
+
 SOURCES = [("openFDA recalls", openfda_recalls), ("openFDA 510(k)", openfda_510k), ("CISA ICS", cisa),
            ("ClinicalTrials.gov", clinicaltrials), ("NIH SBIR", nih_sbir), ("SEC Form D", sec_form_d),
-           ("TED awards", ted_awards), ("Google News", news)]
+           ("TED awards", ted_awards), ("Google News", news), ("Clutch partners", clutch_partners)]
 
 
 def main():

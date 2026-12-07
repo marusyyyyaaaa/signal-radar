@@ -414,7 +414,7 @@ function newsGrid(){
   $("#newsgrid").innerHTML=n.map(x=>{const s=SEGS[x.seg]||SEGS.partners,u=safe(x.url);
     return `<a class="n" style="--c:${s.c}" href="${esc(u)}" target="_blank" rel="noopener"><span class="pill">${esc(s.n)}</span><span class="m">${esc(SIG[x.signal]||x.signal)} · ${esc(x.date)}</span><b>${esc(x.detail)}</b><span class="m">${esc(x.source==="news"?(new URL(u||"https://x.invalid")).hostname:"")}</span></a>`}).join("");
 }
-const DESC={"openFDA recalls":"Отзывы медустройств из-за ПО и кибер","openFDA 510(k)":"Новые допуски программных и AI-устройств","CISA ICS":"Уязвимости прошивок: медицина и промышленность","ClinicalTrials.gov":"Новые исследования устройств и AI от индустрии","NIH SBIR":"Гранты малым компаниям на разработку","SEC Form D":"Свежие раунды и новые венчурные фонды (США)","TED awards":"Победители госконтрактов ЕС на IT (партнёры)","Google News":"Новости по запросам-триггерам (12 запросов)"};
+const DESC={"openFDA recalls":"Отзывы медустройств из-за ПО и кибер","openFDA 510(k)":"Новые допуски программных и AI-устройств","CISA ICS":"Уязвимости прошивок: медицина и промышленность","ClinicalTrials.gov":"Новые исследования устройств и AI от индустрии","NIH SBIR":"Гранты малым компаниям на разработку","SEC Form D":"Свежие раунды и новые венчурные фонды (США)","TED awards":"Победители госконтрактов ЕС на IT (партнёры)","Google News":"Новости по 28 запросам-триггерам","Clutch partners":"Рост и загрузка партнёров приоритета A из Clutch"};
 function sources(auto,cur){
   const s=auto.sources||{};let ok=0;
   const rows=Object.keys(DESC).map(k=>{const v=s[k];if(v&&v.ok)ok++;
