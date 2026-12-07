@@ -5818,33 +5818,18 @@
 "booth": "4-168"
 },
 {
-"company": "Infineon Technologies",
-"role": "speaker",
-"name": "Bharath Raj Jayaram",
+"company": "Bharath Raj Jayaram & Dr. Abhijit Ambekar, Inﬁneon Technologies,",
+"role": "exhibitor",
 "booth": "4A-138"
 },
 {
-"company": "Infineon Technologies",
-"role": "speaker",
-"name": "Dr. Abhijit Ambekar",
-"booth": "4A-138"
-},
-{
-"company": "Apacer Technology",
-"role": "speaker",
-"name": "Dr. Gibson Chen",
+"company": "Dr. Gibson Chen, Apacer Technology,",
+"role": "exhibitor",
 "booth": "1-310"
 },
 {
-"company": "ELATEC",
-"role": "speaker",
-"name": "Alfredo Neumann (ELATEC)",
-"booth": "3-121"
-},
-{
-"company": "ELATEC",
-"role": "speaker",
-"name": "Dr. Ing. Diana Nanu (DATA MODUL)",
+"company": "Alfredo Neumann (ELATEC) & Dr. Ing. Diana Nanu (DATA MODUL), ELATEC,",
+"role": "exhibitor",
 "booth": "3-121"
 },
 {
@@ -5948,9 +5933,8 @@
 "booth": "1-101"
 },
 {
-"company": "Andes, Semidynamics & SiFive, RISC-V INTERNATIONAL",
-"role": "speaker",
-"name": "Siemens",
+"company": "Siemens, Andes, Semidynamics & SiFive, RISC-V INTERNATIONAL,",
+"role": "exhibitor",
 "booth": "5-119"
 },
 {
@@ -5972,15 +5956,8 @@
 "booth": "5-238"
 },
 {
-"company": "Ambient Scientific Inc.",
-"role": "speaker",
-"name": "Gajendra Singh",
-"booth": "1-430"
-},
-{
-"company": "Ambient Scientific Inc.",
-"role": "speaker",
-"name": "Abhishek Tomar (AjnaLens)",
+"company": "Gajendra Singh & Abhishek Tomar (AjnaLens), Ambient Scientiﬁc Inc.,",
+"role": "exhibitor",
 "booth": "1-430"
 },
 {
@@ -6020,9 +5997,8 @@
 "booth": "4A-324"
 },
 {
-"company": "Qualcomm",
-"role": "speaker",
-"name": "Dr. Ahmed Sadek",
+"company": "Dr. Ahmed Sadek, Qualcomm,",
+"role": "exhibitor",
 "booth": "5-161"
 },
 {
@@ -6116,9 +6092,8 @@
 "booth": "4A-148"
 },
 {
-"company": "Nordic Semiconductor",
-"role": "speaker",
-"name": "Robin M Saltnes",
+"company": "Robin M Saltnes, Nordic Semiconductor,",
+"role": "exhibitor",
 "booth": "4A-310"
 },
 {
@@ -6176,15 +6151,8 @@
 "booth": "4A-148"
 },
 {
-"company": "Arm",
-"role": "speaker",
-"name": "Christopher Seidl (Arm)",
-"booth": "4-504"
-},
-{
-"company": "Arm",
-"role": "speaker",
-"name": "John Marconi (EmbedUR)",
+"company": "Christopher Seidl (Arm) & John Marconi (EmbedUR), Arm,",
+"role": "exhibitor",
 "booth": "4-504"
 },
 {
@@ -6200,9 +6168,8 @@
 "booth": "4-148"
 },
 {
-"company": "Nuclei System Technology, Synopsys & Alibaba, RISC-V INTERNATIONAL",
-"role": "speaker",
-"name": "Akeana",
+"company": "Akeana, Nuclei System Technology, Synopsys & Alibaba, RISC-V INTERNATIONAL,",
+"role": "exhibitor",
 "booth": "5-119"
 },
 {
@@ -6266,15 +6233,13 @@
 "booth": "4-539"
 },
 {
-"company": "AntennaWare",
-"role": "speaker",
-"name": "Dr. Gareth Conway",
+"company": "Dr. Gareth Conway, AntennaWare,",
+"role": "exhibitor",
 "booth": "3-423"
 },
 {
-"company": "RiseLink Technologies",
-"role": "speaker",
-"name": "Dr. Pengfei Zhang",
+"company": "Dr. Pengfei Zhang, RiseLink Technologies,",
+"role": "exhibitor",
 "booth": "3-656"
 },
 {
@@ -6296,9 +6261,8 @@
 "booth": "4A-260"
 },
 {
-"company": "Nordic Semiconductor",
-"role": "speaker",
-"name": "Sebastián Viviani",
+"company": "Sebastián Viviani, Nordic Semiconductor,",
+"role": "exhibitor",
 "booth": "4A-310"
 },
 {
