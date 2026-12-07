@@ -9,9 +9,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import collect as C
 
 ROOT = C.ROOT
-LABEL = {"funding": "Раунд", "ma": "M&A", "leadership": "Смена руководства", "fda_recall": "Отзыв", "cyber": "Инцидент / уязвимость",
-         "regulation": "Регуляторика", "product": "Запуск продукта", "partner": "Партнёрство", "platform": "Смена платформы",
-         "expansion": "Расширение", "hiring": "Найм", "layoffs": "Сокращения", "warning": "Предупреждение регулятора", "breach": "Утечка / взлом", "outage": "Сбой сервиса", "ipo": "IPO", "sunset": "Закрытие платформы", "market_entry": "Выход на новый рынок", "fda_510k": "Новый 510(k)", "trial": "Новое клин. исследование"}
+LABEL = {"funding": "Раунд", "ma": "M&A", "leadership": "Зміна керівництва", "fda_recall": "Відкликання", "cyber": "Інцидент / вразливість",
+         "regulation": "Регуляторика", "product": "Запуск продукту", "partner": "Партнерство", "platform": "Зміна платформи",
+         "expansion": "Розширення", "hiring": "Найм", "layoffs": "Скорочення", "warning": "Попередження регулятора", "breach": "Витік / злам", "outage": "Збій сервісу", "ipo": "IPO", "sunset": "Закриття платформи", "market_entry": "Вихід на новий ринок", "fda_510k": "Новий 510(k)", "trial": "Нове клін. дослідження"}
 
 
 def norm(s):
@@ -23,7 +23,7 @@ def names_from(body):
     out = []
     for line in (body or "").splitlines():
         line = re.sub(r"^\s*[-*•\d.)]+\s*", "", line).strip()
-        if not line or len(line) > 80 or line.lower().startswith(("сделай", "период", "check", "проверь", "please")):
+        if not line or len(line) > 80 or line.lower().startswith(("сделай", "период", "зроби", "період", "перевір", "check", "проверь", "please")):
             continue
         out.extend([p.strip() for p in line.split(";") if p.strip()])
     return list(dict.fromkeys(out))[:150]
@@ -58,17 +58,17 @@ def check(name, days):
             seen.add(k)
             sig.append({"type": t, "label": LABEL.get(t, t), "date": n["date"], "text": n["title"], "url": n["url"], "src": n["source"] or "Google News"})
     except Exception as e:
-        errs.append(f"Новости: {e}")
+        errs.append(f"Новини: {e}")
     for kind, field, fld in (("recall", "recalling_firm", "event_date_initiated"), ("510k", "applicant", "decision_date")):
         try:
             url = f"https://api.fda.gov/device/{kind}.json?search={field}:{q}+AND+{fld}:[{a:%Y%m%d}+TO+{C.TODAY:%Y%m%d}]&limit=50"
             for r in C.jget(url).get("results", []):
                 if kind == "recall":
-                    sig.append({"type": "fda_recall", "label": "Отзыв FDA", "date": C.iso(r.get("event_date_initiated")),
+                    sig.append({"type": "fda_recall", "label": "Відкликання FDA", "date": C.iso(r.get("event_date_initiated")),
                                 "text": f"{r.get('product_res_number','')}: {(r.get('reason_for_recall') or '')[:200]}",
                                 "url": f"https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id={r.get('cfres_id','')}", "src": "openFDA"})
                 else:
-                    sig.append({"type": "fda_510k", "label": "Новый 510(k)", "date": C.iso(r.get("decision_date")),
+                    sig.append({"type": "fda_510k", "label": "Новий 510(k)", "date": C.iso(r.get("decision_date")),
                                 "text": f"{r.get('k_number')}: {r.get('device_name')}",
                                 "url": f"https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID={r.get('k_number')}", "src": "openFDA"})
         except Exception as e:
@@ -79,7 +79,7 @@ def check(name, days):
         for s in C.jget("https://clinicaltrials.gov/api/v2/studies?" + urllib.parse.urlencode(params)).get("studies", []):
             p = s.get("protocolSection", {})
             nct = p.get("identificationModule", {}).get("nctId", "")
-            sig.append({"type": "trial", "label": "Новое клин. исследование", "date": p.get("statusModule", {}).get("studyFirstPostDateStruct", {}).get("date", ""),
+            sig.append({"type": "trial", "label": "Нове клін. дослідження", "date": p.get("statusModule", {}).get("studyFirstPostDateStruct", {}).get("date", ""),
                         "text": f"{nct}: {p.get('identificationModule', {}).get('briefTitle', '')}", "url": f"https://clinicaltrials.gov/study/{nct}", "src": "ClinicalTrials.gov"})
     except Exception as e:
         errs.append(f"ClinicalTrials.gov: {e}")
@@ -96,7 +96,7 @@ def main():
     num = os.environ.get("ISSUE_NUMBER", "0")
     body = os.environ.get("ISSUE_BODY", "")
     title = os.environ.get("ISSUE_TITLE", "")
-    m = re.search(r"последние (\d+)", body)
+    m = re.search(r"(?:последние|останні) (\d+)", body)
     days = int(m.group(1)) if m else 90
     names = names_from(body)
     if not names and ":" in title:
@@ -118,12 +118,12 @@ def main():
                              "companies": [r["name"] for r in res], "withSignals": sum(1 for r in res if r["signals"])})
     idx["checks"] = idx["checks"][:60]
     json.dump(idx, open(idx_p, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
-    lines = [f"**Signal Radar: проверено {len(res)} компаний за последние {days} дней.** Результаты также на сайте: https://marusyyyyaaaa.github.io/signal-radar/#tool", ""]
+    lines = [f"**Signal Radar: перевірено {len(res)} компаній за останні {days} днів.** Результати також на сайті: https://marusyyyyaaaa.github.io/signal-radar/#tool", ""]
     for r in res:
         if not r["signals"]:
-            lines.append(f"- **{r['name']}**: новых сигналов нет")
+            lines.append(f"- **{r['name']}**: нових сигналів немає")
             continue
-        lines.append(f"- **{r['name']}**: {len(r['signals'])} сигналов")
+        lines.append(f"- **{r['name']}**: {len(r['signals'])} сигналів")
         for s in r["signals"][:6]:
             lines.append(f"  - {s['label']} · {s['date']} · [{str(s['text'])[:110]}]({s['url']})")
         if r["errors"]:

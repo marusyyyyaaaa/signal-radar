@@ -125,9 +125,9 @@ def openfda_recalls():
     out = []
     for q, sig, ang, base in [
         ("root_cause_description:software", "fda_recall",
-         "Отзыв из-за ПО: предложить FDA Cyber & Software Gap Review (2 недели, fix price)", 92),
+         "Відкликання через ПЗ: запропонувати FDA Cyber & Software Gap Review (2 тижні, fix price)", 92),
         ("reason_for_recall:cybersecurity", "cyber",
-         "Киберуязвимость устройства: SBOM, threat model, secure boot, OTA", 95),
+         "Кібервразливість пристрою: SBOM, threat model, secure boot, OTA", 95),
     ]:
         url = ("https://api.fda.gov/device/recall.json?search=" + q +
                f"+AND+event_date_initiated:[{a:%Y%m%d}+TO+{b:%Y%m%d}]")
@@ -141,7 +141,7 @@ def openfda_recalls():
                         if cid else "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm")
                 prod = (r.get("product_description") or "").split("\n")[0][:140]
                 out.append(lead("openfda", "healthtech", "HLT-1", firm, sig, r.get("event_date_initiated"),
-                                f"Отзыв {r.get('product_res_number','')}: {prod}", link, ang, base))
+                                f"Відкликання {r.get('product_res_number','')}: {prod}", link, ang, base))
         except Exception as e:
             log.append(f"openfda recall {q}: {e}")
     return out
@@ -159,7 +159,7 @@ def openfda_510k():
             out.append(lead("openfda", "healthtech", "HLT-1", r.get("applicant", ""), "fda_510k",
                             r.get("decision_date"), f"510(k) {k}: {r.get('device_name','')}",
                             f"https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID={k}",
-                            "После клиранса: масштаб, интеграции, companion app, пакет валидации AI", 82))
+                            "Після кліренсу: масштаб, інтеграції, companion app, пакет валідації AI", 82))
     except Exception as e:
         log.append(f"openfda 510k: {e}")
     return out
@@ -169,9 +169,9 @@ def cisa():
     out = []
     feeds = [
         ("https://www.cisa.gov/cybersecurity-advisories/ics-medical-advisories.xml", "healthtech", "HLT-1",
-         "Публичная уязвимость в медустройстве: gap review, SBOM, патч-процесс для FDA", 94),
+         "Публічна вразливість у медвиробі: gap review, SBOM, патч-процес для FDA", 94),
         ("https://www.cisa.gov/cybersecurity-advisories/ics-advisories.xml", "industrial", "IND-1",
-         "Публичная уязвимость в прошивке: Embedded & CRA review, secure boot, OTA, vulnerability handling", 88),
+         "Публічна вразливість у прошивці: Embedded & CRA review, secure boot, OTA, vulnerability handling", 88),
     ]
     for url, seg, icp, ang, base in feeds:
         try:
@@ -192,9 +192,9 @@ def clinicaltrials():
     a, _ = window(21)
     out = []
     for term, icp, seg_ang in [
-        ("AREA[InterventionType]DEVICE", "HLT-1", "Новое исследование устройства: данные, companion app, удалённый мониторинг"),
+        ("AREA[InterventionType]DEVICE", "HLT-1", "Нове дослідження пристрою: дані, companion app, віддалений моніторинг"),
         ("(artificial intelligence OR machine learning OR digital OR software)", "HLT-3",
-         "Цифровое/AI-исследование: data platform, workflow automation, порталы"),
+         "Цифрове/AI-дослідження: data platform, workflow automation, портали"),
     ]:
         params = {
             "filter.advanced": f"AREA[StudyFirstPostDate]RANGE[{a.isoformat()},MAX] AND AREA[LeadSponsorClass]INDUSTRY",
@@ -244,7 +244,7 @@ def nih_sbir():
             out.append(lead("nih", "healthtech", "HLT-3", org.title(), "grant", r.get("award_notice_date"),
                             f"NIH SBIR/STTR ${amt:,.0f}: {r.get('project_title','')}",
                             f"https://reporter.nih.gov/project-details/{r.get('appl_id','')}",
-                            "Малая компания с грантом на разработку: нужна инженерная команда под проект", 78))
+                            "Мала компанія з грантом на розробку: потрібна інженерна команда під проєкт", 78))
     except Exception as e:
         log.append(f"nih: {e}")
     return out
@@ -307,20 +307,20 @@ def sec_form_d(max_docs=220):
                 if fund != "Venture Capital Fund" or amount < 20e6:
                     continue
                 seg, icp = "partners", "PRT"
-                ang = "Новый венчурный фонд: портфелю после раундов нужны команды. Партнёрство с фондом"
+                ang = "Новий венчурний фонд: портфелю після раундів потрібні команди. Партнерство з фондом"
                 base = 70
             elif ind in FORM_D_MAP:
                 if amount < 2e6:
                     continue
                 seg, icp = FORM_D_MAP[ind]
-                ang = {"partners": "Свежие деньги у tech-компании: аутстафф или выделенная команда",
-                       "fintech": "Свежий раунд: платформа, данные, модернизация",
-                       "healthtech": "Свежий раунд: инженерная команда под продукт",
-                       "industrial": "Свежий раунд: embedded, IoT, данные с оборудования"}[seg]
+                ang = {"partners": "Свіжі гроші в tech-компанії: аутстаф або виділена команда",
+                       "fintech": "Свіжий раунд: платформа, дані, модернізація",
+                       "healthtech": "Свіжий раунд: інженерна команда під продукт",
+                       "industrial": "Свіжий раунд: embedded, IoT, дані з обладнання"}[seg]
                 base = 76
             else:
                 continue
-            amt = f"${amount/1e6:,.1f}M" if amount else "сумма не указана"
+            amt = f"${amount/1e6:,.1f}M" if amount else "сума не вказана"
             out.append(lead("sec", seg, icp, name.title() if name.isupper() else name, "funding",
                             day.isoformat(), f"SEC Form D: {ind}{' / ' + fund if fund else ''}, {amt}, {country}",
                             f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={cik}&type=D",
@@ -369,69 +369,69 @@ def ted_awards():
         buyer = first(n.get("buyer-name"))
         for w in list(dict.fromkeys(winners))[:3]:
             out.append(lead("ted", "partners", "PRT", str(w), "tender_win", n.get("publication-date"),
-                            f"Выиграл госконтракт ЕС: {title[:120]} (заказчик: {buyer[:60]})",
+                            f"Виграв держконтракт ЄС: {title[:120]} (замовник: {buyer[:60]})",
                             f"https://ted.europa.eu/en/notice/-/detail/{pub}",
-                            "Агентство только что выиграло контракт: предложить аутстафф / субподряд под сроки", 74))
+                            "Агенція щойно виграла контракт: запропонувати аутстаф / субпідряд під строки", 74))
     return out
 
 
 GDELT_QUERIES = [
     ("fintech", "FIN-1", "platform", '("core banking" OR "wealth platform" OR custodian) (migration OR "selects" OR replaces)',
-     "Смена платформы: Wealth Platform Health Check и миграция без простоя"),
+     "Зміна платформи: Wealth Platform Health Check і міграція без простою"),
     ("fintech", "FIN-1", "regulation", '("T+1" OR DORA OR MiCA OR "PSD3") (bank OR "asset manager" OR broker) deadline',
-     "Регуляторный дедлайн: модернизация, интеграции, аудит"),
+     "Регуляторний дедлайн: модернізація, інтеграції, аудит"),
     ("fintech", "FIN-1", "funding", '(fintech OR wealthtech OR insurtech) ("Series A" OR "Series B" OR "Series C") raises',
-     "Свежий раунд: платформа, данные, ускорение роадмапа"),
+     "Свіжий раунд: платформа, дані, прискорення роадмапу"),
     ("healthtech", "HLT-1", "funding", '("medical device" OR medtech OR "digital health") ("Series A" OR "Series B") raises',
-     "Свежий раунд медтеха: embedded, companion app, FDA-киберпакет"),
+     "Свіжий раунд медтеху: embedded, companion app, FDA-кіберпакет"),
     ("healthtech", "HLT-1", "regulation", '("FDA clearance" OR "CE mark" OR "De Novo") software device',
-     "Новый допуск: масштаб, интеграции, валидация"),
+     "Новий допуск: масштаб, інтеграції, валідація"),
     ("healthtech", "HLT-3", "funding", '(biotech OR "drug discovery" OR "multi-omics") ("Series A" OR "Series B" OR seed) raises',
-     "Раунд в life sciences: data platform, пайплайны, workflow automation"),
+     "Раунд у life sciences: data platform, пайплайни, workflow automation"),
     ("industrial", "IND-1", "regulation", '"Cyber Resilience Act" manufacturer',
      "CRA: Embedded & CRA review (SBOM, vulnerability handling, secure updates)"),
     ("industrial", "IND-1", "product", '(launches OR unveils) (connected OR IoT OR "condition monitoring") (machine OR equipment OR appliance)',
-     "Новый connected-продукт: firmware, Qt-экраны, OTA, fleet telemetry"),
+     "Новий connected-продукт: firmware, Qt-екрани, OTA, fleet telemetry"),
     ("industrial", "IND-1", "expansion", '(manufacturer OR OEM) ("new factory" OR "opens plant" OR "expands production") Europe',
-     "Расширение производства: данные с оборудования, MES/ERP-интеграции, Odoo"),
+     "Розширення виробництва: дані з обладнання, MES/ERP-інтеграції, Odoo"),
     ("partners", "PRT", "funding", '("venture capital" OR VC) ("closes fund" OR "final close" OR "new fund")',
-     "Новый фонд: партнёрство по командам для портфеля"),
+     "Новий фонд: партнерство щодо команд для портфеля"),
     ("partners", "PRT", "partner", '("software development" OR "digital agency" OR consultancy) (acquires OR "wins contract" OR "expands team")',
-     "Агентство растёт быстрее штата: аутстафф и white-label команда"),
+     "Агенція росте швидше за штат: аутстаф і white-label команда"),
     ("partners", "PRT", "partner", '("Databricks partner" OR "Microsoft partner" OR "Salesforce partner") (expands OR acquires OR launches)',
-     "Партнёр вендора: усиление проектов нашими инженерами"),
+     "Партнер вендора: посилення проєктів нашими інженерами"),
     ("fintech", "FIN-1", "leadership", '(bank OR "wealth manager" OR "asset manager" OR fintech) (appoints OR names) ("chief technology officer" OR CTO OR CIO OR "chief digital officer")',
-     "Новый CTO/CIO: первые 100 дней, ревизия платформы и подрядчиков"),
+     "Новий CTO/CIO: перші 100 днів, ревізія платформи й підрядників"),
     ("fintech", "FIN-1", "ma", '("wealth manager" OR RIA OR "asset manager" OR fintech) (acquires OR acquisition OR merger)',
-     "M&A: интеграция платформ и данных, Health Check"),
+     "M&A: інтеграція платформ і даних, Health Check"),
     ("fintech", "FIN-1", "outage", '(bank OR broker OR "trading platform" OR fintech) (outage OR "system failure" OR downtime)',
-     "Сбой: аудит устойчивости и модернизация"),
+     "Збій: аудит стійкості та модернізація"),
     ("fintech", "FIN-1", "market_entry", '(fintech OR "wealth platform" OR neobank) ("launches in" OR "expands to" OR "enters") (Europe OR UK OR "United States")',
-     "Выход на рынок: локализация, интеграции, команда"),
+     "Вихід на ринок: локалізація, інтеграції, команда"),
     ("healthtech", "HLT-1", "warning", '"FDA warning letter" (software OR device OR cybersecurity)',
-     "Предупреждение FDA: gap review процессов ПО"),
+     "Попередження FDA: gap review процесів ПЗ"),
     ("healthtech", "HLT-1", "breach", '(hospital OR "medical device" OR "health system") ("data breach" OR ransomware OR cyberattack)',
-     "Инцидент: кибер-аудит, SBOM, патч-процесс"),
+     "Інцидент: кібераудит, SBOM, патч-процес"),
     ("healthtech", "HLT-1", "leadership", '(medtech OR "medical device" OR "digital health") (appoints OR names) (CTO OR "chief technology officer" OR "VP of engineering")',
-     "Новый технический лидер: ревизия роадмапа"),
+     "Новий технічний лідер: ревізія роадмапу"),
     ("healthtech", "HLT-1", "market_entry", '(medtech OR "medical device") ("FDA clearance" OR "US launch" OR "enters US market")',
-     "Выход в США: FDA-кибер, интеграции, масштаб"),
+     "Вихід у США: FDA-кібер, інтеграції, масштаб"),
     ("healthtech", "HLT-3", "ai_launch", '(pharma OR biotech OR CRO) (launches OR deploys) ("AI platform" OR "data platform" OR "generative AI")',
-     "AI-инициатива в life sciences: data platform, workflow"),
+     "AI-ініціатива в life sciences: data platform, workflow"),
     ("industrial", "IND-1", "leadership", '(manufacturer OR industrial OR OEM) (appoints OR names) (CTO OR "chief digital officer" OR "head of R&D")',
-     "Новый CTO/CDO: программа цифровизации"),
+     "Новий CTO/CDO: програма цифровізації"),
     ("industrial", "IND-1", "fda_recall", '(appliance OR equipment OR device) recall (software OR firmware)',
-     "Отзыв из-за прошивки: embedded review, OTA"),
+     "Відкликання через прошивку: embedded review, OTA"),
     ("industrial", "IND-1", "ma", '(manufacturer OR "industrial automation" OR IoT) (acquires OR acquisition)',
-     "M&A: интеграция продуктов и прошивок"),
+     "M&A: інтеграція продуктів і прошивок"),
     ("partners", "PRT", "layoffs", '("software house" OR "IT services" OR agency OR consultancy) (layoffs OR restructuring)',
-     "Сокращения у агентства: замена людей под текущие проекты"),
+     "Скорочення в агенції: заміна людей під поточні проєкти"),
     ("partners", "PRT", "office", '("software development" OR "IT services") ("delivery center" OR nearshore OR "new office") (Poland OR Romania OR Ukraine OR Portugal OR Spain)',
-     "Новый delivery-центр: усиление командой до найма"),
+     "Новий delivery-центр: посилення командою до найму"),
     ("partners", "PRT", "award", '("digital agency" OR "software company" OR "IT services") ("wins contract" OR "selected by" OR "awarded")',
-     "Новый крупный контракт: аутстафф под сроки"),
+     "Новий великий контракт: аутстаф під строки"),
     ("partners", "PRT", "ai_launch", '(consultancy OR "systems integrator") (launches OR expands) ("AI practice" OR "data practice")',
-     "Новая практика AI/данных: инженеры под ключевых клиентов"),
+     "Нова практика AI/даних: інженери під ключових клієнтів"),
 ]
 
 
@@ -518,7 +518,7 @@ def news(per_run=10):
     fails = 0
     for seg, icp, sig, q, ang in batch:
         if fails >= 2:
-            log.append("google news: сервис ограничил запросы, остаток перенесён на следующий прогон")
+            log.append("google news: сервіс обмежив запити, залишок перенесено на наступний прогін")
             break
         try:
             for a in gnews(q, days=7, limit=60):
@@ -538,7 +538,7 @@ def clutch_partners(per_run=35):
     growth / capacity signals in Google News. Needs the repository secret CLUTCH_PASS; skipped without it."""
     pw = os.environ.get("CLUTCH_PASS", "")
     if not pw:
-        log.append("Clutch partners: секрет CLUTCH_PASS не задан, мониторинг партнёров пропущен")
+        log.append("Clutch partners: секрет CLUTCH_PASS не задано, моніторинг партнерів пропущено")
         return []
     import base64, hashlib as _h
     from cryptography.hazmat.primitives.ciphers.aead import AESGCM
@@ -560,7 +560,7 @@ def clutch_partners(per_run=35):
                     continue
                 sig = classify(n["title"])
                 out.append(lead("clutch", "partners", "PRT", name, sig if sig != "news" else "partner", n["date"], n["title"], n["url"],
-                                f"Партнёр из базы Clutch (приоритет A, {r[c['country']]}, {r[c['employees']]}): предложить аутстафф или white-label команду", 72))
+                                f"Партнер з бази Clutch (пріоритет A, {r[c['country']]}, {r[c['employees']]}): запропонувати аутстаф або white-label команду", 72))
         except Exception as e:
             log.append(f"clutch partner {name}: {e}")
         time.sleep(3)
