@@ -102,6 +102,18 @@ def lead(src, seg, icp, company, signal, date, detail, url, angle, base):
     }
 
 
+def fda_all(url, cap=1000):
+    """openFDA returns at most 100 rows per call; page with skip."""
+    out, skip = [], 0
+    while skip < cap:
+        rows = jget(f"{url}&limit=100&skip={skip}").get("results", [])
+        out += rows
+        if len(rows) < 100:
+            break
+        skip += 100
+    return out
+
+
 def window(days):
     return (TODAY - dt.timedelta(days=days)), TODAY
 
@@ -118,9 +130,9 @@ def openfda_recalls():
          "Киберуязвимость устройства: SBOM, threat model, secure boot, OTA", 95),
     ]:
         url = ("https://api.fda.gov/device/recall.json?search=" + q +
-               f"+AND+event_date_initiated:[{a:%Y%m%d}+TO+{b:%Y%m%d}]&limit=100")
+               f"+AND+event_date_initiated:[{a:%Y%m%d}+TO+{b:%Y%m%d}]")
         try:
-            for r in jget(url).get("results", []):
+            for r in fda_all(url):
                 firm = r.get("recalling_firm") or ""
                 if not firm:
                     continue
@@ -136,13 +148,13 @@ def openfda_recalls():
 
 
 def openfda_510k():
-    a, b = window(45)
+    a, b = window(90)
     q = ("(advisory_committee:RA+OR+device_name:software+OR+device_name:algorithm+OR+"
          "device_name:artificial+OR+device_name:wearable+OR+device_name:remote)")
-    url = (f"https://api.fda.gov/device/510k.json?search={q}+AND+decision_date:[{a:%Y%m%d}+TO+{b:%Y%m%d}]&limit=100")
+    url = (f"https://api.fda.gov/device/510k.json?search={q}+AND+decision_date:[{a:%Y%m%d}+TO+{b:%Y%m%d}]")
     out = []
     try:
-        for r in jget(url).get("results", []):
+        for r in fda_all(url, 600):
             k = r.get("k_number", "")
             out.append(lead("openfda", "healthtech", "HLT-1", r.get("applicant", ""), "fda_510k",
                             r.get("decision_date"), f"510(k) {k}: {r.get('device_name','')}",
@@ -190,8 +202,16 @@ def clinicaltrials():
             "fields": "NCTId,BriefTitle,LeadSponsorName,StudyFirstPostDate",
         }
         try:
-            data = jget("https://clinicaltrials.gov/api/v2/studies?" + urllib.parse.urlencode(params))
-            for s in data.get("studies", []):
+            studies, token = [], None
+            for _ in range(4):
+                if token:
+                    params["pageToken"] = token
+                data = jget("https://clinicaltrials.gov/api/v2/studies?" + urllib.parse.urlencode(params))
+                studies += data.get("studies", [])
+                token = data.get("nextPageToken")
+                if not token:
+                    break
+            for s in studies:
                 p = s.get("protocolSection", {})
                 sp = p.get("sponsorCollaboratorsModule", {}).get("leadSponsor", {}).get("name", "")
                 nct = p.get("identificationModule", {}).get("nctId", "")
@@ -214,7 +234,7 @@ def nih_sbir():
                                      "search_text": "software artificial intelligence machine learning device wearable platform"},
         },
         "include_fields": ["Organization", "ProjectTitle", "AwardAmount", "AwardNoticeDate", "ApplId"],
-        "limit": 100,
+        "limit": 250,
     }
     out = []
     try:
@@ -318,9 +338,14 @@ def ted_awards():
                     "buyer-country", "total-value"],
                    ["publication-number", "notice-title", "buyer-name", "winner-name", "publication-date"]):
         try:
-            data = jget("https://api.ted.europa.eu/v3/notices/search",
-                        data={"query": q, "fields": fields, "limit": 100, "page": 1,
-                              "scope": "ACTIVE", "paginationMode": "PAGE_NUMBER"})
+            data = {"notices": []}
+            for page in range(1, 4):
+                part = jget("https://api.ted.europa.eu/v3/notices/search",
+                            data={"query": q, "fields": fields, "limit": 100, "page": page,
+                                  "scope": "ACTIVE", "paginationMode": "PAGE_NUMBER"})
+                data["notices"] += part.get("notices", [])
+                if len(part.get("notices", [])) < 100:
+                    break
             break
         except Exception as e:
             log.append(f"ted ({len(fields)} fields): {e}")
@@ -488,7 +513,7 @@ def news():
     out = []
     for seg, icp, sig, q, ang in GDELT_QUERIES:
         try:
-            for a in gnews(q, days=7, limit=25):
+            for a in gnews(q, days=7, limit=60):
                 item = lead("news", seg, icp, "", sig, a["date"], a["title"], a["url"], ang, 55)
                 item.update({"news": True, "company": "", "domain": a["source"], "id": "news:" + slug(a["title"])[:80]})
                 out.append(item)
@@ -498,7 +523,7 @@ def news():
     return out
 
 
-def clutch_partners(per_run=45):
+def clutch_partners(per_run=70):
     """Partner monitoring: rotate through priority-A companies of the encrypted Clutch base and look for
     growth / capacity signals in Google News. Needs the repository secret CLUTCH_PASS; skipped without it."""
     pw = os.environ.get("CLUTCH_PASS", "")
@@ -569,7 +594,7 @@ def main():
     kept = [i for i in items.values() if i.get("date", "") >= cutoff]
     kept.sort(key=lambda i: (-i.get("score", 0), i.get("date", "")))
     store = {"updated": dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), "sources": status,
-             "errors": log[-30:], "items": kept[:2500]}
+             "errors": log[-30:], "items": kept[:8000]}
     with open(AUTO, "w", encoding="utf-8") as f:
         json.dump(store, f, ensure_ascii=False, indent=0)
     for line in log:

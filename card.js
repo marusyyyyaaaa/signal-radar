@@ -58,7 +58,7 @@ Clutch.detail = async row => {
 window.Clutch = Clutch;
 
 /* ---------------- Clutch partner search (tab 3) ---------------- */
-let clutchHits = [], picked = new Set();
+let clutchHits = [], picked = new Set(), clShown = 300;
 function uiClutch(msg) {
   const lock = $("#cl-lock"), ui = $("#cl-ui"); if (!lock) return;
   lock.hidden = Clutch.state === "ready"; ui.hidden = Clutch.state !== "ready";
@@ -79,13 +79,13 @@ function clutchSearch() {
     (!pr || (pr === "AB" ? ["A", "B"].includes(r[c.priority]) : r[c.priority] === pr)) && (!country || String(r[c.country]).toLowerCase().includes(country)) &&
     (!ind || String(r[c.topIndustry]).toLowerCase().includes(ind)) && (!kw || (r[c.name] + " " + r[c.mainService] + " " + r[c.site]).toLowerCase().includes(kw)));
   const rank = {A: 0, B: 1, C: 2, "": 3}; clutchHits.sort((a, b) => rank[a[c.priority]] - rank[b[c.priority]]);
-  picked.clear(); renderClutch();
+  picked.clear(); clShown = 300; renderClutch();
 }
 function renderClutch() {
   const c = Clutch.cols;
-  $("#cl-prog").textContent = `Найдено ${clutchHits.length.toLocaleString("ru")}${clutchHits.length > 300 ? ", показаны первые 300" : ""}. Выбрано: ${picked.size}`;
-  $("#cl-out").innerHTML = clutchHits.length ? `<div class="scroll"><table class="cltab"><thead><tr><th></th><th>Пр.</th><th>Компания</th><th>Страна</th><th>Штат</th><th>Основная услуга</th><th>Индустрия</th><th>Ставка</th></tr></thead><tbody>${clutchHits.slice(0, 300).map((r, i) =>
-    `<tr><td><input type="checkbox" data-pick="${i}" ${picked.has(i) ? "checked" : ""} aria-label="Выбрать"></td><td><b>${esc(r[c.priority] || "—")}</b></td><td><button class="lnk" data-card-clutch="${i}">${esc(r[c.name])}</button><div class="m">${esc(r[c.site])}</div></td><td>${esc(r[c.country])}</td><td class="nw">${esc(r[c.employees])}</td><td>${esc(r[c.mainService])}</td><td>${esc(r[c.topIndustry])}</td><td class="nw">${esc(r[c.rate])}</td></tr>`).join("")}</tbody></table></div>` : `<div class="empty">Ничего не нашлось.</div>`;
+  $("#cl-prog").textContent = `Найдено ${clutchHits.length.toLocaleString("ru")}, показано ${Math.min(clShown, clutchHits.length).toLocaleString("ru")}. Выбрано: ${picked.size}`;
+  $("#cl-out").innerHTML = clutchHits.length ? `<div class="scroll"><table class="cltab"><thead><tr><th></th><th>Пр.</th><th>Компания</th><th>Страна</th><th>Штат</th><th>Основная услуга</th><th>Индустрия</th><th>Ставка</th></tr></thead><tbody>${clutchHits.slice(0, clShown).map((r, i) =>
+    `<tr><td><input type="checkbox" data-pick="${i}" ${picked.has(i) ? "checked" : ""} aria-label="Выбрать"></td><td><b>${esc(r[c.priority] || "—")}</b></td><td><button class="lnk" data-card-clutch="${i}">${esc(r[c.name])}</button><div class="m">${esc(r[c.site])}</div></td><td>${esc(r[c.country])}</td><td class="nw">${esc(r[c.employees])}</td><td>${esc(r[c.mainService])}</td><td>${esc(r[c.topIndustry])}</td><td class="nw">${esc(r[c.rate])}</td></tr>`).join("")}</tbody></table></div>${clutchHits.length > clShown ? `<button class="btn" id="cl-more">Показать ещё ${Math.min(300, clutchHits.length - clShown)}</button>` : ""}` : `<div class="empty">Ничего не нашлось.</div>`;
 }
 
 /* ---------------- Wikidata (free, CORS-enabled) ---------------- */
@@ -187,6 +187,7 @@ function closeCard() { $("#card").hidden = true; document.body.style.overflow = 
 
 /* ---------------- events ---------------- */
 document.addEventListener("click", async e => {
+  if (e.target.id === "cl-more") { clShown += 300; renderClutch(); return; }
   const t = e.target.closest("[data-card],[data-card-clutch],[data-pick],#card-close,#card-check,#card-srv,#card-deep,#cl-go,#cl-check,#cl-srv,#cl-unlock,#cl-lockbtn");
   if (!t) { if (e.target.id === "card") closeCard(); return; }
   if (t.dataset.card !== undefined) { e.preventDefault(); openCard(t.dataset.card, t.dataset.site || ""); }
@@ -203,7 +204,7 @@ document.addEventListener("click", async e => {
   else if (t.id === "cl-lockbtn") Clutch.lock();
   else if (t.id === "cl-go") clutchSearch();
   else if (t.id === "cl-check" || t.id === "cl-srv") {
-    const list = (picked.size ? [...picked] : clutchHits.slice(0, 50).map((_, i) => i)).map(i => clutchHits[i][Clutch.cols.name]);
+    const list = (picked.size ? [...picked] : clutchHits.slice(0, t.id === "cl-srv" ? 150 : 1000).map((_, i) => i)).map(i => clutchHits[i][Clutch.cols.name]);
     if (!list.length) return;
     if (t.id === "cl-srv") window.open(window.SRcheck.serverLink(list), "_blank", "noopener");
     else { document.querySelector('.mtab[data-m="check"]').click(); window.SRcheck.runCheck(list); $("#tool").scrollIntoView(); }

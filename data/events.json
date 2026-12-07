@@ -431,6 +431,20 @@
    "goal": false
   },
   {
+   "id": "medteclive",
+   "month": "May",
+   "dates": "May (TBD)",
+   "name": "MedtecLIVE",
+   "city": "Nuremberg, Germany",
+   "industry": "Healthtech",
+   "type": "Conf & Expo",
+   "size": "",
+   "site": "medteclive.com",
+   "price": "",
+   "goal": false,
+   "added": "radar"
+  },
+  {
    "id": "london-tech-week",
    "month": "June",
    "dates": "Jun 7–11",

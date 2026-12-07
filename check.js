@@ -125,7 +125,7 @@ function renderCheck() {
 async function runCheck(names) {
   if (running) return;
   const days = +$("#c-days").value, srcs = srcsFromUI();
-  checkRows = [...new Set(names.map(s => s.trim()).filter(Boolean))].slice(0, 300).map(name => ({name}));
+  checkRows = [...new Set(names.map(s => s.trim()).filter(Boolean))].slice(0, 1000).map(name => ({name}));
   running = true; stopFlag = false; $("#c-stop").hidden = false; renderCheck();
   let idx = 0;
   const worker = async () => { while (idx < checkRows.length && !stopFlag) { const r = checkRows[idx++]; r.busy = true; renderCheck();
@@ -177,14 +177,14 @@ const TPL = {
 };
 const REGION = {any: "", eu: " (sourcecountry:germany OR sourcecountry:france OR sourcecountry:netherlands OR sourcecountry:spain OR sourcecountry:italy OR sourcecountry:sweden OR sourcecountry:poland OR sourcecountry:belgium OR sourcecountry:denmark OR sourcecountry:ireland)", uk: " sourcecountry:uk", us: " sourcecountry:us", dach: " (sourcecountry:germany OR sourcecountry:switzerland OR sourcecountry:austria)", nordics: " (sourcecountry:sweden OR sourcecountry:norway OR sourcecountry:denmark OR sourcecountry:finland)"};
 const SIGN = {funding: "Раунд / фонд", platform: "Смена платформы", regulation: "Регуляторика", leadership: "Смена руководства", ma: "M&A", product: "Запуск продукта", cyber: "Инцидент / уязвимость", expansion: "Расширение", partner: "Рост партнёра", hiring: "Найм", fda: "FDA: отзывы и 510(k)", trials: "Новые клин. исследования"};
-let discRows = [];
+let discRows = [], dShown = 300;
 const companyFromTitle = t => { const m = t.match(/^([A-Z][\w&.'-]*(?:\s+[A-Z][\w&.'-]*){0,4})\s+(raises|secures|closes|launches|unveils|acquires|appoints|names|selects|partners|expands|opens|announces|completes|introduces|wins|hires|lands)\b/); return m ? m[1] : ""; };
 async function runDiscover() {
   const segs = [...document.querySelectorAll("#d-segs input:checked")].map(i => i.value);
   const sigs = [...document.querySelectorAll("#d-sigs input:checked")].map(i => i.value);
   const days = +$("#d-days").value, reg = $("#d-reg").value, kw = $("#d-kw").value.trim();
   if (!segs.length || !sigs.length) { $("#d-prog").textContent = "Выберите хотя бы один сегмент и один тип сигнала."; return; }
-  discRows = []; const errs = [];
+  discRows = []; dShown = 300; const errs = [];
   const add = r => { const k = (norm(r.company) || r.url) + "|" + r.type; if (!discRows.some(x => ((norm(x.company) || x.url) + "|" + x.type) === k)) discRows.push(r); renderDisc(); };
   // 1. local base first
   for (const l of SR.leads) if (!l.news && segs.includes(l.seg) && (!kw || [l.company, l.detail].join(" ").toLowerCase().includes(kw.toLowerCase())))
@@ -217,10 +217,10 @@ async function runDiscover() {
 function renderDisc() {
   const minS = +$("#d-min").value || 0;
   const rows = discRows.filter(r => !r.score || r.score >= minS).sort((a, b) => String(b.date).localeCompare(String(a.date)));
-  $("#d-out").innerHTML = rows.length ? rows.slice(0, 300).map(r => { const s = SR.SEGS[r.seg] || {};
+  $("#d-out").innerHTML = rows.length ? rows.slice(0, dShown).map(r => { const s = SR.SEGS[r.seg] || {};
     return `<div class="cr has" style="--c:${s.c}"><div class="cn">${r.company ? `<button class="lnk" data-card="${esc(r.company)}">${esc(r.company)}</button>` : "Компания в заголовке"} <span class="pill">${esc(s.n || "")}</span> <span class="pill" style="--c:var(--hot)">${esc(r.label)}</span></div>
      <div>${esc(r.text)}</div><div class="m">${esc(r.date)} · ${esc(r.src)} ${safe(r.url) ? `· <a href="${esc(r.url)}" target="_blank" rel="noopener">источник ↗</a>` : ""}</div>
-     ${r.company ? `<button class="btn sm" data-checkname="${esc(r.company)}">Все сигналы по компании</button>` : ""}</div>`; }).join("") : `<div class="empty">Пока пусто.</div>`;
+     ${r.company ? `<button class="btn sm" data-checkname="${esc(r.company)}">Все сигналы по компании</button>` : ""}</div>`; }).join("") + (rows.length > dShown ? `<button class="btn" id="d-more">Показать ещё ${Math.min(300, rows.length - dShown)}</button>` : "") : `<div class="empty">Пока пусто.</div>`;
   $("#d-export").hidden = !rows.length;
 }
 
@@ -236,7 +236,7 @@ $("#c-form").addEventListener("submit", e => { e.preventDefault(); const v = $("
 $("#c-file").addEventListener("change", async e => { const f = e.target.files[0]; if (!f) return;
   $("#c-prog").textContent = "Читаю файл…";
   try { const names = await readFile(f); if (!names.length) { $("#c-prog").textContent = "В файле не нашлось названий компаний."; return; }
-    $("#c-prog").textContent = `Найдено ${names.length} компаний${names.length > 300 ? ", проверю первые 300" : ""}.`; runCheck(names); }
+    $("#c-prog").textContent = `Найдено ${names.length} компаний${names.length > 1000 ? ", проверю первые 1000" : ""}.`; runCheck(names); }
   catch (err) { $("#c-prog").textContent = "Не удалось прочитать файл: " + err.message; } e.target.value = ""; });
 $("#c-stop").addEventListener("click", () => { stopFlag = true; });
 $("#c-srvbtn").addEventListener("click", () => { const names = checkRows.length ? checkRows.map(r => r.name) : $("#c-q").value.split(/[\n;]+/).map(x => x.trim()).filter(Boolean); if (names.length) window.open(serverLink(names), "_blank", "noopener"); else $("#c-prog").textContent = "Сначала введите компанию или загрузите файл."; });
@@ -249,6 +249,7 @@ $("#d-export").addEventListener("click", () => {
   const t = [["company", "segment", "signal", "date", "detail", "source", "url"].join(",")].concat(discRows.map(r => [r.company, SR.SEGS[r.seg]?.n, r.label, r.date, r.text, r.src, r.url].map(q).join(","))).join("\n");
   navigator.clipboard.writeText(t).then(() => $("#d-export").textContent = "Скопировано").finally(() => setTimeout(() => $("#d-export").textContent = "Копировать результаты CSV", 1500)); });
 document.addEventListener("click", e => {
+  if (e.target.id === "d-more") { dShown += 300; renderDisc(); return; }
   const sv = e.target.closest("[data-srv]"); if (sv) { const c = serverChecks[+sv.dataset.srv]; if (c) { checkRows = c.companies.map(r => ({name: r.name, res: {name: r.name, signals: r.signals.map(x => Object.assign({}, x, {src: x.src + " · серверная проверка #" + c.issue})), errs: r.errors || []}})); renderCheck(); } return; }
   const d = e.target.closest("[data-deep]"); if (d) { const r = checkRows[+d.dataset.deep]; if (r) window.open(deepLink([r.name]), "_blank", "noopener"); return; }
   const c = e.target.closest("[data-checkname]"); if (c) { document.querySelector('.mtab[data-m="check"]').click(); $("#c-q").value = c.dataset.checkname; runCheck([c.dataset.checkname]); $("#tool").scrollIntoView(); }

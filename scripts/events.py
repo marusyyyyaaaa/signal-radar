@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-# parser rev 5
+# parser rev 6
 """Pull official participant lists of conferences that publish them as files (PDF guides, catalogues)
 and save them as data/events/<event>-<year>.json. Sources that need a person to read the site
 (speaker pages, partner logos) are added by Claude's daily research into the same files."""
 import io, json, os, re, sys, urllib.request, datetime as dt
 from pypdf import PdfReader
+import openpyxl
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = "Mozilla/5.0 (compatible; SignalRadar/1.0; +https://marusyyyyaaaa.github.io/signal-radar/)"
@@ -14,6 +15,12 @@ SOURCES = [
      "url": NM + "embedded-en-20260220-pdf-guide-visitors.pdf", "start": "List of exhibitors", "stop": "jobs@embedded"},
     {"event": "embedded-world", "year": 2025, "kind": "pdf_booths", "role": "exhibitor",
      "url": NM + "embedded-world-pdf-exhibition-guide-2025.pdf", "start": "List of exhibitors", "stop": "jobs@embedded"},
+    {"event": "productronica", "year": 2025, "kind": "xlsx", "role": "exhibitor",
+     "url": "https://exhibitors.productronica.com/download/informationmaterial/xls_productronica_Export_2025_en/productronica_export_2025_en.xlsx"},
+    {"event": "productronica", "year": 2023, "kind": "xlsx", "role": "exhibitor",
+     "url": "https://exhibitors.productronica.com/download/informationmaterial/xls_productronica_Export_2023_en/productronica_export_2023_en.xlsx"},
+    {"event": "medteclive", "year": 2026, "kind": "pdf_booths", "role": "exhibitor",
+     "url": "https://www.medteclive.com/media/raw/4999d0c917ce78d8ed9fdd560b1caaac351103f90dacad9695c920010ed4e264/2026-05-05_MedtecLIVE%202026_Ausstellerliste_Exhibitor%20list.pdf"},
 ]
 BOOTH = re.compile(r"(\S.*?)\s+((?:\d{1,2}A?|[A-Z]\d?)-\d{1,4}[a-z]?(?:\s*/\s*\d{1,4}[a-z]?)?)\s*$")
 
@@ -48,7 +55,11 @@ def pdf_booths(src):
                 for person in re.split(r"\s*&\s*", sp.group(1)):
                     out.append({"company": sp.group(2).replace("\ufb01", "fi"), "role": "speaker", "name": person, "booth": m.group(2)})
             else:
-                out.append({"company": n, "role": src["role"], "booth": m.group(2)})
+                cc = re.match(r"^(.*\S)\s+([A-Z]{2})$", n)  # lists like "Company GmbH DE 3-216"
+                if cc:
+                    out.append({"company": cc.group(1), "country": cc.group(2), "role": src["role"], "booth": m.group(2)})
+                else:
+                    out.append({"company": n, "role": src["role"], "booth": m.group(2)})
     seen, uniq = set(), []
     for o in out:
         k = (o["company"] + "|" + o.get("name", "")).lower()
@@ -58,6 +69,33 @@ def pdf_booths(src):
     return uniq
 
 
+def xlsx(src):
+    wb = openpyxl.load_workbook(io.BytesIO(get(src["url"])), read_only=True, data_only=True)
+    ws = wb.worksheets[0]
+    rows = list(ws.iter_rows(values_only=True))
+    hi = next(i for i, r in enumerate(rows[:15]) if r and any(isinstance(c, str) and re.search(r"(company|exhibitor|firma|aussteller|name)", c, re.I) for c in r))
+    head = [str(c or "").strip().lower() for c in rows[hi]]
+    def col(*keys):
+        for k in keys:
+            for i, h in enumerate(head):
+                if k in h:
+                    return i
+        return None
+    c_name = col("company", "exhibitor", "firma", "aussteller", "name")
+    c_country = col("country", "land")
+    c_city = col("city", "ort", "town")
+    c_web = col("web", "internet", "url", "homepage")
+    c_booth = col("stand", "booth", "hall")
+    out = []
+    for r in rows[hi + 1:]:
+        if not r or c_name is None or not r[c_name]:
+            continue
+        g = lambda i: (str(r[i]).strip() if i is not None and r[i] is not None else "")
+        out.append({k: v for k, v in {"company": g(c_name), "country": g(c_country), "city": g(c_city), "site": g(c_web).replace("https://", "").replace("http://", "").strip("/"),
+                    "booth": g(c_booth), "role": src["role"]}.items() if v})
+    return out
+
+
 def main():
     only = sys.argv[1] if len(sys.argv) > 1 else ""
     for src in SOURCES:
@@ -65,7 +103,7 @@ def main():
             continue
         path = os.path.join(ROOT, "data", "events", f"{src['event']}-{src['year']}.json")
         try:
-            people = pdf_booths(src) if src["kind"] == "pdf_booths" else []
+            people = pdf_booths(src) if src["kind"] == "pdf_booths" else xlsx(src) if src["kind"] == "xlsx" else []
         except Exception as e:
             print("FAIL", src["event"], src["year"], e, file=sys.stderr)
             continue

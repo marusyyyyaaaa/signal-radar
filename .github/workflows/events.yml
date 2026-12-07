@@ -23,7 +23,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - run: pip install -q pypdf && python scripts/events.py
+      - run: pip install -q pypdf openpyxl && python scripts/events.py
       - name: Commit
         env:
           GH_TOKEN: ${{ github.token }}
