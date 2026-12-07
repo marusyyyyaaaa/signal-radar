@@ -1,0 +1,434 @@
+#!/usr/bin/env python3
+"""Signal Radar collector.
+
+Runs in GitHub Actions every few hours. Pulls fresh buying signals from free,
+official sources, scores them against CHI's ICP matrix and upserts them into
+data/auto.json. Every source is independent: one failing source never stops
+the others. Standard library only.
+"""
+import json, os, re, sys, time, datetime as dt, urllib.request, urllib.parse
+import xml.etree.ElementTree as ET
+from html import unescape
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+AUTO = os.path.join(ROOT, "data", "auto.json")
+UA = os.environ.get("SEC_UA", "SignalRadar research bot signal-radar@users.noreply.github.com")
+TODAY = dt.date.today()
+KEEP_DAYS = 120
+log = []
+
+
+def http(url, data=None, headers=None, timeout=40):
+    h = {"User-Agent": UA, "Accept": "application/json, text/xml, */*"}
+    h.update(headers or {})
+    body = None
+    if data is not None:
+        body = json.dumps(data).encode()
+        h["Content-Type"] = "application/json"
+    req = urllib.request.Request(url, data=body, headers=h)
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def jget(url, **kw):
+    return json.loads(http(url, **kw))
+
+
+def slug(s):
+    s = re.sub(r"[^a-z0-9]+", "-", (s or "").lower()).strip("-")
+    return s[:60] or "x"
+
+
+def iso(d):
+    """Accepts YYYYMMDD / YYYY-MM-DD / RFC822, returns YYYY-MM-DD or ''."""
+    if not d:
+        return ""
+    d = str(d).strip()
+    if re.fullmatch(r"\d{8}", d):
+        return f"{d[:4]}-{d[4:6]}-{d[6:]}"
+    if re.match(r"\d{4}-\d{2}-\d{2}", d):
+        return d[:10]
+    for fmt in ("%a, %d %b %Y %H:%M:%S %z", "%a, %d %b %Y %H:%M:%S %Z", "%Y%m%dT%H%M%SZ"):
+        try:
+            return dt.datetime.strptime(d, fmt).date().isoformat()
+        except ValueError:
+            pass
+    return ""
+
+
+def fresh(date_s, base, half_life=30):
+    try:
+        age = (TODAY - dt.date.fromisoformat(date_s)).days
+    except Exception:
+        age = 30
+    return max(5, round(base * (0.5 ** (max(age, 0) / half_life))))
+
+
+BIG = re.compile(r"\b(philips|siemens|medtronic|ge |general electric|abbott|baxter|boston scientific|"
+                 r"johnson|stryker|canon|fujifilm|samsung|lg |mindray|united imaging|roche|novartis|pfizer|"
+                 r"bosch|schneider|abb|honeywell|rockwell|emerson|jpmorgan|goldman|morgan stanley|ubs|blackrock)", re.I)
+
+
+def size_hint(name):
+    return "enterprise" if BIG.search(name or "") else ""
+
+
+def lead(src, seg, icp, company, signal, date, detail, url, angle, base):
+    date = iso(date) or TODAY.isoformat()
+    sz = size_hint(company)
+    score = fresh(date, base) - (18 if sz == "enterprise" else 0)
+    return {
+        "id": f"{src}:{slug(company)}:{slug(detail)[:30]}",
+        "company": company.strip(), "seg": seg, "icp": icp, "signal": signal,
+        "date": date, "detail": detail.strip()[:300], "url": url, "angle": angle,
+        "score": max(1, min(99, score)), "size": sz, "source": src, "auto": True,
+    }
+
+
+def window(days):
+    return (TODAY - dt.timedelta(days=days)), TODAY
+
+
+# ---------------------------------------------------------------- sources
+
+def openfda_recalls():
+    a, b = window(45)
+    out = []
+    for q, sig, ang, base in [
+        ("root_cause_description:software", "fda_recall",
+         "Отзыв из-за ПО: предложить FDA Cyber & Software Gap Review (2 недели, fix price)", 92),
+        ("reason_for_recall:cybersecurity", "cyber",
+         "Киберуязвимость устройства: SBOM, threat model, secure boot, OTA", 95),
+    ]:
+        url = ("https://api.fda.gov/device/recall.json?search=" + q +
+               f"+AND+event_date_initiated:[{a:%Y%m%d}+TO+{b:%Y%m%d}]&limit=100")
+        try:
+            for r in jget(url).get("results", []):
+                firm = r.get("recalling_firm") or ""
+                if not firm:
+                    continue
+                cid = r.get("cfres_id") or ""
+                link = (f"https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id={cid}"
+                        if cid else "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm")
+                prod = (r.get("product_description") or "").split("\n")[0][:140]
+                out.append(lead("openfda", "healthtech", "HLT-1", firm, sig, r.get("event_date_initiated"),
+                                f"Отзыв {r.get('product_res_number','')}: {prod}", link, ang, base))
+        except Exception as e:
+            log.append(f"openfda recall {q}: {e}")
+    return out
+
+
+def openfda_510k():
+    a, b = window(45)
+    q = ("(advisory_committee:RA+OR+device_name:software+OR+device_name:algorithm+OR+"
+         "device_name:artificial+OR+device_name:wearable+OR+device_name:remote)")
+    url = (f"https://api.fda.gov/device/510k.json?search={q}+AND+decision_date:[{a:%Y%m%d}+TO+{b:%Y%m%d}]&limit=100")
+    out = []
+    try:
+        for r in jget(url).get("results", []):
+            k = r.get("k_number", "")
+            out.append(lead("openfda", "healthtech", "HLT-1", r.get("applicant", ""), "fda_510k",
+                            r.get("decision_date"), f"510(k) {k}: {r.get('device_name','')}",
+                            f"https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID={k}",
+                            "После клиранса: масштаб, интеграции, companion app, пакет валидации AI", 82))
+    except Exception as e:
+        log.append(f"openfda 510k: {e}")
+    return out
+
+
+def cisa():
+    out = []
+    feeds = [
+        ("https://www.cisa.gov/cybersecurity-advisories/ics-medical-advisories.xml", "healthtech", "HLT-1",
+         "Публичная уязвимость в медустройстве: gap review, SBOM, патч-процесс для FDA", 94),
+        ("https://www.cisa.gov/cybersecurity-advisories/ics-advisories.xml", "industrial", "IND-1",
+         "Публичная уязвимость в прошивке: Embedded & CRA review, secure boot, OTA, vulnerability handling", 88),
+    ]
+    for url, seg, icp, ang, base in feeds:
+        try:
+            root = ET.fromstring(http(url))
+            for it in root.iter("item"):
+                title = unescape(it.findtext("title") or "")
+                desc = unescape(re.sub("<[^>]+>", " ", it.findtext("description") or ""))
+                m = re.search(r"Vendor:\s*([^\n\r]+?)\s{2,}|Vendor:\s*([A-Za-z0-9&.,' -]{2,60})", desc)
+                vendor = (m.group(1) or m.group(2)).strip() if m else title.split(" ")[0]
+                out.append(lead("cisa", seg, icp, vendor, "cyber", it.findtext("pubDate"),
+                                f"CISA advisory: {title}", it.findtext("link") or url, ang, base))
+        except Exception as e:
+            log.append(f"cisa {url}: {e}")
+    return out
+
+
+def clinicaltrials():
+    a, _ = window(21)
+    out = []
+    for term, icp, seg_ang in [
+        ("AREA[InterventionType]DEVICE", "HLT-1", "Новое исследование устройства: данные, companion app, удалённый мониторинг"),
+        ("(artificial intelligence OR machine learning OR digital OR software)", "HLT-3",
+         "Цифровое/AI-исследование: data platform, workflow automation, порталы"),
+    ]:
+        params = {
+            "filter.advanced": f"AREA[StudyFirstPostDate]RANGE[{a.isoformat()},MAX] AND AREA[LeadSponsorClass]INDUSTRY",
+            "query.term": term, "pageSize": "100",
+            "fields": "NCTId,BriefTitle,LeadSponsorName,StudyFirstPostDate",
+        }
+        try:
+            data = jget("https://clinicaltrials.gov/api/v2/studies?" + urllib.parse.urlencode(params))
+            for s in data.get("studies", []):
+                p = s.get("protocolSection", {})
+                sp = p.get("sponsorCollaboratorsModule", {}).get("leadSponsor", {}).get("name", "")
+                nct = p.get("identificationModule", {}).get("nctId", "")
+                ttl = p.get("identificationModule", {}).get("briefTitle", "")
+                d = p.get("statusModule", {}).get("studyFirstPostDateStruct", {}).get("date", "")
+                out.append(lead("ctgov", "healthtech", icp, sp, "trial", d, f"{nct}: {ttl}",
+                                f"https://clinicaltrials.gov/study/{nct}", seg_ang, 64))
+        except Exception as e:
+            log.append(f"clinicaltrials {icp}: {e}")
+    return out
+
+
+def nih_sbir():
+    a, b = window(60)
+    body = {
+        "criteria": {
+            "award_notice_date": {"from_date": a.isoformat(), "to_date": b.isoformat()},
+            "activity_codes": ["R43", "R44", "R41", "R42", "U44", "SB1"],
+            "advanced_text_search": {"operator": "or", "search_field": "projecttitle,terms",
+                                     "search_text": "software artificial intelligence machine learning device wearable platform"},
+        },
+        "include_fields": ["Organization", "ProjectTitle", "AwardAmount", "AwardNoticeDate", "ApplId"],
+        "limit": 100,
+    }
+    out = []
+    try:
+        for r in jget("https://api.reporter.nih.gov/v2/projects/search", data=body).get("results", []):
+            org = (r.get("organization") or {}).get("org_name", "")
+            amt = r.get("award_amount") or 0
+            out.append(lead("nih", "healthtech", "HLT-3", org.title(), "grant", r.get("award_notice_date"),
+                            f"NIH SBIR/STTR ${amt:,.0f}: {r.get('project_title','')}",
+                            f"https://reporter.nih.gov/project-details/{r.get('appl_id','')}",
+                            "Малая компания с грантом на разработку: нужна инженерная команда под проект", 78))
+    except Exception as e:
+        log.append(f"nih: {e}")
+    return out
+
+
+FORM_D_MAP = {
+    "Biotechnology": ("healthtech", "HLT-3"), "Pharmaceuticals": ("healthtech", "HLT-3"),
+    "Other Health Care": ("healthtech", "HLT-1"), "Hospitals and Physicians": ("healthtech", "HLT-1"),
+    "Health Insurance": ("healthtech", "HLT-1"),
+    "Commercial Banking": ("fintech", "FIN-1"), "Investment Banking": ("fintech", "FIN-1"),
+    "Other Banking and Financial Services": ("fintech", "FIN-1"), "Insurance": ("fintech", "FIN-1"),
+    "Investing": ("fintech", "FIN-1"),
+    "Manufacturing": ("industrial", "IND-1"), "Electric Utilities": ("industrial", "IND-1"),
+    "Energy Conservation": ("industrial", "IND-1"), "Other Energy": ("industrial", "IND-1"),
+    "Environmental Services": ("industrial", "IND-1"),
+    "Computers": ("partners", "PRT"), "Telecommunications": ("partners", "PRT"),
+    "Other Technology": ("partners", "PRT"),
+}
+
+
+def sec_form_d(max_docs=220):
+    out, seen = [], 0
+    for back in range(0, 5):
+        day = TODAY - dt.timedelta(days=back)
+        if day.weekday() >= 5:
+            continue
+        q = (day.month - 1) // 3 + 1
+        idx = f"https://www.sec.gov/Archives/edgar/daily-index/{day.year}/QTR{q}/form.{day:%Y%m%d}.idx"
+        try:
+            text = http(idx)
+        except Exception as e:
+            log.append(f"sec idx {day}: {e}")
+            continue
+        for line in text.splitlines():
+            if not line.startswith("D ") or line.startswith("D/A"):
+                continue
+            m = re.search(r"edgar/data/(\d+)/(\d{10}-\d{2}-\d{6})\.txt", line)
+            if not m or seen >= max_docs:
+                continue
+            cik, acc = m.group(1), m.group(2)
+            url = f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace('-', '')}/primary_doc.xml"
+            seen += 1
+            time.sleep(0.15)
+            try:
+                x = ET.fromstring(http(url))
+            except Exception:
+                continue
+            g = lambda p: (x.findtext(p) or "").strip()
+            name = g(".//primaryIssuer/entityName")
+            ind = g(".//industryGroup/industryGroupType")
+            fund = g(".//industryGroup/investmentFundInfo/investmentFundType")
+            total = g(".//offeringSalesAmounts/totalOfferingAmount")
+            sold = g(".//offeringSalesAmounts/totalAmountSold")
+            country = g(".//primaryIssuer/issuerAddress/stateOrCountryDescription")
+            try:
+                amount = float(total) if total and total.lower() != "indefinite" else float(sold or 0)
+            except ValueError:
+                amount = 0
+            if ind == "Pooled Investment Fund":
+                if fund != "Venture Capital Fund" or amount < 20e6:
+                    continue
+                seg, icp = "partners", "PRT"
+                ang = "Новый венчурный фонд: портфелю после раундов нужны команды. Партнёрство с фондом"
+                base = 70
+            elif ind in FORM_D_MAP:
+                if amount < 2e6:
+                    continue
+                seg, icp = FORM_D_MAP[ind]
+                ang = {"partners": "Свежие деньги у tech-компании: аутстафф или выделенная команда",
+                       "fintech": "Свежий раунд: платформа, данные, модернизация",
+                       "healthtech": "Свежий раунд: инженерная команда под продукт",
+                       "industrial": "Свежий раунд: embedded, IoT, данные с оборудования"}[seg]
+                base = 76
+            else:
+                continue
+            amt = f"${amount/1e6:,.1f}M" if amount else "сумма не указана"
+            out.append(lead("sec", seg, icp, name.title() if name.isupper() else name, "funding",
+                            day.isoformat(), f"SEC Form D: {ind}{' / ' + fund if fund else ''}, {amt}, {country}",
+                            f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={cik}&type=D",
+                            ang, base))
+    return out
+
+
+def ted_awards():
+    """EU contract awards for IT services: winners are agencies that just got work -> partner / outstaff."""
+    a, _ = window(10)
+    q = (f"classification-cpv IN (72000000 72200000 72212000 48000000) AND publication-date>={a:%Y%m%d} "
+         f"AND notice-type IN (can-standard can-social can-modif)")
+    out = []
+    for fields in (["publication-number", "notice-title", "buyer-name", "winner-name", "publication-date",
+                    "buyer-country", "total-value"],
+                   ["publication-number", "notice-title", "buyer-name", "winner-name", "publication-date"]):
+        try:
+            data = jget("https://api.ted.europa.eu/v3/notices/search",
+                        data={"query": q, "fields": fields, "limit": 100, "page": 1,
+                              "scope": "ACTIVE", "paginationMode": "PAGE_NUMBER"})
+            break
+        except Exception as e:
+            log.append(f"ted ({len(fields)} fields): {e}")
+            data = None
+    if not data:
+        return out
+
+    def first(v):
+        if isinstance(v, dict):
+            v = v.get("eng") or v.get("ENG") or next(iter(v.values()), "")
+        if isinstance(v, list):
+            v = v[0] if v else ""
+        return str(v or "")
+
+    for n in data.get("notices", []):
+        winners = n.get("winner-name") or []
+        if isinstance(winners, dict):
+            winners = [w for vals in winners.values() for w in (vals if isinstance(vals, list) else [vals])]
+        pub = first(n.get("publication-number"))
+        title = first(n.get("notice-title"))
+        buyer = first(n.get("buyer-name"))
+        for w in list(dict.fromkeys(winners))[:3]:
+            out.append(lead("ted", "partners", "PRT", str(w), "tender_win", n.get("publication-date"),
+                            f"Выиграл госконтракт ЕС: {title[:120]} (заказчик: {buyer[:60]})",
+                            f"https://ted.europa.eu/en/notice/-/detail/{pub}",
+                            "Агентство только что выиграло контракт: предложить аутстафф / субподряд под сроки", 74))
+    return out
+
+
+GDELT_QUERIES = [
+    ("fintech", "FIN-1", "platform", '("core banking" OR "wealth platform" OR custodian) (migration OR "selects" OR replaces)',
+     "Смена платформы: Wealth Platform Health Check и миграция без простоя"),
+    ("fintech", "FIN-1", "regulation", '("T+1" OR DORA OR MiCA OR "PSD3") (bank OR "asset manager" OR broker) deadline',
+     "Регуляторный дедлайн: модернизация, интеграции, аудит"),
+    ("fintech", "FIN-1", "funding", '(fintech OR wealthtech OR insurtech) ("Series A" OR "Series B" OR "Series C") raises',
+     "Свежий раунд: платформа, данные, ускорение роадмапа"),
+    ("healthtech", "HLT-1", "funding", '("medical device" OR medtech OR "digital health") ("Series A" OR "Series B") raises',
+     "Свежий раунд медтеха: embedded, companion app, FDA-киберпакет"),
+    ("healthtech", "HLT-1", "regulation", '("FDA clearance" OR "CE mark" OR "De Novo") software device',
+     "Новый допуск: масштаб, интеграции, валидация"),
+    ("healthtech", "HLT-3", "funding", '(biotech OR "drug discovery" OR "multi-omics") ("Series A" OR "Series B" OR seed) raises',
+     "Раунд в life sciences: data platform, пайплайны, workflow automation"),
+    ("industrial", "IND-1", "regulation", '"Cyber Resilience Act" manufacturer',
+     "CRA: Embedded & CRA review (SBOM, vulnerability handling, secure updates)"),
+    ("industrial", "IND-1", "product", '(launches OR unveils) (connected OR IoT OR "condition monitoring") (machine OR equipment OR appliance)',
+     "Новый connected-продукт: firmware, Qt-экраны, OTA, fleet telemetry"),
+    ("industrial", "IND-1", "expansion", '(manufacturer OR OEM) ("new factory" OR "opens plant" OR "expands production") Europe',
+     "Расширение производства: данные с оборудования, MES/ERP-интеграции, Odoo"),
+    ("partners", "PRT", "funding", '("venture capital" OR VC) ("closes fund" OR "final close" OR "new fund")',
+     "Новый фонд: партнёрство по командам для портфеля"),
+    ("partners", "PRT", "partner", '("software development" OR "digital agency" OR consultancy) (acquires OR "wins contract" OR "expands team")',
+     "Агентство растёт быстрее штата: аутстафф и white-label команда"),
+    ("partners", "PRT", "partner", '("Databricks partner" OR "Microsoft partner" OR "Salesforce partner") (expands OR acquires OR launches)',
+     "Партнёр вендора: усиление проектов нашими инженерами"),
+]
+
+
+def gdelt():
+    out = []
+    for seg, icp, sig, q, ang in GDELT_QUERIES:
+        params = {"query": q + " sourcelang:english", "mode": "artlist", "format": "json",
+                  "maxrecords": "40", "timespan": "3d", "sort": "datedesc"}
+        try:
+            data = jget("https://api.gdeltproject.org/api/v2/doc/doc?" + urllib.parse.urlencode(params))
+        except Exception as e:
+            log.append(f"gdelt {sig}/{seg}: {e}")
+            time.sleep(6)
+            continue
+        for a in data.get("articles", [])[:25]:
+            title = (a.get("title") or "").strip()
+            if not title:
+                continue
+            item = lead("news", seg, icp, a.get("domain", ""), sig, a.get("seendate"), title,
+                        a.get("url", ""), ang, 55)
+            item["news"] = True
+            item["company"] = ""
+            item["id"] = "news:" + slug(a.get("url", ""))[:80]
+            out.append(item)
+        time.sleep(6)  # GDELT asks for one request every 5 seconds
+    return out
+
+
+SOURCES = [("openFDA recalls", openfda_recalls), ("openFDA 510(k)", openfda_510k), ("CISA ICS", cisa),
+           ("ClinicalTrials.gov", clinicaltrials), ("NIH SBIR", nih_sbir), ("SEC Form D", sec_form_d),
+           ("TED awards", ted_awards), ("GDELT news", gdelt)]
+
+
+def main():
+    try:
+        with open(AUTO, encoding="utf-8") as f:
+            store = json.load(f)
+    except Exception:
+        store = {"items": [], "sources": {}}
+    items = {i["id"]: i for i in store.get("items", [])}
+    status = {}
+    for name, fn in SOURCES:
+        before = len(log)
+        try:
+            got = fn()
+        except Exception as e:
+            got = []
+            log.append(f"{name}: {e}")
+        added = 0
+        for it in got:
+            if not it.get("url", "").startswith("https://"):
+                continue
+            if it["id"] not in items:
+                added += 1
+                it["firstSeen"] = TODAY.isoformat()
+            else:
+                it["firstSeen"] = items[it["id"]].get("firstSeen", TODAY.isoformat())
+            items[it["id"]] = it
+        status[name] = {"found": len(got), "new": added, "ok": len(log) == before,
+                        "checked": dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")}
+        print(f"{name}: {len(got)} found, {added} new", file=sys.stderr)
+    cutoff = (TODAY - dt.timedelta(days=KEEP_DAYS)).isoformat()
+    kept = [i for i in items.values() if i.get("date", "") >= cutoff]
+    kept.sort(key=lambda i: (-i.get("score", 0), i.get("date", "")))
+    store = {"updated": dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), "sources": status,
+             "errors": log[-30:], "items": kept[:2500]}
+    with open(AUTO, "w", encoding="utf-8") as f:
+        json.dump(store, f, ensure_ascii=False, indent=0)
+    for line in log:
+        print("WARN", line, file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()

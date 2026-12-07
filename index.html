@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signal Radar · CHI</title>
+<meta name="description" content="Радар покупательских сигналов по матрице CHI: FinTech, HealthTech, Industrial и партнёры для аутстаффа. Обновляется автоматически.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a live market radar for a sales team — confident, dense, precise.
+   IDEA: an air-traffic / weather radar screen: every company is a blip, the hotter it is the closer to the centre.
+   PICTURE: a large sweeping radar with four sectors (FinTech, HealthTech, Industrial, Partners).
+   COLOUR and TYPE: deep navy ground, one colour per sector, warm yellow for "hot"; Red Hat Display + Red Hat Text.
+   LAYOUT: radar + key numbers first, then filters and the lead ledger, news triggers, trigger library, sources. */
+:root{--bg:#0b1433;--bg2:#111c42;--line:#24305e;--ink:#e9edf8;--mute:#9aa5c9;--fin:#4fc1c6;--hlt:#ff7a6b;--ind:#f7b733;--prt:#a594ff;--hot:#f7e463}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;margin:0;line-height:1.05;text-wrap:balance}
+a{color:inherit}button,select,input{font:inherit;color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center}
+.kick{color:var(--mute);font-size:14px;margin-bottom:14px}
+h1{font-size:clamp(40px,6vw,64px);font-weight:800;letter-spacing:-.02em}
+.lede{font-size:18px;color:#c9d1ee;max-width:46ch;margin:16px 0 26px}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.kpi{background:var(--bg2);padding:14px 16px}
+.kpi b{display:block;font:800 clamp(26px,3vw,34px)/1.1 "Red Hat Display";white-space:nowrap}
+.kpi span{font-size:13px;color:var(--mute)}
+.upd{font-size:13px;color:var(--mute);margin-top:12px}
+.radar{position:relative;aspect-ratio:1;width:100%;max-width:620px;justify-self:center}
+.radar svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.sweep{transform-origin:50% 50%;animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.blip{cursor:pointer;transition:r .15s}
+.blip:hover{r:9}
+.tip{position:absolute;pointer-events:none;background:#06102a;border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:13px;max-width:240px;opacity:0;transition:opacity .12s;z-index:2}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.radar{max-width:520px}}
+</style>
+<header class="band"><div class="wrap hero">
+  <div>
+    <div class="kick">CHI Software · отдел продаж · сигналы рынка</div>
+    <h1>Signal Radar</h1>
+    <p class="lead lede">Компании, у которых прямо сейчас открылось окно покупки: отзыв ПО, кибер-уязвимость, свежий допуск FDA, раунд, смена платформы, новый продукт, выигранный тендер. Чем ближе к центру, тем горячее.</p>
+    <div class="kpis" id="kpis">
+      <div class="kpi"><b>—</b><span>сигналов в базе</span></div><div class="kpi"><b>—</b><span>новых за 7 дней</span></div>
+      <div class="kpi"><b>—</b><span>горячих (80+)</span></div><div class="kpi"><b>—</b><span>источников онлайн</span></div>
+    </div>
+    <div class="upd" id="upd">Загружаю данные…</div>
+  </div>
+  <div class="radar" id="radar" aria-label="Радар сигналов по сегментам"><svg id="rsvg" viewBox="-310 -310 620 620" role="img"></svg><div class="tip" id="tip"></div></div>
+</div></header>
+
+<style>
+.seg-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.tab{border:1px solid var(--line);background:var(--bg2);border-radius:10px;padding:12px 14px;text-align:left;cursor:pointer;min-height:64px}
+.tab b{display:block;font:800 22px/1.1 "Red Hat Display"}
+.tab span{font-size:13px;color:var(--mute)}
+.tab[aria-pressed=true]{border-color:var(--c,var(--ink));box-shadow:inset 0 0 0 1px var(--c,var(--ink))}
+.tab i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:6px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.ctl input,.ctl select{min-height:44px;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:16px}
+.ctl input{flex:1 1 240px}
+.btn{min-height:44px;border:1px solid var(--line);background:var(--bg2);border-radius:8px;padding:8px 14px;cursor:pointer;font-weight:600}
+.btn.p{background:var(--hot);color:#0b1433;border-color:var(--hot)}
+@media(max-width:760px){.seg-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="leads" style="padding-top:0"><div class="wrap">
+  <h2 style="font-size:clamp(28px,3.4vw,40px);margin-bottom:16px">Лиды по матрице</h2>
+  <div class="seg-tabs" id="tabs" role="group" aria-label="Сегменты"></div>
+  <div class="ctl">
+    <input id="q" type="search" placeholder="Компания, страна, сигнал…" aria-label="Поиск">
+    <select id="sig" aria-label="Тип сигнала"><option value="">Все сигналы</option></select>
+    <select id="st" aria-label="Статус"><option value="">Все статусы</option></select>
+    <select id="sort" aria-label="Сортировка"><option value="score">По силе</option><option value="date">По дате</option></select>
+    <button class="btn" id="csv">Копировать CSV</button>
+  </div>
+</div></section>
+
+<style>
+.ledger{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:70px minmax(0,1.2fr) minmax(0,2fr) 170px;gap:18px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}
+.sc{font:800 28px/1 "Red Hat Display";text-align:right;font-variant-numeric:tabular-nums}
+.sc small{display:block;height:5px;border-radius:3px;background:var(--line);margin-top:8px;position:relative;overflow:hidden}
+.sc small::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--w);background:var(--c)}
+.hot .sc{color:var(--hot)}
+.co{font-weight:600;font-size:17px;line-height:1.3}
+.m{font-size:13px;color:var(--mute)}
+.pill{display:inline-block;font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--c);color:var(--c);margin-right:6px;white-space:nowrap}
+.why{font-size:14px;color:#c9d1ee;margin-top:4px}
+.acts{display:flex;flex-direction:column;gap:6px}
+.acts select{min-height:40px;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:6px 8px;font-size:15px}
+.mail{grid-column:1/-1;background:#06102a;border:1px solid var(--line);border-left:4px solid var(--hot);border-radius:8px;padding:16px;white-space:pre-wrap;font-size:15px}
+.more{display:block;margin:18px auto 0}.more[hidden]{display:none}
+.empty{padding:40px 0;color:var(--mute);text-align:center}
+@media(max-width:760px){.row{grid-template-columns:54px minmax(0,1fr)}.row>.sig,.row>.acts{grid-column:2}.acts{flex-direction:row;flex-wrap:wrap}.sc{font-size:22px}}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="m" id="cnt" aria-live="polite"></div>
+  <div class="ledger" id="ledger"><div class="empty">Загружаю…</div></div>
+  <button class="btn more" id="more" hidden>Показать ещё</button>
+  <p class="m" style="margin-top:14px">Статусы хранятся в этом браузере. Письмо собирается по шаблону: оффер и кейсы сегмента из матрицы CHI, с соблюдением ограничений (без ISO 13485 / IEC 62304, TISAX и SAP; кейсы Blackthorn AI помечены как партнёрские).</p>
+</div></section>
+
+<style>
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.n{background:var(--bg2);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:10px;padding:14px 16px;text-decoration:none;display:block}
+.n b{font-weight:600;display:block;margin:6px 0}
+.n:hover{border-color:var(--c)}
+</style>
+<section class="band" id="news" style="background:#08102a"><div class="wrap">
+  <h2 style="font-size:clamp(28px,3.4vw,40px)">Новости-триггеры</h2>
+  <p class="m" style="margin:8px 0 18px">Свежие публикации по запросам-триггерам. Отсюда в лиды попадают компании, которые проходят квалификацию.</p>
+  <div class="news" id="newsgrid"><div class="empty">Новости появятся после первого автосбора.</div></div>
+</div></section>
+
+<style>
+.lib{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.col{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:18px}
+.col h3{font-size:22px;color:var(--c);margin-bottom:4px}
+.col .of{font-size:13px;color:var(--mute);margin-bottom:12px}
+.col ul{margin:0;padding-left:18px}.col li{margin:5px 0;font-size:14.5px}
+@media(max-width:980px){.lib{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.lib{grid-template-columns:1fr}}
+</style>
+<section class="band" id="triggers"><div class="wrap">
+  <h2 style="font-size:clamp(28px,3.4vw,40px)">Что мы ловим</h2>
+  <p class="m" style="margin:8px 0 18px">Библиотека триггеров по сегментам. Автосбор покрывает официальные API и новости, а ежедневный разбор Claude дополняет то, чего нет в API.</p>
+  <div class="lib" id="lib"></div>
+</div></section>
+
+<style>
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}th{color:var(--mute);font-weight:500;font-size:13px}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.ok{color:#7ee08a}.bad{color:var(--hlt)}
+footer{color:var(--mute);font-size:13px}
+@media(max-width:600px){table{font-size:13px}}
+</style>
+<section class="band" id="sources" style="background:#08102a"><div class="wrap">
+  <h2 style="font-size:clamp(28px,3.4vw,40px);margin-bottom:16px">Источники</h2>
+  <div style="overflow-x:auto"><table><thead><tr><th>Источник</th><th>Что даёт</th><th class="num">Найдено</th><th class="num">Новых</th><th>Проверка</th></tr></thead><tbody id="srcs"></tbody></table></div>
+  <footer style="margin-top:28px">Signal Radar обновляется GitHub Actions каждые 4 часа (openFDA, CISA, ClinicalTrials.gov, NIH RePORTER, SEC EDGAR, TED, GDELT) и ежедневным исследованием Claude. Все данные из публичных источников; ссылка на первоисточник в каждой строке.</footer>
+</div></section>
+
+<script>
+{
+const SEGS={
+ fintech:{n:"FinTech",c:"var(--fin)",hex:"#4fc1c6",a:0},
+ healthtech:{n:"HealthTech",c:"var(--hlt)",hex:"#ff7a6b",a:90},
+ industrial:{n:"Industrial",c:"var(--ind)",hex:"#f7b733",a:180},
+ partners:{n:"Партнёры / аутстафф",c:"var(--prt)",hex:"#a594ff",a:270}};
+const SIG={fda_recall:"Отзыв FDA из-за ПО",cyber:"Кибер-уязвимость",fda_510k:"Новый 510(k)",trial:"Новое клин. исследование",grant:"Грант NIH SBIR",funding:"Раунд / новый фонд",platform:"Смена платформы",regulation:"Регуляторный дедлайн",product:"Запуск продукта",expansion:"Расширение производства",tender_win:"Выиграл тендер",partner:"Рост партнёра",hiring:"Найм"};
+const ST={new:"Новый",qualified:"Квалифицирован",contacted:"Написали",meeting:"Встреча",skip:"Не наш"};
+const ICP={
+ "HLT-1":{offer:"an FDA Cyber & Software Gap Review: 2 weeks, fixed price",cases:["a connected remote-monitoring product we shipped for a US provider in 8 months (+15% engagement)","smart-watch firmware, drivers and factory validation we built via our partner Jabil"]},
+ "HLT-3":{offer:"a 2-week workflow or data-platform review",cases:["an Azure migration of a US healthcare research platform (150K+ users, $120K a year saved)","clinical-trial translation workflow automation (stages 5-15x faster)"]},
+ "IND-1":{offer:"a 2-3 week Embedded & Cyber Resilience Act review, or 1-2 embedded engineers",cases:["Qt control screens on ARM / Yocto for a commercial kitchen oven line (via Jabil)","a PIM-to-GPT integration at Lapp: 65% faster answers, 40% fewer repeat tickets"]},
+ "FIN-1":{offer:"a 3-week Wealth Platform Health Check at a fixed price",cases:["replacing the registry provider for Cache Invest in 5 months while the platform stayed live","re-engineering ETL and Power BI on Azure Databricks for a global asset manager"]},
+ "PRT":{offer:"a dedicated team or 1-5 engineers (embedded, data, .NET / Java, AI) under your brand or ours",cases:["engineers embedded with Jabil's teams across embedded, IoT and portal projects since 2019","full product teams for fintech, healthtech and industrial clients"]}};
+const LIB={
+ fintech:{of:"Wealth Platform Health Check",t:["Смена ядра, кастодиана, учётной системы","Закрытие вендорской платформы (пример: Wove)","Регуляторные сроки: EU T+1, DORA, MiCA, PSD3 / FiDA","Раунд A–C, SEC Form D","Новый CTO / CIO / Head of Platform","Сбои и инциденты, рост жалоб","Найм .NET / Java под модернизацию","M&A и интеграция приобретённого бизнеса"]},
+ healthtech:{of:"FDA Cyber & Software Gap Review · Data-platform review",t:["Отзыв FDA из-за ПО (openFDA)","Кибер-уязвимость медустройства (CISA ICSMA)","Новый 510(k), De Novo, CE по MDR","Старт клинического исследования устройства или AI","Грант NIH SBIR / STTR","Раунд в медтехе или биотехе","Найм firmware / embedded","Запуск companion app или удалённого мониторинга"]},
+ industrial:{of:"Embedded & CRA review · 1–2 специалиста",t:["Cyber Resilience Act: отчётность с 11.09.2026, полное применение 11.12.2027","Уязвимость в прошивке (CISA ICS)","Запуск подключённого продукта или IoT-линейки","Новый завод или расширение производства","Переход с Qt 5 на Qt 6, обязательные e-счета 2027","Раунд или Form D в производстве и энергетике","Найм embedded / Yocto / RTOS","Предиктивное обслуживание, SCADA в облако"]},
+ partners:{of:"Аутстафф · выделенная команда · white-label",t:["IT-агентство выиграло госконтракт ЕС (TED)","Новый венчурный фонд (Form D, новости)","Агентство растёт быстрее штата: найм, M&A","Партнёр Microsoft / Databricks / Salesforce расширяется","Tech-компания после раунда без своей инженерии","EMS / ODM с новыми embedded-проектами","Консалтинг запускает практику AI или данных","Корпоративный венчур IT-группы"]}};
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safe=u=>typeof u==="string"&&u.startsWith("https://")?u:"";
+let leads=[],news=[],fSeg="",shown=60,openMail="",status={};
+try{status=JSON.parse(localStorage.getItem("sr-status")||"{}")}catch(e){status={}}
+const saveSt=()=>{try{localStorage.setItem("sr-status",JSON.stringify(status))}catch(e){}};
+for(const[k,v]of Object.entries(SIG))$("#sig").insertAdjacentHTML("beforeend",`<option value="${k}">${v}</option>`);
+for(const[k,v]of Object.entries(ST))$("#st").insertAdjacentHTML("beforeend",`<option value="${k}">${v}</option>`);
+$("#lib").innerHTML=Object.entries(LIB).map(([k,v])=>`<div class="col" style="--c:${SEGS[k].c}"><h3>${SEGS[k].n}</h3><div class="of">${esc(v.of)}</div><ul>${v.t.map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>`).join("");
+
+const daysAgo=d=>{const t=Date.parse(String(d).slice(0,10));return isNaN(t)?999:(Date.now()-t)/864e5};
+function hash(s){let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))|0;return Math.abs(h)}
+
+function radar(){
+  const svg=$("#rsvg"),R=290;
+  let g=`<defs><radialGradient id="rg"><stop offset="0" stop-color="#1a2a66"/><stop offset="1" stop-color="#0b1433"/></radialGradient><linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f7e463" stop-opacity="0"/><stop offset="1" stop-color="#f7e463" stop-opacity=".35"/></linearGradient></defs>`;
+  g+=`<circle r="${R}" fill="url(#rg)" stroke="#2c3a72"/>`;
+  for(const r of[72,145,218])g+=`<circle r="${r}" fill="none" stroke="#24305e" stroke-dasharray="3 5"/>`;
+  for(const[k,s]of Object.entries(SEGS)){
+    const a=(s.a-90)*Math.PI/180,a2=(s.a)*Math.PI/180-Math.PI/2;
+    g+=`<path d="M0 0 L${R*Math.cos(a)} ${R*Math.sin(a)} A${R} ${R} 0 0 1 ${R*Math.cos(a2)} ${R*Math.sin(a2)} Z" fill="${s.hex}" fill-opacity="${fSeg===k?.14:.05}"/>`;
+    g+=`<line x1="0" y1="0" x2="${R*Math.cos(a)}" y2="${R*Math.sin(a)}" stroke="#2c3a72"/>`;
+    const m=(s.a-45-90)*Math.PI/180;
+    g+=`<text x="${(R+4)*Math.cos(m)}" y="${(R+4)*Math.sin(m)}" fill="${s.hex}" font-size="15" font-weight="600" font-family="Red Hat Display" text-anchor="${Math.cos(m)>0?"start":"end"}" dominant-baseline="middle">${esc(s.n.split(" ")[0])}</text>`;
+  }
+  g+=`<g class="sweep"><path d="M0 0 L${R} 0 A${R} ${R} 0 0 0 ${R*Math.cos(-.5)} ${R*Math.sin(-.5)} Z" fill="url(#sw)"/></g>`;
+  const top=leads.filter(l=>!l.news).sort((a,b)=>b.score-a.score).slice(0,140);
+  for(const l of top){
+    const s=SEGS[l.seg];if(!s)continue;
+    const h=hash(l.id),ang=(s.a-90+6+(h%78))*Math.PI/180,rad=18+(100-l.score)/100*(R-30);
+    const hot=l.score>=80;
+    g+=`<circle class="blip" data-id="${esc(l.id)}" cx="${(rad*Math.cos(ang)).toFixed(1)}" cy="${(rad*Math.sin(ang)).toFixed(1)}" r="${hot?6:4}" fill="${hot?"#f7e463":s.hex}" fill-opacity="${fSeg&&fSeg!==l.seg?.18:.95}"/>`;
+  }
+  g+=`<circle r="4" fill="#f7e463"/>`;
+  svg.innerHTML=g;
+}
+function kpis(){
+  const L=leads.filter(l=>!l.news);
+  const v=[L.length,L.filter(l=>daysAgo(l.firstSeen||l.date)<=7).length,L.filter(l=>l.score>=80).length,window.__srcOk??"—"];
+  $("#kpis").querySelectorAll("b").forEach((b,i)=>b.textContent=v[i]);
+}
+function tabs(){
+  const L=leads.filter(l=>!l.news);
+  $("#tabs").innerHTML=`<button class="tab" data-seg="" aria-pressed="${!fSeg}" style="--c:var(--ink)"><b>${L.length}</b><span>Все сегменты</span></button>`+
+   Object.entries(SEGS).map(([k,s])=>`<button class="tab" data-seg="${k}" aria-pressed="${fSeg===k}" style="--c:${s.c}"><b>${L.filter(l=>l.seg===k).length}</b><span><i></i>${esc(s.n)}</span></button>`).join("");
+}
+function filtered(){
+  const q=$("#q").value.trim().toLowerCase(),sg=$("#sig").value,st=$("#st").value,so=$("#sort").value;
+  const v=leads.filter(l=>!l.news&&(!fSeg||l.seg===fSeg)&&(!sg||l.signal===sg)&&(!st||(status[l.id]||"new")===st)&&(!q||[l.company,l.country,l.detail,l.angle].join(" ").toLowerCase().includes(q)));
+  v.sort(so==="date"?(a,b)=>String(b.date).localeCompare(String(a.date)):(a,b)=>b.score-a.score);
+  return v;
+}
+function mail(l){
+  const p=ICP[l.icp]||ICP.PRT,cs=p.cases[hash(l.id)%p.cases.length];
+  const trig=l.detail.replace(/\s+/g," ").slice(0,160);
+  return `Subject: ${l.company}: a quick engineering idea\n\nHi {first name},\n\nI noticed ${l.company}: ${trig}. Moments like this usually put extra load on the engineering team.\n\nWe are CHI Software. Recently we delivered ${cs}. A low-risk way to start would be ${p.offer}.\n\nWould a 20-minute call next week be useful?\n\nBest,\n{your name}, CHI Software`;
+}
+function ledger(){
+  const v=filtered();
+  $("#cnt").textContent=`Показано ${Math.min(v.length,shown)} из ${v.length}`;
+  if(!v.length){$("#ledger").innerHTML=`<div class="empty">${leads.length?"Под эти фильтры ничего нет.":"Данные загружаются…"}</div>`;$("#more").hidden=true;return}
+  $("#ledger").innerHTML=v.slice(0,shown).map(l=>{
+    const s=SEGS[l.seg]||SEGS.partners,u=safe(l.url),st=status[l.id]||"new";
+    return `<div class="row${l.score>=80?" hot":""}" id="L-${esc(hash(l.id))}" style="--c:${s.c}">
+     <div class="sc">${l.score}<small style="--w:${l.score}%"></small></div>
+     <div><div class="co">${esc(l.company||"—")}</div><div class="m"><span class="pill">${esc(s.n)}</span>${esc(l.icp||"")}${l.country?" · "+esc(l.country):""}${l.size?" · "+esc(l.size):""}</div></div>
+     <div class="sig"><b>${esc(SIG[l.signal]||l.signal)}</b> <span class="m">· ${esc(l.date)}${l.auto?" · авто":""}</span><div>${esc(l.detail)}</div><div class="why">${esc(l.angle||"")}</div>${u?`<a class="m" href="${esc(u)}" target="_blank" rel="noopener">Первоисточник ↗</a>`:""}</div>
+     <div class="acts"><select data-st="${esc(l.id)}" aria-label="Статус">${Object.entries(ST).map(([k,t])=>`<option value="${k}"${k===st?" selected":""}>${t}</option>`).join("")}</select><button class="btn" data-mail="${esc(l.id)}">${openMail===l.id?"Скрыть письмо":"Письмо"}</button></div>
+     ${openMail===l.id?`<div class="mail">${esc(mail(l))}\n<button class="btn p" data-copy="${esc(l.id)}">Копировать письмо</button></div>`:""}
+    </div>`}).join("");
+  $("#more").hidden=v.length<=shown;
+}
+function newsGrid(){
+  const n=leads.filter(l=>l.news&&(!fSeg||l.seg===fSeg)).sort((a,b)=>String(b.date).localeCompare(String(a.date))).slice(0,24);
+  if(!n.length)return;
+  $("#newsgrid").innerHTML=n.map(x=>{const s=SEGS[x.seg]||SEGS.partners,u=safe(x.url);
+    return `<a class="n" style="--c:${s.c}" href="${esc(u)}" target="_blank" rel="noopener"><span class="pill">${esc(s.n)}</span><span class="m">${esc(SIG[x.signal]||x.signal)} · ${esc(x.date)}</span><b>${esc(x.detail)}</b><span class="m">${esc(x.source==="news"?(new URL(u||"https://x.invalid")).hostname:"")}</span></a>`}).join("");
+}
+const DESC={"openFDA recalls":"Отзывы медустройств из-за ПО и кибер","openFDA 510(k)":"Новые допуски программных и AI-устройств","CISA ICS":"Уязвимости прошивок: медицина и промышленность","ClinicalTrials.gov":"Новые исследования устройств и AI от индустрии","NIH SBIR":"Гранты малым компаниям на разработку","SEC Form D":"Свежие раунды и новые венчурные фонды (США)","TED awards":"Победители госконтрактов ЕС на IT (партнёры)","GDELT news":"Новости по запросам-триггерам"};
+function sources(auto,cur){
+  const s=auto.sources||{};let ok=0;
+  const rows=Object.keys(DESC).map(k=>{const v=s[k];if(v&&v.ok)ok++;
+    return `<tr><td>${esc(k)}</td><td>${esc(DESC[k])}</td><td class="num">${v?v.found:"—"}</td><td class="num">${v?v.new:"—"}</td><td class="${v?(v.ok?"ok":"bad"):""}">${v?esc(v.checked)+(v.ok?"":" · ошибка"):"ждёт первого запуска"}</td></tr>`});
+  rows.push(`<tr><td>Исследование Claude</td><td>Ручная квалификация, углы захода, новости без API</td><td class="num">${(cur.items||[]).length}</td><td class="num">—</td><td class="ok">${esc(cur.updated||"")}</td></tr>`);
+  $("#srcs").innerHTML=rows.join("");
+  window.__srcOk=Object.keys(s).length?`${ok}/${Object.keys(DESC).length}`:"—";
+  $("#upd").textContent=`Автосбор: ${auto.updated||"ещё не запускался"} · исследование: ${cur.updated||"—"}`;
+}
+function all(){radar();kpis();tabs();ledger();newsGrid()}
+
+document.addEventListener("click",e=>{
+  const t=e.target.closest("button,.blip");if(!t)return;
+  if(t.dataset.seg!==undefined){fSeg=t.dataset.seg;shown=60;all()}
+  else if(t.dataset.mail){openMail=openMail===t.dataset.mail?"":t.dataset.mail;ledger()}
+  else if(t.dataset.copy){const l=leads.find(x=>x.id===t.dataset.copy);navigator.clipboard.writeText(mail(l)).then(()=>t.textContent="Скопировано",()=>t.textContent="Не удалось")}
+  else if(t.id==="more"){shown+=60;ledger()}
+  else if(t.id==="csv"){
+    const q=v=>`"${String(v??"").replace(/"/g,'""')}"`;
+    const txt=[["score","company","segment","icp","country","signal","date","detail","angle","status","url"].join(",")].concat(filtered().map(l=>[l.score,l.company,SEGS[l.seg]?.n,l.icp,l.country,SIG[l.signal]||l.signal,l.date,l.detail,l.angle,ST[status[l.id]||"new"],l.url].map(q).join(","))).join("\n");
+    navigator.clipboard.writeText(txt).then(()=>t.textContent="Скопировано",()=>t.textContent="Не удалось").finally(()=>setTimeout(()=>t.textContent="Копировать CSV",1500));
+  }
+  else if(t.classList.contains("blip")){
+    const l=leads.find(x=>x.id===t.dataset.id);if(!l)return;
+    fSeg="";$("#q").value=l.company;shown=60;all();document.getElementById("leads").scrollIntoView();
+  }
+});
+document.addEventListener("change",e=>{
+  const s=e.target.closest("select[data-st]");
+  if(s){status[s.dataset.st]=s.value;saveSt()}else if(["sig","st","sort"].includes(e.target.id)){shown=60;ledger()}
+});
+$("#q").addEventListener("input",()=>{shown=60;ledger()});
+const tip=$("#tip");
+$("#rsvg").addEventListener("mousemove",e=>{
+  const b=e.target.closest(".blip");if(!b){tip.style.opacity=0;return}
+  const l=leads.find(x=>x.id===b.dataset.id);if(!l)return;
+  const r=$("#radar").getBoundingClientRect();
+  tip.textContent=`${l.company} · ${l.score} · ${SIG[l.signal]||l.signal}`;
+  tip.style.left=Math.min(e.clientX-r.left+12,r.width-200)+"px";tip.style.top=(e.clientY-r.top+12)+"px";tip.style.opacity=1;
+});
+$("#rsvg").addEventListener("mouseleave",()=>tip.style.opacity=0);
+
+Promise.all(["data/curated.json","data/auto.json"].map(u=>fetch(u+"?v="+Date.now()).then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]}))))
+.then(([cur,auto])=>{
+  const by=new Map();
+  for(const l of(auto.items||[]))by.set(l.news?l.id:(l.company||"").toLowerCase().replace(/[^a-z0-9]/g,"")+"|"+l.signal,l);
+  for(const l of(cur.items||[]))by.set((l.company||"").toLowerCase().replace(/[^a-z0-9]/g,"")+"|"+l.signal,l);
+  leads=[...by.values()].filter(l=>l&&l.id&&SEGS[l.seg]).map(l=>Object.assign({},l,{score:Math.max(1,Math.min(99,+l.score||0)),detail:String(l.detail||""),date:String(l.date||"")}));
+  sources(auto,cur);all();
+});
+all();
+}
+</script>
+</body>
+</html>
