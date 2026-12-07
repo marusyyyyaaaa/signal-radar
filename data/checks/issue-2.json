@@ -1,0 +1,133 @@
+{
+"issue": 2,
+"created": "2026-12-07 14:58 UTC",
+"days": 90,
+"companies": [
+{
+"name": "CMR Surgical",
+"signals": [
+{
+"type": "fda_recall",
+"label": "Отзыв",
+"date": "2026-H2",
+"text": "Software-отзыв хирургического робота",
+"url": "https://api.fda.gov/device/recall.json?search=root_cause_description:%22Software+design%22+AND+recalling_firm:%22CMR+SURGICAL%22&limit=5",
+"src": "База радара"
+},
+{
+"type": "partner",
+"label": "Партнёрство",
+"date": "2026-12-04",
+"text": "CMR Surgical targets bigger US footprint with Stryker alliance",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZXJmQkNtY2JlRWp5aS1tOV9NYTk0ZmJ4eVhKdmVZQklPamIyREp0SVdVb2gteVNZYkJLYWNUdTVfUVZOLUpBSGx5MVdVWWRCbHJBd0t4SmJZSUxRRjllUmtMM3NhXzlpYjVhbFJjS2VKOEpOZ2xVd21tSzlOaTdSanN3VzVaTjhULXZJcTRranBWamN5TU9CelRnb01PN1otQ2RTRDl3?oc=5",
+"src": "BioWorld News"
+},
+{
+"type": "funding",
+"label": "Раунд",
+"date": "2026-11-18",
+"text": "CMR Surgical - 2026 Funding Rounds & List of Investors",
+"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc1B4QkdGc0YzM1hkQ0IwWEFDcFdSQmg3WVhaRzlRbFdwWWs2MHhZUkF4emVlZVdzeENuaWg5ZzlnQ3VMLWdVSm81UzFMNWtTbC1KQ1RpR01feTd4Sk5GMVZBNmRfMnM3Q3lNZktnSXV1OVZaRmdzcGxfTk1rU09EbmRIclhsY2E0M0pyc1F6czRNNVhZMUEybXQ4MDFlU0pXUTN0aEprbzQtU1EtVFZDcw?oc=5",
+"src": "Tracxn"
+},
+{
+"type": "ma",
+"label": "M&A",
+"date": "2026-11-03",
+"text": "Stryker invests US$400m in CMR Surgical and secures option to acquire business",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSk9wUkZNZEJQM0ItaHdvZ0dqdnRzNl84dUVsZHV0eTUtcUtQTU5SbzdNcGxYRUU3SGRDdVpUYmU5YVRxSFFwWUUwamdJM0R2NU90TVJ6RXcyT1RtMXowcW0yd20xdW1fM3AzUnBNakdJdUNSZ2g0cVdhdjZmcmVJS0xLeUtHbFZlUG1TeFZUYTd4NzFiOS1SMWt6TE4zSjNHbWlpQmN6OWJrdw?oc=5",
+"src": "Pharmafile"
+},
+{
+"type": "fda_510k",
+"label": "Новый 510(k)",
+"date": "2026-10-21",
+"text": "K261252: Versius Surgical System (Versius Plus)",
+"url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261252",
+"src": "openFDA"
+},
+{
+"type": "ma",
+"label": "M&A",
+"date": "2026-10-19",
+"text": "Stryker plans $400M investment in CMR Surgical, secures acquisition option",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV1ZuQlpNUThYUm10SlZMUlgyTHF5NVdYZWhGVlpHNG94VHRFU0trb3RlVlhKQktldFBZZ2xNMEE3NXhNOHR1Q0p4UU5pWFdaRFJWd2s1YWh4RE94bWgzd21JZEVXeXg4NlV3WTViMURLUl9mVVg4YThodXM2cG1DMElrZzVqTmRBZzR3MGhPbE9nUDlfek02b2xBaXU2RG5Pbm4zTm1QRWNXbHc?oc=5",
+"src": "Healthcare IT News"
+},
+{
+"type": "expansion",
+"label": "Расширение",
+"date": "2026-10-19",
+"text": "Stryker Invests $400 Million in CMR Surgical to Expand Into Soft-Tissue Robotics",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BcWpjejhlbnVwN3p6UlZpaTZIRGFRUV9teUFYcTd2ZVJDZE1wQ2tqdXJWNVNkUUhDUUZWUU44eTJxVzdTNHk2OHpFa21EZ2FscHJKN0VBaVZIVG95SkRtMUxkWVl6NlFvTFFwYkt3OXVNb205VjBTaw?oc=5",
+"src": "MedReps"
+},
+{
+"type": "partner",
+"label": "Партнёрство",
+"date": "2026-10-15",
+"text": "CMR Surgical CEO outlines the path forward for Stryker’s robotics partnership",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMEtYSnE4RVYzQXFHMDAyNjBLa3ZYMDlBUEg0eUQ2cmZnTGVVWk8xVE9zSWRMNHBXN1lqd2Zvd0oxTm1jZURqYlVYbkNvVXZQbW9tVUdDZndyUUpZb0tXSHhuYm5QaGJNSGdpb1dIS3I5YU5tUTltbTV6MFQ5NENxcW10aUR3ald2OFZjRHVFRUdsSlRnS3VteXhnTEV6bXhIekRvWll0MA?oc=5",
+"src": "MassDevice"
+},
+{
+"type": "ma",
+"label": "M&A",
+"date": "2026-10-14",
+"text": "Stryker to invest $400 million in CMR Surgical, secure option for full acquisition",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EQWFMVjM1N25JUXRTdUdwd25Jc19tNHJfeTVzT3UwdDlVZ0MwSXF3dXZWNmE3QnUxOEJrOVo0RTJNOXE3QVFvWnFQcDhQODRS?oc=5",
+"src": "DOTmed"
+},
+{
+"type": "ma",
+"label": "M&A",
+"date": "2026-10-12",
+"text": "Stryker invests $400M in CMR Surgical with option to buy",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcy1vbVRTX2dMZ2lGRGNrX2RLYm0zTXVBNTMtNXdlRjFqV3YwazZRdW51VENkMmdFeU5ZUEx6b1I2RmR2VTRaSWVzQ3ZJNGJrWDNGUy1NSzRiREFySnFEQW9PRE5oMDVTLTZWRXZKcE5HUE1Pc0RNdzlVRDdqdXlDOVJVQkZKUmItVFYzbEtmazEtRUpBSVVxQ0xfM1U?oc=5",
+"src": "Modern Healthcare News"
+},
+{
+"type": "ma",
+"label": "M&A",
+"date": "2026-10-12",
+"text": "Stryker Invests $400M in CMR Surgical, Eyes Acquisition",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMEhUOWpaY1F3cFhzVFF0dmNFYURreHAtVjl6Qk1JV0JMUmJ3MXdXTDcyakxKRl9zMFpIYloxQmtMTE5vNnBhV3FNSHRGRmxOVnBGOFVvMUlnam96MHBKV1VLSzJNcXZyS013TWlvLVRBRzlvalVDUXZlQnVyOXh3Q0s4d1pkbWl4RnRWeDFGaFkwSGVsSUVZTS1xVEVucUV1RDN3LUxqNklobmZBMGxjdFItY24zYVFHWGxJ?oc=5",
+"src": "Medical Device and Diagnostic industry"
+},
+{
+"type": "ma",
+"label": "M&A",
+"date": "2026-10-12",
+"text": "Stryker to Invest $400M in CMR Surgical, Gains U.S. Sales Rights and Acquisition Option",
+"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMVpFc2g5UmVZUTRGM0VoLXhfbVdjdmtESVJ4eGJEVFFqNXNPclJpTVVYRDdDWG51cHRMR3pzbzAtRHEwcUVNT29GdzJnMEg1X25uOEFyMk1PbHJmb0ZISG51YlIyOXdxTVBUeEZYcTItZmdhWmd3SHktQmxXQU5pUnJWMnFhZ2NUVENpVUxfaFdjLWtRR0kzRnhjZjk0dkhtaWFBTFBpN2k3WHRCd0VvMjYzOTF4Y0M1TWY4ZDdDUQ?oc=5",
+"src": "AI Insider"
+},
+{
+"type": "partner",
+"label": "Партнёрство",
+"date": "2026-10-12",
+"text": "Stryker and CMR Surgical announce strategic alliance to advance robotic-assisted surgery",
+"url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNW5XUEZCWHRsWVdOc3ZpLXNLb2NqamU4OWZSRDBBMXNWMjZBMFgwLTdyVjExSm0tVzZNMEREZDJCa1Rza0RPaUxpQ1cyNHB0T3VIRjh2NTZOZTVwSDM2dHZtRVFIOUI2UmtmazNCUWhpMXVSV1N0QmljYlhZUUx5WXJvcURkeUh3N2hBMzQxTDZfVjRPSW9qU09QTW0xM0FOWlVvN0lyUHdNQWxsVTRxNU5QcFlDSlBkWGNKVTNZbUZEdmxLYi1TdUdSckpnOS1xcUI2dkgtVld1R2xva2g0M1dmcERxR3BhNzAyRUUyRzk1UQ?oc=5",
+"src": "GlobeNewswire"
+},
+{
+"type": "ma",
+"label": "M&A",
+"date": "2026-10-12",
+"text": "Stryker Announces $400 Million Investment in CMR Surgical With Option for Full Acquisition",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObmlNaGZrbFpabW9sWmNyNnNabzlDRWZJcVM2dHlXb2UzdlRQOWxSWDEtbHducFpLWUtoaG9ubkdGNkI5ZXFnUjFDODc1SDhZZ3NpdElkd0daakxYSHZsQkxScHM2eGdPa3dMeFAzVkd6cENvM1YwaURKQ3ZHVk5leXVKNkFya1owYXdIX213Sjd4VXIxcy12Mlk5SVU5VmVuSVlGYzdIand3Y0lqMm85bDR2VEN6NUl1MDhoZ3RsVWlIYlRsc1RF?oc=5",
+"src": "Ortho Spine News"
+},
+{
+"type": "ma",
+"label": "M&A",
+"date": "2026-10-12",
+"text": "Stryker Invests $400 Million in CMR Surgical With Acquisition Option",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUjFMMVRpNzFDVWNTYXZGRkdicElpaFRrWnp3YlNnTGF0UXhKblV2TnM4ejh0OUE5dVJjWVJYYl9wYWNtcEpIVnpkTGlrdkpUWUQtMlg4Z1c3cGlzTjM5RjVDbFJGRGtKY1lIeGJvRlozSTNZdVlqcUYtcE9IZWlRU1VjSEY0SWJGMXVFMGtoa1BtTmVqVTFNbUV3?oc=5",
+"src": "Securities.io"
+}
+],
+"errors": []
+}
+]
+}

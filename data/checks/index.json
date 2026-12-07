@@ -1,6 +1,15 @@
 {
 "checks": [
 {
+"issue": 2,
+"created": "2026-12-07 14:58 UTC",
+"file": "data/checks/issue-2.json",
+"companies": [
+"CMR Surgical"
+],
+"withSignals": 1
+},
+{
 "issue": 1,
 "created": "2026-12-07 14:57 UTC",
 "file": "data/checks/issue-1.json",
