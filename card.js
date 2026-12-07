@@ -146,8 +146,10 @@ async function openCard(name, site) {
     <h4>Профиль компании</h4><div class="fgrid" id="card-prof"><div class="m">Собираю данные: база радара, Clutch, Wikidata, openFDA…</div></div>
     <div id="card-desc"></div>
     <h4>Сигналы <span class="m">(${sigs.length})</span></h4><div id="card-sigs">${sigList(sigs)}</div>
+    <h4>Конференции</h4><div id="card-ev"><p class="m">Ищу в каталогах конференций…</p></div>
     ${top.why ? `<h4>Угол захода</h4><p class="why">${esc(top.why)}</p>` : ""}
     <div class="frm" style="margin-top:16px"><button class="btn p" id="card-check">Проверить сигналы сейчас</button><button class="btn" id="card-srv">Новости на сервере</button><button class="btn" id="card-deep">Глубокий разбор Claude</button></div>`;
+  (window.SREvents ? window.SREvents.eventsFor(name) : Promise.resolve([])).then(ev => { if (cardName === name) $("#card-ev").innerHTML = ev.length ? sigList(ev) : `<p class="m">В собранных каталогах конференций компании нет.</p>`; });
   const prof = [], add = (...a) => prof.push(field(...a));
   const C2 = window.SRcheck || {}, nn = norm(name);
   const prof0 = [...window.SR.leads, ...(C2.research || [])].find(l => norm(l.company) === nn && (l.site || l.employees || l.hq || l.about));

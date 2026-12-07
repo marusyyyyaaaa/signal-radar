@@ -1,0 +1,38 @@
+name: Conference participants
+
+on:
+  schedule:
+    - cron: "23 5 * * 1"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/events.py"]
+
+permissions:
+  contents: write
+  actions: write
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+jobs:
+  events:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -q pypdf && python scripts/events.py
+      - name: Commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "signal-radar-bot"
+          git config user.email "signal-radar-bot@users.noreply.github.com"
+          git add data/events
+          if ! git diff --cached --quiet; then
+            git commit -m "data: conference participants"
+            for i in 1 2 3; do git pull --rebase --autostash && git push && break || sleep 5; done
+            gh workflow run deploy.yml --repo ${{ github.repository }}
+          fi

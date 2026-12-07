@@ -214,6 +214,19 @@ h1{font-size:clamp(48px,7vw,84px);font-weight:300;letter-spacing:-.035em}
 @media(max-width:980px){.lib{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.lib{grid-template-columns:1fr}}
 </style>
+<style>
+.evm{font:300 30px/1.1 "Urbanist";margin:26px 0 10px}
+.evc{display:grid;grid-template-columns:130px minmax(0,1fr) auto;gap:16px;align-items:start;background:rgba(255,255,255,.5);-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);border:1px solid var(--edge);border-radius:22px;padding:14px 18px;margin:8px 0;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.evc::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:4px;border-radius:4px;background:var(--c)}
+.evd{font:400 20px/1.2 "Urbanist";white-space:nowrap}.evp{margin-top:6px;display:flex;flex-wrap:wrap;gap:6px}
+@media(max-width:700px){.evc{grid-template-columns:1fr}}
+</style>
+<section class="band" id="events"><div class="wrap">
+  <h2>Конференции 2027</h2>
+  <p class="m" style="margin:8px 0 14px">Календарь событий и кто на них был в прошлые годы: экспоненты, спонсоры, спикеры. Участник прошлого года с сигналом сейчас — лучший кандидат на встречу на следующей конференции.</p>
+  <div class="frm"><input type="search" class="grow" id="ev-q" placeholder="Конференция или город" aria-label="Поиск конференции"><select id="ev-ind" aria-label="Индустрия"></select><label class="ck"><input type="checkbox" id="ev-goal"> только с целью продаж</label><span class="m" id="ev-stat"></span></div>
+  <div id="ev-list"><div class="empty">Загружаю…</div></div>
+</div></section>
 <section class="band" id="deadlines"><div class="wrap">
   <h2>Календарь дедлайнов</h2>
   <p class="m" style="margin:8px 0 18px">Регуляторные даты, под которые у компаний открываются бюджеты. Повод написать за 6–12 месяцев до даты.</p>
@@ -471,5 +484,6 @@ all();
 </script>
 <script src="check.js"></script>
 <script src="card.js"></script>
+<script src="events.js"></script>
 </body>
 </html>
