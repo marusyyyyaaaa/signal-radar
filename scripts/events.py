@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# parser rev 4
+# parser rev 5
 """Pull official participant lists of conferences that publish them as files (PDF guides, catalogues)
 and save them as data/events/<event>-<year>.json. Sources that need a person to read the site
 (speaker pages, partner logos) are added by Claude's daily research into the same files."""
@@ -42,7 +42,9 @@ def pdf_booths(src):
         for m in hits:
             n = m.group(1).strip(" .·")
             sp = re.match(r"^(.+?),\s*(.+?),$", n)
-            if sp:  # expert-panel lines read "Person, Company,"
+            person_like = sp and all(re.fullmatch(r"[A-ZÄÖÜ][a-zäöüéè]+(?:[ -][A-ZÄÖÜ][A-Za-zäöüéè'.-]+){1,3}", x)
+                                     for x in re.split(r"\s*&\s*", sp.group(1)))
+            if sp and person_like:  # expert-panel lines read "Person, Company,"
                 for person in re.split(r"\s*&\s*", sp.group(1)):
                     out.append({"company": sp.group(2).replace("\ufb01", "fi"), "role": "speaker", "name": person, "booth": m.group(2)})
             else:
