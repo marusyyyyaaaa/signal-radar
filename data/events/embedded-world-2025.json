@@ -3,16 +3,6 @@
 "year": 2025,
 "participants": [
 {
-"company": "F +49 9 11 54",
-"role": "exhibitor",
-"booth": "42-398"
-},
-{
-"company": "T +49 9 11 86",
-"role": "exhibitor",
-"booth": "06-7000"
-},
-{
 "company": "5-215 5-225",
 "role": "exhibitor",
 "booth": "5-253"
@@ -311,21 +301,6 @@
 "company": "1-254",
 "role": "exhibitor",
 "booth": "1-258"
-},
-{
-"company": "Tuesday, 11.3.2025 | Exhibitor’s Forum, Hall 5 | Stand",
-"role": "exhibitor",
-"booth": "5-210"
-},
-{
-"company": "Wednesday, 12.3.2025 | Exhibitor’s Forum, Hall 5 | Stand",
-"role": "exhibitor",
-"booth": "5-210"
-},
-{
-"company": "Thursday, 13.3.2025 | Exhibitor’s Forum, Hall 5 | Stand",
-"role": "exhibitor",
-"booth": "5-210"
 },
 {
 "company": "0x2A",
@@ -5591,6 +5566,491 @@
 "company": "TouchNetix",
 "role": "exhibitor",
 "booth": "4A-124"
+},
+{
+"company": "Embedded Vision,",
+"role": "exhibitor",
+"booth": "5-239"
+},
+{
+"company": "Hardware,",
+"role": "exhibitor",
+"booth": "4-219"
+},
+{
+"company": "Software,",
+"role": "exhibitor",
+"booth": "3A-332"
+},
+{
+"company": "Safety & Security,",
+"role": "exhibitor",
+"booth": "5-373"
+},
+{
+"company": "Tools,",
+"role": "exhibitor",
+"booth": "5-119"
+},
+{
+"company": "Start-up,",
+"role": "exhibitor",
+"booth": "4-625"
+},
+{
+"company": "Artificial Intelligence,",
+"role": "exhibitor",
+"booth": "4-581"
+},
+{
+"company": "SoC / IP / IC Design,",
+"role": "exhibitor",
+"booth": "4A-222"
+},
+{
+"company": "Electronic Displays,",
+"role": "exhibitor",
+"booth": "1-350"
+},
+{
+"company": "H-2 Technik",
+"role": "exhibitor",
+"booth": "2-639c"
+},
+{
+"company": "SECOR Group GmbH",
+"role": "exhibitor",
+"booth": "2-637f"
+},
+{
+"company": "Wellenzahl GmbH & Co. KG",
+"role": "exhibitor",
+"booth": "2-637e"
+},
+{
+"company": "in der Halle 2, Stand",
+"role": "exhibitor",
+"booth": "2-628"
+},
+{
+"company": "in hall 2 booth",
+"role": "exhibitor",
+"booth": "2-628"
+},
+{
+"company": "Zeit · Time Halle 2 · Hall 2, Stand",
+"role": "exhibitor",
+"booth": "2-635"
+},
+{
+"company": "Zeit · Time Halle 3 · Hall 3, Stand",
+"role": "exhibitor",
+"booth": "3-611"
+},
+{
+"company": "Lex Schoonen, Brightsight,",
+"role": "exhibitor",
+"booth": "4-545"
+},
+{
+"company": "Dr. Gibson Chen, Apacer,",
+"role": "exhibitor",
+"booth": "1-310"
+},
+{
+"company": "Jens Braune, PLS Programmierbare Logik & Systeme,",
+"role": "exhibitor",
+"booth": "4-310"
+},
+{
+"company": "Casey Ng, Amit Kumar, Cadence,",
+"role": "exhibitor",
+"booth": "4-219"
+},
+{
+"company": "Caren Kresse, OSADL,",
+"role": "exhibitor",
+"booth": "4-168"
+},
+{
+"company": "Carlos Morales, AMBIQ MICRO,",
+"role": "exhibitor",
+"booth": "4-581"
+},
+{
+"company": "Tim Chick, MediaTek,",
+"role": "exhibitor",
+"booth": "3-539"
+},
+{
+"company": "Daniele Cleri, AAEON,",
+"role": "exhibitor",
+"booth": "1-306"
+},
+{
+"company": "Mårten Ström, u-blox,",
+"role": "exhibitor",
+"booth": "3-319"
+},
+{
+"company": "Justina Krawczyk, Rainer Dorau, Cloudﬂight Germany,",
+"role": "exhibitor",
+"booth": "4-450"
+},
+{
+"company": "Tim Park, DEEPX,",
+"role": "exhibitor",
+"booth": "2-651"
+},
+{
+"company": "Cyril PROYE , THALES,",
+"role": "exhibitor",
+"booth": "3-630"
+},
+{
+"company": "Zeit · Time Halle 3A · Hall 3A, Stand",
+"role": "exhibitor",
+"booth": "3A-631"
+},
+{
+"company": "Jon Harper, On Semiconductor,",
+"role": "exhibitor",
+"booth": "4A-260"
+},
+{
+"company": "Vikram Gupta, Synaptics,",
+"role": "exhibitor",
+"booth": "4A-259"
+},
+{
+"company": "Philippe SIMONNET, STMicroelectronics,",
+"role": "exhibitor",
+"booth": "4A-148"
+},
+{
+"company": "Lisa TROLLO, STMicroelectronics,",
+"role": "exhibitor",
+"booth": "4A-148"
+},
+{
+"company": "Volker Goller, ANALOG DEVICES,",
+"role": "exhibitor",
+"booth": "4A-360"
+},
+{
+"company": "Jocelyn RICARD, STMicroelectronics,",
+"role": "exhibitor",
+"booth": "4A-148"
+},
+{
+"company": "Frantz LEFRERE, STMicroelectronics,",
+"role": "exhibitor",
+"booth": "4A-148"
+},
+{
+"company": "Thomas Schneid, Infineon,",
+"role": "exhibitor",
+"booth": "4A-138"
+},
+{
+"company": "Steffen Buch, Micron,",
+"role": "exhibitor",
+"booth": "3A-117"
+},
+{
+"company": "Nicolas SANTINI, STMicroelectronics,",
+"role": "exhibitor",
+"booth": "4A-148"
+},
+{
+"company": "Zeit · Time Halle 5 · Hall 5, Stand",
+"role": "exhibitor",
+"booth": "5-210"
+},
+{
+"company": "Giorgiomaria Cicero, accelerat,",
+"role": "exhibitor",
+"booth": "4-625"
+},
+{
+"company": "Chuck Brokish, Greenhills,",
+"role": "exhibitor",
+"booth": "4-325"
+},
+{
+"company": "Sujeet Sreenivasan, Ignitarium,",
+"role": "exhibitor",
+"booth": "5-156"
+},
+{
+"company": "Kedar Gharat, Qualcomm,",
+"role": "exhibitor",
+"booth": "5-161"
+},
+{
+"company": "Tim Menesveta, ARM,",
+"role": "exhibitor",
+"booth": "4-504"
+},
+{
+"company": "Tomide Adesanmi, Circuit Mind,",
+"role": "exhibitor",
+"booth": "4-215"
+},
+{
+"company": "Avijit Sinha, Jiani Zhang, Wind River,",
+"role": "exhibitor",
+"booth": "5-253"
+},
+{
+"company": "Yannis Glaropoulos,Nordic Semiconductor,",
+"role": "exhibitor",
+"booth": "4A-310"
+},
+{
+"company": "Bernhard Rill, ARM,",
+"role": "exhibitor",
+"booth": "4-504"
+},
+{
+"company": "Isabelle Sourmey, SAFT,",
+"role": "exhibitor",
+"booth": "5-122"
+},
+{
+"company": "Milan Stankić, HTEC,",
+"role": "exhibitor",
+"booth": "5-145"
+},
+{
+"company": "Tymoteusz Polanski, Comarch,",
+"role": "exhibitor",
+"booth": "5-321"
+},
+{
+"company": "Abhijit Ambekar, Infineon,",
+"role": "exhibitor",
+"booth": "4A-138"
+},
+{
+"company": "Thomas Schulze, PHOENIX CONTACT,",
+"role": "exhibitor",
+"booth": "1-434"
+},
+{
+"company": "Jill Britton, Steve Howard, Perforce Software,",
+"role": "exhibitor",
+"booth": "4-510"
+},
+{
+"company": "Moshiko Emmer, Cadence,",
+"role": "exhibitor",
+"booth": "4-219"
+},
+{
+"company": "Sha-Ha Park, Winbond,",
+"role": "exhibitor",
+"booth": "4A-635"
+},
+{
+"company": "Bill Fletcher, Linaro,",
+"role": "exhibitor",
+"booth": "4-501"
+},
+{
+"company": "Jose Ruiz, AdaCore,",
+"role": "exhibitor",
+"booth": "4-148"
+},
+{
+"company": "Altium,",
+"role": "exhibitor",
+"booth": "4-305"
+},
+{
+"company": "Dr. Khaled Yakdan, Code Intelligent,",
+"role": "exhibitor",
+"booth": "5-378"
+},
+{
+"company": "Doruk Sönmez, Connect Tech,",
+"role": "exhibitor",
+"booth": "3-260"
+},
+{
+"company": "Manuel Crotti, Melchioni,",
+"role": "exhibitor",
+"booth": "3-439"
+},
+{
+"company": "Paweł Kanafek, Nordic Semiconductor,",
+"role": "exhibitor",
+"booth": "4A-310"
+},
+{
+"company": "Christophe Fava-Rivi, ARM,",
+"role": "exhibitor",
+"booth": "4-504"
+},
+{
+"company": "Edwin HILKENS, STMicroelectronics,",
+"role": "exhibitor",
+"booth": "4A-148"
+},
+{
+"company": "Marie-Charlotte LECLERC, STMicroelectronics,",
+"role": "exhibitor",
+"booth": "4A-148"
+},
+{
+"company": "Stewart Bell, Socionext,",
+"role": "exhibitor",
+"booth": "4A-628"
+},
+{
+"company": "Patrick Hartmann, PHOENIX CONTACT,",
+"role": "exhibitor",
+"booth": "1-434"
+},
+{
+"company": "Sam Presley, Nordic Semiconductor,",
+"role": "exhibitor",
+"booth": "4A-310"
+},
+{
+"company": "Laurent SUSTEK, STMicroelectronics,",
+"role": "exhibitor",
+"booth": "4A-148"
+},
+{
+"company": "Jacques FOURNIER, STMicroelectronics,",
+"role": "exhibitor",
+"booth": "4A-148"
+},
+{
+"company": "Prof. Dominik B.O. Bösl, Farnell,",
+"role": "exhibitor",
+"booth": "3A-528"
+},
+{
+"company": "Karl Lehnhoff, EBV Elektronik,",
+"role": "exhibitor",
+"booth": "3A-125"
+},
+{
+"company": "Benjamin BARATTE, STMicroelectronics,",
+"role": "exhibitor",
+"booth": "4A-148"
+},
+{
+"company": "Drew Reidy, Pragmatic Semiconductor,",
+"role": "exhibitor",
+"booth": "5-312"
+},
+{
+"company": "Fabio Oettl, Abhijith Raghavendra, Naveen Suryakumar, SUSE,",
+"role": "exhibitor",
+"booth": "5-342"
+},
+{
+"company": "Avijit Sinha, Michael Maxey, Wind River,",
+"role": "exhibitor",
+"booth": "5-253"
+},
+{
+"company": "Matthias Müller, Oliver Krakow, Cloudﬂight Germany,",
+"role": "exhibitor",
+"booth": "4-450"
+},
+{
+"company": "Konstantin Uhle-Wettler, Langer EMV-Technik,",
+"role": "exhibitor",
+"booth": "5-270"
+},
+{
+"company": "Matthew Burns, Samtec,",
+"role": "exhibitor",
+"booth": "4A-324"
+},
+{
+"company": "Guil Marshall, ARM,",
+"role": "exhibitor",
+"booth": "4-504"
+},
+{
+"company": "Conrado Canio, Gigadevice Semiconductor,",
+"role": "exhibitor",
+"booth": "5-129"
+},
+{
+"company": "Andreas Erlebach, Gigadevice Semiconductor,",
+"role": "exhibitor",
+"booth": "5-129"
+},
+{
+"company": "Karel Heurtefeux, Infineon,",
+"role": "exhibitor",
+"booth": "4A-138"
+},
+{
+"company": "Robert Day, ARM,",
+"role": "exhibitor",
+"booth": "4-504"
+},
+{
+"company": "Jan Pleskac, TROPIC SQUARE,",
+"role": "exhibitor",
+"booth": "5-373"
+},
+{
+"company": "start-up City, Hall 2, 2-412,",
+"role": "exhibitor",
+"booth": "2-635"
+},
+{
+"company": "Ali Anjaani, Nordic Semiconductor,",
+"role": "exhibitor",
+"booth": "4A-310"
+},
+{
+"company": "Jan-Hendrik Guttmann, LPKF Laser & Electronics SE,",
+"role": "exhibitor",
+"booth": "2-100"
+},
+{
+"company": "Andy Walter, Cloudﬂight Germany,",
+"role": "exhibitor",
+"booth": "4-450"
+},
+{
+"company": "Michel Chabroux, Wind River,",
+"role": "exhibitor",
+"booth": "5-253"
+},
+{
+"company": "Filippo COLAIANNI, STMicroelectronics,",
+"role": "exhibitor",
+"booth": "4A-148"
+},
+{
+"company": "Tom Sharkey, ANALOG DEVICES,",
+"role": "exhibitor",
+"booth": "4A-360"
+},
+{
+"company": "William Chen, Winbond,",
+"role": "exhibitor",
+"booth": "4A-635"
+},
+{
+"company": "Wil Florentino, Micron,",
+"role": "exhibitor",
+"booth": "3A-117"
+},
+{
+"company": "Stefan Kluwe, Infineon,",
+"role": "exhibitor",
+"booth": "4A-138"
 }
 ],
 "sources": [
