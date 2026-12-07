@@ -149,9 +149,13 @@ async function openCard(name, site) {
     ${top.why ? `<h4>Угол захода</h4><p class="why">${esc(top.why)}</p>` : ""}
     <div class="frm" style="margin-top:16px"><button class="btn p" id="card-check">Проверить сигналы сейчас</button><button class="btn" id="card-srv">Новости на сервере</button><button class="btn" id="card-deep">Глубокий разбор Claude</button></div>`;
   const prof = [], add = (...a) => prof.push(field(...a));
+  const C2 = window.SRcheck || {}, nn = norm(name);
+  const prof0 = [...window.SR.leads, ...(C2.research || [])].find(l => norm(l.company) === nn && (l.site || l.employees || l.hq || l.about));
+  if (prof0) { add("Сайт", prof0.site, "Исследование Claude", prof0.site && !/^https?:/.test(prof0.site) ? "https://" + prof0.site : prof0.site); add("Сотрудников", prof0.employees, "Исследование Claude");
+    add("Штаб-квартира", prof0.hq, "Исследование Claude"); add("Основана", prof0.founded, "Исследование Claude"); }
   if (top.country) add("Страна", top.country, "База радара");
   if (top.size) add("Размер (оценка)", top.size, "База радара");
-  let desc = "";
+  let desc = prof0 && prof0.about ? `<p class="desc">${esc(prof0.about)} <span class="srcl">Исследование Claude</span></p>` : "";
   const cl = Clutch.find(name, dom);
   if (cl) {
     try { const d = await Clutch.detail(cl); if (d) {
