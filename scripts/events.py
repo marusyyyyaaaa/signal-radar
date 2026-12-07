@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# parser rev 3
+# parser rev 4
 """Pull official participant lists of conferences that publish them as files (PDF guides, catalogues)
 and save them as data/events/<event>-<year>.json. Sources that need a person to read the site
 (speaker pages, partner logos) are added by Claude's daily research into the same files."""
@@ -40,10 +40,16 @@ def pdf_booths(src):
         if len(hits) < 12:  # exhibitor-list pages carry dozens of "Company  hall-booth" lines; skip TOC and floor plans
             continue
         for m in hits:
-            out.append({"company": m.group(1).strip(" .·"), "role": src["role"], "booth": m.group(2)})
+            n = m.group(1).strip(" .·")
+            sp = re.match(r"^(.+?),\s*(.+?),$", n)
+            if sp:  # expert-panel lines read "Person, Company,"
+                for person in re.split(r"\s*&\s*", sp.group(1)):
+                    out.append({"company": sp.group(2).replace("\ufb01", "fi"), "role": "speaker", "name": person, "booth": m.group(2)})
+            else:
+                out.append({"company": n, "role": src["role"], "booth": m.group(2)})
     seen, uniq = set(), []
     for o in out:
-        k = o["company"].lower()
+        k = (o["company"] + "|" + o.get("name", "")).lower()
         if k not in seen:
             seen.add(k)
             uniq.append(o)
@@ -65,7 +71,7 @@ def main():
             doc = json.load(open(path, encoding="utf-8"))
         except Exception:
             doc = {"event": src["event"], "year": src["year"], "participants": [], "sources": []}
-        keep = [p for p in doc["participants"] if p.get("role") != src["role"] or p.get("manual")]
+        keep = [p for p in doc["participants"] if p.get("manual")]
         doc["participants"] = keep + people
         doc["sources"] = sorted(set(doc.get("sources", []) + [src["url"]]))
         doc["updated"] = dt.date.today().isoformat()
