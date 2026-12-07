@@ -7,8 +7,7 @@ on:
 permissions:
   contents: write
   issues: write
-  pages: write
-  id-token: write
+  actions: write
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
@@ -21,9 +20,6 @@ jobs:
   check:
     if: startsWith(github.event.issue.title, 'Check:')
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -49,9 +45,7 @@ jobs:
         run: |
           gh issue comment ${{ github.event.issue.number }} --repo ${{ github.repository }} --body-file check-summary.md
           gh issue close ${{ github.event.issue.number }} --repo ${{ github.repository }}
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v4
-        with:
-          path: .
-      - id: deploy
-        uses: actions/deploy-pages@v4
+      - name: Redeploy site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --repo ${{ github.repository }}

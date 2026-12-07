@@ -49,10 +49,11 @@ def check(name, days):
     q = urllib.parse.quote('"' + name.replace('"', "") + '"')
     try:
         seen = set()
+        keys = [w for w in norm(name).split() if len(w) >= 3] or [norm(name)]
         for n in C.gnews(f'"{name}"', days=min(days, 365), limit=60):
             k = n["title"].lower()[:70]
             t = C.classify(n["title"])
-            if k in seen or t == "news":
+            if k in seen or t == "news" or keys[0] not in n["title"].lower():
                 continue
             seen.add(k)
             sig.append({"type": t, "label": LABEL.get(t, t), "date": n["date"], "text": n["title"], "url": n["url"], "src": n["source"] or "Google News"})
