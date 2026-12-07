@@ -1,0 +1,375 @@
+{
+"issue": 3,
+"created": "2026-12-07 15:40 UTC",
+"days": 90,
+"companies": [
+{
+"name": "The 20 MSP",
+"signals": [],
+"errors": []
+},
+{
+"name": "WEBMARKETING",
+"signals": [],
+"errors": []
+},
+{
+"name": "i Data Scraping",
+"signals": [],
+"errors": []
+},
+{
+"name": "Q/DEPT",
+"signals": [],
+"errors": []
+},
+{
+"name": "Creatives",
+"signals": [
+{
+"type": "funding",
+"label": "Раунд",
+"date": "2026-11-14",
+"text": "Rogue publishing: zines help creatives express and activists raise awareness to highly targeted audiences",
+"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaGZQUXk0RFV6S1pGN3BlZGluaWZSbTFzblFtQ0VxWGFYN1lFVWF4anE0QU0zMFd1anRra0szMVM5czdmcHN5bE9CZF9mT2Y3RGtPYlVuemREUTFzUmlRck5GdExDcGxFTTZKaTBsck10eXZmRVJLWnl1aWVrZTJsOV9Pb3lBLVBsQ2N5ZnFucXpKejFRc0ZRSnRhLW9NYmt4Vkc0MmJoWjYxS0hzckc2LWxfU1dDVjdyRHdLNjh4dW95c0RvQnh3VjdVNUhQUmxFakpLbA?oc=5",
+"src": "CSULA University Times"
+},
+{
+"type": "product",
+"label": "Запуск продукта",
+"date": "2026-10-07",
+"text": "Apple, The King’s Trust launch initiative to empower young creatives",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeGJSTEV6NG1mUXNoR2tEMFc0WDhoT1ljMGpDMkRzQkw1NHpoVmhQX3RhcVBKNHNBLThPc1BYQWVQNFBpSExsWFR6R2p3R3RwWGFyUGpBbGw2cjhERG5wX19DT2VFbkFJREZuWmVYSEZHNUlKSVRxNzFuZHNiZ0NkckMxS0hUcDUxMUR0YzZ0NTNnU29oZ1p1VHlzU2F6VDkxampkcldSZEVJQQ?oc=5",
+"src": "Apple"
+}
+],
+"errors": []
+},
+{
+"name": "series Inc",
+"signals": [],
+"errors": []
+},
+{
+"name": "A3Logics Inc.",
+"signals": [],
+"errors": []
+},
+{
+"name": "AAXIS Digital",
+"signals": [],
+"errors": []
+},
+{
+"name": "Accubits Technologies Inc",
+"signals": [],
+"errors": []
+},
+{
+"name": "Ace Infoway",
+"signals": [],
+"errors": []
+},
+{
+"name": "ACL IT",
+"signals": [
+{
+"type": "fda_recall",
+"label": "Отзыв",
+"date": "2026-10-23",
+"text": "Matty Ashton opens up on ACL heartbreak, England recall, and Brian McDermott’s plans for France",
+"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc1ZWTU5qcko0emtCUTM4UlNHVnVXc1RkM2dkVDg1dkZsNFBrWklWUFdoU0JwQVpoTlRXUnN2WXhZRE9xZl9ZNFJTbE50RjlCakk4RGstZ3dibUpIN0lxWTBQOHVzTVAtVndWNkxZYWFTZXBSdWNyRHhDaHhkUEczbWYzUGhWMTNYQmpfVm0yWkZVQlEyT2wzSlI5WnI3aDRKUEpOTUlFYmJaclZ5Y0Nvc0RHNTh0cnBSYmJaaldvSmtiZ1lsNmJSM2FSVdIB0AFBVV95cUxNU2RVZk1HOFRWdHZTVUJIQ1VTSE41UmJxeUl0X0l6ZGlEcTRJUkxhOF9ZNGNNQzh3TXBpVGZKa3FkQ2swamJuQl9Hajk2azhoLUd4NHFwNmc4UkFkVGp5U0FjbnNHQ1ZEb3YteHJ5UHlUSFVEVXVUMW5NMzItZVVDSnBwMXZ5bzFMeW9rajJWS3dCTEtfQXFEdjlPNXRxMzZ3ZThaT01qb3RidTRHQmJXWXoyNDFtWkhQcHFwdXc1bHVQZjBVdlpEdllrLWRGUmN2?oc=5",
+"src": "Serious About Rugby League"
+},
+{
+"type": "expansion",
+"label": "Расширение",
+"date": "2026-10-19",
+"text": "Micah Parsons opens up about ACL recovery: ‘If the Super Bowl was this week, I’m playing’",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUzhoTWN6eDV3TlVZNXNtMS1zUkxIemJQOEFtNUFMdXBDeUN5bVF2Y1Y3ZGF4Z1pycFZSMXo3ZnZrM3RUNnNobGRYLWxhNXZzelBGencwMGEyZ3F4WnQwWGladVI1aGxwVnFvSUVVUkhLcjVrRXdoTlhxa3NVMzJ1Umc3Q0JhcWVHc01iejdpUVdWQTB1cXJid0c1blQ?oc=5",
+"src": "The New York Times"
+},
+{
+"type": "product",
+"label": "Запуск продукта",
+"date": "2026-10-08",
+"text": "How Austin artists leapt from club gigs to 2026 ACL Fest debuts",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUzIzSjFnaWpjcUVXM1NmYVdXRXl6SFZHU3Q2VWVta2RUZDFkcWlndnIyZ1VabmY2MURsMDNVdDJLZjdWZnQyR05sS1l2SUFDSkpoR0hmV2JhQ2VZWjhwblctMy1FYzNjcnVhUFB6X2xGb1h6NEpTWWhud0FoNjFsMg?oc=5",
+"src": "CultureMap Austin"
+}
+],
+"errors": []
+},
+{
+"name": "Acuative",
+"signals": [],
+"errors": []
+},
+{
+"name": "Adamant Systems",
+"signals": [],
+"errors": []
+},
+{
+"name": "Advance Solutions",
+"signals": [
+{
+"type": "product",
+"label": "Запуск продукта",
+"date": "2026-12-02",
+"text": "IndiaAI, National Cancer Grid Launch CATCH 2.0 to Advance AI-Based Cancer Care",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbzFrcjJuV01qOWlZUDdMZTVxQWZqYjlXM1RjX0pIdWxrWXBVeHNYdUE2QV9paFh5MGNMSzczT2ZVUlFQN2JyaE1FZ3ZVTzFHRUQ3cVFVZ2llRng3eVloVlc1eWFfQXNyX25zS3l5cUJOZlZ1RkhCU1BlcFJCcUZwZHpRWURqaWo2UEp0MF9jaUIyS0tUMkY3aFJIWFRuUnowd2E1X0M4cHBYQQ?oc=5",
+"src": "Kashmir Convener"
+},
+{
+"type": "product",
+"label": "Запуск продукта",
+"date": "2026-11-03",
+"text": "Sierra Business Council Launches New Wood Utilization Initiative to Advance Forest Resilience and Local Economic Opportunity",
+"url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSGc4dDJrUC1uMlNxZXhIS3V6RGNya2FBbE16QXRFTC1KZHVYSTFGNnZkYTRYbEtueXpLWDlfVDRpVG1VZU5oTjFuWjdmY0dubXpHS25xUW5PTkZCTkVsOTJwMko5OVNKTDNRbUV5eHpSaTdPc19DTVFRUTJFNVlGRVduWEd0NGpnUElzMVhmbGRqY1NYQnpERmhVTVY1R2VoekpHdV9sVkg0OVNvS19TVDJNMjBzeTBFaVRUaDNYVHk5YmJPN0MwTm1WbFZoZTFTdGREeWFLUG9CVzYyYjd0WnA0Ykp1WnFNZXc?oc=5",
+"src": "YubaNet"
+},
+{
+"type": "product",
+"label": "Запуск продукта",
+"date": "2026-10-20",
+"text": "AstraZeneca and Oracle launch global AI collaboration to advance clinical trial optimisation and support better patient outcomes",
+"url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxONXYycmMybF9pcFJBaHFJSHVPd0dKNjJLRGZRQVM4UHdnRFowbFFBcVVaSGQ3aHNLNldLV3ZNbTFYMExVUUVhS3J6NW9nYUJaZy1mNVpGQW5VT0FoUVM3dUhjNndEMkdSVE9sZS1DWUwtZGhfMkhOanhNR2ZCSEZiU0RyRkFFZGxHSVZuQkJaMGlhMWdtZklnaXhkSEVIeVl1d0dIOXR2eFY5ckRRek0wa0l3R3VFd0JIdVIwNFNtR1hrRlh6QmRTRE1LVkRvTnlYRE5mV1phYWN6c2p4cHViOUZaUElHaFJLM0tWTGY0N2R6VWltaDFxUjE3RTFpWkxQNlFMVUFXcjNqdHZONzkxdg?oc=5",
+"src": "AstraZeneca"
+},
+{
+"type": "partner",
+"label": "Партнёрство",
+"date": "2026-10-08",
+"text": "Pathward and Clair Extend Partnership to Expand Access to Earned Wage Advances",
+"url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbUF6UzduUW5ub1lXd05lZDVpdklxdUdCOUZVMll2WHRjUWdDcWxibXY0LXRlQWVWWndUVWpiT1Fla094ZmozVnNjcFFldE1QbzhWaHhUV3psU3BoaEd2d2EwVVZJQXZramhib193eHA1djdwWkh6Uzh2Nmdlazl0TUpZcXNDSkQ5WmxHeHlVR1Y0QWZNLXYzRE1FN3JqQ3BHSU5TRG5EN001MnRLeUtRanpVOHZBM2xnQVB0XzVBbktfNTRobkVBdmJoM0dOTnhC?oc=5",
+"src": "Business Wire"
+},
+{
+"type": "platform",
+"label": "Смена платформы",
+"date": "2026-10-02",
+"text": "Advance Local Selects ADvendio to Modernise Advertising Operations",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjVWdENBM3JsZFgyellZTnJtYkkxTmp4QTQtQU5PTUFhWGpCQUFOenA1eDFkZHpoaHBLZVd6YVM0U3lYSWIzVC1DZmMyRjBDYTV1TGVaRTRubmpaZnBYZzlCU3Q5bDVTVTBCbHZhMUsyTkFxNkhaZWdrT0p6X2h3c1ZJN1FTa2dFVF9pTWotamNTN0Q4NFNNQVd3aXMxbGdnakVyVklOQmhVQWxvWHJReEJR?oc=5",
+"src": "ExchangeWire"
+},
+{
+"type": "product",
+"label": "Запуск продукта",
+"date": "2026-09-23",
+"text": "Grant Advance Introduces AI-Assisted Tools to Make Nonprofit Grant Research and Writing Faster",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk8xN2p6Z1NYc2kxQ3FKQzRNS19SWHoxTE1hMzlVRGMxYWd3VExOV0RjSWZRWERhMXhzQlpyMFlmS3pGeUpwNk03MmFZNTR6dUJNWk5ZLUJ3LW9VcUdPWm4tYWo0N25sODJ3VjM4M1JQV1I1MW9wMndtYXA3bXliQ3djNVc2ME16U2xsaUdKRmF5Ql9rNThtbHByemtQSGoxMF8w?oc=5",
+"src": "Yahoo Finance"
+}
+],
+"errors": []
+},
+{
+"name": "Advanced Hospitality Technologies",
+"signals": [],
+"errors": []
+},
+{
+"name": "AEM Corporation",
+"signals": [],
+"errors": []
+},
+{
+"name": "Aezion Inc.",
+"signals": [],
+"errors": []
+},
+{
+"name": "Affirma Consulting",
+"signals": [],
+"errors": []
+},
+{
+"name": "Akvelon",
+"signals": [],
+"errors": []
+},
+{
+"name": "Algoworks",
+"signals": [],
+"errors": []
+},
+{
+"name": "Alhena Technologies",
+"signals": [],
+"errors": []
+},
+{
+"name": "ALKU",
+"signals": [],
+"errors": []
+},
+{
+"name": "All About IT Inc",
+"signals": [],
+"errors": []
+},
+{
+"name": "Allbridge",
+"signals": [
+{
+"type": "ma",
+"label": "M&A",
+"date": "2026-11-05",
+"text": "Allbridge Acquired Single Digits, Expanding Property Technology Leadership",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZHA3QmZCOFdQYThscENTSGFtcTUtYjZJdHRZdF83U0I5b2ZaRkUzVmFVYUg4WW9MelpHR09hZnY1a29tSzBabC1wbWxqQ05sajNUNFlDanRvSDBmSHZ6cHlQVVMzdWFQQ1FXcXhPNDVQWWx2UkVFY0VqQ2tVRXZVaGtOQzBELUpMRFM3N1RMTktIeWlDa3AtdG5WQkVEM09Eb3g3bA?oc=5",
+"src": "PropTech Connect"
+}
+],
+"errors": []
+},
+{
+"name": "AllCloud",
+"signals": [
+{
+"type": "product",
+"label": "Запуск продукта",
+"date": "2026-09-09",
+"text": "LoanPro and AllCloud Launch Claude-Powered AI to Slash Loan Servicing Call Times by 15%",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSFFXa2s5WHZTX19nNUZBR0t0d1NQS3BDalowcUgtV3hxVWhCUEpHbXEtZ3VUU2JlekphV0hwc2pKamVtazJFZVQyWkV2dURXTDNXMWhkNElCS1o2VEZtYzA5OU9pcVRmTGJCOGhOVkgyTjBfUjZZa0dHY2Zwamp6TUtYalp6cFd1bkh5WVp3aF96Rld1cU8zWWl6cFJwY0dPc0FySXRPSU8yLUFHNjBiODY0QQ?oc=5",
+"src": "FF News"
+}
+],
+"errors": []
+},
+{
+"name": "Alpha Cube",
+"signals": [],
+"errors": []
+},
+{
+"name": "Altoros",
+"signals": [],
+"errors": []
+},
+{
+"name": "AMC Bridge",
+"signals": [],
+"errors": []
+},
+{
+"name": "Ameex Technologies Corp.",
+"signals": [],
+"errors": []
+},
+{
+"name": "American Technology Services, LLC",
+"signals": [],
+"errors": []
+},
+{
+"name": "Analytix IT Solutions",
+"signals": [],
+"errors": []
+},
+{
+"name": "Anatomy IT",
+"signals": [],
+"errors": []
+},
+{
+"name": "Anblicks",
+"signals": [],
+"errors": []
+},
+{
+"name": "App Developers Near Me",
+"signals": [
+{
+"type": "product",
+"label": "Запуск продукта",
+"date": "2026-11-19",
+"text": "CTA, Metra and Pace riders get one safety app as NITA Ride Safe launches",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOemxRaGFfV2lNV2hrVWxELVRpRDJlalhKMTh2OWNaNEthdkFubWstdy0zZFJCQlNVR1NNdmgzNDlGbFV1aFRrX0tXM3lZVVYwRDlERkdaX2hqcVhWYjRPdUZ5cnhEdnZoOFpjMGxVY3ZLMHlfNzBVUmNmSHN2QnJzWXNwVUhta1pJRFAyZFllSGRzMTV6elN3S3MteTRhUkhn?oc=5",
+"src": "Railway Supply"
+}
+],
+"errors": []
+},
+{
+"name": "App Development Phoenix",
+"signals": [],
+"errors": []
+},
+{
+"name": "Applexus Technologies",
+"signals": [],
+"errors": []
+},
+{
+"name": "Appnberry",
+"signals": [],
+"errors": []
+},
+{
+"name": "Apps Associates",
+"signals": [],
+"errors": []
+},
+{
+"name": "Appsoft Technology",
+"signals": [],
+"errors": []
+},
+{
+"name": "AppsTek Corp",
+"signals": [],
+"errors": []
+},
+{
+"name": "Apptad",
+"signals": [],
+"errors": []
+},
+{
+"name": "Appzlogic Inc",
+"signals": [],
+"errors": []
+},
+{
+"name": "Apryse",
+"signals": [],
+"errors": []
+},
+{
+"name": "AQe Digital",
+"signals": [],
+"errors": []
+},
+{
+"name": "Arbisoft",
+"signals": [],
+"errors": []
+},
+{
+"name": "ArcTouch",
+"signals": [],
+"errors": []
+},
+{
+"name": "Argusoft",
+"signals": [],
+"errors": []
+},
+{
+"name": "ArkusNexus",
+"signals": [],
+"errors": []
+},
+{
+"name": "Armakuni",
+"signals": [],
+"errors": []
+},
+{
+"name": "Artha Solutions",
+"signals": [],
+"errors": []
+}
+]
+}
