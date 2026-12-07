@@ -1,0 +1,14 @@
+{
+"checks": [
+{
+"issue": 1,
+"created": "2026-12-07 14:57 UTC",
+"file": "data/checks/issue-1.json",
+"companies": [
+"Tandem Diabetes Care",
+"Intelerad"
+],
+"withSignals": 2
+}
+]
+}

@@ -1,0 +1,379 @@
+{
+"issue": 1,
+"created": "2026-12-07 14:57 UTC",
+"days": 90,
+"companies": [
+{
+"name": "Tandem Diabetes Care",
+"signals": [
+{
+"type": "fda_recall",
+"label": "Отзыв",
+"date": "2026-H2",
+"text": "2 software-отзыва (инсулиновые помпы)",
+"url": "https://api.fda.gov/device/recall.json?search=root_cause_description:%22Software+design%22+AND+recalling_firm:%22Tandem+Diabetes%22&limit=5",
+"src": "База радара"
+},
+{
+"type": "product",
+"label": "Запуск продукта",
+"date": "2026-12-07",
+"text": "Tandem Diabetes Care Sees 2027 Revenue Pressure as Tubeless Mobi Launch Nears",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR2RmN0ZnbFhEeVktYzlDdVY0amVXZTdieDNHT0pzdVNRRVZYX0YtaWh3akNQc1FZT0I4TkpncVRVVTY1b0VkU2Z1anRzRlJLel9Vb1YxMmhYbVJEOFhpenNLaWF1VXd5WnNod3NLUHVzbUROUG50N0NMTzd3VGRxS0ZMTmNmUU1Rci1HNmtETzdhVzBCWnc?oc=5",
+"src": "Yahoo Finance"
+},
+{
+"type": "fda_recall",
+"label": "Отзыв",
+"date": "2026-12-01",
+"text": "FDA links 1,248 injuries to ongoing Tandem Diabetes pump recall",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOci1fZ1gzUjhPbmI3U0xiOW4xZUFudlZGVjFiRVhjZGIxVTNtNjFqRmh0S0NRdGFueWJZZEZ3aWY1d0dYcE9VWk1LWk00VWVJX1dSN3BzcFNjSXI5a1J4ZzhSTERiRjV3cE5aNURpckc3TEVpb1h5aTdSaF9ZdWpMWXNWTWo1OWlEOUI2VFRjcDhrOXh1?oc=5",
+"src": "MassDevice"
+},
+{
+"type": "fda_recall",
+"label": "Отзыв",
+"date": "2026-11-30",
+"text": "Tandem Mobi recall now associated with more than 1,200 injuries",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWjk2alFUX1FObzc0Wk9NWDFQTzB5VDl3bkl2M2JhSTJ2Y1d0X1h1TkFMSkNhdENrRnFTX2JkOFNSTjNIazBHYkJPQVA5Qlc1VGJrdVR6XzRVbElVQ0hrZzhzb2dVcjltcUlUNGwxTE5MQzBZanFQc1VrM3hoeGVFeWI2YXkyckZNdHZHRzlyZTBXY1ZmWnhNdnNRcDlTR0ZpdjdHanBB?oc=5",
+"src": "MedTech Dive"
+},
+{
+"type": "fda_recall",
+"label": "Отзыв",
+"date": "2026-11-27",
+"text": "Tandem Diabetes Care (TNDM) Recalls Mobi App, Is Its 30% Undervaluation Still Intact?",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQlo4eFVHUTg5MmZJeHJrNGh5TFJFd0JNZ0dyNnc1OEF2V0xkdU1tMVJ2UWt4S0QwUW4tbzh6XzhNOEJaR3pJbXFsSWRTWXZVZmdVWEtLa2VGUWR0T1NHLVZHa2t3VlFXSTk3UjBXSjV1dVcxTXRYNG5VV2V3RlRRSWNIdFJLWUJBSkVJUTF3blBIdVkteDRnMVdB?oc=5",
+"src": "Yahoo Finance"
+},
+{
+"type": "regulation",
+"label": "Регуляторика",
+"date": "2026-11-18",
+"text": "FDA clears MiniMed Fit tubeless insulin pump",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWkRQVHRwTkd1QlU4bnpjSGxQaUVLclVJSG1jYmJtRHpkMEdmWEpIaDNXcDhMNGZiSWNzdnJzQ1FuZ0VuTE9zOUJVNmZ0YnFJVkVyTWJXRXJRVzZOQWltX2ZleUJZa2duM2R5RklUSF9scWNCM1o4Umxqakg3Sko2XzgwVzFzLXBOcUE?oc=5",
+"src": "Fierce Biotech"
+},
+{
+"type": "ma",
+"label": "M&A",
+"date": "2026-11-18",
+"text": "Tandem Diabetes shares climb 5% after Stifel upgrades stock to Buy",
+"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUXd0MXZFUDNPLVNTTGNPUzNodFFfeTB5QlhkNG0zZmdjTGg1OFE5Y3EyMmJkN1gwekR4ZkdWQ3hLMHk4bnU4MzVxX080Qm1RWU1xMVp2blJSVy1Bak02UWtaRGh6TktraDYyaFVmQ1VWM25MaGRIYTA4NGFTcVJqUFE5THVhaHpxeUlQNGxRWlRTdWNpU0t0OWctTU9vUHJwU0ppMFB6QlhRa0k4UXBQSm05cTNyRmlKOGxxMFM0bw?oc=5",
+"src": "Investing.com"
+},
+{
+"type": "regulation",
+"label": "Регуляторика",
+"date": "2026-11-16",
+"text": "FDA clears Tandem Diabetes insulin pump for tubeless insulin delivery",
+"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUkZTYWhvWjRIRERLaThJWXA1QnN0WHg0RU1QVUtHTEg1bDBYR2tNTlZhb0hDUUNrcmFHaWpSUTM2QWxxZW45dThuTXN3dXBLdTBWV3pVZXFWRkNQLXJvZENGNGctZUJ6M1hNOG1iOGFPbHJXVS1EZXZPdHJXLU4wYlZFekw0OXBHS25MLWFWR0sxTUp0c085SVpTSE9SWmhyT3ZydU9QMFJ4emM4ZmxaRmtHdXJKY1BmVnpaek9YcDFxb0pMVmtYSw?oc=5",
+"src": "Cardiovascular Business"
+},
+{
+"type": "regulation",
+"label": "Регуляторика",
+"date": "2026-11-16",
+"text": "Tandem Mobi sees FDA clearance for tubeless AID system",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVFJIdU9hQWFnUEZWOXRkMnlOd0RpWm9uUENNWFN2WkVCdmU4Skd5TklaN0ZLaEF4bFBWZXEyRHlEanV1VGd1cGJ1WjVQcFBIejlIM09LT245TXFiSEpfRDlDYS1qYjltMkMxZ01NMnoyQkUzWUNEc2V5Xy1zenk0YW9oYjladmdCVG41eWZPd3FpUQ?oc=5",
+"src": "Fierce Biotech"
+},
+{
+"type": "regulation",
+"label": "Регуляторика",
+"date": "2026-11-16",
+"text": "Tandem wins FDA clearance for tubeless automated insulin delivery system",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNEYyNl9wTjYzNk9hY3hNUjV5SlQ0YmdMNWZGeU52MUZhR2NuM2FEY2xJZ2N6Nm1ic21JUUZ2Y21zcFBKaXBxZGVnVkJFZDF3RjFZR2pvdlhZUVh3R0JRZWpSUkhLTjgyWFlEUENscVRHdDRJZ2VTWUFGS1czcUVRQkJTc0JsV0N4YkhpRnFhRmZKN2pLam1XUXpjTnNzbzhBYkFvMllWdDF0YWQxdGtjVXYwZw?oc=5",
+"src": "MedTech Dive"
+},
+{
+"type": "regulation",
+"label": "Регуляторика",
+"date": "2026-11-16",
+"text": "MiniMed gets FDA nod for tubeless insulin pump",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWi1PcEd4YkZVY280RE9tbDVwWWx6TFl2ZmxBMlUyU0NaUDJHSlJXVTdzejVJS01qRldic3ZETFUxNHpmZW85cnl6TERLaFk3SWFKanpnSTZJeXA4Z3BMQ1gyZkVqTlZIQ2sxX0JSNjl6NDM1WjVmd2xBdURFaHBDY3NDMjRYQTNqbnFwbWFTRG0?oc=5",
+"src": "MedTech Dive"
+},
+{
+"type": "expansion",
+"label": "Расширение",
+"date": "2026-11-16",
+"text": "Tandem Diabetes Care Inc. (NASDAQ: TNDM) Shares Rise 15% as Insulin Pump Sales and Margins Expand",
+"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSkdndVdjZGkxX0hJaGRUVFNtS3J1NXpoUFlIbVdQTkpsUFM1eTBUcjhqaGtUZDFaSlVvZE5ZV2NmczZ1MDlacE1MUW92NWpGMkdySG5pc3c0YVdEX1ZMNGIzdmQydjdfOGtWdkpSMXJERTZTLTZ0NlJETDlpOXIwX3hjOEdYTlZ1LTc4VktQcFNXYkozd1c0Y245LVhDQk40TjlGQ0N0VG5JVlJ6Nk9FaDZxODhWQk5mS2s4S3h2c0JnSlctWDBNMHc1cw?oc=5",
+"src": "Kalkine"
+},
+{
+"type": "fda_recall",
+"label": "Отзыв",
+"date": "2026-11-13",
+"text": "Can Tandem Diabetes Care (TNDM) Stay Cheap After Its Recall?",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOekp6ckRobVpNN1dTWXFtS1l6LXFncVZGcnRxeFV4cVZGY05MYWlFVHptOGhiTHlPZ05tU3dpWC1UNGNHaUFtOFEyUFhhRTM4ckN0YzduOUtVY1Q2OFp1N051Y3ByN0QtOFh5NFRibkczTVU0M0Vrcnc4OVVMLWFZR2o4ZjdMVUJyRF9WQkZOdkR4LXI2VVBienhmcw?oc=5",
+"src": "Yahoo Finance"
+},
+{
+"type": "regulation",
+"label": "Регуляторика",
+"date": "2026-11-13",
+"text": "Tandem Diabetes Care jumps 12% on FDA clearance for tubeless Mobi (TNDM:NASDAQ)",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdzN3WVpoU1J0QlBaM3dsbUQ3dUVOdlVvUjR5LW12NzVwaVQtbVJQMmVZUFVreFZCRWd2UFI4dlFlY1ZVeUxEMVNEcEN6anJUV3V5ZjVxTHFSYVlWRmQxV1pPUDNXUXVxMzNRUVIxQTB4bVNUVjQtdjdkcUF2STc5NzFvNzdlbnFCX3VFS3JZLVUtaHBkMGpuTmZTMGFOcTdsZnNpQ1FFcGFYcFNHWEYw?oc=5",
+"src": "Seeking Alpha"
+},
+{
+"type": "regulation",
+"label": "Регуляторика",
+"date": "2026-11-13",
+"text": "Tandem Diabetes Care wins FDA clearance for tubeless Mobi set worn up to 7 days",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVE5ucUpNdi1hNU8zSjB6bnBQRWNGa3VIQmd6cnh5NGltTTg4UFo5RV9TTVlRLWJPcUxmRUtMYk1vWnl4dk82UXByZHJIekpzMDRuR0VjRDVFNGx6d2dSOGJPel96QlF6QUJoTC16WUIwaWZ3Q0t4dXc2bFRGUHVrdTVkRTN3QVNLWGdxalZFTmU?oc=5",
+"src": "Mugglehead Investment Magazine"
+},
+{
+"type": "regulation",
+"label": "Регуляторика",
+"date": "2026-11-13",
+"text": "Tandem Mobi Now FDA Cleared as World’s First and Only Tubeless AID System with up to Seven Days of Wear",
+"url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNHZDckNXSGNqTzhVNnVudWFadmRmU0JHOUY2Q1lHNk0xVmVRRU1xZnpRZGdVbVp2eW9SblRqcmRxRWU4WndIWjVFd3k0SXhhRmlkcE01aFF3NEZLdTh5YTNxSUg3X0FCaUlEeGxXczBGdWhENXQ4NFI2RW5RcmtNSEh2bFRaRmVsLWRRaEJEdXBhUDNhZU1oQ2M5bUVja1FqVkZ3OTVJbDAzY3o0VUctUlF5Y0xrMTN2M3hpNzQ4VWRablZTSzRma0tnZGZNaVN0Ul84OVlaLS1vWXhyaU54YmphcmpkVU1iUnlKRkhSS2g?oc=5",
+"src": "Business Wire"
+},
+{
+"type": "regulation",
+"label": "Регуляторика",
+"date": "2026-11-13",
+"text": "Tandem Diabetes Care receives FDA clearance for tubeless insulin delivery system",
+"url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTmZ5Z19GcGtrYWVVQ3dIZUxMMld0QzlIWllFUllQSU1SbVBVV1U0VW85MzhJU0M4RXJ6cUxfdnNxSmdNakd2ekhteGg2ZGJPUFV3QjBnVHlyaE5vNHQyTWt1cFdmb3Y5NkV2cXNCLWxrTENwN2drWUdjbU9BQ1FaUnpRS1JBMDNKbjZ4RE9ldmpCTnpQa1M0Q1RhcDNMd3FuMnJTaVpWVGhFX0VhOGU5RWJrVmQ1UU9NWFFpVk1pUVZ3cC1RX0J1YUxSNV9ueU1xU3c?oc=5",
+"src": "Investing.com"
+},
+{
+"type": "regulation",
+"label": "Регуляторика",
+"date": "2026-11-13",
+"text": "Tandem Diabetes stock jumps 8% on FDA clearance for tubeless pump",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNTk5dXdrU3NKN3EyOVNZY3FtZ3ZMYW42OWpwSmNDRlMycF9JQnlYSWFvMlpjSDBYeEFjOWhxUEF1Q2N3c2NFcjBPc21XU0xqUS0yMzBvQnVCOU9WdDVSTGpUaWlkNmRLbEVoUjkydHhNODNBejRnRlBTY3AyX2VYZFVzREc2MW5Rb0tvMGt3OEVrT2d2akxwUGdMc09tMlI4M1pqeDhQclJ3MV81QUJRdDFZMTRhNFg1aVIyRkNB?oc=5",
+"src": "Investing.com"
+},
+{
+"type": "regulation",
+"label": "Регуляторика",
+"date": "2026-11-13",
+"text": "Tandem’s FDA Clearance Of Tandem Mobi Tubeless Sets Up Competitive Race In 2027, Analysts Say",
+"url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQMmpxTmRZSVE4ekNybUpvT1ZTZXFuSktUU0pvcUZIUEJXM0tSNVl5QTF3c3Z3ZndHT0JpNkttXzIxRmNYZnJ0TGtDTHZTZkYtSFFGbXVEZWVteTNsSjlkbk9NeHJfbnVqaktIZ1N3T1hJTGNYeWlPZzV5cGJJQkhOSnVsU1MwQ0JpNlBBcThfemo3clcxekFxTF9iM3kwZk0zQURoQnJDRWI0X3JhMTZMRElqQi1EUV94SkM3ZG8wVFEyT09pSGMxWlNJYTM3OUgxeVVQZTE2czVwck96YjV1X3F2VTFleHZFU1A5MFRDTVZfMnM2RmgtZFNXVGtsNGlWTVJ5Yi1MMlRGQmdyMVpCb3dsUFRwMzlpcTlBSEk2d0NlX2tMQ1hDMzViNVNLem5vcGZhOFQtdElya2x5LUM4?oc=5",
+"src": "insights.citeline.com"
+},
+{
+"type": "regulation",
+"label": "Регуляторика",
+"date": "2026-11-13",
+"text": "Tandem’s Mobi pump wins FDA clearance for 7-day tubeless wearable set",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdXhqU1RfZEMteURBSlFPODB3NElMSFN1RENISUlZSmhhejhaV0lFLWNfOGQ4RTZyWEl3aGhMWnp5eVBqUk4wb1FoTU1FQkFxRUtVdHh4Q2VpQnQyN0RIV1BMdERYV0lJUTNGbTdBYnhkc1VrTHJsZEpjdWRfMnk4NTU3aXQzcmRaMWZMY3hiZzhDSk4xT0s1ck5aU2ZCLTNJT1ozSHVWWHZoQQ?oc=5",
+"src": "Drug Delivery Business"
+},
+{
+"type": "regulation",
+"label": "Регуляторика",
+"date": "2026-11-13",
+"text": "Tandem Wins FDA Nod for Tubeless Mobi Pump, Shares Climb 8%",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vektRLUJJYWE1cTdERHFlV3dZM3I5Z3BFNF9Qakx2Z2Y1T2JPVk5qUzVyeWxDT1F2N2thdlM4anVsTTdzVDU4ai1NNkY3VDhqeUg3Y0w3ZDNfLUR4N0FFWGhXeC1MN20yVXhsVDdxVGpKRFZfeVE?oc=5",
+"src": "BigGo Finance"
+},
+{
+"type": "fda_recall",
+"label": "Отзыв",
+"date": "2026-11-13",
+"text": "Is Tandem Diabetes Care (TNDM) Undervalued Following Its Mobi Pump Recall?",
+"url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOc1lOSDZDQ25CNERLRzJDdkd4Q0lKSXpqdFdheVJUanBPU2pHcHhxSVI5NTBvRGR6RE9pQzlDNW5MOTJscUItTExOUGw2MUhrejlyS2F0N2s4MUlxQVNkZk9BV3Izb1ZRZjJtNU9heXl5M292M2Y3YndpRjQtaHExMjQtT0RKMTMzYUpMbFpXZUtCbHZKMDhkTXNwWFp1eUlYWDVaREo5OEV6VHlJMHRDQ2lSUjNiMjhrN0tpV2w2MnRYLWJQVWZpT2NQSEJpekFCbkwzVEtxbw?oc=5",
+"src": "Simply Wall St"
+},
+{
+"type": "fda_recall",
+"label": "Отзыв",
+"date": "2026-11-12",
+"text": "More than 80,000 insulin pumps recalled due to safety risk—patients should follow latest instructions",
+"url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOb2RBc0xYRVhCMGNoeXBVTTB0X1k3V1U3RGV3ZUZGaFZNdnlIQWxfbGF3T2RBLWF6N3hvZDZBeTl6NlRIdGotWTd5QmxZbzlnOXVxTVVDSmNieW9ybTJLQkh0QXYtTHo2LUZndzhSTmJReVhDTFBtSnFaZ2V6U1dmWWhjQndoQzJnVHFDX3E0eUFqbnp6V3lFM3NwTFJ3cU5JSC1iVlExa2lKVFBTczVUd0QxdE9SaXRfQjA5Q1R6aklCc042MGtHcVlnR19OYWJPMVNNWXpXbXBwMktWQXpJUkgwOThDbWNmUlRkNXdJdVh2b0E1VGU3QUkxWE9IN0RJWDZISkRZdXJZUkREV0hBRQ?oc=5",
+"src": "Cardiovascular Business"
+},
+{
+"type": "fda_510k",
+"label": "Новый 510(k)",
+"date": "2026-11-12",
+"text": "K261816: Tandem Mobi insulin pump with interoperable technology",
+"url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261816",
+"src": "openFDA"
+},
+{
+"type": "fda_recall",
+"label": "Отзыв",
+"date": "2026-11-11",
+"text": "Tandem recalls Mobi insulin pump, reports 230 adverse events",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPODYxcWJjTFNLZjJlY1NocHExVEJUcHJBbEJQUW9TeUdYOUZ6YlFNRGFTb1JnZWlGeTBJeHdrOFpTb3Bkd09hNHBkTURydlo3M0h3X1p0Q0NFU0pxVF94SVVyRTZBbVIzSTZENlhHbDhqSVI3VDBpcDBkOEtFMnZLLTFrQ08yRTc2Ym9yMGotTWw5aEFkaHdYTWF1eUUzd0QwQVE?oc=5",
+"src": "MedTech Dive"
+},
+{
+"type": "leadership",
+"label": "Смена руководства",
+"date": "2026-11-09",
+"text": "Tandem Diabetes names former GE HealthCare exec as president and CEO |",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONjFsWXhIYy1McnBFUGJfZF9UMHJBcmF6ZVlINU5ZTVdIcWl4UF9TQ1cwUVNrbFZ2eko1YnViSEd6Z1B2V2JnWXJSYTZfb3FhQ0dqVHVJdGpPZWpUQWlHX0tOZVJKbHpwRGhEM1R1WGl5ekhRTkVZemRVY0F1ZG4yMTJlSmVzSlJKTHd5Q2tVS0lWZEpQVnZWN0xnUzlxTnplOVE?oc=5",
+"src": "HME News"
+},
+{
+"type": "leadership",
+"label": "Смена руководства",
+"date": "2026-11-06",
+"text": "Tandem Diabetes Care names next CEO",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZVJteXJzeVloVzJqN1JXMU1aOWxWSXBGdXgwMmpEdGljdGtGM3dha0Q3VXh6RnJPMGhacFEtWTZTOEw1NHBDZHBjb3ppdVBWd0Rna2dpdkV3QVhSV1l3d0w0NXlFY3gzaDY1UTdpS1hCb2RfOVdfd0VOeGFGZndUT1BR?oc=5",
+"src": "MedTech Dive"
+},
+{
+"type": "funding",
+"label": "Раунд",
+"date": "2026-11-06",
+"text": "Mizuho raises Tandem Diabetes Care stock price target on Q3 beat",
+"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYjEwbkpLTjI1bEdRSXF4MUhGc3QydDhOalhORXN5d1dvQVRMQUhENlVfbndxLUZTXy1WZHMyT2pSdml2Z0dfdk5CTkZTNVhWNVVZX0JYemN1bm9HWEZSTkNEUkhsQS1jRkdWbTlrVWNRRzJjTUY0ZzhTOXdTOEd2dWJESGJ3OHV4cnZVRXc1Mjl0dF9rSTh0MjdvSUwtY3lOSDBBR0QwRlpoUmxiWTVQbXZ0LWdtY0F3QkdyOGpTbzc2dw?oc=5",
+"src": "Investing.com"
+},
+{
+"type": "leadership",
+"label": "Смена руководства",
+"date": "2026-11-05",
+"text": "Tandem Diabetes Care names successor as CEO Sheridan retires",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNblNSbW00ZEoyS214WnlWa1pRYXFoYTJPWXppSGg5dW9tV016TkNaMVdzWUZzVmFxOHhya3AxUWtUOThIUUxBUE1LaEFzb3Z4Z1FkLTAtS2J5OVd4aDRuVUVObHFDTUNZWHJjMmFHdGU5TVZHQnJqN0s4Z0hpS1ZKVEMwUWZfQU45LVd4SEhOXzNRaXFIUWV2eU9pZWp2Qnc?oc=5",
+"src": "Drug Delivery Business"
+},
+{
+"type": "leadership",
+"label": "Смена руководства",
+"date": "2026-11-05",
+"text": "Tandem Diabetes Care Names Jeannette Bankes as President and Chief Executive Officer",
+"url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSWdNamJhZTJOZW0zQXl0MHhIeHNrbGpSTFlhT05wN21aTTlLYmVxQ1Nmb0phemNNZG5OT190dG44bzJYVHh6UHJwSjJwaE5VLTJEWC1sSHY3dFc0UXZGM2NDTXRVMGpFaVRRM29zVGdhczczRVMtSk1ZQ0FaTzNURENXWkh1MkNtcXNXNEpvU0ZZcEhnOHlkeXVLd2NTQXlsVmhzOVVoajZZMU9pUzFCMGNNenZlQ29CYkVUTlhGN2ZpQ2NkVC1sWGRmbDFQSE04VjZMSk1yV0M?oc=5",
+"src": "Business Wire"
+},
+{
+"type": "leadership",
+"label": "Смена руководства",
+"date": "2026-11-05",
+"text": "Tandem Diabetes names Jeannette Bankes as new CEO",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbzE3RnJMTVNwdjlBZEM4MnFhMGVyOE1TYTY5dUFEUE4yZDAwRU5ObW1NNkRIY0tRRE96QmYwOXRVY0JHeHQtMFJLaUI1eEFqUE9acU53MVR4ZXdWbmRKVEVJanlFQmxSUXNyd0g4UDV4dEc4SnhaTHVNQWZ2cy1QVTZxTmM1WU1hLU0zdm96X18wYzZsaTJJTXl0SnYzSFdHV0MxUDEwVUtOUQ?oc=5",
+"src": "Investing.com"
+},
+{
+"type": "fda_recall",
+"label": "Отзыв",
+"date": "2026-10-13",
+"text": "Отзыв Z-0437-2027: Tandem Mobi Insulin Pump with Interoperable Technology (with Android Tandem Mobi Mobile app)",
+"url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=223287",
+"src": "База радара"
+},
+{
+"type": "fda_recall",
+"label": "Отзыв FDA",
+"date": "2026-10-13",
+"text": "Z-0437-2027: A software defect in the Tandem Mobi mobile application for Android (versions 3.5.4, 3.5.2.2, and 3.5.2.1) in which the immediate ( Now ) portion of an Extended Bolus is incorrectly reduced to 0 units",
+"url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=223287",
+"src": "openFDA"
+},
+{
+"type": "fda_recall",
+"label": "Отзыв FDA",
+"date": "2026-09-23",
+"text": "Z-0316-2027: Tandem Diabetes Care, Inc. ( Tandem ) has identified that certain Tandem Mobi insulin pumps may generate false-positive occlusion alarms when no actual insulin flow obstruction is present. Investigati",
+"url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=222734",
+"src": "openFDA"
+}
+],
+"errors": []
+},
+{
+"name": "Intelerad",
+"signals": [
+{
+"type": "fda_recall",
+"label": "Отзыв",
+"date": "2026-11-05",
+"text": "Cybersecurity vulnerability prompts recall of popular PACS software",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR014VnZrMzhmNE9BX3VMdUl5bmNoa1RuTTBWeHZXVGRmQ3R5T0lPWGxVaVJLcVFCemI5a1kwMG9uc0lpV2JiOS1ITGl0Yy1Gc0M1QmpSNEZOcmVlSGtQamtkRUJpMHN3RURMREZwcW5WYVJYMl9keGxYTEl0bmlpakJucldGMllyRjZ5T3pXaVJVVHd0eTRuWDRvU0JjRXNlUGJQQjRRMWdxT2R2ak1SUEpEV1AzSUVwR29iQUtrSHUyVVk?oc=5",
+"src": "Radiology Business"
+},
+{
+"type": "leadership",
+"label": "Смена руководства",
+"date": "2026-10-27",
+"text": "IntegriChain Appoints Chris Hare Chief Revenue Officer to Accelerate Biopharma Growth",
+"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVnVDUDA0eHhta0NBZ3ZPdXU3cFpQNnVUYkpyd0paSDl2aUhTdWtjSnpLNFcyQWp6Ylc5Nm43VmZmUXJrMHdKSnJqbkEzT1owTFo5MkVUV1NYRUNZUXRfMlQzdFctSkVPZmpkUVVUcmtQOXVQX3MtYVJYVGI0ODhsNUdJbVJwaUZiV2ZUemZhckY3VDlUS3JkNGVPQnQxUG5ReDJ6aDR5NjBISTl0R2p1ZWJkaURUUmR6eE5XUG9zekJLQQ?oc=5",
+"src": "citybiz"
+},
+{
+"type": "fda_recall",
+"label": "Отзыв",
+"date": "2026-10-21",
+"text": "Отзыв Z-0527-2027: Ambra PACS (InteleShare)",
+"url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=223805",
+"src": "База радара"
+},
+{
+"type": "fda_recall",
+"label": "Отзыв FDA",
+"date": "2026-10-21",
+"text": "Z-0527-2027: Two issues affect certain versions of the software: 1. Incomplete study duplication, and 2. Incomplete image archival. Either issue could result in a reader acting on an incomplete examination, which ",
+"url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=223805",
+"src": "openFDA"
+},
+{
+"type": "fda_recall",
+"label": "Отзыв",
+"date": "2026-10-19",
+"text": "Отзыв Z-0526-2027: IntelePACS, software application versions:",
+"url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=223627",
+"src": "База радара"
+},
+{
+"type": "fda_recall",
+"label": "Отзыв FDA",
+"date": "2026-10-19",
+"text": "Z-0526-2027: Software issue which may delete studies outside of defined deletion criteria",
+"url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=223627",
+"src": "openFDA"
+},
+{
+"type": "ma",
+"label": "M&A",
+"date": "2026-10-05",
+"text": "GE HealthCare to buy Sofie Biosciences for $945 million to strengthen radiopharma business",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ0NhM3g3bk1HUC1NZE5sTGc3ZEZVd0kydldOSmxMamIyYm1fQ0xJaHJjZ0pzSE9YbDdiZE1ZakdiNGNEMXFDdEFPdUxJbmhITVJhZFFPZW4wTVlmUy11Y3luQlRyRG9QQVF1aEJCVV9jZHpKS0h1Z2F5X2R2THprV0hBWHlqclhoSGlSQ0dKNDdKNlVNNlM3bm5Id1JEMFoyRDhYZS1GODlna2lLWTFJbWdqX05tRmPSAbwBQVVfeXFMUDQtVGxzNnlXbGFRUXFMaW85X3RpRjBoTUlPbk5sdTlIV19qTGFHRTVYaXo4RFY0ZnNBM3VJSE5WRUxWWW44SkhuOHAyWi1XdUdtRHdBbzJVelJQVmNvNnRhMjRlX3RESWxaaWdCVjJmaEg5MTk3XzlNRjlmMUYwOFBYd1BCbWkwcm54dkNvSFFsbEZ2MVR0QnhuUGt0VlI1V0Z0T1RvbGozVHlTRXZQY2VVQUdLaWk0Ri1XMmM?oc=5",
+"src": "CNBC"
+},
+{
+"type": "cyber",
+"label": "Инцидент / уязвимость",
+"date": "2026-09-10",
+"text": "Отзыв Z-0357-2027: intelerad IntelePACS software",
+"url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=223113",
+"src": "База радара"
+},
+{
+"type": "fda_recall",
+"label": "Отзыв FDA",
+"date": "2026-09-10",
+"text": "Z-0357-2027: A cybersecurity vulnerability has been identified in the software that could allow a malicious user to take over an administrator session, delete or modify image or study data, or lock legitimate user",
+"url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=223113",
+"src": "openFDA"
+},
+{
+"type": "fda_recall",
+"label": "Отзыв",
+"date": "2026-09-05",
+"text": "Отзыв Z-0186-2027: IntelePACS, InteleConnect Portal/Tech Portal Versions PACS-5-1-1-R102, PACS-5-2-1-R93, PACS-5-3-1-R83 through R128, PACS-5-4-1-R66 through R",
+"url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=222843",
+"src": "База радара"
+},
+{
+"type": "fda_recall",
+"label": "Отзыв",
+"date": "2026-09-05",
+"text": "3 software-отзыва, в т.ч. IntelePACS InteleConnect (Z-0186-2027)",
+"url": "https://api.fda.gov/device/recall.json?search=root_cause_description:%22Software+design%22+AND+recalling_firm:%22Intelerad%22&limit=5",
+"src": "База радара"
+}
+],
+"errors": []
+}
+]
+}
