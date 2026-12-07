@@ -1,53 +1,53 @@
 {
-"updated": "2026-12-07 14:59 UTC",
+"updated": "2026-12-07 15:04 UTC",
 "sources": {
 "openFDA recalls": {
 "found": 85,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 14:59 UTC"
+"checked": "2026-12-07 15:04 UTC"
 },
 "openFDA 510(k)": {
 "found": 34,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 14:59 UTC"
+"checked": "2026-12-07 15:04 UTC"
 },
 "CISA ICS": {
 "found": 60,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 14:59 UTC"
+"checked": "2026-12-07 15:04 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 116,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 14:59 UTC"
+"checked": "2026-12-07 15:04 UTC"
 },
 "NIH SBIR": {
 "found": 1,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 14:59 UTC"
+"checked": "2026-12-07 15:04 UTC"
 },
 "SEC Form D": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-07 14:59 UTC"
+"checked": "2026-12-07 15:04 UTC"
 },
 "TED awards": {
 "found": 115,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 14:59 UTC"
+"checked": "2026-12-07 15:04 UTC"
 },
 "Google News": {
-"found": 196,
-"new": 2,
+"found": 195,
+"new": 1,
 "ok": true,
-"checked": "2026-12-07 14:59 UTC"
+"checked": "2026-12-07 15:04 UTC"
 }
 },
 "errors": [
@@ -3735,6 +3735,24 @@
 "firstSeen": "2026-12-07"
 },
 {
+"id": "news:qiz-security-raises-19-million-series-a-promising-better-enc",
+"company": "",
+"seg": "fintech",
+"icp": "FIN-1",
+"signal": "funding",
+"date": "2026-12-07",
+"detail": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmh4LWg3Smd3Yi05Z2phS1hqNFJ2eGhqeUU4UmxvRjFWcnF2ZHZlOEJIQXI4ZnVfWEJQU3paM3V2Uy14YVZzZmJaTmVGUjVvVTBZQnRXbm4xNGR4akhpWnRFaFQzRzRnZTJ0YmVmRWV3aGZNbE9uZzUyVlZINU8wS3cxX010ZjhLR1lseDJJNzhYeGlhMU5HejhxNlBWQ1hKUUxxR0VDaUlVcTdLdlVCd3c0ZVB6OWxpVjJsVEFLaWVqaXRwM0NLMw?oc=5",
+"angle": "Свежий раунд: платформа, данные, ускорение роадмапа",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "TechCrunch",
+"firstSeen": "2026-12-07"
+},
+{
 "id": "news:espresso-ceo-says-pqsb-could-move-99-6-of-bitc",
 "company": "",
 "seg": "fintech",
@@ -6842,14 +6860,14 @@
 "signal": "partner",
 "date": "2026-12-01",
 "detail": "The Access 4 Learning (A4L) Community Expands Team with Two New Positions: Deputy Director and SDPC Registry Developer",
-"url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOdGszTmRKNk81NkpmZkltV0FCeTBvZHhUa3hKTmZLWFotMWJaZmtvMmRRb19maHRaWWs2M0xsd0tkT0ZVNkRJTHJ5TDllcGhQWXRGOWE5NGtHTHNrdHE2TzhIajRhYVpTcEJRWldHUG53TXc4WnNDX1N3dDRrWEhxcGpSb1NJSG5ZNVdMdlByaE5mZm1VbUQ3Z2FORzBFVXNfUUFQbDdVaHlVSFJlZW50UWNxSVpEUnJJcE9uNmRVakZKVC02TzNDQlYtcGd4S3NSNFIyNk1zelFhYmF3UUU4d3VzdGU4ZHloRXdLWTM0Z1dDbm4xNzVvVjk3aW4wQzh5cUU3Z3FMMDJFUQ?oc=5",
+"url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQc3JKZ3Vicm1qcmt5cUF6MHZrV3lNTmZKdXdKRTJ6enUwekgyZVdyNjBIQnhHYjcxeWNGSUM4SzJOZEE4aGFWY3dXbTVrUmdsU2lTVU5LbnZTcWRIbDVVTDI1Nkd3T3lFOU5GR2lWbDY4bFVuZUdhbGlxTEtiN2pqUlVMaHRxdzZJZnBDLVkwb0FrUm04eW9aaUN3MDl0ZDNiUnFWNzR1dGd5dG5IZEEwZmwzTUNZZnluaHkwZVlPdGJGSWlTLUY2WDMtQl9UMDRMRHZjSFZKdmw2RFZJV25ZZmVFbGZleXEyMTFlOWc3OGlTS0RpZThGM3dDNHZGcVU?oc=5",
 "angle": "Агентство растёт быстрее штата: аутстафф и white-label команда",
 "score": 48,
 "size": "",
 "source": "news",
 "auto": true,
 "news": true,
-"domain": "Daytona Beach News-Journal",
+"domain": "Cincinnati Enquirer",
 "firstSeen": "2026-12-07"
 },
 {
