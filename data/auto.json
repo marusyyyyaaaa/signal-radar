@@ -1,53 +1,53 @@
 {
-"updated": "2026-12-07 14:58 UTC",
+"updated": "2026-12-07 14:59 UTC",
 "sources": {
 "openFDA recalls": {
 "found": 85,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 14:58 UTC"
+"checked": "2026-12-07 14:59 UTC"
 },
 "openFDA 510(k)": {
 "found": 34,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 14:58 UTC"
+"checked": "2026-12-07 14:59 UTC"
 },
 "CISA ICS": {
 "found": 60,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 14:58 UTC"
+"checked": "2026-12-07 14:59 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 116,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 14:58 UTC"
+"checked": "2026-12-07 14:59 UTC"
 },
 "NIH SBIR": {
 "found": 1,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 14:58 UTC"
+"checked": "2026-12-07 14:59 UTC"
 },
 "SEC Form D": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-07 14:58 UTC"
+"checked": "2026-12-07 14:59 UTC"
 },
 "TED awards": {
 "found": 115,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 14:58 UTC"
+"checked": "2026-12-07 14:59 UTC"
 },
 "Google News": {
-"found": 195,
-"new": 5,
+"found": 196,
+"new": 2,
 "ok": true,
-"checked": "2026-12-07 14:58 UTC"
+"checked": "2026-12-07 14:59 UTC"
 }
 },
 "errors": [
@@ -5695,6 +5695,42 @@
 "firstSeen": "2026-12-07"
 },
 {
+"id": "news:lg-electronics-unveils-commercial-display-with-built-in-ipmx",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "product",
+"date": "2026-12-03",
+"detail": "LG Electronics unveils commercial display with built-in IPMX receiver",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aanZvZDNISkxNZnMwTlc0RHFUc3dEQW43eVdoUFViWlBBTklmZVRnUUNabHJkek5XT2tuejktSENFUUFwTTBBalF1MW90LXIzWjZsWWsxd2FoeVk3SUxDcU5hZl9yRWp3TVdEdU1QMmYxZWlfUFNKUkFB0gGOAUFVX3lxTE5MNVZVQTJDcDVrN3FpQnpIYWM2bkprX05vSnNYY1JHa3ZYdGR5OGIzRXloV0xWQmR2cld1Y0xaWTZyUlNvYWZfTWxINUhXc0NfWHByT2RUTWlnTmE0UDI5QWxfZDd1WW1MYmFvemVIWmk3cVI3cE10UVFZV2hxY1VwNzJVV0hQUTNJcWlBWEE?oc=5",
+"angle": "Новый connected-продукт: firmware, Qt-экраны, OTA, fleet telemetry",
+"score": 50,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Chosunbiz",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "news:government-s-fof-2-0-backs-another-vc-firm-sidbi-anchors-247",
+"company": "",
+"seg": "partners",
+"icp": "PRT",
+"signal": "funding",
+"date": "2026-12-03",
+"detail": "Government's FoF 2.0 backs another VC firm: SIDBI anchors 247VC's Rs 200 crore seed fund",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaUxHTVVRdzlib0RIcDBscDBmYnZob3lTdlFmQTc0SkVhWF9IVkVMUTlaRVZLWWtibXRJOHEyUTQ0ZGpyVjVxaGtlRHpTZE44Z0lVOUtlN0ZBN1RNZ2kydHlxXzdZVkNnVVVQZVdCQW8tTmt2M1QzNkVzOFJKRUxMeU1XWmpiX1Q3NVphOWdVXzZrdkxQbmRfbURNT3VaSXYtYWlOY2NxUTJrQlVXRDFKc2RhcHk1blowWGZieWNJSlJJQVZ6eWpr0gHHAUFVX3lxTE5pTEdNVVF3OWJvREhwMGxwMGZidmhveVN2UWZBNzRKRWFYX0hWRUxROVpFVktZa2JtdEk4cTJRNDRkanJWNXFoa2VEelNkTjhnSVU5S2U3RkE3VE1naTJ0eXFfN1lWQ2dVVVBlV0JBby1Oa3YzVDM2RXM4UkpFTEx5TVdaamJfVDc1WmE5Z1VfNmt2TFBuZF9tRE1PdVpJdi1haU5jY3FRMmtCVVdEMUpzZGFweTVuWjBYZmJ5Y0lKUklBVnp5ams?oc=5",
+"angle": "Новый фонд: партнёрство по командам для портфеля",
+"score": 50,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Indian Startup News",
+"firstSeen": "2026-12-07"
+},
+{
 "id": "ctgov:sonova-ag:nct07959523-evaluation-of-a-he",
 "company": "Sonova AG",
 "seg": "healthtech",
@@ -6806,14 +6842,14 @@
 "signal": "partner",
 "date": "2026-12-01",
 "detail": "The Access 4 Learning (A4L) Community Expands Team with Two New Positions: Deputy Director and SDPC Registry Developer",
-"url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQc3JKZ3Vicm1qcmt5cUF6MHZrV3lNTmZKdXdKRTJ6enUwekgyZVdyNjBIQnhHYjcxeWNGSUM4SzJOZEE4aGFWY3dXbTVrUmdsU2lTVU5LbnZTcWRIbDVVTDI1Nkd3T3lFOU5GR2lWbDY4bFVuZUdhbGlxTEtiN2pqUlVMaHRxdzZJZnBDLVkwb0FrUm04eW9aaUN3MDl0ZDNiUnFWNzR1dGd5dG5IZEEwZmwzTUNZZnluaHkwZVlPdGJGSWlTLUY2WDMtQl9UMDRMRHZjSFZKdmw2RFZJV25ZZmVFbGZleXEyMTFlOWc3OGlTS0RpZThGM3dDNHZGcVU?oc=5",
+"url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOdGszTmRKNk81NkpmZkltV0FCeTBvZHhUa3hKTmZLWFotMWJaZmtvMmRRb19maHRaWWs2M0xsd0tkT0ZVNkRJTHJ5TDllcGhQWXRGOWE5NGtHTHNrdHE2TzhIajRhYVpTcEJRWldHUG53TXc4WnNDX1N3dDRrWEhxcGpSb1NJSG5ZNVdMdlByaE5mZm1VbUQ3Z2FORzBFVXNfUUFQbDdVaHlVSFJlZW50UWNxSVpEUnJJcE9uNmRVakZKVC02TzNDQlYtcGd4S3NSNFIyNk1zelFhYmF3UUU4d3VzdGU4ZHloRXdLWTM0Z1dDbm4xNzVvVjk3aW4wQzh5cUU3Z3FMMDJFUQ?oc=5",
 "angle": "Агентство растёт быстрее штата: аутстафф и white-label команда",
 "score": 48,
 "size": "",
 "source": "news",
 "auto": true,
 "news": true,
-"domain": "Cincinnati Enquirer",
+"domain": "Daytona Beach News-Journal",
 "firstSeen": "2026-12-07"
 },
 {
