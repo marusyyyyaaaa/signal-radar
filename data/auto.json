@@ -1,59 +1,66 @@
 {
-"updated": "2026-12-07 15:18 UTC",
+"updated": "2026-12-07 15:20 UTC",
 "sources": {
 "openFDA recalls": {
 "found": 85,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:16 UTC"
+"checked": "2026-12-07 15:19 UTC"
 },
 "openFDA 510(k)": {
 "found": 34,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:16 UTC"
+"checked": "2026-12-07 15:19 UTC"
 },
 "CISA ICS": {
 "found": 60,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:16 UTC"
+"checked": "2026-12-07 15:19 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 116,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:16 UTC"
+"checked": "2026-12-07 15:19 UTC"
 },
 "NIH SBIR": {
 "found": 1,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:16 UTC"
+"checked": "2026-12-07 15:19 UTC"
 },
 "SEC Form D": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-07 15:16 UTC"
+"checked": "2026-12-07 15:19 UTC"
 },
 "TED awards": {
 "found": 115,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:16 UTC"
+"checked": "2026-12-07 15:19 UTC"
 },
 "Google News": {
 "found": 418,
-"new": 215,
+"new": 7,
 "ok": true,
-"checked": "2026-12-07 15:18 UTC"
+"checked": "2026-12-07 15:20 UTC"
+},
+"Clutch partners": {
+"found": 0,
+"new": 0,
+"ok": false,
+"checked": "2026-12-07 15:20 UTC"
 }
 },
 "errors": [
 "sec idx 2026-12-07: HTTP Error 403: Forbidden",
 "sec idx 2026-12-04: HTTP Error 403: Forbidden",
-"sec idx 2026-12-03: HTTP Error 403: Forbidden"
+"sec idx 2026-12-03: HTTP Error 403: Forbidden",
+"Clutch partners: секрет CLUTCH_PASS не задан, мониторинг партнёров пропущен"
 ],
 "items": [
 {
@@ -3875,7 +3882,7 @@
 "source": "news",
 "auto": true,
 "news": true,
-"domain": "Bloomberg.com",
+"domain": "Bloomberg",
 "firstSeen": "2026-12-07"
 },
 {
@@ -4326,6 +4333,24 @@
 "auto": true,
 "news": true,
 "domain": "Idéal Investisseur",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "news:sarwa-raises-40m-in-series-c-funding-led-by-portage",
+"company": "",
+"seg": "fintech",
+"icp": "FIN-1",
+"signal": "funding",
+"date": "2026-12-07",
+"detail": "Sarwa Raises $40M in Series C Funding Led by Portage",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObFhCOUl1M0xQd0tCVi1zNDM1UHg5ZF81YVd6Z0RHV0dPMUt6bHR5emhrWEQ2dkRuNHNHOWVPTWl1aW5Ua01EWFY1Sk9iYjZZZWtjRGdaS3NBZUFVQ3ZyY1FTREwtSkNsUERJZDBUX3owMUNSRXhZaUpEd00wRWNibGhncnJsQkhnOXB4VzN3RXI?oc=5",
+"angle": "Свежий раунд: платформа, данные, ускорение роадмапа",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "KARV Tech Insider",
 "firstSeen": "2026-12-07"
 },
 {
@@ -4816,12 +4841,12 @@
 "id": "news:full-list-of-israeli-high-tech-funding-rounds-in-2026",
 "company": "",
 "seg": "healthtech",
-"icp": "HLT-1",
+"icp": "HLT-3",
 "signal": "funding",
 "date": "2026-12-05",
 "detail": "Full list of Israeli high-tech funding rounds in 2026",
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hV1d2c0FZTk5qeF85dGpPZE95SndRQVhRRTJySkh6NjJwNklHenJzNHFKSGlodUJndy0ydzBobVYycGt3TUxHZ1k1VC0zcTI5OVdOOXhhN0JOTWpiaTJFeEpvM24yeGs?oc=5",
-"angle": "Свежий раунд медтеха: embedded, companion app, FDA-киберпакет",
+"angle": "Раунд в life sciences: data platform, пайплайны, workflow automation",
 "score": 53,
 "size": "",
 "source": "news",
@@ -5026,6 +5051,42 @@
 "auto": true,
 "news": true,
 "domain": "Reel 360 News",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "news:standard-chartered-customers-report-app-and-ussd-outage-as-b",
+"company": "",
+"seg": "fintech",
+"icp": "FIN-1",
+"signal": "outage",
+"date": "2026-12-05",
+"detail": "Standard Chartered customers report app and USSD outage as bank issues update",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdDYxWmFFbjZQYmZiM0pISHE4ZVRlN1ozY3pDeEJMeXJMZXo0aGxFNnNjSF92d09FVTV6T1VZNGU5UTJFbHZYeVVIMk1jYXBFcmJPTHJvTjZNVGVPek8yYVZUTTlwVWF4ckJkbG9BSGh6UkZzOXNRNUtabmxqZkxEOVNRZS1IdjJIOHlhOTNXNTFaTnFfb2ljM1VKbWpuVEVmdkZNZzNRTEhCTjJTeEJFZTFrOVM?oc=5",
+"angle": "Сбой: аудит устойчивости и модернизация",
+"score": 53,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "People Daily",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "news:scarlettgroup-ransomware-group-victims-leak-site-ttps-iocs",
+"company": "",
+"seg": "healthtech",
+"icp": "HLT-1",
+"signal": "breach",
+"date": "2026-12-05",
+"detail": "ScarlettGroup Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRXFOcHV5dk9LYzZHNDB2aDhnQ2Zyc0NKLUFpQjA4cE04RXJoSk00NmQtbXlfaFhTY2NXeXhINURqS3gzbkd1bXdVUF9ST25Rc05qNV9GRnBTZmgxdFVZd2pIVkYxQWRhQUNQVWtGNXl0UHYtVUJlMzB2cmdISGR6LQ?oc=5",
+"angle": "Инцидент: кибер-аудит, SBOM, патч-процесс",
+"score": 53,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "SOCRadar",
 "firstSeen": "2026-12-07"
 },
 {
@@ -5652,7 +5713,7 @@
 "signal": "funding",
 "date": "2026-12-04",
 "detail": "Exclusive: VC firm Dawn Capital scraps plans for next fund",
-"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40VF96NWk0LW9BZXRFRHJwVXU1LWwwZjAxclhCc1k5RnZ3c25ULUVQQVlvb1ZIZW1VUFlDZjBlNEoyWXhnVlVvbm95d2VTT3RieUd3MWlpaldBTUx1QUJacVMxX3RKM0drVGVYTmhqWTRlNEdaWUE?oc=5",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwejJ2MC1vV19GZl9BMWhUMEhkRjVSVm14c0xMdmZnUktuSkNhVmtwdjJKclk3RUo5Zkd3R3VRR2ZMSFFkX2FKM1IweUtGekQzWEpMekV2MDQxWVd5OGFPVnA3QTRlOVJtZV9ZOE1aWlYwWk5WNzRj?oc=5",
 "angle": "Новый фонд: партнёрство по командам для портфеля",
 "score": 51,
 "size": "",
@@ -9319,6 +9380,60 @@
 "firstSeen": "2026-12-07"
 },
 {
+"id": "news:rbi-takes-u-turn-revokes-rs-5000-deposit-limit-for-all-kyc-a",
+"company": "",
+"seg": "fintech",
+"icp": "FIN-1",
+"signal": "leadership",
+"date": "2026-12-02",
+"detail": "RBI takes U-turn, revokes Rs 5000 deposit limit for all KYC accounts",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM25wT3JUanBqMUJxVjN4LUxzbDdpNlVDazF0b3lqWkpUR19wNnJXUDE3a3R2bFRzbzh0cVR1MnY1VHBkRnFTRGZEUk91SFRZZkVkZUIyWW43YUlPUC1NM2l6MS03ZnN3VUhLcUxsdmtJMktWSU9MeHlFUk1CNDBZNEs1YlM3VW1LMm5zTEJoakUxajZuTGFxcVlsS29yZw?oc=5",
+"angle": "Новый CTO/CIO: первые 100 дней, ревизия платформы и подрядчиков",
+"score": 49,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Elets BFSI",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "news:indusind-bank-soon-to-acquire-bharat-financial-both-ink-pact",
+"company": "",
+"seg": "fintech",
+"icp": "FIN-1",
+"signal": "leadership",
+"date": "2026-12-02",
+"detail": "IndusInd Bank soon to acquire Bharat Financial, both ink pact prior merger",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd05HU0IwTDVkS2JmTV9lVjhNamVWLVdKcmZKRjREd2RUbk5wbzJ4MUpDNUVTbXNOVnRqM29lWHFHMVgxcm12ZjZiTXhlOGYtMWw0U1d0RzQ0c2Y5VzhtUjcxUTRjUTdib1o0alM4aTQyOHlBLTBpOURUQW9oNC14RE5Vcll4NFlRbTN2YjI3cFlHc3ozQmdxMDRhMHgzUDZ3RHJ2T0x3?oc=5",
+"angle": "Новый CTO/CIO: первые 100 дней, ревизия платформы и подрядчиков",
+"score": 49,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Elets BFSI",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "news:lounge-lizard-launches-healthcare-website-redesign-for-healt",
+"company": "",
+"seg": "partners",
+"icp": "PRT",
+"signal": "layoffs",
+"date": "2026-12-02",
+"detail": "Lounge Lizard Launches Healthcare Website Redesign for HealthTrust Performance Group",
+"url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZUlaTmpnc2ZJbGlkUEZuaXl0U2ktUzY2OF8yeF9KNnByWHlWSU96Y1RVdHZEQThSR2d4c1NGZnNmRmVVMHJ6dnRUNjk4dElJRHZUYUtITVN2MTdNWWVpQVdyVDhhTGllUC1WYnN6MTdkX3I2VEZYMHB3cVpYSmVwbnVKUjMtbVdUWFA1RHNSWFFyMGhya0RmTnJ2M2RQSEdtOEhtVmVTN1U2TER4ZENiZ0Njd0ZqNVNfN1pVc191NVpYRDhnbGw2Yl9McjJpbkcyYUhFT3A0NzRUYVRqTWJXTg?oc=5",
+"angle": "Сокращения у агентства: замена людей под текущие проекты",
+"score": 49,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Palm Beach Daily News",
+"firstSeen": "2026-12-07"
+},
+{
 "id": "news:prisma-pay-cloud-backend-and-core-banking-migrated-in-one-st",
 "company": "",
 "seg": "fintech",
@@ -9596,14 +9711,14 @@
 "signal": "product",
 "date": "2026-12-01",
 "detail": "Suntech Launches ST6952 Solar-Powered Asset Tracker for Non-Powered Assets",
-"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTy1kdVFkckdiaUpMbVR3aW1nTW5wNDRBcVd2SHRjVThWbFZxLVNSOVg4d2RkNG13bDM3NjcySjU0dVlfZktlRzJyWTRDWjFyNDN4VHZ0VGFrRzg4d3BaUTJkRW1SMVVvLXJyUW8zV0lKMi1vQnVMcXZOYkNXRGlIX25rcHJiRjh4cy0yRUY2ejJTS2dEUmNmUFhtYjRWeWtkdlBfR0s5X0lFbUU2VHhtcUxIQUdpMnpaY0xOUmY5cXhSOG1lNVJnNWlkOGtvenc?oc=5",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSDgyNFg1WlFxSEJZYmV0MkliVFNtVWQyNEZmMXZlbV93aGpFOFZDTFFDQld4MjlvekkySGRZNmFiOVVYUmRmVi1tY3l4eGFHTHZTVjJPSFVYWmg5N0NDZFF0QWJ4UGxHeGhqQ1FhMWdBR2tWOXRxNjBESVNNQjRkSnc3V3pnRmtveHJoQnpFN09QeGVMNnI5OGloZk4xTE1NUnJWN3V5bWxIRHlGR05vbnYxeWpOR2ZodDBqYkQ1R1Nhb2c?oc=5",
 "angle": "Новый connected-продукт: firmware, Qt-экраны, OTA, fleet telemetry",
 "score": 48,
 "size": "",
 "source": "news",
 "auto": true,
 "news": true,
-"domain": "The Courier-Journal",
+"domain": "Ventura County Star",
 "firstSeen": "2026-12-07"
 },
 {
@@ -10504,6 +10619,24 @@
 "auto": true,
 "news": true,
 "domain": "Yahoo Finance Singapore",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "news:medline-faces-securities-fraud-probe-after-fda-warning-and-s",
+"company": "",
+"seg": "healthtech",
+"icp": "HLT-1",
+"signal": "warning",
+"date": "2026-12-01",
+"detail": "Medline faces securities fraud probe after FDA warning and stock drops",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMzJpd3M0elJlYmFBNGQ5QjVES0pwRVhISjREaTlhSXlYMndkdmxJeHFXelNzcC1wV2JxRkNGTlRRRjU3ZHVmY1E2a2ltRlEwNmZpN1B2ejZzcng4QTZoRW51c0haSEhsNFBOSGxZblZ6ZEQwc2N1M1VmUWsxaVJqVjNlSUR6aWVGLU0tWEl4YkpnUlhOajIxeklyT2MtMUlkMVgxZzlkTzRZY3NzRjBRWUZiWTNHaVNi?oc=5",
+"angle": "Предупреждение FDA: gap review процессов ПО",
+"score": 48,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "scanx.trade",
 "firstSeen": "2026-12-07"
 },
 {
