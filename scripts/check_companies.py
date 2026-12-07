@@ -104,7 +104,7 @@ def main():
     res = []
     for n in names:
         res.append(check(n, days))
-        time.sleep(1.2)
+        time.sleep(3)
     os.makedirs(os.path.join(ROOT, "data", "checks"), exist_ok=True)
     doc = {"issue": int(num), "created": dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), "days": days, "companies": res}
     json.dump(doc, open(os.path.join(ROOT, "data", "checks", f"issue-{num}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)

@@ -509,21 +509,31 @@ def gnews(query, days=7, limit=40):
     return out
 
 
-def news():
+def news(per_run=10):
+    """Google News throttles shared runner IPs: rotate 10 queries per run (all 28 every ~12h), stop on 503."""
     out = []
-    for seg, icp, sig, q, ang in GDELT_QUERIES:
+    n = len(GDELT_QUERIES)
+    start = ((TODAY.toordinal() * 6 + dt.datetime.utcnow().hour // 4) * per_run) % n
+    batch = [GDELT_QUERIES[(start + i) % n] for i in range(per_run)]
+    fails = 0
+    for seg, icp, sig, q, ang in batch:
+        if fails >= 2:
+            log.append("google news: сервис ограничил запросы, остаток перенесён на следующий прогон")
+            break
         try:
             for a in gnews(q, days=7, limit=60):
                 item = lead("news", seg, icp, "", sig, a["date"], a["title"], a["url"], ang, 55)
                 item.update({"news": True, "company": "", "domain": a["source"], "id": "news:" + slug(a["title"])[:80]})
                 out.append(item)
         except Exception as e:
+            fails += 1
             log.append(f"google news {sig}/{seg}: {e}")
-        time.sleep(1.5)
+            time.sleep(20)
+        time.sleep(4)
     return out
 
 
-def clutch_partners(per_run=70):
+def clutch_partners(per_run=35):
     """Partner monitoring: rotate through priority-A companies of the encrypted Clutch base and look for
     growth / capacity signals in Google News. Needs the repository secret CLUTCH_PASS; skipped without it."""
     pw = os.environ.get("CLUTCH_PASS", "")
@@ -553,7 +563,7 @@ def clutch_partners(per_run=70):
                                 f"Партнёр из базы Clutch (приоритет A, {r[c['country']]}, {r[c['employees']]}): предложить аутстафф или white-label команду", 72))
         except Exception as e:
             log.append(f"clutch partner {name}: {e}")
-        time.sleep(1.2)
+        time.sleep(3)
     return out
 
 
