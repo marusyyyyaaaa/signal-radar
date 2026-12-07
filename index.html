@@ -74,6 +74,65 @@ h1{font-size:clamp(40px,6vw,64px);font-weight:800;letter-spacing:-.02em}
 .btn.p{background:var(--hot);color:#0b1433;border-color:var(--hot)}
 @media(max-width:760px){.seg-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
+
+<style>
+.tool{background:#08102a}
+.mtabs{display:flex;gap:6px;margin:18px 0 0;flex-wrap:wrap}
+.mtab{border:1px solid var(--line);border-bottom:0;background:var(--bg2);border-radius:10px 10px 0 0;padding:12px 18px;cursor:pointer;font-weight:600;min-height:48px}
+.mtab[aria-selected=true]{background:var(--bg);color:var(--hot)}
+.panel{background:var(--bg);border:1px solid var(--line);border-radius:0 12px 12px 12px;padding:clamp(16px,2.4vw,28px)}
+.frm{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.frm input[type=text],.frm input[type=search],.frm select{min-height:48px;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:8px 14px;font-size:16px}
+.frm .grow{flex:1 1 280px}
+.drop{display:inline-flex;align-items:center;gap:8px;min-height:48px;border:1px dashed var(--mute);border-radius:8px;padding:8px 14px;cursor:pointer}
+.drop input{position:absolute;opacity:0;width:1px;height:1px}
+.ck{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--bg2);border-radius:999px;padding:6px 12px;min-height:40px;cursor:pointer;font-size:14px}
+.ck input{accent-color:#f7e463;width:16px;height:16px}
+.grp{margin:12px 0}.grp>.m{margin-bottom:6px}
+.res{display:grid;gap:10px;margin-top:16px}
+.cr{background:var(--bg2);border:1px solid var(--line);border-left:4px solid var(--line);border-radius:10px;padding:14px 16px}
+.cr.has{border-left-color:var(--c,var(--hot))}
+.cn{font-weight:600;font-size:17px;margin-bottom:4px}
+.none{color:#7ee08a;font-size:15px}
+.sl{margin:6px 0 8px;padding-left:18px}.sl li{margin:6px 0;font-size:14.5px}
+.btn.sm{min-height:36px;padding:4px 12px;font-size:14px;margin-top:8px}
+.bad{color:var(--hlt)}
+</style>
+<section class="band tool" id="tool"><div class="wrap">
+  <h2 style="font-size:clamp(28px,3.4vw,40px)">Найти сигналы</h2>
+  <p class="m" style="margin-top:8px">Два режима: проверить свои компании или дать радару самому найти новые.</p>
+  <div class="mtabs" role="tablist"><button class="mtab" role="tab" data-m="check" aria-selected="true">1 · Проверить компании</button><button class="mtab" role="tab" data-m="disc" aria-selected="false">2 · Найти новые компании</button></div>
+  <div class="panel" id="m-check">
+    <form class="frm" id="c-form">
+      <input class="grow" id="c-q" type="search" placeholder="Название компании (или несколько через ;)" aria-label="Компания">
+      <button class="btn p" type="submit">Проверить</button>
+      <label class="drop"><input id="c-file" type="file" accept=".csv,.txt,.xlsx,.xls">⬆ Загрузить CSV / Excel</label>
+    </form>
+    <div class="frm grp">
+      <span class="m">Период</span><select id="c-days" aria-label="Период"><option value="30">30 дней</option><option value="90" selected>90 дней</option><option value="180">180 дней</option><option value="365">12 месяцев</option></select>
+      <label class="ck"><input type="checkbox" id="c-fda" checked> openFDA</label><label class="ck"><input type="checkbox" id="c-ct" checked> ClinicalTrials.gov</label><label class="ck"><input type="checkbox" id="c-news" checked> Новости (раунды, M&amp;A, CTO, запуски, инциденты…)</label>
+    </div>
+    <p class="m">В файле берётся колонка company / компания / name, иначе первая. До 300 компаний; новости ограничены одним запросом в 5 секунд, поэтому длинный список проверяется несколько минут. База радара и исследования Claude учитываются всегда.</p>
+    <div class="frm"><span class="m" id="c-prog" aria-live="polite"></span><button class="btn sm" id="c-stop" hidden>Остановить</button><button class="btn sm" id="c-export" hidden>Копировать результаты CSV</button><button class="btn sm" id="c-deepall">Глубокий разбор списка Claude</button></div>
+    <div class="res" id="c-out"></div>
+  </div>
+  <div class="panel" id="m-disc" hidden>
+    <form id="d-form">
+      <div class="grp"><div class="m">Сегменты</div><div class="frm" id="d-segs"></div></div>
+      <div class="grp"><div class="m">Сигналы</div><div class="frm" id="d-sigs"></div></div>
+      <div class="frm grp">
+        <select id="d-reg" aria-label="Регион"><option value="any">Любой регион</option><option value="eu">ЕС</option><option value="dach">DACH</option><option value="nordics">Северная Европа</option><option value="uk">UK</option><option value="us">США</option></select>
+        <select id="d-days" aria-label="Период"><option value="7">7 дней</option><option value="30" selected>30 дней</option><option value="90">90 дней</option></select>
+        <input type="text" class="grow" id="d-kw" placeholder="Ключевые слова: Yocto, Databricks, insulin pump…" aria-label="Ключевые слова">
+        <span class="m">Мин. оценка</span><select id="d-min" aria-label="Минимальная оценка"><option value="0">любая</option><option value="60">60+</option><option value="80">80+</option></select>
+        <button class="btn p" type="submit">Найти компании</button>
+      </div>
+    </form>
+    <div class="frm"><span class="m" id="d-prog" aria-live="polite"></span><button class="btn sm" id="d-export" hidden>Копировать результаты CSV</button></div>
+    <div class="res" id="d-out"></div>
+  </div>
+</div></section>
+
 <section class="band" id="leads" style="padding-top:0"><div class="wrap">
   <h2 style="font-size:clamp(28px,3.4vw,40px);margin-bottom:16px">Лиды по матрице</h2>
   <div class="seg-tabs" id="tabs" role="group" aria-label="Сегменты"></div>
@@ -261,6 +320,7 @@ function sources(auto,cur){
   $("#upd").textContent=`Автосбор: ${auto.updated||"ещё не запускался"} · исследование: ${cur.updated||"—"}`;
 }
 function all(){radar();kpis();tabs();ledger();newsGrid()}
+window.SR={get leads(){return leads},SIG,SEGS,ICP};
 
 document.addEventListener("click",e=>{
   const t=e.target.closest("button,.blip");if(!t)return;
@@ -304,5 +364,6 @@ Promise.all(["data/curated.json","data/auto.json"].map(u=>fetch(u+"?v="+Date.now
 all();
 }
 </script>
+<script src="check.js"></script>
 </body>
 </html>
