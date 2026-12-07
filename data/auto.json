@@ -1,59 +1,59 @@
 {
-"updated": "2026-12-07 15:24 UTC",
+"updated": "2026-12-07 15:27 UTC",
 "sources": {
 "openFDA recalls": {
 "found": 85,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:24 UTC"
+"checked": "2026-12-07 15:26 UTC"
 },
 "openFDA 510(k)": {
 "found": 34,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:24 UTC"
+"checked": "2026-12-07 15:26 UTC"
 },
 "CISA ICS": {
 "found": 60,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:24 UTC"
+"checked": "2026-12-07 15:26 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 116,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:24 UTC"
+"checked": "2026-12-07 15:26 UTC"
 },
 "NIH SBIR": {
 "found": 1,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:24 UTC"
+"checked": "2026-12-07 15:26 UTC"
 },
 "SEC Form D": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-07 15:24 UTC"
+"checked": "2026-12-07 15:26 UTC"
 },
 "TED awards": {
 "found": 115,
 "new": 0,
 "ok": true,
-"checked": "2026-12-07 15:24 UTC"
+"checked": "2026-12-07 15:26 UTC"
 },
 "Google News": {
-"found": 418,
-"new": 0,
+"found": 421,
+"new": 3,
 "ok": true,
-"checked": "2026-12-07 15:24 UTC"
+"checked": "2026-12-07 15:27 UTC"
 },
 "Clutch partners": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-07 15:24 UTC"
+"checked": "2026-12-07 15:27 UTC"
 }
 },
 "errors": [
@@ -4372,6 +4372,24 @@
 "firstSeen": "2026-12-07"
 },
 {
+"id": "news:the-quantum-repricing-of-bitcoin-started-before-the-code-bro",
+"company": "",
+"seg": "fintech",
+"icp": "FIN-1",
+"signal": "platform",
+"date": "2026-12-07",
+"detail": "The quantum repricing of Bitcoin started before the code broke",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPXzdFbWlGQnlzdTVTY01JQ2JvYjgwWFpfNXdXdWVzblhOMUZ2QTFnNUhldlN0ZGZNMkVsd1hYS3JRajY3LTZmdmhvU3pVbXkwLTFLWi1hV01jek44SWlBVXJzWmpIN19vdFdwcG5OaXZ6aS12dnNkRmlqckhCRUxoN0MzdzZRWnZxSlJkZml4T2dKUm1uZU9mbzk0MTdnSTRtR0NRUWN4MFNZZTNwaGR2UW53?oc=5",
+"angle": "Смена платформы: Wealth Platform Health Check и миграция без простоя",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "JCN Newswire",
+"firstSeen": "2026-12-07"
+},
+{
 "id": "news:espresso-ceo-says-pqsb-could-move-99-6-of-bitc",
 "company": "",
 "seg": "fintech",
@@ -5713,7 +5731,7 @@
 "signal": "funding",
 "date": "2026-12-04",
 "detail": "Exclusive: VC firm Dawn Capital scraps plans for next fund",
-"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwejJ2MC1vV19GZl9BMWhUMEhkRjVSVm14c0xMdmZnUktuSkNhVmtwdjJKclk3RUo5Zkd3R3VRR2ZMSFFkX2FKM1IweUtGekQzWEpMekV2MDQxWVd5OGFPVnA3QTRlOVJtZV9ZOE1aWlYwWk5WNzRj?oc=5",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40VF96NWk0LW9BZXRFRHJwVXU1LWwwZjAxclhCc1k5RnZ3c25ULUVQQVlvb1ZIZW1VUFlDZjBlNEoyWXhnVlVvbm95d2VTT3RieUd3MWlpaldBTUx1QUJacVMxX3RKM0drVGVYTmhqWTRlNEdaWUE?oc=5",
 "angle": "Новый фонд: партнёрство по командам для портфеля",
 "score": 51,
 "size": "",
@@ -6603,6 +6621,24 @@
 "auto": true,
 "news": true,
 "domain": "Fox 59",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "news:adoption-of-risk-based-supervision-in-banking-and-capital-ma",
+"company": "",
+"seg": "fintech",
+"icp": "FIN-1",
+"signal": "leadership",
+"date": "2026-12-04",
+"detail": "Adoption of Risk Based Supervision in Banking and Capital Markets",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQkkzUWh3cXp3QllpbTlBZ2FPZ0x1YWxUTWhSYTQ2bzZ5ZlJYRFN3bXAtMDdoUUU0Q3Z3eWZ4b0QxZXNQUl9PMEpzZ1NLcnBNbXVNamZsdGxld2hTTGtON09oU3RaWDNnaUZQYWlVeWRaUWoxOEtldktGVEN2alRJX0hYX1ZoRTdoVTlFcWFUeUFEVE5TVDVueks5WQ?oc=5",
+"angle": "Новый CTO/CIO: первые 100 дней, ревизия платформы и подрядчиков",
+"score": 51,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Elets BFSI",
 "firstSeen": "2026-12-07"
 },
 {
@@ -9434,6 +9470,24 @@
 "firstSeen": "2026-12-07"
 },
 {
+"id": "news:doctors-imaging-group-data-breach-settlement-2-500",
+"company": "",
+"seg": "healthtech",
+"icp": "HLT-1",
+"signal": "breach",
+"date": "2026-12-02",
+"detail": "Doctors Imaging Group Data Breach Settlement: $2,500",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbDdma0ZmTnV4M0pIVko5Sl83QkNUMXNxM0pNZ1Q2dTVPdENxSEpkM3VDU2lRY2luanM4NXd2cW9zVV9yMjB0NXBNb0k5LWtYM2o2Y0tLVVU2eHpKN3ZMMkNRUFVOWjc0V0haSlZHZEVnYXEtTHVnNHFtMHhsUjVTb3lkT19vdHVLTnR4VUtfWm9WTHR3LTFZcA?oc=5",
+"angle": "Инцидент: кибер-аудит, SBOM, патч-процесс",
+"score": 49,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "shattered.io",
+"firstSeen": "2026-12-07"
+},
+{
 "id": "news:prisma-pay-cloud-backend-and-core-banking-migrated-in-one-st",
 "company": "",
 "seg": "fintech",
@@ -9711,14 +9765,14 @@
 "signal": "product",
 "date": "2026-12-01",
 "detail": "Suntech Launches ST6952 Solar-Powered Asset Tracker for Non-Powered Assets",
-"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSDgyNFg1WlFxSEJZYmV0MkliVFNtVWQyNEZmMXZlbV93aGpFOFZDTFFDQld4MjlvekkySGRZNmFiOVVYUmRmVi1tY3l4eGFHTHZTVjJPSFVYWmg5N0NDZFF0QWJ4UGxHeGhqQ1FhMWdBR2tWOXRxNjBESVNNQjRkSnc3V3pnRmtveHJoQnpFN09QeGVMNnI5OGloZk4xTE1NUnJWN3V5bWxIRHlGR05vbnYxeWpOR2ZodDBqYkQ1R1Nhb2c?oc=5",
+"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTy1kdVFkckdiaUpMbVR3aW1nTW5wNDRBcVd2SHRjVThWbFZxLVNSOVg4d2RkNG13bDM3NjcySjU0dVlfZktlRzJyWTRDWjFyNDN4VHZ0VGFrRzg4d3BaUTJkRW1SMVVvLXJyUW8zV0lKMi1vQnVMcXZOYkNXRGlIX25rcHJiRjh4cy0yRUY2ejJTS2dEUmNmUFhtYjRWeWtkdlBfR0s5X0lFbUU2VHhtcUxIQUdpMnpaY0xOUmY5cXhSOG1lNVJnNWlkOGtvenc?oc=5",
 "angle": "Новый connected-продукт: firmware, Qt-экраны, OTA, fleet telemetry",
 "score": 48,
 "size": "",
 "source": "news",
 "auto": true,
 "news": true,
-"domain": "Ventura County Star",
+"domain": "The Courier-Journal",
 "firstSeen": "2026-12-07"
 },
 {
