@@ -5788,58 +5788,81 @@
 "booth": "3-611"
 },
 {
-"company": "Fabio Violante, Arduino,",
-"role": "exhibitor",
+"company": "Arduino",
+"role": "speaker",
+"name": "Fabio Violante",
 "booth": "3-555"
 },
 {
-"company": "Kevin Truempi, u-blox,",
-"role": "exhibitor",
+"company": "u-blox",
+"role": "speaker",
+"name": "Kevin Truempi",
 "booth": "3-319"
 },
 {
-"company": "Adam Page, Ambiq,",
-"role": "exhibitor",
+"company": "Ambiq",
+"role": "speaker",
+"name": "Adam Page",
 "booth": "1-310"
 },
 {
-"company": "Vibheesh Bharathan, Inﬁneon Technologies,",
-"role": "exhibitor",
+"company": "Infineon Technologies",
+"role": "speaker",
+"name": "Vibheesh Bharathan",
 "booth": "4A-138"
 },
 {
-"company": "Caren Kresse, Open Source Automation Development Lab (OSADL),",
-"role": "exhibitor",
+"company": "Open Source Automation Development Lab (OSADL)",
+"role": "speaker",
+"name": "Caren Kresse",
 "booth": "4-168"
 },
 {
-"company": "Bharath Raj Jayaram & Dr. Abhijit Ambekar, Inﬁneon Technologies,",
-"role": "exhibitor",
+"company": "Infineon Technologies",
+"role": "speaker",
+"name": "Bharath Raj Jayaram",
 "booth": "4A-138"
 },
 {
-"company": "Dr. Gibson Chen, Apacer Technology,",
-"role": "exhibitor",
+"company": "Infineon Technologies",
+"role": "speaker",
+"name": "Dr. Abhijit Ambekar",
+"booth": "4A-138"
+},
+{
+"company": "Apacer Technology",
+"role": "speaker",
+"name": "Dr. Gibson Chen",
 "booth": "1-310"
 },
 {
-"company": "Alfredo Neumann (ELATEC) & Dr. Ing. Diana Nanu (DATA MODUL), ELATEC,",
-"role": "exhibitor",
+"company": "ELATEC",
+"role": "speaker",
+"name": "Alfredo Neumann (ELATEC)",
 "booth": "3-121"
 },
 {
-"company": "Thomas Schneid, Inﬁneon Technologies,",
-"role": "exhibitor",
+"company": "ELATEC",
+"role": "speaker",
+"name": "Dr. Ing. Diana Nanu (DATA MODUL)",
+"booth": "3-121"
+},
+{
+"company": "Infineon Technologies",
+"role": "speaker",
+"name": "Thomas Schneid",
 "booth": "4A-138"
 },
 {
-"company": "Hari Vigneswaran, u-blox,",
-"role": "exhibitor",
+"company": "u-blox",
+"role": "speaker",
+"name": "Hari Vigneswaran",
 "booth": "3-319"
 },
 {
-"company": "Albert Schweitzer, Fine Line,",
-"role": "exhibitor",
+"company": "Fine Line",
+"role": "speaker",
+"name": "Albert Schweitzer",
 "booth": "1-525"
 },
 {
@@ -5848,58 +5871,69 @@
 "booth": "3A-631"
 },
 {
-"company": "Chris Wengerter, Inﬁneon Technologies,",
-"role": "exhibitor",
+"company": "Infineon Technologies",
+"role": "speaker",
+"name": "Chris Wengerter",
 "booth": "4A-138"
 },
 {
-"company": "Vincenzo Reina, Micron Technology,",
-"role": "exhibitor",
+"company": "Micron Technology",
+"role": "speaker",
+"name": "Vincenzo Reina",
 "booth": "3A-117"
 },
 {
-"company": "Francesco Pirozzi, STMicroelectronics,",
-"role": "exhibitor",
+"company": "STMicroelectronics",
+"role": "speaker",
+"name": "Francesco Pirozzi",
 "booth": "4A-148"
 },
 {
-"company": "Hamza Bouaiba, STMicroelectronics,",
-"role": "exhibitor",
+"company": "STMicroelectronics",
+"role": "speaker",
+"name": "Hamza Bouaiba",
 "booth": "4A-148"
 },
 {
-"company": "Pawel Kanafek, Nordic Semiconductor,",
-"role": "exhibitor",
+"company": "Nordic Semiconductor",
+"role": "speaker",
+"name": "Pawel Kanafek",
 "booth": "4A-310"
 },
 {
-"company": "Thierry Crespo, STMicroelectronics,",
-"role": "exhibitor",
+"company": "STMicroelectronics",
+"role": "speaker",
+"name": "Thierry Crespo",
 "booth": "4A-148"
 },
 {
-"company": "Marie Colineaux, STMicroelectronics,",
-"role": "exhibitor",
+"company": "STMicroelectronics",
+"role": "speaker",
+"name": "Marie Colineaux",
 "booth": "4A-148"
 },
 {
-"company": "Michael Hunold, Panasonic Industry Europe,",
-"role": "exhibitor",
+"company": "Panasonic Industry Europe",
+"role": "speaker",
+"name": "Michael Hunold",
 "booth": "4A-103"
 },
 {
-"company": "Naama Bak, Understand Tech,",
-"role": "exhibitor",
+"company": "Understand Tech",
+"role": "speaker",
+"name": "Naama Bak",
 "booth": "2-412d"
 },
 {
-"company": "Aniss Abdellaoui, STMicroelectronics,",
-"role": "exhibitor",
+"company": "STMicroelectronics",
+"role": "speaker",
+"name": "Aniss Abdellaoui",
 "booth": "4A-148"
 },
 {
-"company": "Raul Hernandez Arthur, Inﬁneon Technologies,",
-"role": "exhibitor",
+"company": "Infineon Technologies",
+"role": "speaker",
+"name": "Raul Hernandez Arthur",
 "booth": "4A-138"
 },
 {
@@ -5908,283 +5942,387 @@
 "booth": "5-210"
 },
 {
-"company": "Udi Daon, Canada’s Semiconductor Council,",
-"role": "exhibitor",
+"company": "Canada’s Semiconductor Council",
+"role": "speaker",
+"name": "Udi Daon",
 "booth": "1-101"
 },
 {
-"company": "Siemens, Andes, Semidynamics & SiFive, RISC-V INTERNATIONAL,",
-"role": "exhibitor",
+"company": "Andes, Semidynamics & SiFive, RISC-V INTERNATIONAL",
+"role": "speaker",
+"name": "Siemens",
 "booth": "5-119"
 },
 {
-"company": "Chuck Brokish, Green Hills Software,",
-"role": "exhibitor",
+"company": "Green Hills Software",
+"role": "speaker",
+"name": "Chuck Brokish",
 "booth": "4-325"
 },
 {
-"company": "Steven King, Red Ballon Security,",
-"role": "exhibitor",
+"company": "Red Ballon Security",
+"role": "speaker",
+"name": "Steven King",
 "booth": "5-272b"
 },
 {
-"company": "Nandan Nayampally, Baya Systems,",
-"role": "exhibitor",
+"company": "Baya Systems",
+"role": "speaker",
+"name": "Nandan Nayampally",
 "booth": "5-238"
 },
 {
-"company": "Gajendra Singh & Abhishek Tomar (AjnaLens), Ambient Scientiﬁc Inc.,",
-"role": "exhibitor",
+"company": "Ambient Scientific Inc.",
+"role": "speaker",
+"name": "Gajendra Singh",
 "booth": "1-430"
 },
 {
-"company": "Michel Chabroux, Wind River,",
-"role": "exhibitor",
+"company": "Ambient Scientific Inc.",
+"role": "speaker",
+"name": "Abhishek Tomar (AjnaLens)",
+"booth": "1-430"
+},
+{
+"company": "Wind River",
+"role": "speaker",
+"name": "Michel Chabroux",
 "booth": "4-112"
 },
 {
-"company": "Eiji Shibata, Subaru & Peter Schäfer, Inﬁneon Technologies,",
-"role": "exhibitor",
+"company": "Subaru & Peter Schäfer, Infineon Technologies",
+"role": "speaker",
+"name": "Eiji Shibata",
 "booth": "4A-138"
 },
 {
-"company": "Sandeep Modhvadia, Wind River,",
-"role": "exhibitor",
+"company": "Wind River",
+"role": "speaker",
+"name": "Sandeep Modhvadia",
 "booth": "4-112"
 },
 {
-"company": "Ricky Watts, Intel Corporation,",
-"role": "exhibitor",
+"company": "Intel Corporation",
+"role": "speaker",
+"name": "Ricky Watts",
 "booth": "5-332"
 },
 {
-"company": "Jean-Frederic Gauvin, Dolphin Interconnect Solution,",
-"role": "exhibitor",
+"company": "Dolphin Interconnect Solution",
+"role": "speaker",
+"name": "Jean-Frederic Gauvin",
 "booth": "3-140"
 },
 {
-"company": "Matthew Burns, Samtec Europe,",
-"role": "exhibitor",
+"company": "Samtec Europe",
+"role": "speaker",
+"name": "Matthew Burns",
 "booth": "4A-324"
 },
 {
-"company": "Dr. Ahmed Sadek, Qualcomm,",
-"role": "exhibitor",
+"company": "Qualcomm",
+"role": "speaker",
+"name": "Dr. Ahmed Sadek",
 "booth": "5-161"
 },
 {
-"company": "Ilia Stolov, Winbond,",
-"role": "exhibitor",
+"company": "Winbond",
+"role": "speaker",
+"name": "Ilia Stolov",
 "booth": "4A-635"
 },
 {
-"company": "Peter Gaspar, A1 Digital,",
-"role": "exhibitor",
+"company": "A1 Digital",
+"role": "speaker",
+"name": "Peter Gaspar",
 "booth": "3-410"
 },
 {
-"company": "Jill Britton & Gerhard Krüger, Perforce Software,",
-"role": "exhibitor",
+"company": "Perforce Software",
+"role": "speaker",
+"name": "Jill Britton",
 "booth": "4-510"
 },
 {
-"company": "Boris Chervenkov, Shelly DACH,",
-"role": "exhibitor",
+"company": "Perforce Software",
+"role": "speaker",
+"name": "Gerhard Krüger",
+"booth": "4-510"
+},
+{
+"company": "Shelly DACH",
+"role": "speaker",
+"name": "Boris Chervenkov",
 "booth": "4-222"
 },
 {
-"company": "Jens Braunes, PLS Programmierbare Logik & Systeme,",
-"role": "exhibitor",
+"company": "PLS Programmierbare Logik & Systeme",
+"role": "speaker",
+"name": "Jens Braunes",
 "booth": "4-310"
 },
 {
-"company": "Jan Altenberg, Open Source Automation Development Lab (OSADL),",
-"role": "exhibitor",
+"company": "Open Source Automation Development Lab (OSADL)",
+"role": "speaker",
+"name": "Jan Altenberg",
 "booth": "4-168"
 },
 {
-"company": "Nenad Belancic, Inﬁneon Technologies,",
-"role": "exhibitor",
+"company": "Infineon Technologies",
+"role": "speaker",
+"name": "Nenad Belancic",
 "booth": "4A-138"
 },
 {
-"company": "James Hui, Wind River,",
-"role": "exhibitor",
+"company": "Wind River",
+"role": "speaker",
+"name": "James Hui",
 "booth": "4-112"
 },
 {
-"company": "Lassad Ben Cheikh & Paul Walsh, Inﬁneon Technologies,",
-"role": "exhibitor",
+"company": "Infineon Technologies",
+"role": "speaker",
+"name": "Lassad Ben Cheikh",
 "booth": "4A-138"
 },
 {
-"company": "Xavi Castells, Brightsight,",
-"role": "exhibitor",
+"company": "Infineon Technologies",
+"role": "speaker",
+"name": "Paul Walsh",
+"booth": "4A-138"
+},
+{
+"company": "Brightsight",
+"role": "speaker",
+"name": "Xavi Castells",
 "booth": "4-545"
 },
 {
-"company": "Steffen Buch, Micron Technology,",
-"role": "exhibitor",
+"company": "Micron Technology",
+"role": "speaker",
+"name": "Steffen Buch",
 "booth": "3A-117"
 },
 {
-"company": "Philippe Simonnet, STMicroelectronics,",
-"role": "exhibitor",
+"company": "STMicroelectronics",
+"role": "speaker",
+"name": "Philippe Simonnet",
 "booth": "4A-148"
 },
 {
-"company": "Bartosz Boryna, STMicroelectronics,",
-"role": "exhibitor",
+"company": "STMicroelectronics",
+"role": "speaker",
+"name": "Bartosz Boryna",
 "booth": "4A-148"
 },
 {
-"company": "Robin M Saltnes, Nordic Semiconductor,",
-"role": "exhibitor",
+"company": "Nordic Semiconductor",
+"role": "speaker",
+"name": "Robin M Saltnes",
 "booth": "4A-310"
 },
 {
-"company": "Joel Kauppo, Nordic Semiconductor,",
-"role": "exhibitor",
+"company": "Nordic Semiconductor",
+"role": "speaker",
+"name": "Joel Kauppo",
 "booth": "4A-310"
 },
 {
-"company": "Laurent Sustek, STMicroelectronics,",
-"role": "exhibitor",
+"company": "STMicroelectronics",
+"role": "speaker",
+"name": "Laurent Sustek",
 "booth": "4A-148"
 },
 {
-"company": "Jocelyn Ricard, STMicroelectronics,",
-"role": "exhibitor",
+"company": "STMicroelectronics",
+"role": "speaker",
+"name": "Jocelyn Ricard",
 "booth": "4A-148"
 },
 {
-"company": "Sarah Hemmer, Inﬁneon Technologies,",
-"role": "exhibitor",
+"company": "Infineon Technologies",
+"role": "speaker",
+"name": "Sarah Hemmer",
 "booth": "4A-138"
 },
 {
-"company": "Jörg Wolf & Philip Möller, A1 Digital,",
-"role": "exhibitor",
+"company": "A1 Digital",
+"role": "speaker",
+"name": "Jörg Wolf",
 "booth": "3-410"
 },
 {
-"company": "Petr Stukjunger, STMicroelectronics,",
-"role": "exhibitor",
+"company": "A1 Digital",
+"role": "speaker",
+"name": "Philip Möller",
+"booth": "3-410"
+},
+{
+"company": "STMicroelectronics",
+"role": "speaker",
+"name": "Petr Stukjunger",
 "booth": "4A-148"
 },
 {
-"company": "Marko Gecic, Inﬁneon Technologies,",
-"role": "exhibitor",
+"company": "Infineon Technologies",
+"role": "speaker",
+"name": "Marko Gecic",
 "booth": "4A-138"
 },
 {
-"company": "Christophe Laurencin, STMicroelectronics,",
-"role": "exhibitor",
+"company": "STMicroelectronics",
+"role": "speaker",
+"name": "Christophe Laurencin",
 "booth": "4A-148"
 },
 {
-"company": "Christopher Seidl (Arm) & John Marconi (EmbedUR), Arm,",
-"role": "exhibitor",
+"company": "Arm",
+"role": "speaker",
+"name": "Christopher Seidl (Arm)",
 "booth": "4-504"
 },
 {
-"company": "Joaquin Gomez Serrano, UL Solutions,",
-"role": "exhibitor",
+"company": "Arm",
+"role": "speaker",
+"name": "John Marconi (EmbedUR)",
+"booth": "4-504"
+},
+{
+"company": "UL Solutions",
+"role": "speaker",
+"name": "Joaquin Gomez Serrano",
 "booth": "5-270"
 },
 {
-"company": "Alessandro Biondi, Accelerat,",
-"role": "exhibitor",
+"company": "Accelerat",
+"role": "speaker",
+"name": "Alessandro Biondi",
 "booth": "4-148"
 },
 {
-"company": "Akeana, Nuclei System Technology, Synopsys & Alibaba, RISC-V INTERNATIONAL,",
-"role": "exhibitor",
+"company": "Nuclei System Technology, Synopsys & Alibaba, RISC-V INTERNATIONAL",
+"role": "speaker",
+"name": "Akeana",
 "booth": "5-119"
 },
 {
-"company": "Matteo Vitturi & Stefan Kluwe, Inﬁneon Technologies,",
-"role": "exhibitor",
+"company": "Infineon Technologies",
+"role": "speaker",
+"name": "Matteo Vitturi",
 "booth": "4A-138"
 },
 {
-"company": "Paige Hookway, Electronic Speciﬁer,",
-"role": "exhibitor",
+"company": "Infineon Technologies",
+"role": "speaker",
+"name": "Stefan Kluwe",
+"booth": "4A-138"
+},
+{
+"company": "Electronic Specifier",
+"role": "speaker",
+"name": "Paige Hookway",
 "booth": "3A-242"
 },
 {
-"company": "Nathan Hsieh, Winbond,",
-"role": "exhibitor",
+"company": "Winbond",
+"role": "speaker",
+"name": "Nathan Hsieh",
 "booth": "4A-635"
 },
 {
-"company": "Jose Ruiz, AdaCore,",
-"role": "exhibitor",
+"company": "AdaCore",
+"role": "speaker",
+"name": "Jose Ruiz",
 "booth": "4-116"
 },
 {
-"company": "Eduardo Montanez, Inﬁneon Technologies,",
-"role": "exhibitor",
+"company": "Infineon Technologies",
+"role": "speaker",
+"name": "Eduardo Montanez",
 "booth": "4A-138"
 },
 {
-"company": "Renke Han, Inﬁneon Technologies,",
-"role": "exhibitor",
+"company": "Infineon Technologies",
+"role": "speaker",
+"name": "Renke Han",
 "booth": "4A-138"
 },
 {
-"company": "Jan-Hendrik Guttmann, LPKF Laser & Electronics,",
-"role": "exhibitor",
+"company": "LPKF Laser & Electronics",
+"role": "speaker",
+"name": "Jan-Hendrik Guttmann",
 "booth": "2-100"
 },
 {
-"company": "Patrik Gold & Stuart Law, Pico Technology,",
-"role": "exhibitor",
+"company": "Pico Technology",
+"role": "speaker",
+"name": "Patrik Gold",
 "booth": "4-539"
 },
 {
-"company": "Dr. Gareth Conway, AntennaWare,",
-"role": "exhibitor",
+"company": "Pico Technology",
+"role": "speaker",
+"name": "Stuart Law",
+"booth": "4-539"
+},
+{
+"company": "AntennaWare",
+"role": "speaker",
+"name": "Dr. Gareth Conway",
 "booth": "3-423"
 },
 {
-"company": "Dr. Pengfei Zhang, RiseLink Technologies,",
-"role": "exhibitor",
+"company": "RiseLink Technologies",
+"role": "speaker",
+"name": "Dr. Pengfei Zhang",
 "booth": "3-656"
 },
 {
-"company": "Ondrej Holy, STMicroelectronics,",
-"role": "exhibitor",
+"company": "STMicroelectronics",
+"role": "speaker",
+"name": "Ondrej Holy",
 "booth": "4A-148"
 },
 {
-"company": "Alexis Bechet, STMicroelectronics,",
-"role": "exhibitor",
+"company": "STMicroelectronics",
+"role": "speaker",
+"name": "Alexis Bechet",
 "booth": "4A-148"
 },
 {
-"company": "Jon Harper, onsemi,",
-"role": "exhibitor",
+"company": "onsemi",
+"role": "speaker",
+"name": "Jon Harper",
 "booth": "4A-260"
 },
 {
-"company": "Sebastián Viviani, Nordic Semiconductor,",
-"role": "exhibitor",
+"company": "Nordic Semiconductor",
+"role": "speaker",
+"name": "Sebastián Viviani",
 "booth": "4A-310"
 },
 {
-"company": "Finn Boetius, Nordic Semiconductor,",
-"role": "exhibitor",
+"company": "Nordic Semiconductor",
+"role": "speaker",
+"name": "Finn Boetius",
 "booth": "4A-310"
 },
 {
-"company": "Christopher Smerillo & Christian Ganninger, nVent SCHROFF,",
-"role": "exhibitor",
+"company": "nVent SCHROFF",
+"role": "speaker",
+"name": "Christopher Smerillo",
 "booth": "1-211"
 },
 {
-"company": "Josef Bartolot, Inﬁneon Technologies,",
-"role": "exhibitor",
+"company": "nVent SCHROFF",
+"role": "speaker",
+"name": "Christian Ganninger",
+"booth": "1-211"
+},
+{
+"company": "Infineon Technologies",
+"role": "speaker",
+"name": "Josef Bartolot",
 "booth": "4A-138"
 }
 ],

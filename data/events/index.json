@@ -4,14 +4,16 @@
 "year": 2025,
 "file": "data/events/embedded-world-2025.json",
 "counts": {
-"exhibitor": 1124
+"exhibitor": 1047,
+"speaker": 77
 }
 },
 {
 "year": 2026,
 "file": "data/events/embedded-world-2026.json",
 "counts": {
-"exhibitor": 1237
+"exhibitor": 1159,
+"speaker": 88
 }
 }
 ]
