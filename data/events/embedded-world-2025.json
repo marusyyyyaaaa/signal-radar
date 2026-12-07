@@ -1,0 +1,5600 @@
+{
+"event": "embedded-world",
+"year": 2025,
+"participants": [
+{
+"company": "F +49 9 11 54",
+"role": "exhibitor",
+"booth": "42-398"
+},
+{
+"company": "T +49 9 11 86",
+"role": "exhibitor",
+"booth": "06-7000"
+},
+{
+"company": "5-215 5-225",
+"role": "exhibitor",
+"booth": "5-253"
+},
+{
+"company": "5-114",
+"role": "exhibitor",
+"booth": "5-168"
+},
+{
+"company": "5-2395-229",
+"role": "exhibitor",
+"booth": "5-245"
+},
+{
+"company": "5-380 5-382",
+"role": "exhibitor",
+"booth": "5-384"
+},
+{
+"company": "5-434 5-436a 5-436b 5-4405-438",
+"role": "exhibitor",
+"booth": "5-448"
+},
+{
+"company": "5-321",
+"role": "exhibitor",
+"booth": "5-343"
+},
+{
+"company": "5-421a",
+"role": "exhibitor",
+"booth": "5-421b"
+},
+{
+"company": "5-173",
+"role": "exhibitor",
+"booth": "5-179"
+},
+{
+"company": "5-219",
+"role": "exhibitor",
+"booth": "5-221"
+},
+{
+"company": "5-112a 5-112b",
+"role": "exhibitor",
+"booth": "5-112c"
+},
+{
+"company": "5-109a",
+"role": "exhibitor",
+"booth": "5-109b"
+},
+{
+"company": "5-310 5-312",
+"role": "exhibitor",
+"booth": "5-314"
+},
+{
+"company": "4A-312 4A-324",
+"role": "exhibitor",
+"booth": "4A-332"
+},
+{
+"company": "4-305",
+"role": "exhibitor",
+"booth": "4-327"
+},
+{
+"company": "4-510",
+"role": "exhibitor",
+"booth": "4-544"
+},
+{
+"company": "4-443 4-4614-417",
+"role": "exhibitor",
+"booth": "4-457"
+},
+{
+"company": "4-203",
+"role": "exhibitor",
+"booth": "4-247"
+},
+{
+"company": "4-141",
+"role": "exhibitor",
+"booth": "4-149"
+},
+{
+"company": "4-505",
+"role": "exhibitor",
+"booth": "4-573"
+},
+{
+"company": "4-638",
+"role": "exhibitor",
+"booth": "4-640b"
+},
+{
+"company": "4-6524-622",
+"role": "exhibitor",
+"booth": "4-632"
+},
+{
+"company": "4-626 4-642",
+"role": "exhibitor",
+"booth": "4-650"
+},
+{
+"company": "4-118",
+"role": "exhibitor",
+"booth": "4-144"
+},
+{
+"company": "3A-340",
+"role": "exhibitor",
+"booth": "3A-338"
+},
+{
+"company": "3A-131",
+"role": "exhibitor",
+"booth": "3A-111"
+},
+{
+"company": "3A-334",
+"role": "exhibitor",
+"booth": "3A-316"
+},
+{
+"company": "3A-439",
+"role": "exhibitor",
+"booth": "3A-437"
+},
+{
+"company": "3A-412",
+"role": "exhibitor",
+"booth": "3A-401"
+},
+{
+"company": "3-349 3-329 3-323",
+"role": "exhibitor",
+"booth": "3-311"
+},
+{
+"company": "3-338",
+"role": "exhibitor",
+"booth": "3-336"
+},
+{
+"company": "3-255",
+"role": "exhibitor",
+"booth": "3-249"
+},
+{
+"company": "3-156",
+"role": "exhibitor",
+"booth": "3-146"
+},
+{
+"company": "3-458",
+"role": "exhibitor",
+"booth": "3-444"
+},
+{
+"company": "3-141",
+"role": "exhibitor",
+"booth": "3-121"
+},
+{
+"company": "3-228",
+"role": "exhibitor",
+"booth": "3-208"
+},
+{
+"company": "3-543",
+"role": "exhibitor",
+"booth": "3-531"
+},
+{
+"company": "3-455",
+"role": "exhibitor",
+"booth": "3-453"
+},
+{
+"company": "3-3513-357 3-343",
+"role": "exhibitor",
+"booth": "3-339"
+},
+{
+"company": "3-257",
+"role": "exhibitor",
+"booth": "3-231"
+},
+{
+"company": "3-627",
+"role": "exhibitor",
+"booth": "3-621"
+},
+{
+"company": "3-651",
+"role": "exhibitor",
+"booth": "3-649"
+},
+{
+"company": "3-657",
+"role": "exhibitor",
+"booth": "3-655"
+},
+{
+"company": "2-441",
+"role": "exhibitor",
+"booth": "2-445"
+},
+{
+"company": "2-238",
+"role": "exhibitor",
+"booth": "2-240"
+},
+{
+"company": "2-6282-626 2-630",
+"role": "exhibitor",
+"booth": "2-640"
+},
+{
+"company": "2-639d2-639a",
+"role": "exhibitor",
+"booth": "2-639c"
+},
+{
+"company": "2-637b",
+"role": "exhibitor",
+"booth": "2-637c"
+},
+{
+"company": "2-338a 2-338b 2-338c",
+"role": "exhibitor",
+"booth": "2-338d"
+},
+{
+"company": "2-338e 2-338f 2-338g",
+"role": "exhibitor",
+"booth": "2-338h"
+},
+{
+"company": "1-1631-155",
+"role": "exhibitor",
+"booth": "1-157"
+},
+{
+"company": "1-422",
+"role": "exhibitor",
+"booth": "1-434"
+},
+{
+"company": "1-306",
+"role": "exhibitor",
+"booth": "1-310"
+},
+{
+"company": "1-652",
+"role": "exhibitor",
+"booth": "1-654"
+},
+{
+"company": "1-4481-440",
+"role": "exhibitor",
+"booth": "1-450"
+},
+{
+"company": "1-630",
+"role": "exhibitor",
+"booth": "1-640"
+},
+{
+"company": "1-129",
+"role": "exhibitor",
+"booth": "1-177"
+},
+{
+"company": "1-115",
+"role": "exhibitor",
+"booth": "1-117"
+},
+{
+"company": "1-410",
+"role": "exhibitor",
+"booth": "1-430"
+},
+{
+"company": "1-126",
+"role": "exhibitor",
+"booth": "1-168"
+},
+{
+"company": "1-254",
+"role": "exhibitor",
+"booth": "1-258"
+},
+{
+"company": "Tuesday, 11.3.2025 | Exhibitor’s Forum, Hall 5 | Stand",
+"role": "exhibitor",
+"booth": "5-210"
+},
+{
+"company": "Wednesday, 12.3.2025 | Exhibitor’s Forum, Hall 5 | Stand",
+"role": "exhibitor",
+"booth": "5-210"
+},
+{
+"company": "Thursday, 13.3.2025 | Exhibitor’s Forum, Hall 5 | Stand",
+"role": "exhibitor",
+"booth": "5-210"
+},
+{
+"company": "0x2A",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "2J Antennas, s.r.o",
+"role": "exhibitor",
+"booth": "3-422"
+},
+{
+"company": "221e",
+"role": "exhibitor",
+"booth": "5-281"
+},
+{
+"company": "3ASCREEN Corporation",
+"role": "exhibitor",
+"booth": "1-251"
+},
+{
+"company": "3Rtablet",
+"role": "exhibitor",
+"booth": "1-632"
+},
+{
+"company": "4TLAS",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "7starlake Co, Ltd",
+"role": "exhibitor",
+"booth": "1-352"
+},
+{
+"company": "8Devices",
+"role": "exhibitor",
+"booth": "3A-211"
+},
+{
+"company": "A1 Digital Deutschland GmbH",
+"role": "exhibitor",
+"booth": "3-621"
+},
+{
+"company": "AAEON Technology Europe B.V",
+"role": "exhibitor",
+"booth": "1-306"
+},
+{
+"company": "Abinsula S.R.L",
+"role": "exhibitor",
+"booth": "4-358"
+},
+{
+"company": "Abracon LLC",
+"role": "exhibitor",
+"booth": "3A-310"
+},
+{
+"company": "Informatik GmbH",
+"role": "exhibitor",
+"booth": "4-138"
+},
+{
+"company": "Acal BFi",
+"role": "exhibitor",
+"booth": "3-320"
+},
+{
+"company": "Accelerat",
+"role": "exhibitor",
+"booth": "4-625"
+},
+{
+"company": "Acconeer AB",
+"role": "exhibitor",
+"booth": "3A-211"
+},
+{
+"company": "Accordance Systems Inc",
+"role": "exhibitor",
+"booth": "3A-536"
+},
+{
+"company": "acontis technologies GmbH",
+"role": "exhibitor",
+"booth": "4-153"
+},
+{
+"company": "ACORDE Technologies SA",
+"role": "exhibitor",
+"booth": "4-358"
+},
+{
+"company": "Acromag, Inc",
+"role": "exhibitor",
+"booth": "1-115"
+},
+{
+"company": "Acrosser Technology Co., Ltd",
+"role": "exhibitor",
+"booth": "1-611"
+},
+{
+"company": "ACTRON AG",
+"role": "exhibitor",
+"booth": "1-277"
+},
+{
+"company": "Acute Technology Inc",
+"role": "exhibitor",
+"booth": "4-614"
+},
+{
+"company": "AdaCore",
+"role": "exhibitor",
+"booth": "4-148"
+},
+{
+"company": "Adapter Technology Co., Ltd",
+"role": "exhibitor",
+"booth": "3A-412"
+},
+{
+"company": "ADATA Technology Co., Ltd",
+"role": "exhibitor",
+"booth": "1-621"
+},
+{
+"company": "Adesio SAS Corsaires Innovation",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "ADLINK Technology GmbH",
+"role": "exhibitor",
+"booth": "3-147"
+},
+{
+"company": "admatec GmbH",
+"role": "exhibitor",
+"booth": "1-560"
+},
+{
+"company": "Advanced Algorithms 4 Radar, SL",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "Advanced Products Corporation",
+"role": "exhibitor",
+"booth": "1-520"
+},
+{
+"company": "Advanced Security Technologies",
+"role": "exhibitor",
+"booth": "3-333"
+},
+{
+"company": "Advantech Europe BV",
+"role": "exhibitor",
+"booth": "3-339"
+},
+{
+"company": "Aetina Corporation",
+"role": "exhibitor",
+"booth": "1-370"
+},
+{
+"company": "AGCO A/S",
+"role": "exhibitor",
+"booth": "2-652"
+},
+{
+"company": "ai-coustics GmbH",
+"role": "exhibitor",
+"booth": "2-637h"
+},
+{
+"company": "Ai-Thinker Technology",
+"role": "exhibitor",
+"booth": "3-428a"
+},
+{
+"company": "Akasa Asia Corp",
+"role": "exhibitor",
+"booth": "1-640"
+},
+{
+"company": "AKYTEC",
+"role": "exhibitor",
+"booth": "3-333"
+},
+{
+"company": "Alba Elettronica SRL",
+"role": "exhibitor",
+"booth": "3A-141"
+},
+{
+"company": "Aldec",
+"role": "exhibitor",
+"booth": "4-150"
+},
+{
+"company": "Handels-GmbH",
+"role": "exhibitor",
+"booth": "1-261"
+},
+{
+"company": "Alinx Electronic Limited",
+"role": "exhibitor",
+"booth": "5-112a"
+},
+{
+"company": "Allegro DVT",
+"role": "exhibitor",
+"booth": "4-118"
+},
+{
+"company": "Alliance Memory Inc",
+"role": "exhibitor",
+"booth": "3A-215"
+},
+{
+"company": "AllSpice.io",
+"role": "exhibitor",
+"booth": "5-479"
+},
+{
+"company": "Altair Engineering GmbH",
+"role": "exhibitor",
+"booth": "4-112b"
+},
+{
+"company": "altec CS",
+"role": "exhibitor",
+"booth": "1-207"
+},
+{
+"company": "Altera",
+"role": "exhibitor",
+"booth": "5-343"
+},
+{
+"company": "Altinkaya Electronic Enclosure",
+"role": "exhibitor",
+"booth": "3-515"
+},
+{
+"company": "Altium",
+"role": "exhibitor",
+"booth": "4-305"
+},
+{
+"company": "Altium Meeting Center",
+"role": "exhibitor",
+"booth": "5-375"
+},
+{
+"company": "AMARULA SOLUTIONS SRL",
+"role": "exhibitor",
+"booth": "3-336"
+},
+{
+"company": "Ambient Scientific",
+"role": "exhibitor",
+"booth": "2-409"
+},
+{
+"company": "Ambiq",
+"role": "exhibitor",
+"booth": "4-581"
+},
+{
+"company": "AMD (Advanced Micro Devices)",
+"role": "exhibitor",
+"booth": "5-135"
+},
+{
+"company": "amec GmbH",
+"role": "exhibitor",
+"booth": "1-258"
+},
+{
+"company": "International GmbH",
+"role": "exhibitor",
+"booth": "5-243"
+},
+{
+"company": "AMICCOM Electronics Corporation",
+"role": "exhibitor",
+"booth": "3-320"
+},
+{
+"company": "AMobile Solutions CORP",
+"role": "exhibitor",
+"booth": "3-641"
+},
+{
+"company": "Ampak",
+"role": "exhibitor",
+"booth": "3A-211"
+},
+{
+"company": "Amphenol",
+"role": "exhibitor",
+"booth": "3-127"
+},
+{
+"company": "Ampire Co., Ltd",
+"role": "exhibitor",
+"booth": "1-255"
+},
+{
+"company": "AMTEK Technology Co., Ltd",
+"role": "exhibitor",
+"booth": "4A-221"
+},
+{
+"company": "Manufacturing Technology GmbH",
+"role": "exhibitor",
+"booth": "5-128"
+},
+{
+"company": "ANADOLOGIC",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "Analog Devices Ltd",
+"role": "exhibitor",
+"booth": "4A-360"
+},
+{
+"company": "Technology Co.,Ltd",
+"role": "exhibitor",
+"booth": "1-158"
+},
+{
+"company": "Ansys",
+"role": "exhibitor",
+"booth": "4-208"
+},
+{
+"company": "AntennaWare",
+"role": "exhibitor",
+"booth": "3-109"
+},
+{
+"company": "Antenova Ltd",
+"role": "exhibitor",
+"booth": "3-426a"
+},
+{
+"company": "AOVX Asset Tracker",
+"role": "exhibitor",
+"booth": "3-623"
+},
+{
+"company": "Apacer Technology B.V",
+"role": "exhibitor",
+"booth": "1-310"
+},
+{
+"company": "APLEX TECHNOLOGY INC",
+"role": "exhibitor",
+"booth": "3-642"
+},
+{
+"company": "APPLIED GREEN LIGHT TAIWAN, INC",
+"role": "exhibitor",
+"booth": "2-202"
+},
+{
+"company": "Appro Photoelectron Inc",
+"role": "exhibitor",
+"booth": "2-556"
+},
+{
+"company": "Elektromechanik GmbH",
+"role": "exhibitor",
+"booth": "3A-110"
+},
+{
+"company": "Systeme GmbH",
+"role": "exhibitor",
+"booth": "3A-110"
+},
+{
+"company": "ARBOR Technology Corp",
+"role": "exhibitor",
+"booth": "3-455"
+},
+{
+"company": "Arcane Four Software",
+"role": "exhibitor",
+"booth": "5-382"
+},
+{
+"company": "ARDUINO Srl",
+"role": "exhibitor",
+"booth": "3A-313"
+},
+{
+"company": "Arestech Solution Inc",
+"role": "exhibitor",
+"booth": "1-501"
+},
+{
+"company": "ARIES Embedded GmbH",
+"role": "exhibitor",
+"booth": "3-146"
+},
+{
+"company": "Argon 40 Technologies Limited",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "Arm",
+"role": "exhibitor",
+"booth": "4-504"
+},
+{
+"company": "ARROW CENTRAL EUROPE GmbH",
+"role": "exhibitor",
+"booth": "4A-342"
+},
+{
+"company": "ARS Embedded Systems",
+"role": "exhibitor",
+"booth": "3-333"
+},
+{
+"company": "AspenCore Media GmbH",
+"role": "exhibitor",
+"booth": "3-637"
+},
+{
+"company": "Computer Corporation",
+"role": "exhibitor",
+"booth": "2-441"
+},
+{
+"company": "ASRock Rack Incorporation",
+"role": "exhibitor",
+"booth": "2-445"
+},
+{
+"company": "Assdev GmbH",
+"role": "exhibitor",
+"booth": "4A-152"
+},
+{
+"company": "Asterios Technologies",
+"role": "exhibitor",
+"booth": "5-291"
+},
+{
+"company": "Astute Group",
+"role": "exhibitor",
+"booth": "3A-418"
+},
+{
+"company": "AST-X GmbH",
+"role": "exhibitor",
+"booth": "4A-152"
+},
+{
+"company": "ASUKA AUTOTRONICS INC",
+"role": "exhibitor",
+"booth": "3-622a"
+},
+{
+"company": "INCORPORATION",
+"role": "exhibitor",
+"booth": "3-257"
+},
+{
+"company": "Atlantik Elektronik GmbH",
+"role": "exhibitor",
+"booth": "5-167"
+},
+{
+"company": "Atmosic Technologies Inc",
+"role": "exhibitor",
+"booth": "3-320"
+},
+{
+"company": "ATP Electronics, Inc",
+"role": "exhibitor",
+"booth": "1-212"
+},
+{
+"company": "Aurora Labs",
+"role": "exhibitor",
+"booth": "4-350"
+},
+{
+"company": "Automation Technologies",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "Automotive Grade Linux (AGL)",
+"role": "exhibitor",
+"booth": "4-209"
+},
+{
+"company": "Auvidea GmbH",
+"role": "exhibitor",
+"booth": "2-654"
+},
+{
+"company": "Avalue Technology Inc",
+"role": "exhibitor",
+"booth": "3-450"
+},
+{
+"company": "Avassa Systems AB",
+"role": "exhibitor",
+"booth": "5-182"
+},
+{
+"company": "AVerMedia Technologies, Inc",
+"role": "exhibitor",
+"booth": "2-241"
+},
+{
+"company": "Avnet Abacus Avnet EMG GmbH",
+"role": "exhibitor",
+"booth": "3A-125"
+},
+{
+"company": "Avnet Silica Avnet EMG GmbH",
+"role": "exhibitor",
+"booth": "3A-111"
+},
+{
+"company": "AVSystem",
+"role": "exhibitor",
+"booth": "5-379"
+},
+{
+"company": "Awentia s.r.l",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "AXELERA AI",
+"role": "exhibitor",
+"booth": "2-440"
+},
+{
+"company": "AXIOMTEK Deutschland GmbH",
+"role": "exhibitor",
+"booth": "1-330"
+},
+{
+"company": "BAIT ZIRYAB IT NETWORK SERVICES",
+"role": "exhibitor",
+"booth": "5-477"
+},
+{
+"company": "BAKSON",
+"role": "exhibitor",
+"booth": "3-333"
+},
+{
+"company": "Barkhausen Institut gGmbH",
+"role": "exhibitor",
+"booth": "5-179"
+},
+{
+"company": "Barrot Technology",
+"role": "exhibitor",
+"booth": "3-652a"
+},
+{
+"company": "Batronix GmbH & Co. KG",
+"role": "exhibitor",
+"booth": "4-202"
+},
+{
+"company": "Baya Systems",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "Elektronik Bauelemente KG",
+"role": "exhibitor",
+"booth": "1-462"
+},
+{
+"company": "Beckhoff Automation GmbH & Co. KG",
+"role": "exhibitor",
+"booth": "1-130"
+},
+{
+"company": "bee produced GmbH",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "Bever Elektronik",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "Ice Cream",
+"role": "exhibitor",
+"booth": "5-436a"
+},
+{
+"company": "BIOSTAR Microtech Int‘l Corp",
+"role": "exhibitor",
+"booth": "2-321"
+},
+{
+"company": "Bittium Wireless Ltd Oy",
+"role": "exhibitor",
+"booth": "4-443"
+},
+{
+"company": "Biwin Storage Technology CO., LTD",
+"role": "exhibitor",
+"booth": "1-140"
+},
+{
+"company": "Blecon",
+"role": "exhibitor",
+"booth": "4-266"
+},
+{
+"company": "Blue Clover Devices",
+"role": "exhibitor",
+"booth": "4-640b"
+},
+{
+"company": "Blues Inc",
+"role": "exhibitor",
+"booth": "3-520"
+},
+{
+"company": "Bluewind Srl",
+"role": "exhibitor",
+"booth": "4-142"
+},
+{
+"company": "BMK Group",
+"role": "exhibitor",
+"booth": "5-285"
+},
+{
+"company": "Bocen Display Technology CO.,LTD",
+"role": "exhibitor",
+"booth": "3-547g"
+},
+{
+"company": "Bopla Gehäuse Systeme GmbH",
+"role": "exhibitor",
+"booth": "5-111"
+},
+{
+"company": "(copperdot)",
+"role": "exhibitor",
+"booth": "4A-512"
+},
+{
+"company": "Bosch Sensortec GmbH",
+"role": "exhibitor",
+"booth": "4A-512"
+},
+{
+"company": "TECHNOLOGY CO., LTD",
+"role": "exhibitor",
+"booth": "1-165"
+},
+{
+"company": "b-plus GmbH",
+"role": "exhibitor",
+"booth": "4-641"
+},
+{
+"company": "BrainChip Inc",
+"role": "exhibitor",
+"booth": "5-213"
+},
+{
+"company": "BRESSNER Technology GmbH",
+"role": "exhibitor",
+"booth": "1-236"
+},
+{
+"company": "Bridgetek Pte Ltd",
+"role": "exhibitor",
+"booth": "3A-429"
+},
+{
+"company": "Brightsight",
+"role": "exhibitor",
+"booth": "4-545"
+},
+{
+"company": "Brinno Incorporated",
+"role": "exhibitor",
+"booth": "3A-428"
+},
+{
+"company": "Bruco Integrated Circuits B.V",
+"role": "exhibitor",
+"booth": "4-575"
+},
+{
+"company": "BUGSENG",
+"role": "exhibitor",
+"booth": "4-548"
+},
+{
+"company": "technik LEBER GmbH & Co. KG)",
+"role": "exhibitor",
+"booth": "4-361"
+},
+{
+"company": "BV ATX Semiconductor",
+"role": "exhibitor",
+"booth": "3A-527"
+},
+{
+"company": "Byte Lab Grupa d.o.o",
+"role": "exhibitor",
+"booth": "4-213"
+},
+{
+"company": "bytesatwork",
+"role": "exhibitor",
+"booth": "4-316"
+},
+{
+"company": "C&T Solution Inc",
+"role": "exhibitor",
+"booth": "1-457"
+},
+{
+"company": "Cactus Technologies Ltd",
+"role": "exhibitor",
+"booth": "2-250"
+},
+{
+"company": "Cadence Design Systems",
+"role": "exhibitor",
+"booth": "4-219"
+},
+{
+"company": "Cadlog GmbH",
+"role": "exhibitor",
+"booth": "4-129"
+},
+{
+"company": "CalPlus GmbH",
+"role": "exhibitor",
+"booth": "4-314"
+},
+{
+"company": "CAN in Automation e.V",
+"role": "exhibitor",
+"booth": "1-203"
+},
+{
+"company": "Candera GmbH",
+"role": "exhibitor",
+"booth": "4-248"
+},
+{
+"company": "Canonical Group Limited",
+"role": "exhibitor",
+"booth": "4-160"
+},
+{
+"company": "Deutschland S.A.S. & Co. KG",
+"role": "exhibitor",
+"booth": "4-508"
+},
+{
+"company": "CAST, Inc",
+"role": "exhibitor",
+"booth": "4-569"
+},
+{
+"company": "Cathedy GmbH",
+"role": "exhibitor",
+"booth": "2-356"
+},
+{
+"company": "Cavli Inc",
+"role": "exhibitor",
+"booth": "3-311"
+},
+{
+"company": "CEA",
+"role": "exhibitor",
+"booth": "4-618"
+},
+{
+"company": "CELUS GmbH",
+"role": "exhibitor",
+"booth": "4-550"
+},
+{
+"company": "Cervoz Technology Co., Ltd",
+"role": "exhibitor",
+"booth": "1-401"
+},
+{
+"company": "cetecom advanced GmbH",
+"role": "exhibitor",
+"booth": "3-323"
+},
+{
+"company": "Ceva, Inc",
+"role": "exhibitor",
+"booth": "4-462"
+},
+{
+"company": "Changsha Bvsion technology",
+"role": "exhibitor",
+"booth": "3A-521c"
+},
+{
+"company": "CHEFREE TECHNOLOGY CORP",
+"role": "exhibitor",
+"booth": "1-278"
+},
+{
+"company": "CHERI Alliance",
+"role": "exhibitor",
+"booth": "5-169"
+},
+{
+"company": "CHINMORE INDUSTRY CO., LTD",
+"role": "exhibitor",
+"booth": "3-102"
+},
+{
+"company": "Chipdesign Germany",
+"role": "exhibitor",
+"booth": "4-666"
+},
+{
+"company": "Christ Electronic Systems GmbH",
+"role": "exhibitor",
+"booth": "3-330"
+},
+{
+"company": "Cicor Group",
+"role": "exhibitor",
+"booth": "5-314"
+},
+{
+"company": "Cincon Electronics Co., Ltd",
+"role": "exhibitor",
+"booth": "3A-238"
+},
+{
+"company": "Cincoze Co., Ltd",
+"role": "exhibitor",
+"booth": "1-407"
+},
+{
+"company": "Circuit Mind",
+"role": "exhibitor",
+"booth": "4-215"
+},
+{
+"company": "Cistelaier S.p.A",
+"role": "exhibitor",
+"booth": "3A-227"
+},
+{
+"company": "Clarinox",
+"role": "exhibitor",
+"booth": "4-654"
+},
+{
+"company": "ClickTouch NV",
+"role": "exhibitor",
+"booth": "1-347"
+},
+{
+"company": "Cloudflight Germany GmbH",
+"role": "exhibitor",
+"booth": "4-450"
+},
+{
+"company": "cms electronics group",
+"role": "exhibitor",
+"booth": "5-335"
+},
+{
+"company": "Codasip",
+"role": "exhibitor",
+"booth": "4-103"
+},
+{
+"company": "Code Intelligence GmbH",
+"role": "exhibitor",
+"booth": "5-378"
+},
+{
+"company": "CodeClinic LLC",
+"role": "exhibitor",
+"booth": "4-113"
+},
+{
+"company": "A member of the CODESYS Group",
+"role": "exhibitor",
+"booth": "4-307"
+},
+{
+"company": "CodeWrights GmbH",
+"role": "exhibitor",
+"booth": "4-500b"
+},
+{
+"company": "CODICO GmbH 3A-211,",
+"role": "exhibitor",
+"booth": "3A-201"
+},
+{
+"company": "Coilcraft",
+"role": "exhibitor",
+"booth": "3-431"
+},
+{
+"company": "Collabora",
+"role": "exhibitor",
+"booth": "4-404"
+},
+{
+"company": "TRADING LLC",
+"role": "exhibitor",
+"booth": "5-477"
+},
+{
+"company": "Comarch",
+"role": "exhibitor",
+"booth": "5-321"
+},
+{
+"company": "Compex",
+"role": "exhibitor",
+"booth": "3A-211"
+},
+{
+"company": "CompoTEK GmbH",
+"role": "exhibitor",
+"booth": "3-310"
+},
+{
+"company": "Conclusive Engineering Sp. z o.o",
+"role": "exhibitor",
+"booth": "4A-121"
+},
+{
+"company": "congatec GmbH",
+"role": "exhibitor",
+"booth": "3-241"
+},
+{
+"company": "Connect Tech Inc",
+"role": "exhibitor",
+"booth": "3-260"
+},
+{
+"company": "Conrad Electronic SE",
+"role": "exhibitor",
+"booth": "1-639"
+},
+{
+"company": "Coretronic Reality Incorporation",
+"role": "exhibitor",
+"booth": "5-245"
+},
+{
+"company": "Cortus S.A.S",
+"role": "exhibitor",
+"booth": "5-126"
+},
+{
+"company": "Crank AMETEK",
+"role": "exhibitor",
+"booth": "4-238"
+},
+{
+"company": "CREDO TECH",
+"role": "exhibitor",
+"booth": "5-477"
+},
+{
+"company": "Crypto Quantique",
+"role": "exhibitor",
+"booth": "5-171"
+},
+{
+"company": "CSEM SA",
+"role": "exhibitor",
+"booth": "4-366"
+},
+{
+"company": "INTERNATIONAL INC",
+"role": "exhibitor",
+"booth": "1-522"
+},
+{
+"company": "CTHINGS.CO",
+"role": "exhibitor",
+"booth": "4A-300"
+},
+{
+"company": "CTX Thermal Solutions GmbH",
+"role": "exhibitor",
+"booth": "3-458"
+},
+{
+"company": "CubiDesign Gehäuse GmbH",
+"role": "exhibitor",
+"booth": "3-440"
+},
+{
+"company": "Cubit scarl Cubit Innovation Labs",
+"role": "exhibitor",
+"booth": "4-358"
+},
+{
+"company": "CviLux Corporation",
+"role": "exhibitor",
+"booth": "3A-211"
+},
+{
+"company": "Cyberus Technology GmbH",
+"role": "exhibitor",
+"booth": "3-238"
+},
+{
+"company": "CyberWhiz IoT Cyber Security",
+"role": "exhibitor",
+"booth": "5-374"
+},
+{
+"company": "D2XCEL",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "Dacom West GmbH",
+"role": "exhibitor",
+"booth": "5-154"
+},
+{
+"company": "Darveen Co., Ltd",
+"role": "exhibitor",
+"booth": "3-230"
+},
+{
+"company": "DATA IMAGE CORPORATION",
+"role": "exhibitor",
+"booth": "3-437"
+},
+{
+"company": "DATA MODUL AG",
+"role": "exhibitor",
+"booth": "1-368"
+},
+{
+"company": "GmbH & Co. KG",
+"role": "exhibitor",
+"booth": "4A-120"
+},
+{
+"company": "DAVE s.r.l",
+"role": "exhibitor",
+"booth": "4-280"
+},
+{
+"company": "DCD-SEMI Sp. z o.o",
+"role": "exhibitor",
+"booth": "4-481"
+},
+{
+"company": "ddm hopt+schuler GmbH & Co.KG",
+"role": "exhibitor",
+"booth": "3-652"
+},
+{
+"company": "DECT Forum",
+"role": "exhibitor",
+"booth": "3-521"
+},
+{
+"company": "DeepComputing (HK) Limited",
+"role": "exhibitor",
+"booth": "5-119"
+},
+{
+"company": "DEEPX",
+"role": "exhibitor",
+"booth": "2-651"
+},
+{
+"company": "Dekimo Gent N.V",
+"role": "exhibitor",
+"booth": "5-274"
+},
+{
+"company": "DELTA COMPONENTS GmbH",
+"role": "exhibitor",
+"booth": "1-338"
+},
+{
+"company": "demmel products gmbh",
+"role": "exhibitor",
+"booth": "1-358"
+},
+{
+"company": "Demsay Elektronik",
+"role": "exhibitor",
+"booth": "4A-340"
+},
+{
+"company": "DENPAFLUX",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "Densitron",
+"role": "exhibitor",
+"booth": "1-554"
+},
+{
+"company": "Deutsche Telekom IoT",
+"role": "exhibitor",
+"booth": "3-655"
+},
+{
+"company": "Stand",
+"role": "exhibitor",
+"booth": "4-325"
+},
+{
+"company": "Automation GmbH & Co.KG",
+"role": "exhibitor",
+"booth": "2-140"
+},
+{
+"company": "Developair Technologies",
+"role": "exhibitor",
+"booth": "4-139a"
+},
+{
+"company": "Development Agency of Serbia",
+"role": "exhibitor",
+"booth": "3-333"
+},
+{
+"company": "Devomech Solutions GmbH",
+"role": "exhibitor",
+"booth": "2-639h"
+},
+{
+"company": "DEXATEK TECHNOLOGY LTD",
+"role": "exhibitor",
+"booth": "3A-626"
+},
+{
+"company": "DFI Inc",
+"role": "exhibitor",
+"booth": "3-533"
+},
+{
+"company": "DFROBOT",
+"role": "exhibitor",
+"booth": "1-517"
+},
+{
+"company": "DH electronics GmbH",
+"role": "exhibitor",
+"booth": "4A-342"
+},
+{
+"company": "Diamond Systems Corporation",
+"role": "exhibitor",
+"booth": "2-350"
+},
+{
+"company": "Digi International GmbH",
+"role": "exhibitor",
+"booth": "1-236"
+},
+{
+"company": "DigiCert, Inc",
+"role": "exhibitor",
+"booth": "5-177"
+},
+{
+"company": "DigiKey",
+"role": "exhibitor",
+"booth": "4A-633"
+},
+{
+"company": "Digilent (now part of Emerson)",
+"role": "exhibitor",
+"booth": "4-106"
+},
+{
+"company": "DIGITAL LOGIC",
+"role": "exhibitor",
+"booth": "3-333"
+},
+{
+"company": "DigiWise International Corporation",
+"role": "exhibitor",
+"booth": "1-169"
+},
+{
+"company": "Dinkle enterprise",
+"role": "exhibitor",
+"booth": "3A-211"
+},
+{
+"company": "Display Elektronik GmbH",
+"role": "exhibitor",
+"booth": "1-456"
+},
+{
+"company": "Display LC Deutschland GmbH",
+"role": "exhibitor",
+"booth": "1-357"
+},
+{
+"company": "DISPLAY VISIONS GmbH",
+"role": "exhibitor",
+"booth": "1-381"
+},
+{
+"company": "Dizain-Sync B.V",
+"role": "exhibitor",
+"booth": "4-575"
+},
+{
+"company": "DJN Optronics",
+"role": "exhibitor",
+"booth": "1-658"
+},
+{
+"company": "DKE Holding Company Limited",
+"role": "exhibitor",
+"booth": "5-332"
+},
+{
+"company": "DLogic EUROPE GmbH",
+"role": "exhibitor",
+"booth": "1-177"
+},
+{
+"company": "DMB Technics AG",
+"role": "exhibitor",
+"booth": "1-356"
+},
+{
+"company": "DMP Electronics Inc",
+"role": "exhibitor",
+"booth": "1-581"
+},
+{
+"company": "Dolphin Interconnect Solutions AS",
+"role": "exhibitor",
+"booth": "3-140"
+},
+{
+"company": "Dolphin Semiconductor",
+"role": "exhibitor",
+"booth": "4-468"
+},
+{
+"company": "DOMMEL",
+"role": "exhibitor",
+"booth": "4-144"
+},
+{
+"company": "DISPLAY TECHNOLOGY CO., LTD",
+"role": "exhibitor",
+"booth": "1-250"
+},
+{
+"company": "DPTechnics BV BVBA",
+"role": "exhibitor",
+"booth": "3-510"
+},
+{
+"company": "Dracula Technologies SAS",
+"role": "exhibitor",
+"booth": "3A-301"
+},
+{
+"company": "Dream Chip Technologies GmbH",
+"role": "exhibitor",
+"booth": "4-135"
+},
+{
+"company": "Driver",
+"role": "exhibitor",
+"booth": "3A-332"
+},
+{
+"company": "D-Robotics",
+"role": "exhibitor",
+"booth": "3A-521d"
+},
+{
+"company": "Dropbeats Technology Co.,Ltd",
+"role": "exhibitor",
+"booth": "3A-211"
+},
+{
+"company": "dSPACE GmbH",
+"role": "exhibitor",
+"booth": "4-327"
+},
+{
+"company": "und Messsysteme GmbH",
+"role": "exhibitor",
+"booth": "4-420"
+},
+{
+"company": "DWIN Technology",
+"role": "exhibitor",
+"booth": "1-454a"
+},
+{
+"company": "Eastar GmbH",
+"role": "exhibitor",
+"booth": "1-221"
+},
+{
+"company": "Easttop Display Co., Ltd",
+"role": "exhibitor",
+"booth": "1-651"
+},
+{
+"company": "EBV Elektronik GmbH & Co. KG",
+"role": "exhibitor",
+"booth": "3A-125"
+},
+{
+"company": "Eccelerators GmbH",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "EchoStar Mobile Ltd",
+"role": "exhibitor",
+"booth": "3-612"
+},
+{
+"company": "Eclipse Foundation",
+"role": "exhibitor",
+"booth": "4-554"
+},
+{
+"company": "ECOS Technology GmbH",
+"role": "exhibitor",
+"booth": "5-370"
+},
+{
+"company": "EDA Technology Shanghai Co.,LTD",
+"role": "exhibitor",
+"booth": "3A-138"
+},
+{
+"company": "EDAC POWER ELECTRONICS",
+"role": "exhibitor",
+"booth": "3A-522"
+},
+{
+"company": "EDGE AI FOUNDATION",
+"role": "exhibitor",
+"booth": "4-602"
+},
+{
+"company": "EdgeCortix",
+"role": "exhibitor",
+"booth": "2-640"
+},
+{
+"company": "EdgeImpulse Inc",
+"role": "exhibitor",
+"booth": "4-505"
+},
+{
+"company": "Edimax Technology Co., Ltd",
+"role": "exhibitor",
+"booth": "2-313"
+},
+{
+"company": "EDT",
+"role": "exhibitor",
+"booth": "1-371"
+},
+{
+"company": "EETech Media, LLC",
+"role": "exhibitor",
+"booth": "3A-534"
+},
+{
+"company": "Efabless Corporation",
+"role": "exhibitor",
+"booth": "4-626"
+},
+{
+"company": "EFCO Electronics GmbH 3-461,",
+"role": "exhibitor",
+"booth": "1-260"
+},
+{
+"company": "Efficient Computer",
+"role": "exhibitor",
+"booth": "3A-432"
+},
+{
+"company": "Efficientware GmbH",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "Efinix GmbH",
+"role": "exhibitor",
+"booth": "4-551"
+},
+{
+"company": "eInfochips",
+"role": "exhibitor",
+"booth": "4A-342"
+},
+{
+"company": "EKF Elektronik GmbH",
+"role": "exhibitor",
+"booth": "3-433"
+},
+{
+"company": "Hermann Ruckerbauer",
+"role": "exhibitor",
+"booth": "1-201"
+},
+{
+"company": "EKL AG",
+"role": "exhibitor",
+"booth": "2-238"
+},
+{
+"company": "ELATEC GmbH",
+"role": "exhibitor",
+"booth": "3-121"
+},
+{
+"company": "und Componenten HandelsgmbH",
+"role": "exhibitor",
+"booth": "1-432"
+},
+{
+"company": "Elec-Con technology GmbH",
+"role": "exhibitor",
+"booth": "1-260"
+},
+{
+"company": "ELECTRA IC AR-GE A.S",
+"role": "exhibitor",
+"booth": "4-665"
+},
+{
+"company": "Electrohire ltd",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "ElectronAix GmbH & Co. KG",
+"role": "exhibitor",
+"booth": "3-158"
+},
+{
+"company": "Electronic Specifier Ltd",
+"role": "exhibitor",
+"booth": "3A-424"
+},
+{
+"company": "GmbH",
+"role": "exhibitor",
+"booth": "1-260"
+},
+{
+"company": "Elektor-Verlag GmbH",
+"role": "exhibitor",
+"booth": "5-181"
+},
+{
+"company": "Elektrosil GmbH",
+"role": "exhibitor",
+"booth": "1-478"
+},
+{
+"company": "Electronic Technologies",
+"role": "exhibitor",
+"booth": "5-173"
+},
+{
+"company": "Elevake GmbH - EPCB24",
+"role": "exhibitor",
+"booth": "1-523"
+},
+{
+"company": "Elitegroup Computer Systems",
+"role": "exhibitor",
+"booth": "1-540"
+},
+{
+"company": "Elma Electronic GmbH",
+"role": "exhibitor",
+"booth": "1-555"
+},
+{
+"company": "ELOPRINT",
+"role": "exhibitor",
+"booth": "2-637d"
+},
+{
+"company": "Elprotronic Inc",
+"role": "exhibitor",
+"booth": "4-620"
+},
+{
+"company": "ELTAN B.V",
+"role": "exhibitor",
+"booth": "5-451"
+},
+{
+"company": "ELTAS d.o.o",
+"role": "exhibitor",
+"booth": "1-355"
+},
+{
+"company": "ELYTONE ELECTRONIC CO., LTD",
+"role": "exhibitor",
+"booth": "3A-238"
+},
+{
+"company": "Embecosm",
+"role": "exhibitor",
+"booth": "4-146"
+},
+{
+"company": "Embedd Limited",
+"role": "exhibitor",
+"booth": "4-451"
+},
+{
+"company": "embedded brains",
+"role": "exhibitor",
+"booth": "5-475"
+},
+{
+"company": "Embedded Office GmbH & Co. KG",
+"role": "exhibitor",
+"booth": "4-116"
+},
+{
+"company": "Embedded Systems Academy GmbH",
+"role": "exhibitor",
+"booth": "1-304"
+},
+{
+"company": "EMBEDIAN, INC",
+"role": "exhibitor",
+"booth": "3-137"
+},
+{
+"company": "embedUR systems",
+"role": "exhibitor",
+"booth": "4-601"
+},
+{
+"company": "embeff GmbH",
+"role": "exhibitor",
+"booth": "2-639d"
+},
+{
+"company": "Embit s.r.l",
+"role": "exhibitor",
+"booth": "3-639"
+},
+{
+"company": "components GmbH",
+"role": "exhibitor",
+"booth": "2-450"
+},
+{
+"company": "INTERNATIONAL CO. , LEMITED",
+"role": "exhibitor",
+"booth": "5-241"
+},
+{
+"company": "eMemory Technology Inc",
+"role": "exhibitor",
+"booth": "4-612"
+},
+{
+"company": "Emenda GmbH - SciTools",
+"role": "exhibitor",
+"booth": "4-201c"
+},
+{
+"company": "EMKO Case a.s",
+"role": "exhibitor",
+"booth": "1-440"
+},
+{
+"company": "emlix GmbH",
+"role": "exhibitor",
+"booth": "4-336"
+},
+{
+"company": "EMnify GmBh",
+"role": "exhibitor",
+"booth": "3-620"
+},
+{
+"company": "communication GmbH",
+"role": "exhibitor",
+"booth": "4-119"
+},
+{
+"company": "Emproof",
+"role": "exhibitor",
+"booth": "4-139c"
+},
+{
+"company": "EMSFACTORY SARL",
+"role": "exhibitor",
+"booth": "4A-604"
+},
+{
+"company": "emtrion GmbH",
+"role": "exhibitor",
+"booth": "4-348"
+},
+{
+"company": "EmWicon Corp",
+"role": "exhibitor",
+"booth": "3-153"
+},
+{
+"company": "Enclustra GmbH",
+"role": "exhibitor",
+"booth": "3A-331"
+},
+{
+"company": "Endrich Bauelemente Vertriebs GmbH",
+"role": "exhibitor",
+"booth": "1-464"
+},
+{
+"company": "ENERZAi Inc",
+"role": "exhibitor",
+"booth": "5-473"
+},
+{
+"company": "ENGICAM s.r.l",
+"role": "exhibitor",
+"booth": "3-336"
+},
+{
+"company": "EnSilica plc",
+"role": "exhibitor",
+"booth": "4-559"
+},
+{
+"company": "e-peas SA",
+"role": "exhibitor",
+"booth": "4A-301"
+},
+{
+"company": "EPN Electroprint GmbH",
+"role": "exhibitor",
+"booth": "3A-227"
+},
+{
+"company": "ERNI (Deutschland)",
+"role": "exhibitor",
+"booth": "4-448"
+},
+{
+"company": "es:saar GmbH",
+"role": "exhibitor",
+"booth": "2-637b"
+},
+{
+"company": "esd electronics gmbh",
+"role": "exhibitor",
+"booth": "1-121"
+},
+{
+"company": "eSOL Co., Ltd",
+"role": "exhibitor",
+"booth": "4-417"
+},
+{
+"company": "ESoPe GmbH",
+"role": "exhibitor",
+"booth": "5-154"
+},
+{
+"company": "Eswin Computing Technology",
+"role": "exhibitor",
+"booth": "3A-521e"
+},
+{
+"company": "Espressif Systems",
+"role": "exhibitor",
+"booth": "4A-131"
+},
+{
+"company": "Estone Technology",
+"role": "exhibitor",
+"booth": "1-521"
+},
+{
+"company": "ETAS GmbH",
+"role": "exhibitor",
+"booth": "4A-512"
+},
+{
+"company": "EtherCAT Technology Group",
+"role": "exhibitor",
+"booth": "1-130"
+},
+{
+"company": "Etron Technology Inc",
+"role": "exhibitor",
+"booth": "3-631"
+},
+{
+"company": "Eurocircuits GmbH",
+"role": "exhibitor",
+"booth": "3A-237"
+},
+{
+"company": "EverFocus Electronics Corp",
+"role": "exhibitor",
+"booth": "1-611"
+},
+{
+"company": "Everspin Technologies, Inc",
+"role": "exhibitor",
+"booth": "4-360"
+},
+{
+"company": "eVision Systems GmbH",
+"role": "exhibitor",
+"booth": "4-150"
+},
+{
+"company": "Exascend",
+"role": "exhibitor",
+"booth": "1-422"
+},
+{
+"company": "Exein SpA",
+"role": "exhibitor",
+"booth": "5-270"
+},
+{
+"company": "Extenly",
+"role": "exhibitor",
+"booth": "4-500a"
+},
+{
+"company": "Ezurio UK Ltd",
+"role": "exhibitor",
+"booth": "4-475"
+},
+{
+"company": "F&S Elektronik Systeme GmbH",
+"role": "exhibitor",
+"booth": "2-240"
+},
+{
+"company": "SOCIETA‘ BENEFIT",
+"role": "exhibitor",
+"booth": "4-349"
+},
+{
+"company": "FAIOT Co., Ltd",
+"role": "exhibitor",
+"booth": "3-542"
+},
+{
+"company": "Farnell GmbH",
+"role": "exhibitor",
+"booth": "3A-528"
+},
+{
+"company": "Feasycom Co.,Ltd",
+"role": "exhibitor",
+"booth": "3-210"
+},
+{
+"company": "und -fertigung,",
+"role": "exhibitor",
+"booth": "2-103"
+},
+{
+"company": "Fein Elektronik",
+"role": "exhibitor",
+"booth": "3A-639"
+},
+{
+"company": "FELGO GmbH",
+"role": "exhibitor",
+"booth": "4-201b"
+},
+{
+"company": "Fermat Software",
+"role": "exhibitor",
+"booth": "4-161"
+},
+{
+"company": "Ferrous Systems GmbH",
+"role": "exhibitor",
+"booth": "4-402"
+},
+{
+"company": "Fibocom Wireless Inc",
+"role": "exhibitor",
+"booth": "3-222"
+},
+{
+"company": "Fidus Systems",
+"role": "exhibitor",
+"booth": "5-142"
+},
+{
+"company": "Filancore GmbH",
+"role": "exhibitor",
+"booth": "5-276"
+},
+{
+"company": "Leiterplattentechnik mbH",
+"role": "exhibitor",
+"booth": "1-525"
+},
+{
+"company": "FIREFLY TECHNOLOGY CO.,LTD",
+"role": "exhibitor",
+"booth": "3A-416"
+},
+{
+"company": "Fischer Elektronik GmbH & Co. KG",
+"role": "exhibitor",
+"booth": "4A-332"
+},
+{
+"company": "fiveD GmbH",
+"role": "exhibitor",
+"booth": "2-639f"
+},
+{
+"company": "FIXCHIPS TECHNOLOGY NA INC",
+"role": "exhibitor",
+"booth": "4A-101"
+},
+{
+"company": "Flex Power Modules",
+"role": "exhibitor",
+"booth": "4-470"
+},
+{
+"company": "Vertriebs GmbH",
+"role": "exhibitor",
+"booth": "4-217"
+},
+{
+"company": "Fn-Link",
+"role": "exhibitor",
+"booth": "3A-211"
+},
+{
+"company": "FORECR",
+"role": "exhibitor",
+"booth": "1-406"
+},
+{
+"company": "FORENEX Technology Corporation",
+"role": "exhibitor",
+"booth": "1-148"
+},
+{
+"company": "Co.,Ltd",
+"role": "exhibitor",
+"booth": "3-360"
+},
+{
+"company": "Foundries.io Limited",
+"role": "exhibitor",
+"booth": "4A-133"
+},
+{
+"company": "FRAMOS",
+"role": "exhibitor",
+"booth": "5-316"
+},
+{
+"company": "Elektrische Bauelemente KG",
+"role": "exhibitor",
+"booth": "2-340"
+},
+{
+"company": "Fraunhofer EMFT",
+"role": "exhibitor",
+"booth": "4-422"
+},
+{
+"company": "Fraunhofer Gesellschaft e.V",
+"role": "exhibitor",
+"booth": "4-422"
+},
+{
+"company": "Fraunhofer IESE",
+"role": "exhibitor",
+"booth": "4-442"
+},
+{
+"company": "Fraunhofer IIS",
+"role": "exhibitor",
+"booth": "4-422"
+},
+{
+"company": "Fraunhofer ITWM",
+"role": "exhibitor",
+"booth": "4-422"
+},
+{
+"company": "Fraunhofer FOKUS",
+"role": "exhibitor",
+"booth": "4-422"
+},
+{
+"company": "Mikrointegration IZM",
+"role": "exhibitor",
+"booth": "4-422"
+},
+{
+"company": "Frore Systems",
+"role": "exhibitor",
+"booth": "5-141"
+},
+{
+"company": "Schuber Ferdinand",
+"role": "exhibitor",
+"booth": "4-382"
+},
+{
+"company": "FSM AG",
+"role": "exhibitor",
+"booth": "5-448"
+},
+{
+"company": "FSP Power Solution GmbH",
+"role": "exhibitor",
+"booth": "1-448"
+},
+{
+"company": "Future Electronics Ltd",
+"role": "exhibitor",
+"booth": "4A-312"
+},
+{
+"company": "International Limited",
+"role": "exhibitor",
+"booth": "3A-429"
+},
+{
+"company": "GAIA Converter S.A.S",
+"role": "exhibitor",
+"booth": "3A-300"
+},
+{
+"company": "GAIO TECHNOLOGY Co., Ltd",
+"role": "exhibitor",
+"booth": "4-309"
+},
+{
+"company": "Ganzhou DPT Technology Co.,Ltd",
+"role": "exhibitor",
+"booth": "1-552"
+},
+{
+"company": "GAPTEC Electronic GmbH & Co. KG",
+"role": "exhibitor",
+"booth": "3A-341"
+},
+{
+"company": "Geehy Semiconductor Co.,Ltd",
+"role": "exhibitor",
+"booth": "3A-426"
+},
+{
+"company": "VE TIC. A.S",
+"role": "exhibitor",
+"booth": "1-580"
+},
+{
+"company": "Genode Labs GmbH",
+"role": "exhibitor",
+"booth": "4-442"
+},
+{
+"company": "Corporation",
+"role": "exhibitor",
+"booth": "3A-621"
+},
+{
+"company": "Security Germany GmbH",
+"role": "exhibitor",
+"booth": "3-429"
+},
+{
+"company": "Germany 5-129,",
+"role": "exhibitor",
+"booth": "5-130"
+},
+{
+"company": "GIGAIPC CO., LTD",
+"role": "exhibitor",
+"booth": "3-443"
+},
+{
+"company": "Ginzinger electronic systems GmbH",
+"role": "exhibitor",
+"booth": "4-263"
+},
+{
+"company": "GitLab GmbH",
+"role": "exhibitor",
+"booth": "4-114"
+},
+{
+"company": "Global Unichip Corp. (GUC)",
+"role": "exhibitor",
+"booth": "3A-417"
+},
+{
+"company": "Globalstar",
+"role": "exhibitor",
+"booth": "3-610"
+},
+{
+"company": "GLÜCK Industrie-Elektronik GmbH",
+"role": "exhibitor",
+"booth": "2-400"
+},
+{
+"company": "GLYN GmbH & Co. KG",
+"role": "exhibitor",
+"booth": "3A-319"
+},
+{
+"company": "G-LYTE SASU",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "GMVT GmbH",
+"role": "exhibitor",
+"booth": "4-104"
+},
+{
+"company": "Goodram Industrial",
+"role": "exhibitor",
+"booth": "1-629"
+},
+{
+"company": "GÖPEL electronic GmbH",
+"role": "exhibitor",
+"booth": "4-320"
+},
+{
+"company": "GOWIN Semiconductor",
+"role": "exhibitor",
+"booth": "3A-340"
+},
+{
+"company": "GRAFOS STEEL s.r.l",
+"role": "exhibitor",
+"booth": "3-259"
+},
+{
+"company": "Green Hills Software GmbH",
+"role": "exhibitor",
+"booth": "4-325"
+},
+{
+"company": "Grinn Sp. z.o.o",
+"role": "exhibitor",
+"booth": "4-260"
+},
+{
+"company": "Gronic Systems GmbH",
+"role": "exhibitor",
+"booth": "3-526"
+},
+{
+"company": "Sp. z o.o",
+"role": "exhibitor",
+"booth": "4-501b"
+},
+{
+"company": "Control",
+"role": "exhibitor",
+"booth": "5-121"
+},
+{
+"company": "Optoelectronis Co., Ltd",
+"role": "exhibitor",
+"booth": "5-109a"
+},
+{
+"company": "Keyboard Switch Co. ltd",
+"role": "exhibitor",
+"booth": "2-338h"
+},
+{
+"company": "H.C.C INTERNATIONAL LIMITED",
+"role": "exhibitor",
+"booth": "4-461"
+},
+{
+"company": "(haftungsbeschränkt)",
+"role": "exhibitor",
+"booth": "2-639c"
+},
+{
+"company": "Hagiwara Solutions Europe",
+"role": "exhibitor",
+"booth": "1-334"
+},
+{
+"company": "Hailo Technologies LTD",
+"role": "exhibitor",
+"booth": "3A-328"
+},
+{
+"company": "Haltian",
+"role": "exhibitor",
+"booth": "4A-300"
+},
+{
+"company": "HAROGIC Technologies",
+"role": "exhibitor",
+"booth": "4-111a"
+},
+{
+"company": "Hecker Glastechnik GmbH & Co. KG",
+"role": "exhibitor",
+"booth": "1-670"
+},
+{
+"company": "HEITEC AG",
+"role": "exhibitor",
+"booth": "5-113"
+},
+{
+"company": "Helbling Technik Wil AG",
+"role": "exhibitor",
+"booth": "2-643"
+},
+{
+"company": "hema electronic GmbH",
+"role": "exhibitor",
+"booth": "2-558"
+},
+{
+"company": "Technology (HK) Co.,Ltd",
+"role": "exhibitor",
+"booth": "1-168"
+},
+{
+"company": "HIGGSTEC Inc",
+"role": "exhibitor",
+"booth": "1-101"
+},
+{
+"company": "HighTec EDV-Systeme GmbH",
+"role": "exhibitor",
+"booth": "4-432"
+},
+{
+"company": "Himax Technologies, Ltd",
+"role": "exhibitor",
+"booth": "4-503"
+},
+{
+"company": "HIROSE ELECTRIC EUROPE B.V",
+"role": "exhibitor",
+"booth": "3A-211"
+},
+{
+"company": "Hitex GmbH",
+"role": "exhibitor",
+"booth": "4-205"
+},
+{
+"company": "HMS Industrial Networks GmbH",
+"role": "exhibitor",
+"booth": "1-301"
+},
+{
+"company": "HMS Technology Center GmbH",
+"role": "exhibitor",
+"booth": "1-304"
+},
+{
+"company": "ELECTRONICS",
+"role": "exhibitor",
+"booth": "1-453"
+},
+{
+"company": "HONY Glass Technology Co., Ltd",
+"role": "exhibitor",
+"booth": "1-167"
+},
+{
+"company": "HS Devices d.o.o",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "Entwicklungs- u. Vertriebs GmbH",
+"role": "exhibitor",
+"booth": "2-320"
+},
+{
+"company": "HTEC",
+"role": "exhibitor",
+"booth": "5-145"
+},
+{
+"company": "HY-LINE Technology GmbH",
+"role": "exhibitor",
+"booth": "1-578"
+},
+{
+"company": "IAR Systems AB",
+"role": "exhibitor",
+"booth": "4-506"
+},
+{
+"company": "IBASE Technology Inc",
+"role": "exhibitor",
+"booth": "3-351"
+},
+{
+"company": "IBV - Echtzeit- und Embedded",
+"role": "exhibitor",
+"booth": "4-109"
+},
+{
+"company": "ICBTECH d.o.o",
+"role": "exhibitor",
+"booth": "4-108"
+},
+{
+"company": "Gottinger GmbH",
+"role": "exhibitor",
+"booth": "1-201"
+},
+{
+"company": "iC-Haus GmbH",
+"role": "exhibitor",
+"booth": "4-370"
+},
+{
+"company": "ICOP TECHNOLOGY INC",
+"role": "exhibitor",
+"booth": "1-581"
+},
+{
+"company": "ICsense NV",
+"role": "exhibitor",
+"booth": "4-558"
+},
+{
+"company": "Ideas on Board Oy",
+"role": "exhibitor",
+"booth": "4-624"
+},
+{
+"company": "IEI Integration Corp",
+"role": "exhibitor",
+"booth": "3-359"
+},
+{
+"company": "Igalia",
+"role": "exhibitor",
+"booth": "4-636"
+},
+{
+"company": "Ignion SL",
+"role": "exhibitor",
+"booth": "3-517"
+},
+{
+"company": "Ignitarium",
+"role": "exhibitor",
+"booth": "5-156"
+},
+{
+"company": "ilbers GmbH",
+"role": "exhibitor",
+"booth": "4-622"
+},
+{
+"company": "IMACS GmbH",
+"role": "exhibitor",
+"booth": "5-108"
+},
+{
+"company": "Imagination Technologies",
+"role": "exhibitor",
+"booth": "4-659"
+},
+{
+"company": "IMAGO Technologies GmbH",
+"role": "exhibitor",
+"booth": "2-452"
+},
+{
+"company": "imavix engineering s.r.o",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "imec",
+"role": "exhibitor",
+"booth": "4-457"
+},
+{
+"company": "Systems GmbH",
+"role": "exhibitor",
+"booth": "4-647"
+},
+{
+"company": "IMST GmbH",
+"role": "exhibitor",
+"booth": "3-428"
+},
+{
+"company": "INCORE SEMICONDUCTORS",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "INCOstartec GmbH",
+"role": "exhibitor",
+"booth": "2-151"
+},
+{
+"company": "Ineltek GmbH",
+"role": "exhibitor",
+"booth": "3A-417"
+},
+{
+"company": "Infineon Technologies AG",
+"role": "exhibitor",
+"booth": "4A-138"
+},
+{
+"company": "infoteam Software AG",
+"role": "exhibitor",
+"booth": "5-168"
+},
+{
+"company": "InHand Networks",
+"role": "exhibitor",
+"booth": "3-328"
+},
+{
+"company": "Innatera Nanosystems BV",
+"role": "exhibitor",
+"booth": "3A-430"
+},
+{
+"company": "Innodisk Corporation",
+"role": "exhibitor",
+"booth": "1-370"
+},
+{
+"company": "Solutions GmbH",
+"role": "exhibitor",
+"booth": "2-637c"
+},
+{
+"company": "Inside Industry Association",
+"role": "exhibitor",
+"booth": "4-358"
+},
+{
+"company": "Insyde Software, Inc",
+"role": "exhibitor",
+"booth": "4-238"
+},
+{
+"company": "INTEGRITY Security Services",
+"role": "exhibitor",
+"booth": "4-325"
+},
+{
+"company": "Intel Corporation 5-353,",
+"role": "exhibitor",
+"booth": "5-485"
+},
+{
+"company": "Intelligent Memory EMEA GmbH",
+"role": "exhibitor",
+"booth": "1-340"
+},
+{
+"company": "InterPhone Service",
+"role": "exhibitor",
+"booth": "5-483"
+},
+{
+"company": "IntervalZero",
+"role": "exhibitor",
+"booth": "4-400"
+},
+{
+"company": "IoT BKRY Oy",
+"role": "exhibitor",
+"booth": "5-189"
+},
+{
+"company": "I-PEX Europe",
+"role": "exhibitor",
+"booth": "3A-525"
+},
+{
+"company": "iProtoXi Oy",
+"role": "exhibitor",
+"booth": "5-189"
+},
+{
+"company": "ipXchange",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "IQD Frequency Products Ltd",
+"role": "exhibitor",
+"booth": "2-110"
+},
+{
+"company": "IQRF Tech s.r.o",
+"role": "exhibitor",
+"booth": "3-628"
+},
+{
+"company": "Irida Labs S.A",
+"role": "exhibitor",
+"booth": "2-540"
+},
+{
+"company": "Irlbacher Blickpunkt Glas GmbH",
+"role": "exhibitor",
+"booth": "1-260"
+},
+{
+"company": "IRNAS Ltd",
+"role": "exhibitor",
+"booth": "4-180"
+},
+{
+"company": "Ironwood Electronics Inc",
+"role": "exhibitor",
+"booth": "2-450"
+},
+{
+"company": "ISIT",
+"role": "exhibitor",
+"booth": "4-153"
+},
+{
+"company": "iSyst Intelligente Systeme GmbH",
+"role": "exhibitor",
+"booth": "4-420"
+},
+{
+"company": "Italtronic S.r.l",
+"role": "exhibitor",
+"booth": "3A-141"
+},
+{
+"company": "I-TEN S.A",
+"role": "exhibitor",
+"booth": "3A-624"
+},
+{
+"company": "ithinx GmbH",
+"role": "exhibitor",
+"booth": "3-614"
+},
+{
+"company": "ITK Engineering GmbH",
+"role": "exhibitor",
+"booth": "4-352"
+},
+{
+"company": "iWave Global",
+"role": "exhibitor",
+"booth": "1-210"
+},
+{
+"company": "Jauch Quartz GmbH",
+"role": "exhibitor",
+"booth": "3-349"
+},
+{
+"company": "JENSON DISPLAY",
+"role": "exhibitor",
+"booth": "1-280"
+},
+{
+"company": "JET ONE TECHNOLOGY CO., LTD",
+"role": "exhibitor",
+"booth": "1-501"
+},
+{
+"company": "Jetway Information Co., Ltd",
+"role": "exhibitor",
+"booth": "3-460"
+},
+{
+"company": "Co., Ltd",
+"role": "exhibitor",
+"booth": "1-139"
+},
+{
+"company": "Jiangsu Jinhua Electronics Co., Ltd",
+"role": "exhibitor",
+"booth": "1-659"
+},
+{
+"company": "TECHNOLOGY INC",
+"role": "exhibitor",
+"booth": "3-543"
+},
+{
+"company": "Technology",
+"role": "exhibitor",
+"booth": "3A-521f"
+},
+{
+"company": "JLCPCB GmbH",
+"role": "exhibitor",
+"booth": "4-549"
+},
+{
+"company": "Joesmen international Co., Ltd",
+"role": "exhibitor",
+"booth": "2-413"
+},
+{
+"company": "Joindisplay Electronics Corporation",
+"role": "exhibitor",
+"booth": "1-162"
+},
+{
+"company": "J-Squared Technologies",
+"role": "exhibitor",
+"booth": "2-200"
+},
+{
+"company": "Jungo Connectivity Ltd",
+"role": "exhibitor",
+"booth": "4-101"
+},
+{
+"company": "JuTouch Technology Co.,Ltd",
+"role": "exhibitor",
+"booth": "1-454b"
+},
+{
+"company": "JWIPC Technology Co.,Ltd Co., Ltd",
+"role": "exhibitor",
+"booth": "3-148"
+},
+{
+"company": "KAGA FEI Europe GmbH",
+"role": "exhibitor",
+"booth": "5-440"
+},
+{
+"company": "KARO electronics GmbH",
+"role": "exhibitor",
+"booth": "4A-321"
+},
+{
+"company": "KDS",
+"role": "exhibitor",
+"booth": "3A-211"
+},
+{
+"company": "KENOTOM P.C",
+"role": "exhibitor",
+"booth": "4-429"
+},
+{
+"company": "Kerr of Faraday Tecnology",
+"role": "exhibitor",
+"booth": "4-474"
+},
+{
+"company": "kessler engineering GmbH",
+"role": "exhibitor",
+"booth": "3-141"
+},
+{
+"company": "KEY TECHNOLOGY(CHINA)LIMITED",
+"role": "exhibitor",
+"booth": "3-627"
+},
+{
+"company": "Keyfactor Inc",
+"role": "exhibitor",
+"booth": "5-176"
+},
+{
+"company": "Keysight Technologies",
+"role": "exhibitor",
+"booth": "5-282"
+},
+{
+"company": "Keysom SAS",
+"role": "exhibitor",
+"booth": "4-671"
+},
+{
+"company": "KF srl società benefit",
+"role": "exhibitor",
+"booth": "1-655"
+},
+{
+"company": "Kienzle GmbH",
+"role": "exhibitor",
+"booth": "2-210"
+},
+{
+"company": "KIMSEN Industrial Corporation",
+"role": "exhibitor",
+"booth": "2-152"
+},
+{
+"company": "Kingmate Electronic Co., Ltd",
+"role": "exhibitor",
+"booth": "3A-312"
+},
+{
+"company": "Kingston Technology Europe Co LLP",
+"role": "exhibitor",
+"booth": "3A-529"
+},
+{
+"company": "KINSUN INDUSTRIES INC",
+"role": "exhibitor",
+"booth": "3-453"
+},
+{
+"company": "KIOSK Embedded Systems GmbH",
+"role": "exhibitor",
+"booth": "3-338"
+},
+{
+"company": "KIOXIA Europe GmbH",
+"role": "exhibitor",
+"booth": "3A-303"
+},
+{
+"company": "Klarälvdalens Datakonsult AB",
+"role": "exhibitor",
+"booth": "4-302"
+},
+{
+"company": "Klepsydra Technologies AG",
+"role": "exhibitor",
+"booth": "5-475"
+},
+{
+"company": "Knowledge Resources GmbH",
+"role": "exhibitor",
+"booth": "5-215"
+},
+{
+"company": "Kontron Europe GmbH",
+"role": "exhibitor",
+"booth": "3-159"
+},
+{
+"company": "Kudelski IoT",
+"role": "exhibitor",
+"booth": "3A-334"
+},
+{
+"company": "Communication",
+"role": "exhibitor",
+"booth": "3A-138"
+},
+{
+"company": "KupTec GmbH",
+"role": "exhibitor",
+"booth": "4-410"
+},
+{
+"company": "KYOCERA AVX Components Ltd",
+"role": "exhibitor",
+"booth": "3-329"
+},
+{
+"company": "LAAVAT Oy",
+"role": "exhibitor",
+"booth": "5-174"
+},
+{
+"company": "Thüringen mbH",
+"role": "exhibitor",
+"booth": "4-410"
+},
+{
+"company": "Langer EMV-Technik GmbH",
+"role": "exhibitor",
+"booth": "4-637"
+},
+{
+"company": "Lanner Electronics Inc",
+"role": "exhibitor",
+"booth": "2-313"
+},
+{
+"company": "Lantronix (EMEA)",
+"role": "exhibitor",
+"booth": "3-320"
+},
+{
+"company": "Lattice Semiconductor",
+"role": "exhibitor",
+"booth": "4-528"
+},
+{
+"company": "Lauterbach GmbH",
+"role": "exhibitor",
+"booth": "4-210"
+},
+{
+"company": "LCD Mikroelektronik GmbH",
+"role": "exhibitor",
+"booth": "1-351"
+},
+{
+"company": "LDRA Limited",
+"role": "exhibitor",
+"booth": "4-406"
+},
+{
+"company": "Lechner Kunststofftechnik",
+"role": "exhibitor",
+"booth": "4-621"
+},
+{
+"company": "Leiton",
+"role": "exhibitor",
+"booth": "3A-414"
+},
+{
+"company": "Lexcom B.V",
+"role": "exhibitor",
+"booth": "1-538"
+},
+{
+"company": "Ligna Energy AB",
+"role": "exhibitor",
+"booth": "3-511"
+},
+{
+"company": "LILLIPUT",
+"role": "exhibitor",
+"booth": "2-357"
+},
+{
+"company": "Linaro Ltd",
+"role": "exhibitor",
+"booth": "4-501"
+},
+{
+"company": "Linkreal Co., Ltd",
+"role": "exhibitor",
+"booth": "2-338b"
+},
+{
+"company": "LinnB",
+"role": "exhibitor",
+"booth": "4-113"
+},
+{
+"company": "Linutronix GmbH",
+"role": "exhibitor",
+"booth": "4-250"
+},
+{
+"company": "Linux Automation GmbH",
+"role": "exhibitor",
+"booth": "4-261"
+},
+{
+"company": "LIPS",
+"role": "exhibitor",
+"booth": "5-421a"
+},
+{
+"company": "Liquid Instruments",
+"role": "exhibitor",
+"booth": "5-476"
+},
+{
+"company": "LITEMAX ELECTRONICS INC",
+"role": "exhibitor",
+"booth": "1-256"
+},
+{
+"company": "Logic Fruit Technologies",
+"role": "exhibitor",
+"booth": "5-421b"
+},
+{
+"company": "Logic Technology B.V",
+"role": "exhibitor",
+"booth": "4-238"
+},
+{
+"company": "Limited",
+"role": "exhibitor",
+"booth": "1-112"
+},
+{
+"company": "Lorit Consultancy GmbH",
+"role": "exhibitor",
+"booth": "5-175"
+},
+{
+"company": "LPKF Laser & Electronics SE",
+"role": "exhibitor",
+"booth": "2-100"
+},
+{
+"company": "L-Tek d.o.o",
+"role": "exhibitor",
+"booth": "3-212"
+},
+{
+"company": "Luminovo",
+"role": "exhibitor",
+"booth": "3A-623"
+},
+{
+"company": "Lumissil Microsystems",
+"role": "exhibitor",
+"booth": "3A-318"
+},
+{
+"company": "Lynx",
+"role": "exhibitor",
+"booth": "4-662"
+},
+{
+"company": "m2m Germany GmbH",
+"role": "exhibitor",
+"booth": "3-411"
+},
+{
+"company": "M5Stack Technology Co.,Ltd",
+"role": "exhibitor",
+"booth": "4A-131"
+},
+{
+"company": "Macnica ATD Europe S.A.S",
+"role": "exhibitor",
+"booth": "2-647"
+},
+{
+"company": "MACTRON GROUP",
+"role": "exhibitor",
+"booth": "1-128"
+},
+{
+"company": "Magic Power Technology GmbH",
+"role": "exhibitor",
+"booth": "2-353"
+},
+{
+"company": "Magnachip",
+"role": "exhibitor",
+"booth": "3A-417"
+},
+{
+"company": "MANTISPECTRA B.V",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "MathWorks",
+"role": "exhibitor",
+"booth": "4-110"
+},
+{
+"company": "Maxtang",
+"role": "exhibitor",
+"booth": "3-561"
+},
+{
+"company": "Company",
+"role": "exhibitor",
+"booth": "5-422a"
+},
+{
+"company": "MB Electronic AG",
+"role": "exhibitor",
+"booth": "4A-100"
+},
+{
+"company": "MC Technologies GmbH",
+"role": "exhibitor",
+"booth": "3-402"
+},
+{
+"company": "McObject LLC",
+"role": "exhibitor",
+"booth": "4-238"
+},
+{
+"company": "Mecca Electronics Co Ltd",
+"role": "exhibitor",
+"booth": "5-109b"
+},
+{
+"company": "MediaTek Inc",
+"role": "exhibitor",
+"booth": "3-539"
+},
+{
+"company": "MeiG Smart Technology Co.,Ltd",
+"role": "exhibitor",
+"booth": "3-410"
+},
+{
+"company": "Melchioni SpA",
+"role": "exhibitor",
+"booth": "3-439"
+},
+{
+"company": "Memorysolution GmbH",
+"role": "exhibitor",
+"booth": "1-534"
+},
+{
+"company": "MEMPHIS Electronic GmbH",
+"role": "exhibitor",
+"booth": "1-340"
+},
+{
+"company": "Menta SAS",
+"role": "exhibitor",
+"booth": "4-459"
+},
+{
+"company": "mentec GmbH",
+"role": "exhibitor",
+"booth": "3A-100"
+},
+{
+"company": "Messeforum Oy",
+"role": "exhibitor",
+"booth": "5-189"
+},
+{
+"company": "MetaComputing SA",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "Metirionic GmbH",
+"role": "exhibitor",
+"booth": "4-580"
+},
+{
+"company": "MEV Elektronik Service GmbH",
+"role": "exhibitor",
+"booth": "3-153"
+},
+{
+"company": "Ireland Limited",
+"role": "exhibitor",
+"booth": "3A-135"
+},
+{
+"company": "MicroControl GmbH & Co. KG",
+"role": "exhibitor",
+"booth": "1-117"
+},
+{
+"company": "Microdul",
+"role": "exhibitor",
+"booth": "3-133"
+},
+{
+"company": "MICROIP Inc",
+"role": "exhibitor",
+"booth": "4-378"
+},
+{
+"company": "Micron Technology, Inc",
+"role": "exhibitor",
+"booth": "3A-117"
+},
+{
+"company": "Micro-Star INT‘L CO., LTD",
+"role": "exhibitor",
+"booth": "1-389"
+},
+{
+"company": "MicroSys Electronics GmbH",
+"role": "exhibitor",
+"booth": "3A-329"
+},
+{
+"company": "Company Limited",
+"role": "exhibitor",
+"booth": "2-358"
+},
+{
+"company": "MIKKA GmbH",
+"role": "exhibitor",
+"booth": "1-360"
+},
+{
+"company": "MIKROE",
+"role": "exhibitor",
+"booth": "3-333"
+},
+{
+"company": "Mildex Optical Inc",
+"role": "exhibitor",
+"booth": "1-263"
+},
+{
+"company": "Millilab Co., Ltd",
+"role": "exhibitor",
+"booth": "2-455"
+},
+{
+"company": "Minerva Systems SRL",
+"role": "exhibitor",
+"booth": "4-143"
+},
+{
+"company": "MinewSemi",
+"role": "exhibitor",
+"booth": "3-417"
+},
+{
+"company": "Minmax Technology Co., Ltd",
+"role": "exhibitor",
+"booth": "2-453"
+},
+{
+"company": "Minova Technology GmbH",
+"role": "exhibitor",
+"booth": "3-600"
+},
+{
+"company": "MIPS Tech LLC",
+"role": "exhibitor",
+"booth": "5-136"
+},
+{
+"company": "Miray Software AG",
+"role": "exhibitor",
+"booth": "4-338"
+},
+{
+"company": "MobiWire Group",
+"role": "exhibitor",
+"booth": "3-635"
+},
+{
+"company": "Modular Imaging",
+"role": "exhibitor",
+"booth": "3A-428"
+},
+{
+"company": "MOKO SMART",
+"role": "exhibitor",
+"booth": "3-623"
+},
+{
+"company": "Molex",
+"role": "exhibitor",
+"booth": "5-277"
+},
+{
+"company": "Monolithic Power Systems (MPS)",
+"role": "exhibitor",
+"booth": "3A-236"
+},
+{
+"company": "Morse Micro",
+"role": "exhibitor",
+"booth": "3A-427"
+},
+{
+"company": "MOTEON GmbH 4-410,",
+"role": "exhibitor",
+"booth": "4-205"
+},
+{
+"company": "Mouser Electronics, Inc",
+"role": "exhibitor",
+"booth": "4A-102"
+},
+{
+"company": "M-Sys GmbH Martin Blankl",
+"role": "exhibitor",
+"booth": "1-201"
+},
+{
+"company": "Ltd. Co., Ltd",
+"role": "exhibitor",
+"booth": "1-163"
+},
+{
+"company": "Murata Electronics Europe B.V",
+"role": "exhibitor",
+"booth": "4A-646"
+},
+{
+"company": "MVTec Software GmbH",
+"role": "exhibitor",
+"booth": "2-658"
+},
+{
+"company": "MYIR Electronics Limited",
+"role": "exhibitor",
+"booth": "3-547a"
+},
+{
+"company": "N-and Group",
+"role": "exhibitor",
+"booth": "3A-425"
+},
+{
+"company": "Nanopower Semiconductor AS",
+"role": "exhibitor",
+"booth": "4-460"
+},
+{
+"company": "NDK Europe Ltd",
+"role": "exhibitor",
+"booth": "2-302"
+},
+{
+"company": "Neardi Technology",
+"role": "exhibitor",
+"booth": "3A-521g"
+},
+{
+"company": "NeoCortec A/S",
+"role": "exhibitor",
+"booth": "3-426"
+},
+{
+"company": "Neousys Technology Inc",
+"role": "exhibitor",
+"booth": "1-643"
+},
+{
+"company": "Neoway Technology Co.,Ltd",
+"role": "exhibitor",
+"booth": "3-214"
+},
+{
+"company": "Netronix Inc",
+"role": "exhibitor",
+"booth": "5-438"
+},
+{
+"company": "Network Optix",
+"role": "exhibitor",
+"booth": "2-444"
+},
+{
+"company": "Neumonda GmbH",
+"role": "exhibitor",
+"booth": "1-340"
+},
+{
+"company": "neuroConn GmbH",
+"role": "exhibitor",
+"booth": "4-410"
+},
+{
+"company": "Newland AIDC",
+"role": "exhibitor",
+"booth": "2-337"
+},
+{
+"company": "Newsmay Technology Co., Ltd",
+"role": "exhibitor",
+"booth": "5-202"
+},
+{
+"company": "NewTec GmbH",
+"role": "exhibitor",
+"booth": "5-170"
+},
+{
+"company": "NEXCOM International Co., Ltd",
+"role": "exhibitor",
+"booth": "5-235"
+},
+{
+"company": "next system Vertriebsges.m.b.H",
+"role": "exhibitor",
+"booth": "1-556"
+},
+{
+"company": "NEXTECH CO., LTD",
+"role": "exhibitor",
+"booth": "1-161"
+},
+{
+"company": "NEXTWAVE",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "Nexus GB Ltd",
+"role": "exhibitor",
+"booth": "1-638"
+},
+{
+"company": "Nexus IN Groupe",
+"role": "exhibitor",
+"booth": "5-278"
+},
+{
+"company": "Nial Stewart Developments Ltd",
+"role": "exhibitor",
+"booth": "4-647"
+},
+{
+"company": "NICHICON (AUSTRIA) GmbH",
+"role": "exhibitor",
+"booth": "5-333"
+},
+{
+"company": "Nidec Europe Sales B.V",
+"role": "exhibitor",
+"booth": "3A-211"
+},
+{
+"company": "Nisshinbo Micro Devices",
+"role": "exhibitor",
+"booth": "3A-337"
+},
+{
+"company": "N-iX",
+"role": "exhibitor",
+"booth": "4A-300"
+},
+{
+"company": "Nordic Semiconductor",
+"role": "exhibitor",
+"booth": "4A-310"
+},
+{
+"company": "North Europe 2010 SL",
+"role": "exhibitor",
+"booth": "3-107"
+},
+{
+"company": "Northern.tech AS (as Mender.io)",
+"role": "exhibitor",
+"booth": "4-541"
+},
+{
+"company": "Notchbit Ltd",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "NOVAKON Co., Ltd",
+"role": "exhibitor",
+"booth": "1-483"
+},
+{
+"company": "Novelda",
+"role": "exhibitor",
+"booth": "3A-316"
+},
+{
+"company": "Nuvoton Technology Corporation",
+"role": "exhibitor",
+"booth": "3A-333"
+},
+{
+"company": "NV E.D. en A",
+"role": "exhibitor",
+"booth": "3-633"
+},
+{
+"company": "nVent Schroff GmbH",
+"role": "exhibitor",
+"booth": "1-211"
+},
+{
+"company": "Germany GmbH 4A-222,",
+"role": "exhibitor",
+"booth": "3A-128"
+},
+{
+"company": "O.C.E. Technology Ltd",
+"role": "exhibitor",
+"booth": "4-123"
+},
+{
+"company": "Octavo Systems",
+"role": "exhibitor",
+"booth": "3-160"
+},
+{
+"company": "OED Technologies Inc",
+"role": "exhibitor",
+"booth": "3-153"
+},
+{
+"company": "OEM Secrets 3A-101,",
+"role": "exhibitor",
+"booth": "3A-103"
+},
+{
+"company": "Onation Corporation",
+"role": "exhibitor",
+"booth": "1-172"
+},
+{
+"company": "ONEKEY",
+"role": "exhibitor",
+"booth": "5-376"
+},
+{
+"company": "OneVariable GmbH",
+"role": "exhibitor",
+"booth": "5-280"
+},
+{
+"company": "OnLogic B.V",
+"role": "exhibitor",
+"booth": "3-343"
+},
+{
+"company": "onsemi",
+"role": "exhibitor",
+"booth": "4A-260"
+},
+{
+"company": "Onyx Healthcare",
+"role": "exhibitor",
+"booth": "1-460"
+},
+{
+"company": "OPC Foundation",
+"role": "exhibitor",
+"booth": "4-151"
+},
+{
+"company": "Development Lab (OSADL) eG",
+"role": "exhibitor",
+"booth": "4-168"
+},
+{
+"company": "OpenELAB GmbH",
+"role": "exhibitor",
+"booth": "5-164"
+},
+{
+"company": "OpenSynergy GmbH",
+"role": "exhibitor",
+"booth": "4-301"
+},
+{
+"company": "OpenSystems Media",
+"role": "exhibitor",
+"booth": "1-500"
+},
+{
+"company": "OpenTier",
+"role": "exhibitor",
+"booth": "4-111b"
+},
+{
+"company": "Optical Bonding Cellwar",
+"role": "exhibitor",
+"booth": "5-337"
+},
+{
+"company": "Oratek SA",
+"role": "exhibitor",
+"booth": "3A-437"
+},
+{
+"company": "ORYX EMBEDDED",
+"role": "exhibitor",
+"booth": "4-652"
+},
+{
+"company": "oToBrite Electronics, Inc",
+"role": "exhibitor",
+"booth": "2-313"
+},
+{
+"company": "Oulun kaupunki",
+"role": "exhibitor",
+"booth": "5-189"
+},
+{
+"company": "OUPIIN ENTERPRISE CO.,LTD",
+"role": "exhibitor",
+"booth": "2-559"
+},
+{
+"company": "Owasys",
+"role": "exhibitor",
+"booth": "3-411"
+},
+{
+"company": "Oxeltech GmbH",
+"role": "exhibitor",
+"booth": "2-639b"
+},
+{
+"company": "Panasonic Industry Europe GmbH",
+"role": "exhibitor",
+"booth": "4A-103"
+},
+{
+"company": "Pantherun Technologies",
+"role": "exhibitor",
+"booth": "5-279"
+},
+{
+"company": "Parasoft",
+"role": "exhibitor",
+"booth": "4-318"
+},
+{
+"company": "Patriot Memory Inc",
+"role": "exhibitor",
+"booth": "1-614"
+},
+{
+"company": "PCB Arts GmbH",
+"role": "exhibitor",
+"booth": "2-641"
+},
+{
+"company": "pcbwhiz Limited",
+"role": "exhibitor",
+"booth": "5-335"
+},
+{
+"company": "PCTEL Inc",
+"role": "exhibitor",
+"booth": "3-625"
+},
+{
+"company": "P-DUKE Technology Co., Ltd",
+"role": "exhibitor",
+"booth": "3A-447"
+},
+{
+"company": "PEAK-System Technik GmbH",
+"role": "exhibitor",
+"booth": "1-304"
+},
+{
+"company": "Pegatron Corporation",
+"role": "exhibitor",
+"booth": "2-313"
+},
+{
+"company": "Pelion IoT",
+"role": "exhibitor",
+"booth": "3-657"
+},
+{
+"company": "Pemicro",
+"role": "exhibitor",
+"booth": "4-150"
+},
+{
+"company": "Pengutronix e.K",
+"role": "exhibitor",
+"booth": "4-261"
+},
+{
+"company": "Perforce Software",
+"role": "exhibitor",
+"booth": "4-510"
+},
+{
+"company": "Periphery",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "PHISON Electronics Corp",
+"role": "exhibitor",
+"booth": "2-313"
+},
+{
+"company": "PHISTEK INC",
+"role": "exhibitor",
+"booth": "2-322"
+},
+{
+"company": "GmbH & Co KG",
+"role": "exhibitor",
+"booth": "1-434"
+},
+{
+"company": "PHYTEC Embedded",
+"role": "exhibitor",
+"booth": "5-380"
+},
+{
+"company": "Phytec Messtechnik GmbH",
+"role": "exhibitor",
+"booth": "3-341"
+},
+{
+"company": "Pico Technology Ltd",
+"role": "exhibitor",
+"booth": "4-539"
+},
+{
+"company": "Pimic",
+"role": "exhibitor",
+"booth": "5-219"
+},
+{
+"company": "ODPOWIEDZIALNOSCIA",
+"role": "exhibitor",
+"booth": "3A-239"
+},
+{
+"company": "Pineboards Sp. z o.o",
+"role": "exhibitor",
+"booth": "1-223"
+},
+{
+"company": "PLANET Technology Corporation",
+"role": "exhibitor",
+"booth": "2-313"
+},
+{
+"company": "Plexim GmbH",
+"role": "exhibitor",
+"booth": "4-308"
+},
+{
+"company": "PLS GmbH",
+"role": "exhibitor",
+"booth": "4-310"
+},
+{
+"company": "Kommunikationstechnik GmbH",
+"role": "exhibitor",
+"booth": "4-645"
+},
+{
+"company": "PolyIC GmbH & Co. KG",
+"role": "exhibitor",
+"booth": "1-270"
+},
+{
+"company": "Port industrial automation GmbH",
+"role": "exhibitor",
+"booth": "1-301"
+},
+{
+"company": "Powerchip Semiconductor (PSMC)",
+"role": "exhibitor",
+"booth": "4-483"
+},
+{
+"company": "Pragmatic Semiconductor",
+"role": "exhibitor",
+"booth": "5-312"
+},
+{
+"company": "PRESTO ENGINEERING",
+"role": "exhibitor",
+"booth": "4-552"
+},
+{
+"company": "Printec-DS HMI Solutions GmbH",
+"role": "exhibitor",
+"booth": "1-505"
+},
+{
+"company": "Proculus Technologies Co., Ltd",
+"role": "exhibitor",
+"booth": "1-248"
+},
+{
+"company": "Prodigy Technovations Pvt Ltd",
+"role": "exhibitor",
+"booth": "4-107"
+},
+{
+"company": "Proekspert AS",
+"role": "exhibitor",
+"booth": "4-380"
+},
+{
+"company": "International (PI)",
+"role": "exhibitor",
+"booth": "1-301"
+},
+{
+"company": "Projektron GmbH",
+"role": "exhibitor",
+"booth": "4-207"
+},
+{
+"company": "PROTECH SYSTEMS CO., LTD",
+"role": "exhibitor",
+"booth": "1-641"
+},
+{
+"company": "PROTO-ELECTRONICS",
+"role": "exhibitor",
+"booth": "5-346"
+},
+{
+"company": "PROTOS Software GmbH",
+"role": "exhibitor",
+"booth": "4-420"
+},
+{
+"company": "PROVENRUN SAS ProvenRun",
+"role": "exhibitor",
+"booth": "4-131"
+},
+{
+"company": "PTC",
+"role": "exhibitor",
+"booth": "4-615"
+},
+{
+"company": "PUFsecurity Corporation",
+"role": "exhibitor",
+"booth": "4-612"
+},
+{
+"company": "Pyramid Computer GmbH",
+"role": "exhibitor",
+"booth": "3-357"
+},
+{
+"company": "QA Systems GmbH",
+"role": "exhibitor",
+"booth": "4-138"
+},
+{
+"company": "qbee AS",
+"role": "exhibitor",
+"booth": "4-616"
+},
+{
+"company": "Qbic Technology",
+"role": "exhibitor",
+"booth": "1-388"
+},
+{
+"company": "Qiyang Technology",
+"role": "exhibitor",
+"booth": "3-547b"
+},
+{
+"company": "QNX",
+"role": "exhibitor",
+"booth": "4-544"
+},
+{
+"company": "Qoitech",
+"role": "exhibitor",
+"booth": "4-115"
+},
+{
+"company": "Qorix GmbH",
+"role": "exhibitor",
+"booth": "5-471"
+},
+{
+"company": "Qorvo US, Inc",
+"role": "exhibitor",
+"booth": "4-578"
+},
+{
+"company": "Qt Group",
+"role": "exhibitor",
+"booth": "4-258"
+},
+{
+"company": "QUAD GmbH",
+"role": "exhibitor",
+"booth": "2-111"
+},
+{
+"company": "Qualcomm Technologies Inc.  5-161,",
+"role": "exhibitor",
+"booth": "5-144"
+},
+{
+"company": "Qualinx B.V",
+"role": "exhibitor",
+"booth": "3-211"
+},
+{
+"company": "Quantropi",
+"role": "exhibitor",
+"booth": "5-293"
+},
+{
+"company": "Quantum-Systems GmbH",
+"role": "exhibitor",
+"booth": "3-123"
+},
+{
+"company": "quarzwerk 01",
+"role": "exhibitor",
+"booth": "3-231"
+},
+{
+"company": "Quectel",
+"role": "exhibitor",
+"booth": "3-318"
+},
+{
+"company": "Racyics GmbH",
+"role": "exhibitor",
+"booth": "4-573"
+},
+{
+"company": "Radientum Oy",
+"role": "exhibitor",
+"booth": "3-420"
+},
+{
+"company": "RAFI Group",
+"role": "exhibitor",
+"booth": "1-129"
+},
+{
+"company": "RAKwireless Technology",
+"role": "exhibitor",
+"booth": "3-500"
+},
+{
+"company": "Rambus",
+"role": "exhibitor",
+"booth": "4-632"
+},
+{
+"company": "Raspberry Pi",
+"role": "exhibitor",
+"booth": "3A-138"
+},
+{
+"company": "RAYTAC CORPORATION",
+"role": "exhibitor",
+"booth": "3-111"
+},
+{
+"company": "Razorcat Development GmbH",
+"role": "exhibitor",
+"booth": "4-420"
+},
+{
+"company": "RCL Display",
+"role": "exhibitor",
+"booth": "5-439"
+},
+{
+"company": "Real-Time Innovations (RTI)",
+"role": "exhibitor",
+"booth": "4-421"
+},
+{
+"company": "Recom Power GmbH 4A-329,",
+"role": "exhibitor",
+"booth": "3A-211"
+},
+{
+"company": "Red Pitaya d.o.o",
+"role": "exhibitor",
+"booth": "4-242"
+},
+{
+"company": "Renata SA",
+"role": "exhibitor",
+"booth": "4A-620"
+},
+{
+"company": "Renesas Digital",
+"role": "exhibitor",
+"booth": "5-371"
+},
+{
+"company": "Europe GmbH",
+"role": "exhibitor",
+"booth": "1-234"
+},
+{
+"company": "Rigol Technologies Europe GmbH",
+"role": "exhibitor",
+"booth": "4-427"
+},
+{
+"company": "SOLUTIONS SRL",
+"role": "exhibitor",
+"booth": "5-381"
+},
+{
+"company": "RISC-V INTERNATIONAL",
+"role": "exhibitor",
+"booth": "5-119"
+},
+{
+"company": "Township",
+"role": "exhibitor",
+"booth": "1-173"
+},
+{
+"company": "robologs  1-260,",
+"role": "exhibitor",
+"booth": "3-461"
+},
+{
+"company": "Rochester Electronics",
+"role": "exhibitor",
+"booth": "3A-422"
+},
+{
+"company": "Rockchip Electronics Co.,Ltd",
+"role": "exhibitor",
+"booth": "3A-641"
+},
+{
+"company": "Rocktech Displays Limited",
+"role": "exhibitor",
+"booth": "1-153"
+},
+{
+"company": "RockTouch Enterprise Co., Ltd",
+"role": "exhibitor",
+"booth": "1-262"
+},
+{
+"company": "Rohde & Schwarz",
+"role": "exhibitor",
+"booth": "4-218"
+},
+{
+"company": "Engineering",
+"role": "exhibitor",
+"booth": "4-358"
+},
+{
+"company": "RRC power solutions GmbH",
+"role": "exhibitor",
+"booth": "1-219"
+},
+{
+"company": "RT-RK",
+"role": "exhibitor",
+"booth": "3-333"
+},
+{
+"company": "RuggON Corporation",
+"role": "exhibitor",
+"booth": "2-331"
+},
+{
+"company": "Rust on Embedded",
+"role": "exhibitor",
+"booth": "5-280"
+},
+{
+"company": "Rust engineers (Yalantis)",
+"role": "exhibitor",
+"booth": "5-320b"
+},
+{
+"company": "Bauelemente GmbH",
+"role": "exhibitor",
+"booth": "2-248"
+},
+{
+"company": "Electronic GmbH",
+"role": "exhibitor",
+"booth": "3-238"
+},
+{
+"company": "SA Sequans Communications",
+"role": "exhibitor",
+"booth": "3-208"
+},
+{
+"company": "SAS Systerel",
+"role": "exhibitor",
+"booth": "4-151"
+},
+{
+"company": "Sabanci University",
+"role": "exhibitor",
+"booth": "4-665"
+},
+{
+"company": "Samtec Europe GmbH",
+"role": "exhibitor",
+"booth": "4A-324"
+},
+{
+"company": "SANCTUARY Systems GmbH",
+"role": "exhibitor",
+"booth": "2-639a"
+},
+{
+"company": "Sandisk",
+"role": "exhibitor",
+"booth": "3A-401"
+},
+{
+"company": "SandGrain",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "SAPPHIRE Technology",
+"role": "exhibitor",
+"booth": "5-322"
+},
+{
+"company": "Sarif",
+"role": "exhibitor",
+"booth": "5-280"
+},
+{
+"company": "SAS PCBWay France",
+"role": "exhibitor",
+"booth": "3A-532"
+},
+{
+"company": "SAS SAFT",
+"role": "exhibitor",
+"booth": "5-122"
+},
+{
+"company": "Savoir-faire Linux",
+"role": "exhibitor",
+"booth": "4-642"
+},
+{
+"company": "Schubert System Elektronik",
+"role": "exhibitor",
+"booth": "1-450"
+},
+{
+"company": "SchuhEder Consulting",
+"role": "exhibitor",
+"booth": "4-171"
+},
+{
+"company": "SCHUTZWERK GmbH",
+"role": "exhibitor",
+"booth": "5-372"
+},
+{
+"company": "SCI Semiconductor Ltd",
+"role": "exhibitor",
+"booth": "5-178"
+},
+{
+"company": "SD Association",
+"role": "exhibitor",
+"booth": "3A-327"
+},
+{
+"company": "SDV NA LLC",
+"role": "exhibitor",
+"booth": "4-476"
+},
+{
+"company": "Sealevel Systems, Inc",
+"role": "exhibitor",
+"booth": "3-555"
+},
+{
+"company": "SEALSQ France SASU",
+"role": "exhibitor",
+"booth": "3A-417"
+},
+{
+"company": "SEASON COMPONENTS CO LTD",
+"role": "exhibitor",
+"booth": "3-501"
+},
+{
+"company": "SECO S.p.A",
+"role": "exhibitor",
+"booth": "1-320"
+},
+{
+"company": "SECOR Chips & Library GmbH",
+"role": "exhibitor",
+"booth": "2-637g"
+},
+{
+"company": "Secure-IC SAS",
+"role": "exhibitor",
+"booth": "4-571"
+},
+{
+"company": "Security Pattern s.r.l",
+"role": "exhibitor",
+"booth": "5-273"
+},
+{
+"company": "Seeed Studio",
+"role": "exhibitor",
+"booth": "3-556"
+},
+{
+"company": "SEGGER Microcontroller GmbH",
+"role": "exhibitor",
+"booth": "4-367"
+},
+{
+"company": "SELTECH",
+"role": "exhibitor",
+"booth": "3-233"
+},
+{
+"company": "Semidynamics",
+"role": "exhibitor",
+"booth": "5-119"
+},
+{
+"company": "Semtech (Sierra Wireless) 3-541,",
+"role": "exhibitor",
+"booth": "3-320"
+},
+{
+"company": "Sensepeek AB",
+"role": "exhibitor",
+"booth": "4-407"
+},
+{
+"company": "Sensor to Image",
+"role": "exhibitor",
+"booth": "2-552"
+},
+{
+"company": "SEPA EUROPE GmbH",
+"role": "exhibitor",
+"booth": "3-236"
+},
+{
+"company": "Septentrio N.V",
+"role": "exhibitor",
+"booth": "3-203"
+},
+{
+"company": "Technologies CO.,LTD",
+"role": "exhibitor",
+"booth": "3-547c"
+},
+{
+"company": "Communication Ltd",
+"role": "exhibitor",
+"booth": "3-228"
+},
+{
+"company": "Germany GmbH",
+"role": "exhibitor",
+"booth": "1-353"
+},
+{
+"company": "Shelly DACH GmbH",
+"role": "exhibitor",
+"booth": "4-643"
+},
+{
+"company": "Shenzhen AV-Display Co.,Ltd",
+"role": "exhibitor",
+"booth": "1-253"
+},
+{
+"company": "CDTECH ELECTRONICS",
+"role": "exhibitor",
+"booth": "1-349"
+},
+{
+"company": "Shenzhen Geniatech Inc., Ltd",
+"role": "exhibitor",
+"booth": "4-200"
+},
+{
+"company": "DIGITAL CO., LTD",
+"role": "exhibitor",
+"booth": "1-660"
+},
+{
+"company": "System Co.,Ltd",
+"role": "exhibitor",
+"booth": "2-456"
+},
+{
+"company": "Development Co.,Ltd",
+"role": "exhibitor",
+"booth": "3-444"
+},
+{
+"company": "Electronics Co., Ltd",
+"role": "exhibitor",
+"booth": "1-258"
+},
+{
+"company": "Shenzhen LCD Mall Limited",
+"role": "exhibitor",
+"booth": "1-159"
+},
+{
+"company": "Shenzhen Pretech Industrial Co.,Ltd",
+"role": "exhibitor",
+"booth": "5-325"
+},
+{
+"company": "Shenzhen Union Image",
+"role": "exhibitor",
+"booth": "2-338c"
+},
+{
+"company": "Shenzhen XYC Industy Co,Ltd",
+"role": "exhibitor",
+"booth": "2-338a"
+},
+{
+"company": "ShortLink AB",
+"role": "exhibitor",
+"booth": "4-651"
+},
+{
+"company": "Shuttle Computer Handels GmbH",
+"role": "exhibitor",
+"booth": "5-227"
+},
+{
+"company": "Siemens Digital Industries Software",
+"role": "exhibitor",
+"booth": "4-530"
+},
+{
+"company": "Factory Automation",
+"role": "exhibitor",
+"booth": "1-301"
+},
+{
+"company": "Sigasi",
+"role": "exhibitor",
+"booth": "4-150"
+},
+{
+"company": "SIGLENT TECHNOLOGIES CO., LTD",
+"role": "exhibitor",
+"booth": "4-347"
+},
+{
+"company": "CO.LTD",
+"role": "exhibitor",
+"booth": "3-547d"
+},
+{
+"company": "Silex Technology Europe GmbH",
+"role": "exhibitor",
+"booth": "5-336"
+},
+{
+"company": "Silicon Highway (Ireland) Ltd",
+"role": "exhibitor",
+"booth": "2-542"
+},
+{
+"company": "Silicon Labs 4A-128,",
+"role": "exhibitor",
+"booth": "4A-129"
+},
+{
+"company": "Silicon Motion, Inc",
+"role": "exhibitor",
+"booth": "1-385"
+},
+{
+"company": "Silicon Power B.V",
+"role": "exhibitor",
+"booth": "1-411"
+},
+{
+"company": "Silicon Signal Pvt Ltd",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "Inc. (SST)",
+"role": "exhibitor",
+"booth": "4-671"
+},
+{
+"company": "Silver Telecom Ltd",
+"role": "exhibitor",
+"booth": "3A-211"
+},
+{
+"company": "SIMCom Wireless Solutions Limited",
+"role": "exhibitor",
+"booth": "3-223"
+},
+{
+"company": "SINBON Electronics Co., Ltd",
+"role": "exhibitor",
+"booth": "3A-211"
+},
+{
+"company": "Sinetiq AB",
+"role": "exhibitor",
+"booth": "4-358"
+},
+{
+"company": "Alliance e.V",
+"role": "exhibitor",
+"booth": "1-439"
+},
+{
+"company": "SINTRONES Technology Corp",
+"role": "exhibitor",
+"booth": "3-654"
+},
+{
+"company": "Siretta Limited",
+"role": "exhibitor",
+"booth": "5-154"
+},
+{
+"company": "Sixfab, INC",
+"role": "exhibitor",
+"booth": "3A-138"
+},
+{
+"company": "SKANJAN SL",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "Skyworks Solutions Inc. 3A-538,",
+"role": "exhibitor",
+"booth": "3A-637"
+},
+{
+"company": "Sleeve GmbH",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "Slint",
+"role": "exhibitor",
+"booth": "4-300"
+},
+{
+"company": "SmartSoC Solutions Filial",
+"role": "exhibitor",
+"booth": "4-570"
+},
+{
+"company": "Smiths Interconnect",
+"role": "exhibitor",
+"booth": "4A-606"
+},
+{
+"company": "SnapEDA",
+"role": "exhibitor",
+"booth": "4-203"
+},
+{
+"company": "Socionext Europe GmbH",
+"role": "exhibitor",
+"booth": "4A-628"
+},
+{
+"company": "Solectrix GmbH",
+"role": "exhibitor",
+"booth": "4A-152"
+},
+{
+"company": "Solid Sands B.V",
+"role": "exhibitor",
+"booth": "4-548"
+},
+{
+"company": "Solomon Goldentek Display Corp",
+"role": "exhibitor",
+"booth": "5-229"
+},
+{
+"company": "Sony Semicon IL",
+"role": "exhibitor",
+"booth": "3-325"
+},
+{
+"company": "SparkLAN Communications Inc",
+"role": "exhibitor",
+"booth": "3-153"
+},
+{
+"company": "SPARKLE COMPUTER CO., LTD",
+"role": "exhibitor",
+"booth": "2-554"
+},
+{
+"company": "Spectra Aerospace & Defense",
+"role": "exhibitor",
+"booth": "3-645"
+},
+{
+"company": "SPEGC",
+"role": "exhibitor",
+"booth": "4-358"
+},
+{
+"company": "Spleenlab GmbH",
+"role": "exhibitor",
+"booth": "2-637a"
+},
+{
+"company": "SSV SOFTWARE SYSTEMS GmbH",
+"role": "exhibitor",
+"booth": "4-638"
+},
+{
+"company": "STACKFORCE GmbH",
+"role": "exhibitor",
+"booth": "4-147"
+},
+{
+"company": "Stadler Technik GmbH",
+"role": "exhibitor",
+"booth": "1-542"
+},
+{
+"company": "Steliau Technology",
+"role": "exhibitor",
+"booth": "3A-339"
+},
+{
+"company": "NV",
+"role": "exhibitor",
+"booth": "4A-148"
+},
+{
+"company": "SUMMIT X SRL",
+"role": "exhibitor",
+"booth": "5-425"
+},
+{
+"company": "SUNIX CO., LTD",
+"role": "exhibitor",
+"booth": "2-655"
+},
+{
+"company": "Sunway Communication AB",
+"role": "exhibitor",
+"booth": "4A-501"
+},
+{
+"company": "Super Micro Computer, BV",
+"role": "exhibitor",
+"booth": "1-208"
+},
+{
+"company": "SUPERIOR TECH CO., LTD",
+"role": "exhibitor",
+"booth": "1-127"
+},
+{
+"company": "Suzhou Tomy Optronics Co.,LTD",
+"role": "exhibitor",
+"booth": "1-654"
+},
+{
+"company": "Svenska Grindmatriser AB",
+"role": "exhibitor",
+"booth": "4-368"
+},
+{
+"company": "Swissbit AG",
+"role": "exhibitor",
+"booth": "1-510"
+},
+{
+"company": "Sykno GmbH",
+"role": "exhibitor",
+"booth": "2-639e"
+},
+{
+"company": "Synantik GmbH",
+"role": "exhibitor",
+"booth": "4-410"
+},
+{
+"company": "Synaptics 4A-259,",
+"role": "exhibitor",
+"booth": "3A-211"
+},
+{
+"company": "SYNERGIE CAD PSC",
+"role": "exhibitor",
+"booth": "4-471"
+},
+{
+"company": "SYNOPSYS",
+"role": "exhibitor",
+"booth": "4-222"
+},
+{
+"company": "Synthara AG",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "Syntiant Corp",
+"role": "exhibitor",
+"booth": "3A-211"
+},
+{
+"company": "Synzen Precision Technology Ltd",
+"role": "exhibitor",
+"booth": "3-514"
+},
+{
+"company": "SYS TEC electronic AG",
+"role": "exhibitor",
+"booth": "4-141"
+},
+{
+"company": "SYSGO GmbH",
+"role": "exhibitor",
+"booth": "4-126"
+},
+{
+"company": "SYSTEM ELECTRONICS",
+"role": "exhibitor",
+"booth": "3A-600"
+},
+{
+"company": "Tag-Connect, LLC",
+"role": "exhibitor",
+"booth": "4-127"
+},
+{
+"company": "Taiwan Excellence",
+"role": "exhibitor",
+"booth": "2-313"
+},
+{
+"company": "Taoglas",
+"role": "exhibitor",
+"booth": "3-522"
+},
+{
+"company": "TARA Systems GmbH",
+"role": "exhibitor",
+"booth": "4-247"
+},
+{
+"company": "Tarng Yu Enterprise Co., Ltd",
+"role": "exhibitor",
+"booth": "5-116"
+},
+{
+"company": "TASKING Germany GmbH",
+"role": "exhibitor",
+"booth": "4-255"
+},
+{
+"company": "TQ-Systems GmbH",
+"role": "exhibitor",
+"booth": "3-249"
+},
+{
+"company": "Traco Electronic GmbH",
+"role": "exhibitor",
+"booth": "3A-520"
+},
+{
+"company": "Transatel",
+"role": "exhibitor",
+"booth": "3-425"
+},
+{
+"company": "Trading GmbH",
+"role": "exhibitor",
+"booth": "1-530"
+},
+{
+"company": "Elektronik Sp. z o.o",
+"role": "exhibitor",
+"booth": "1-223"
+},
+{
+"company": "Trenz Electronic GmbH",
+"role": "exhibitor",
+"booth": "5-140"
+},
+{
+"company": "TRG Components GmbH",
+"role": "exhibitor",
+"booth": "3A-526"
+},
+{
+"company": "Tria Technologies",
+"role": "exhibitor",
+"booth": "3A-225"
+},
+{
+"company": "TRICOMTEK CO., LTD",
+"role": "exhibitor",
+"booth": "1-157"
+},
+{
+"company": "Tropic Square s.r.o",
+"role": "exhibitor",
+"booth": "5-373"
+},
+{
+"company": "TRS-STAR",
+"role": "exhibitor",
+"booth": "4-647"
+},
+{
+"company": "TRUESENSE",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "Truly Semiconductors Limited",
+"role": "exhibitor",
+"booth": "1-259"
+},
+{
+"company": "TrustInSoft SAS",
+"role": "exhibitor",
+"booth": "4-340"
+},
+{
+"company": "TU Darmstadt",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "TÜV SÜD Product Service GmbH",
+"role": "exhibitor",
+"booth": "4-149"
+},
+{
+"company": "Tuxera Oy",
+"role": "exhibitor",
+"booth": "4-440"
+},
+{
+"company": "TXC",
+"role": "exhibitor",
+"booth": "3A-211"
+},
+{
+"company": "u-blox AG",
+"role": "exhibitor",
+"booth": "3-319"
+},
+{
+"company": "UD Info Corp",
+"role": "exhibitor",
+"booth": "1-138"
+},
+{
+"company": "Ulepus",
+"role": "exhibitor",
+"booth": "4-665"
+},
+{
+"company": "Unified Automation GmbH",
+"role": "exhibitor",
+"booth": "4-151"
+},
+{
+"company": "Uniwell Electronic Ltd",
+"role": "exhibitor",
+"booth": "3A-435"
+},
+{
+"company": "Uptime Industries Inc",
+"role": "exhibitor",
+"booth": "3A-338"
+},
+{
+"company": "Valens Semiconductor Ltd",
+"role": "exhibitor",
+"booth": "2-454"
+},
+{
+"company": "Valid",
+"role": "exhibitor",
+"booth": "3-622"
+},
+{
+"company": "Vantron Technology, Inc",
+"role": "exhibitor",
+"booth": "3-326"
+},
+{
+"company": "Variscite Ltd. 3A-211,",
+"role": "exhibitor",
+"booth": "4A-342"
+},
+{
+"company": "Vecow Co. Ltd",
+"role": "exhibitor",
+"booth": "3-449"
+},
+{
+"company": "Vector Informatik GmbH",
+"role": "exhibitor",
+"booth": "4-278"
+},
+{
+"company": "Vekatech",
+"role": "exhibitor",
+"booth": "3-651"
+},
+{
+"company": "VEMAC",
+"role": "exhibitor",
+"booth": "5-310"
+},
+{
+"company": "Veriest Venture Serbia",
+"role": "exhibitor",
+"booth": "3-333"
+},
+{
+"company": "Verification Technology Germany",
+"role": "exhibitor",
+"booth": "5-221"
+},
+{
+"company": "Verifysoft Technology GmbH",
+"role": "exhibitor",
+"booth": "4-423"
+},
+{
+"company": "VeriSilicon, Inc",
+"role": "exhibitor",
+"booth": "4A-518"
+},
+{
+"company": "VersaLogic Corporation",
+"role": "exhibitor",
+"booth": "5-143"
+},
+{
+"company": "Verum Software Tools B.V",
+"role": "exhibitor",
+"booth": "4-358"
+},
+{
+"company": "Cameras",
+"role": "exhibitor",
+"booth": "3-355"
+},
+{
+"company": "VIEWE Technology",
+"role": "exhibitor",
+"booth": "3A-521a"
+},
+{
+"company": "ViewSEC",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "ViMOS Technologies GmbH",
+"role": "exhibitor",
+"booth": "3A-242"
+},
+{
+"company": "Virtual Vehicle Research GmbH",
+"role": "exhibitor",
+"booth": "4-358"
+},
+{
+"company": "Visure Solutions",
+"role": "exhibitor",
+"booth": "5-384"
+},
+{
+"company": "Vision Components GmbH",
+"role": "exhibitor",
+"booth": "2-551"
+},
+{
+"company": "ENTERPRISE, LIMITED",
+"role": "exhibitor",
+"booth": "3-624"
+},
+{
+"company": "voice INTER connect GmbH",
+"role": "exhibitor",
+"booth": "4-604"
+},
+{
+"company": "Voltai",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "VXT LIMITED",
+"role": "exhibitor",
+"booth": "1-156"
+},
+{
+"company": "WAGO GmbH & Co. KG",
+"role": "exhibitor",
+"booth": "1-220"
+},
+{
+"company": "Wanshih Electronic",
+"role": "exhibitor",
+"booth": "2-455"
+},
+{
+"company": "Wapice Oy",
+"role": "exhibitor",
+"booth": "4A-300"
+},
+{
+"company": "WEASIC",
+"role": "exhibitor",
+"booth": "4-649"
+},
+{
+"company": "Weebit Nano Ltd",
+"role": "exhibitor",
+"booth": "4-658"
+},
+{
+"company": "WEKA Fachmedien GmbH",
+"role": "exhibitor",
+"booth": "3A-311"
+},
+{
+"company": "WeLink Solutions, Inc",
+"role": "exhibitor",
+"booth": "3-437"
+},
+{
+"company": "Sensortechnik GmbH & Co. KG",
+"role": "exhibitor",
+"booth": "2-637e"
+},
+{
+"company": "Wentronic Solutions GmbH",
+"role": "exhibitor",
+"booth": "5-134"
+},
+{
+"company": "WEPTECH elektronik GmbH",
+"role": "exhibitor",
+"booth": "3-421"
+},
+{
+"company": "(Shenzhen) Co. Ltd",
+"role": "exhibitor",
+"booth": "4-647"
+},
+{
+"company": "wherever SIM GmbH",
+"role": "exhibitor",
+"booth": "3-423"
+},
+{
+"company": "Willtron Co., Ltd",
+"role": "exhibitor",
+"booth": "1-166"
+},
+{
+"company": "Win Source Electronics",
+"role": "exhibitor",
+"booth": "3A-625"
+},
+{
+"company": "Electronics Corporation",
+"role": "exhibitor",
+"booth": "4A-635"
+},
+{
+"company": "Wind River GmbH",
+"role": "exhibitor",
+"booth": "5-253"
+},
+{
+"company": "Winmate Inc",
+"role": "exhibitor",
+"booth": "1-460"
+},
+{
+"company": "WINSTAR Display Co., Ltd",
+"role": "exhibitor",
+"booth": "1-265"
+},
+{
+"company": "Wireless Logic",
+"role": "exhibitor",
+"booth": "3-525"
+},
+{
+"company": "TECHNOLOGY LIMITED",
+"role": "exhibitor",
+"booth": "3-649"
+},
+{
+"company": "Wirepas Oy",
+"role": "exhibitor",
+"booth": "4A-300"
+},
+{
+"company": "WITEKIO",
+"role": "exhibitor",
+"booth": "3A-225"
+},
+{
+"company": "integrity systems",
+"role": "exhibitor",
+"booth": "4-337"
+},
+{
+"company": "WIZnet Co., Ltd. 1-223,",
+"role": "exhibitor",
+"booth": "3A-140"
+},
+{
+"company": "wolfSSL",
+"role": "exhibitor",
+"booth": "4-201a"
+},
+{
+"company": "Wortmann AG",
+"role": "exhibitor",
+"booth": "3-445"
+},
+{
+"company": "Xiamen Milesight loT Co.,Ltd",
+"role": "exhibitor",
+"booth": "4-262"
+},
+{
+"company": "XINSUN DISPLAY INTEGRATION",
+"role": "exhibitor",
+"booth": "1-650"
+},
+{
+"company": "Xiphera",
+"role": "exhibitor",
+"booth": "4-137"
+},
+{
+"company": "XJTAG",
+"role": "exhibitor",
+"booth": "5-271"
+},
+{
+"company": "x-log Elektronik GmbH",
+"role": "exhibitor",
+"booth": "4-621"
+},
+{
+"company": "XMOS",
+"role": "exhibitor",
+"booth": "3-129"
+},
+{
+"company": "X-Speed",
+"role": "exhibitor",
+"booth": "5-449"
+},
+{
+"company": "Xylon d.o.o",
+"role": "exhibitor",
+"booth": "5-132"
+},
+{
+"company": "Yamaichi Electronics GmbH",
+"role": "exhibitor",
+"booth": "1-341"
+},
+{
+"company": "Yaskawa Europe GmbH",
+"role": "exhibitor",
+"booth": "1-410"
+},
+{
+"company": "Yeebo Display Ltd",
+"role": "exhibitor",
+"booth": "5-225"
+},
+{
+"company": "(Group) Co.,Ltd",
+"role": "exhibitor",
+"booth": "1-379"
+},
+{
+"company": "YNVISIBLE INTERACTIVE INC",
+"role": "exhibitor",
+"booth": "1-254"
+},
+{
+"company": "Yongatek Microelectronics",
+"role": "exhibitor",
+"booth": "4-665"
+},
+{
+"company": "YUAN DEAN SCIENTIFIC CO., LTD",
+"role": "exhibitor",
+"booth": "5-318"
+},
+{
+"company": "Yuan High-Tech Dev. Co., Ltd",
+"role": "exhibitor",
+"booth": "2-451"
+},
+{
+"company": "ZAYA Tech Limited",
+"role": "exhibitor",
+"booth": "4-112a"
+},
+{
+"company": "ZEDEDA",
+"role": "exhibitor",
+"booth": "3-343"
+},
+{
+"company": "ZEISS",
+"role": "exhibitor",
+"booth": "4-547"
+},
+{
+"company": "Zentel EMEA",
+"role": "exhibitor",
+"booth": "3A-417"
+},
+{
+"company": "Zentrix Lab",
+"role": "exhibitor",
+"booth": "3-333"
+},
+{
+"company": "Linux Foundation",
+"role": "exhibitor",
+"booth": "4-170"
+},
+{
+"company": "Zero One Solution LLC",
+"role": "exhibitor",
+"booth": "5-447"
+},
+{
+"company": "Zhejiang JC Antenna Co.,Ltd",
+"role": "exhibitor",
+"booth": "3-100"
+},
+{
+"company": "ZKH Industrial Supply (Shanghai)",
+"role": "exhibitor",
+"booth": "2-230"
+},
+{
+"company": "Zoi TechCon GmbH",
+"role": "exhibitor",
+"booth": "4-619"
+},
+{
+"company": "Zotac",
+"role": "exhibitor",
+"booth": "5-319"
+},
+{
+"company": "Tastitalia Srl",
+"role": "exhibitor",
+"booth": "1-126"
+},
+{
+"company": "TDK-Micronas GmbH",
+"role": "exhibitor",
+"booth": "1-430"
+},
+{
+"company": "TE Connectivity",
+"role": "exhibitor",
+"booth": "3-419"
+},
+{
+"company": "Team Group Inc",
+"role": "exhibitor",
+"booth": "5-239"
+},
+{
+"company": "Techci Rhône-Alpes SA",
+"role": "exhibitor",
+"booth": "3A-227"
+},
+{
+"company": "TechNexion Ltd",
+"role": "exhibitor",
+"booth": "1-307"
+},
+{
+"company": "Techshine Electronics Co., Ltd",
+"role": "exhibitor",
+"booth": "5-329"
+},
+{
+"company": "Techship AB",
+"role": "exhibitor",
+"booth": "3-300"
+},
+{
+"company": "TECHWAY S.A.S",
+"role": "exhibitor",
+"booth": "5-138"
+},
+{
+"company": "TEKHNE",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "tekmodul GmbH",
+"role": "exhibitor",
+"booth": "3-310"
+},
+{
+"company": "Tektronix GmbH",
+"role": "exhibitor",
+"booth": "4-314"
+},
+{
+"company": "Telechips Inc",
+"role": "exhibitor",
+"booth": "4-561"
+},
+{
+"company": "Telecom Italia Sparkle",
+"role": "exhibitor",
+"booth": "5-420"
+},
+{
+"company": "Teledyne GmbH",
+"role": "exhibitor",
+"booth": "4-304"
+},
+{
+"company": "Teledyne UK Ltd",
+"role": "exhibitor",
+"booth": "2-644"
+},
+{
+"company": "(Shanghai) Co., Ltd",
+"role": "exhibitor",
+"booth": "3A-440"
+},
+{
+"company": "Telit Communications S.p.A",
+"role": "exhibitor",
+"booth": "3-321"
+},
+{
+"company": "Telsy",
+"role": "exhibitor",
+"booth": "5-289"
+},
+{
+"company": "TenAsys Europe GmbH",
+"role": "exhibitor",
+"booth": "4-458"
+},
+{
+"company": "TenXer Labs Inc",
+"role": "exhibitor",
+"booth": "3A-439"
+},
+{
+"company": "TES Electronic Solutions",
+"role": "exhibitor",
+"booth": "5-283"
+},
+{
+"company": "Tessolve Semiconductor",
+"role": "exhibitor",
+"booth": "5-211"
+},
+{
+"company": "TEWS Technologies GmbH",
+"role": "exhibitor",
+"booth": "3-433"
+},
+{
+"company": "Deutschland GmbH 3A-131,",
+"role": "exhibitor",
+"booth": "3A-619"
+},
+{
+"company": "Texim Europe GmbH",
+"role": "exhibitor",
+"booth": "1-336"
+},
+{
+"company": "Thales DIS France SAS",
+"role": "exhibitor",
+"booth": "3-630"
+},
+{
+"company": "The Embedded Kit",
+"role": "exhibitor",
+"booth": "4-650"
+},
+{
+"company": "The Good Penguin",
+"role": "exhibitor",
+"booth": "5-287"
+},
+{
+"company": "The Imaging Source Europe GmbH",
+"role": "exhibitor",
+"booth": "2-555"
+},
+{
+"company": "The Judge Group",
+"role": "exhibitor",
+"booth": "4-600"
+},
+{
+"company": "The Linux Foundation",
+"role": "exhibitor",
+"booth": "4-648"
+},
+{
+"company": "Thistle Technologies",
+"role": "exhibitor",
+"booth": "2-412"
+},
+{
+"company": "Marketing/DevHeads",
+"role": "exhibitor",
+"booth": "5-320a"
+},
+{
+"company": "Tianma",
+"role": "exhibitor",
+"booth": "1-350"
+},
+{
+"company": "TME Germany GmbH",
+"role": "exhibitor",
+"booth": "1-223"
+},
+{
+"company": "Instrumente GmbH",
+"role": "exhibitor",
+"booth": "4-206"
+},
+{
+"company": "Top Display Optoelectronics",
+"role": "exhibitor",
+"booth": "1-257"
+},
+{
+"company": "TOP-electronics B.V",
+"role": "exhibitor",
+"booth": "3-301"
+},
+{
+"company": "Toptek PCB Co.,Ltd",
+"role": "exhibitor",
+"booth": "5-114"
+},
+{
+"company": "Toradex AG",
+"role": "exhibitor",
+"booth": "4-240"
+},
+{
+"company": "Europe Ltd",
+"role": "exhibitor",
+"booth": "3A-211"
+},
+{
+"company": "Total Phase",
+"role": "exhibitor",
+"booth": "4-150"
+},
+{
+"company": "TOTAL TECHNOLOGIES, LTD",
+"role": "exhibitor",
+"booth": "2-154"
+},
+{
+"company": "TouchNetix",
+"role": "exhibitor",
+"booth": "4A-124"
+}
+],
+"sources": [
+"https://edge.sitecorecloud.io/nurnbergmes0e18-nmmultisite6e34-prod50da-6065/media/Project/NuernbergMesse/embedded-world/PDFs/embedded-world-pdf-exhibition-guide-2025.pdf"
+],
+"updated": "2026-12-07"
+}

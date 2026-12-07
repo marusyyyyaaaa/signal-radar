@@ -1,1 +1,18 @@
-{}
+{
+"embedded-world": [
+{
+"year": 2025,
+"file": "data/events/embedded-world-2025.json",
+"counts": {
+"exhibitor": 1118
+}
+},
+{
+"year": 2026,
+"file": "data/events/embedded-world-2026.json",
+"counts": {
+"exhibitor": 2
+}
+}
+]
+}

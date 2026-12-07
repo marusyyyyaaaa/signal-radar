@@ -1,0 +1,20 @@
+{
+"event": "embedded-world",
+"year": 2026,
+"participants": [
+{
+"company": "BOOTH",
+"role": "exhibitor",
+"booth": "4-210"
+},
+{
+"company": "T +49 9 11 86",
+"role": "exhibitor",
+"booth": "06-7000"
+}
+],
+"sources": [
+"https://edge.sitecorecloud.io/nurnbergmes0e18-nmmultisite6e34-prod50da-6065/media/Project/NuernbergMesse/embedded-world/PDFs/embedded-en-20260220-pdf-guide-visitors.pdf"
+],
+"updated": "2026-12-07"
+}
