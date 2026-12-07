@@ -1,0 +1,57 @@
+name: Check companies
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+concurrency:
+  group: signal-radar-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: startsWith(github.event.issue.title, 'Check:')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Check companies
+        env:
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          SEC_UA: ${{ vars.SEC_UA }}
+        run: python scripts/check_companies.py
+      - name: Commit results
+        run: |
+          git config user.name "signal-radar-bot"
+          git config user.email "signal-radar-bot@users.noreply.github.com"
+          git add data/checks
+          git diff --cached --quiet || git commit -m "check: issue #${{ github.event.issue.number }}"
+          for i in 1 2 3; do git pull --rebase --autostash && git push && break || sleep 5; done
+      - name: Comment and close
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue comment ${{ github.event.issue.number }} --repo ${{ github.repository }} --body-file check-summary.md
+          gh issue close ${{ github.event.issue.number }} --repo ${{ github.repository }}
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: .
+      - id: deploy
+        uses: actions/deploy-pages@v4

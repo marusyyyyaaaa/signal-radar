@@ -110,10 +110,11 @@ h1{font-size:clamp(40px,6vw,64px);font-weight:800;letter-spacing:-.02em}
     </form>
     <div class="frm grp">
       <span class="m">Период</span><select id="c-days" aria-label="Период"><option value="30">30 дней</option><option value="90" selected>90 дней</option><option value="180">180 дней</option><option value="365">12 месяцев</option></select>
-      <label class="ck"><input type="checkbox" id="c-fda" checked> openFDA</label><label class="ck"><input type="checkbox" id="c-ct" checked> ClinicalTrials.gov</label><label class="ck"><input type="checkbox" id="c-news" checked> Новости (раунды, M&amp;A, CTO, запуски, инциденты…)</label>
+      <label class="ck"><input type="checkbox" id="c-fda" checked> openFDA</label><label class="ck"><input type="checkbox" id="c-ct" checked> ClinicalTrials.gov</label><label class="ck"><input type="checkbox" id="c-news" checked> Новости из браузера (раунды, M&amp;A, CTO, запуски, инциденты…)</label>
     </div>
-    <p class="m">В файле берётся колонка company / компания / name, иначе первая. До 300 компаний; новости ограничены одним запросом в 5 секунд, поэтому длинный список проверяется несколько минут. База радара и исследования Claude учитываются всегда.</p>
-    <div class="frm"><span class="m" id="c-prog" aria-live="polite"></span><button class="btn sm" id="c-stop" hidden>Остановить</button><button class="btn sm" id="c-export" hidden>Копировать результаты CSV</button><button class="btn sm" id="c-deepall">Глубокий разбор списка Claude</button></div>
+    <p class="m">В файле берётся колонка company / компания / name, иначе первая. До 300 компаний; новости ограничены одним запросом в 5 секунд, поэтому длинный список проверяется несколько минут. База радара, исследования Claude и серверные проверки учитываются всегда. Если браузер не пускает к новостям, кнопка «Новости на сервере» откроет на GitHub задачу: нажмите Submit, и через 1–3 минуты результаты появятся здесь и в комментарии к задаче.</p>
+    <div class="frm"><span class="m" id="c-prog" aria-live="polite"></span><button class="btn sm" id="c-stop" hidden>Остановить</button><button class="btn sm" id="c-export" hidden>Копировать результаты CSV</button><button class="btn sm" id="c-srvbtn">Новости на сервере (Google News)</button><button class="btn sm" id="c-deepall">Глубокий разбор списка Claude</button></div>
+    <div class="frm" id="c-server" style="margin-top:8px"></div>
     <div class="res" id="c-out"></div>
   </div>
   <div class="panel" id="m-disc" hidden>
@@ -208,7 +209,7 @@ footer{color:var(--mute);font-size:13px}
 <section class="band" id="sources" style="background:#08102a"><div class="wrap">
   <h2 style="font-size:clamp(28px,3.4vw,40px);margin-bottom:16px">Источники</h2>
   <div style="overflow-x:auto"><table><thead><tr><th>Источник</th><th>Что даёт</th><th class="num">Найдено</th><th class="num">Новых</th><th>Проверка</th></tr></thead><tbody id="srcs"></tbody></table></div>
-  <footer style="margin-top:28px">Signal Radar обновляется GitHub Actions каждые 4 часа (openFDA, CISA, ClinicalTrials.gov, NIH RePORTER, SEC EDGAR, TED, GDELT) и ежедневным исследованием Claude. Все данные из публичных источников; ссылка на первоисточник в каждой строке.</footer>
+  <footer style="margin-top:28px">Signal Radar обновляется GitHub Actions каждые 4 часа (openFDA, CISA, ClinicalTrials.gov, NIH RePORTER, SEC EDGAR, TED, Google News) и ежедневным исследованием Claude. Все данные из публичных источников; ссылка на первоисточник в каждой строке.</footer>
 </div></section>
 
 <script>
@@ -250,17 +251,17 @@ function radar(){
   g+=`<circle r="${R}" fill="url(#rg)" stroke="#2c3a72"/>`;
   for(const r of[72,145,218])g+=`<circle r="${r}" fill="none" stroke="#24305e" stroke-dasharray="3 5"/>`;
   for(const[k,s]of Object.entries(SEGS)){
-    const a=(s.a-90)*Math.PI/180,a2=(s.a)*Math.PI/180-Math.PI/2;
+    const a=(s.a-90)*Math.PI/180,a2=s.a*Math.PI/180;
     g+=`<path d="M0 0 L${R*Math.cos(a)} ${R*Math.sin(a)} A${R} ${R} 0 0 1 ${R*Math.cos(a2)} ${R*Math.sin(a2)} Z" fill="${s.hex}" fill-opacity="${fSeg===k?.14:.05}"/>`;
     g+=`<line x1="0" y1="0" x2="${R*Math.cos(a)}" y2="${R*Math.sin(a)}" stroke="#2c3a72"/>`;
-    const m=(s.a-45-90)*Math.PI/180;
+    const m=(s.a-45)*Math.PI/180;
     g+=`<text x="${(R+4)*Math.cos(m)}" y="${(R+4)*Math.sin(m)}" fill="${s.hex}" font-size="15" font-weight="600" font-family="Red Hat Display" text-anchor="${Math.cos(m)>0?"start":"end"}" dominant-baseline="middle">${esc(s.n.split(" ")[0])}</text>`;
   }
   g+=`<g class="sweep"><path d="M0 0 L${R} 0 A${R} ${R} 0 0 0 ${R*Math.cos(-.5)} ${R*Math.sin(-.5)} Z" fill="url(#sw)"/></g>`;
   const top=leads.filter(l=>!l.news).sort((a,b)=>b.score-a.score).slice(0,140);
   for(const l of top){
     const s=SEGS[l.seg];if(!s)continue;
-    const h=hash(l.id),ang=(s.a-90+6+(h%78))*Math.PI/180,rad=18+(100-l.score)/100*(R-30);
+    const h=hash(l.id),ang=(s.a-90+6+(h%78))*Math.PI/180,rad=Math.max(14,Math.min(R-12,18+(100-l.score)/100*(R-30)+((h>>7)%41-20)));
     const hot=l.score>=80;
     g+=`<circle class="blip" data-id="${esc(l.id)}" cx="${(rad*Math.cos(ang)).toFixed(1)}" cy="${(rad*Math.sin(ang)).toFixed(1)}" r="${hot?6:4}" fill="${hot?"#f7e463":s.hex}" fill-opacity="${fSeg&&fSeg!==l.seg?.18:.95}"/>`;
   }
@@ -309,7 +310,7 @@ function newsGrid(){
   $("#newsgrid").innerHTML=n.map(x=>{const s=SEGS[x.seg]||SEGS.partners,u=safe(x.url);
     return `<a class="n" style="--c:${s.c}" href="${esc(u)}" target="_blank" rel="noopener"><span class="pill">${esc(s.n)}</span><span class="m">${esc(SIG[x.signal]||x.signal)} · ${esc(x.date)}</span><b>${esc(x.detail)}</b><span class="m">${esc(x.source==="news"?(new URL(u||"https://x.invalid")).hostname:"")}</span></a>`}).join("");
 }
-const DESC={"openFDA recalls":"Отзывы медустройств из-за ПО и кибер","openFDA 510(k)":"Новые допуски программных и AI-устройств","CISA ICS":"Уязвимости прошивок: медицина и промышленность","ClinicalTrials.gov":"Новые исследования устройств и AI от индустрии","NIH SBIR":"Гранты малым компаниям на разработку","SEC Form D":"Свежие раунды и новые венчурные фонды (США)","TED awards":"Победители госконтрактов ЕС на IT (партнёры)","GDELT news":"Новости по запросам-триггерам"};
+const DESC={"openFDA recalls":"Отзывы медустройств из-за ПО и кибер","openFDA 510(k)":"Новые допуски программных и AI-устройств","CISA ICS":"Уязвимости прошивок: медицина и промышленность","ClinicalTrials.gov":"Новые исследования устройств и AI от индустрии","NIH SBIR":"Гранты малым компаниям на разработку","SEC Form D":"Свежие раунды и новые венчурные фонды (США)","TED awards":"Победители госконтрактов ЕС на IT (партнёры)","Google News":"Новости по запросам-триггерам (12 запросов)"};
 function sources(auto,cur){
   const s=auto.sources||{};let ok=0;
   const rows=Object.keys(DESC).map(k=>{const v=s[k];if(v&&v.ok)ok++;

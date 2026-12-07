@@ -13,8 +13,20 @@ const ymd = d => `${d.getFullYear()}${String(d.getMonth()+1).padStart(2,"0")}${S
 const isoD = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
 const daysBack = n => { const d = new Date(); d.setDate(d.getDate() - n); return d; };
 const REPO = "marusyyyyaaaa/signal-radar";
-let research = [];
+let research = [], serverChecks = [], gdeltDown = false;
 fetch("data/research.json?v=" + Date.now()).then(r => r.ok ? r.json() : {items: []}).then(j => research = j.items || []).catch(() => {});
+fetch("data/checks/index.json?v=" + Date.now()).then(r => r.ok ? r.json() : {checks: []}).then(async j => {
+  for (const c of (j.checks || []).slice(0, 20)) {
+    try { const d = await (await fetch(c.file + "?v=" + Date.now())).json(); d.meta = c; serverChecks.push(d); } catch (e) {}
+  }
+  renderServer();
+}).catch(() => {});
+function renderServer() {
+  const el = document.querySelector("#c-server"); if (!el) return;
+  if (!serverChecks.length) { el.innerHTML = `<span class="m">Серверных проверок пока не было.</span>`; return; }
+  el.innerHTML = `<span class="m">Последние серверные проверки:</span> ` + serverChecks.slice(0, 8).map((c, i) =>
+    `<button class="btn sm" data-srv="${i}">#${esc(c.issue)} · ${esc(c.created)} · ${esc(c.companies.length)} комп.</button>`).join(" ");
+}
 
 /* ---------- news classification ---------- */
 const RULES = [
@@ -65,21 +77,27 @@ async function checkOne(name, days, srcs) {
   const match = c => { const m = norm(c); return m && n && (m === n || m.includes(n) || (n.length > 4 && n.includes(m))); };
   for (const l of [...SR.leads, ...research]) if (!l.news && match(l.company) && String(l.date) >= cutoff.slice(0, 4))
     out.push({type: l.signal, label: SR.SIG[l.signal] || l.signal, date: l.date, text: l.detail, why: l.angle, url: l.url, src: l.source === "research" ? "Исследование Claude" : "База радара"});
+  for (const c of serverChecks) for (const r of c.companies || []) if (match(r.name))
+    for (const x of r.signals || []) if (String(x.date) >= cutoff) out.push(Object.assign({}, x, {src: (x.src || "") + " · серверная проверка #" + c.issue}));
   const jobs = [];
   if (srcs.fda) {
     jobs.push(fda("recall", "recalling_firm:" + fq(name), days).then(rs => rs.forEach(r => out.push({type: "fda_recall", label: "Отзыв FDA", date: String(r.event_date_initiated || "").replace(/(\d{4})(\d{2})(\d{2})/, "$1-$2-$3"), text: `${r.product_res_number || ""}: ${(r.reason_for_recall || r.root_cause_description || "").slice(0, 160)}`, url: r.cfres_id ? `https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=${r.cfres_id}` : "", src: "openFDA"}))).catch(e => errs.push("openFDA отзывы: " + e.message)));
     jobs.push(fda("510k", "applicant:" + fq(name), days).then(rs => rs.forEach(r => out.push({type: "fda_510k", label: "Новый 510(k)", date: String(r.decision_date || ""), text: `${r.k_number}: ${r.device_name}`, url: `https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=${r.k_number}`, src: "openFDA"}))).catch(e => errs.push("openFDA 510(k): " + e.message)));
   }
   if (srcs.ct) jobs.push(ctgov({"query.spons": name, "filter.advanced": `AREA[StudyFirstPostDate]RANGE[${cutoff},MAX]`}).then(rs => rs.map(ctRow).filter(r => match(r.sponsor)).forEach(r => out.push({type: "trial", label: "Новое клин. исследование", date: r.date, text: `${r.nct}: ${r.title}`, url: `https://clinicaltrials.gov/study/${r.nct}`, src: "ClinicalTrials.gov"}))).catch(e => errs.push("ClinicalTrials.gov: " + e.message)));
-  if (srcs.news) jobs.push(gdelt(`"${name.replace(/"/g, "")}"`, Math.min(days, 90), 30).then(as => {
+  if (srcs.news && gdeltDown) errs.push("Новости: браузер не пускает к новостному API, нажмите «Новости на сервере»");
+  if (srcs.news && !gdeltDown) jobs.push(gdelt(`"${name.replace(/"/g, "")}"`, Math.min(days, 90), 30).then(as => {
     const seen = new Set();
     for (const a of as) { const k = a.title.toLowerCase().slice(0, 60); if (seen.has(k)) continue; seen.add(k);
       const [type, label] = classify(a.title); if (type === "news") continue;
       out.push({type, label, date: a.date, text: a.title, url: a.url, src: a.domain}); }
-  }).catch(e => errs.push("Новости: " + e.message)));
+  }).catch(e => { if (/fetch|network|cors/i.test(e.message)) gdeltDown = true; errs.push(gdeltDown ? "Новости: браузер не пускает к новостному API, нажмите «Новости на сервере»" : "Новости: " + e.message); }));
   await Promise.all(jobs);
-  out.sort((a, b) => String(b.date).localeCompare(String(a.date)));
-  return {name, signals: out, errs};
+  const seen = new Set(), uniq = [];
+  for (const x of out.sort((a, b) => String(b.date).localeCompare(String(a.date)))) {
+    const k = (String(x.text).match(/[KZ]-?\d{4}-\d{4}|K\d{6}|NCT\d{8}/) || [String(x.text).toLowerCase().slice(0, 60)])[0];
+    if (!seen.has(k)) { seen.add(k); uniq.push(x); } }
+  return {name, signals: uniq, errs};
 }
 
 let checkRows = [], running = false, stopFlag = false;
@@ -138,6 +156,11 @@ function deepLink(names) {
   return `https://github.com/${REPO}/issues/new?` + new URLSearchParams({title: "Research: " + (names.length === 1 ? names[0] : names.length + " компаний"), body, labels: "research"});
 }
 
+function serverLink(names) {
+  const body = `${names.slice(0, 150).join("\n")}\n\nПериод: последние ${$("#c-days").value} дней.`;
+  return `https://github.com/${REPO}/issues/new?` + new URLSearchParams({title: "Check: " + (names.length === 1 ? names[0] : names.length + " компаний"), body});
+}
+
 /* ---------- mode 2: discover ---------- */
 const TPL = {
   fintech: {funding: '(fintech OR wealthtech OR insurtech OR "asset manager") (raises OR "series a" OR "series b" OR funding)', platform: '("core banking" OR "wealth platform" OR custodian OR "trading platform") (migration OR selects OR replaces OR "goes live")', regulation: '(DORA OR MiCA OR "T+1" OR PSD3) (bank OR broker OR "asset manager")', leadership: '(bank OR "wealth manager" OR fintech) (appoints OR names) ("chief technology officer" OR CTO OR CIO)', ma: '(fintech OR "wealth manager" OR RIA) (acquires OR merger)', product: '(fintech OR bank) (launches OR unveils) platform'},
@@ -171,11 +194,16 @@ async function runDiscover() {
   const q = [];
   for (const s of segs) for (const g of sigs) if (TPL[s] && TPL[s][g]) q.push([s, g, TPL[s][g]]);
   let n = 0;
+  const NEWSMAP = {funding: ["funding"], platform: ["platform"], regulation: ["regulation"], product: ["product"], partner: ["partner"], expansion: ["expansion"], hiring: ["partner", "hiring"], leadership: ["leadership"], ma: ["ma", "partner"], cyber: ["cyber"]};
+  const cutoff = isoD(daysBack(days)), kwl = kw.toLowerCase().split(/[,;]+/).map(x => x.trim()).filter(Boolean);
+  for (const l of SR.leads) if (l.news && segs.includes(l.seg) && String(l.date) >= cutoff && sigs.some(g => (NEWSMAP[g] || [g]).includes(l.signal)) && (!kwl.length || kwl.some(k => l.detail.toLowerCase().includes(k))))
+    add({company: companyFromTitle(l.detail), seg: l.seg, type: l.signal, label: SIGN[l.signal] || SR.SIG[l.signal] || l.signal, date: l.date, text: l.detail, url: l.url, src: (l.domain || "Google News") + " · сервер"});
   for (const [s, g, base] of q) {
+    if (gdeltDown) break;
     n++; $("#d-prog").textContent = `Новости: запрос ${n} из ${q.length}… найдено ${discRows.length}`;
     try { for (const a of await gdelt(base + kwq, Math.min(days, 90), 40, REGION[reg] || "")) {
       add({company: companyFromTitle(a.title), seg: s, type: g, label: SIGN[g], date: a.date, text: a.title, url: a.url, src: a.domain}); } }
-    catch (e) { errs.push("Новости: " + e.message); }
+    catch (e) { if (/fetch|network|cors/i.test(e.message)) { gdeltDown = true; } else errs.push("Новости: " + e.message); }
   }
   $("#d-prog").textContent = `Готово: ${discRows.length} результатов${errs.length ? ". Недоступно: " + [...new Set(errs)].join("; ") : ""}`;
 }
@@ -202,6 +230,7 @@ $("#c-file").addEventListener("change", async e => { const f = e.target.files[0]
     $("#c-prog").textContent = `Найдено ${names.length} компаний${names.length > 300 ? ", проверю первые 300" : ""}.`; runCheck(names); }
   catch (err) { $("#c-prog").textContent = "Не удалось прочитать файл: " + err.message; } e.target.value = ""; });
 $("#c-stop").addEventListener("click", () => { stopFlag = true; });
+$("#c-srvbtn").addEventListener("click", () => { const names = checkRows.length ? checkRows.map(r => r.name) : $("#c-q").value.split(/[\n;]+/).map(x => x.trim()).filter(Boolean); if (names.length) window.open(serverLink(names), "_blank", "noopener"); else $("#c-prog").textContent = "Сначала введите компанию или загрузите файл."; });
 $("#c-export").addEventListener("click", exportCheck);
 $("#c-deepall").addEventListener("click", () => { const names = checkRows.map(r => r.name); if (names.length) window.open(deepLink(names), "_blank", "noopener"); });
 $("#d-form").addEventListener("submit", e => { e.preventDefault(); runDiscover(); });
@@ -211,6 +240,7 @@ $("#d-export").addEventListener("click", () => {
   const t = [["company", "segment", "signal", "date", "detail", "source", "url"].join(",")].concat(discRows.map(r => [r.company, SR.SEGS[r.seg]?.n, r.label, r.date, r.text, r.src, r.url].map(q).join(","))).join("\n");
   navigator.clipboard.writeText(t).then(() => $("#d-export").textContent = "Скопировано").finally(() => setTimeout(() => $("#d-export").textContent = "Копировать результаты CSV", 1500)); });
 document.addEventListener("click", e => {
+  const sv = e.target.closest("[data-srv]"); if (sv) { const c = serverChecks[+sv.dataset.srv]; if (c) { checkRows = c.companies.map(r => ({name: r.name, res: {name: r.name, signals: r.signals.map(x => Object.assign({}, x, {src: x.src + " · серверная проверка #" + c.issue})), errs: r.errors || []}})); renderCheck(); } return; }
   const d = e.target.closest("[data-deep]"); if (d) { const r = checkRows[+d.dataset.deep]; if (r) window.open(deepLink([r.name]), "_blank", "noopener"); return; }
   const c = e.target.closest("[data-checkname]"); if (c) { document.querySelector('.mtab[data-m="check"]').click(); $("#c-q").value = c.dataset.checkname; runCheck([c.dataset.checkname]); $("#tool").scrollIntoView(); }
 });

@@ -405,9 +405,62 @@ def gdelt(per_run=4):
     return out
 
 
+NEWS_RULES = [
+    ("funding", r"\b(raises?|raised|funding|series [a-e]|seed round|secures \$|closes \$|financing)\b"),
+    ("ma", r"\b(acquires?|acquired|acquisition|merger|merges|to buy|takeover)\b"),
+    ("leadership", r"\b(appoints?|names .* (cto|cio|ceo|chief)|new (cto|cio|ceo)|chief (technology|information|digital|product) officer)\b"),
+    ("fda_recall", r"\brecall"),
+    ("cyber", r"\b(breach|ransomware|cyberattack|vulnerabilit|outage|hacked)\b"),
+    ("regulation", r"\b(fda|clearance|510\(k\)|ce mark|approval|cyber resilience|dora|mica|t\+1)\b"),
+    ("product", r"\b(launch(es|ed)?|unveils?|introduces?|rolls out|debuts?)\b"),
+    ("partner", r"\b(partners? with|partnership|collaborat|alliance|teams up)\b"),
+    ("platform", r"\b(migrat|moderniz|selects?|switch(es)? to|goes live)\b"),
+    ("expansion", r"\b(expands?|expansion|new (plant|factory|facility|office|hub)|opens)\b"),
+    ("hiring", r"\b(hiring|to hire|recruit)\b"),
+    ("layoffs", r"\b(layoffs?|cuts? jobs|restructur)\b"),
+]
+
+
+def classify(title):
+    for k, rx in NEWS_RULES:
+        if re.search(rx, title, re.I):
+            return k
+    return "news"
+
+
+def gnews(query, days=7, limit=40):
+    """Google News RSS: free, server-side. Returns [{title, url, date, source}]."""
+    url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+        {"q": f"{query} when:{days}d", "hl": "en-US", "gl": "US", "ceid": "US:en"})
+    root = ET.fromstring(http(url, retries=1))
+    out = []
+    for it in list(root.iter("item"))[:limit]:
+        t = unescape(it.findtext("title") or "")
+        src = it.find("source")
+        src_name = src.text if src is not None and src.text else ""
+        if src_name and t.endswith(" - " + src_name):
+            t = t[: -len(src_name) - 3]
+        out.append({"title": t, "url": it.findtext("link") or "", "date": iso(it.findtext("pubDate")), "source": src_name})
+    return out
+
+
+def news():
+    out = []
+    for seg, icp, sig, q, ang in GDELT_QUERIES:
+        try:
+            for a in gnews(q, days=7, limit=25):
+                item = lead("news", seg, icp, "", sig, a["date"], a["title"], a["url"], ang, 55)
+                item.update({"news": True, "company": "", "domain": a["source"], "id": "news:" + slug(a["title"])[:80]})
+                out.append(item)
+        except Exception as e:
+            log.append(f"google news {sig}/{seg}: {e}")
+        time.sleep(1.5)
+    return out
+
+
 SOURCES = [("openFDA recalls", openfda_recalls), ("openFDA 510(k)", openfda_510k), ("CISA ICS", cisa),
            ("ClinicalTrials.gov", clinicaltrials), ("NIH SBIR", nih_sbir), ("SEC Form D", sec_form_d),
-           ("TED awards", ted_awards), ("GDELT news", gdelt)]
+           ("TED awards", ted_awards), ("Google News", news)]
 
 
 def main():
