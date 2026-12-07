@@ -30,6 +30,13 @@ function renderServer() {
 
 /* ---------- news classification ---------- */
 const RULES = [
+  ["warning", /\bwarning letter\b/i, "Предупреждение регулятора"],
+  ["breach", /\b(data breach|ransomware|cyberattack|hacked)\b/i, "Утечка / взлом"],
+  ["outage", /\b(outage|downtime|system failure)\b/i, "Сбой сервиса"],
+  ["ipo", /\b(ipo|files to go public)\b/i, "IPO"],
+  ["layoffs", /\b(layoffs?|lays off|cuts? jobs|job cuts)\b/i, "Сокращения"],
+  ["sunset", /\b(sunset|discontinu|winding down|shuts down)\b/i, "Закрытие платформы"],
+  ["market_entry", /\b(enters|expands (in)?to|launches in) (the )?(us|u\.s\.|uk|europe|germany|united states)\b/i, "Выход на новый рынок"],
   ["funding", /\b(raises?|raised|funding|series [a-e]|seed round|investment round|secures \$|closes \$|financing)\b/i, "Раунд"],
   ["ma", /\b(acquires?|acquired|acquisition|merger|merges|to buy|takeover)\b/i, "M&A"],
   ["leadership", /\b(appoints?|names?|hires?|new (cto|cio|ceo|chief)|chief (technology|information|digital|product) officer|vp of engineering)\b/i, "Смена руководства"],
@@ -108,8 +115,8 @@ function renderCheck() {
   $("#c-out").innerHTML = checkRows.map((r, i) => {
     if (!r.res) return `<div class="cr"><div class="cn">${esc(r.name)}</div><div class="m">${r.busy ? "Ищу сигналы…" : "В очереди"}</div></div>`;
     const s = r.res.signals, err = r.res.errs.length ? `<div class="m bad">Недоступно: ${esc(r.res.errs.join("; "))}</div>` : "";
-    if (!s.length) return `<div class="cr"><div class="cn">${esc(r.name)}</div><div class="none">Новых сигналов нет за выбранный период</div>${err}<button class="btn sm" data-deep="${i}">Глубокий разбор Claude</button></div>`;
-    return `<div class="cr has"><div class="cn">${esc(r.name)} <span class="pill" style="--c:var(--hot)">${s.length} ${s.length === 1 ? "сигнал" : s.length < 5 ? "сигнала" : "сигналов"}</span></div>
+    if (!s.length) return `<div class="cr"><div class="cn"><button class="lnk" data-card="${esc(r.name)}">${esc(r.name)}</button></div><div class="none">Новых сигналов нет за выбранный период</div>${err}<button class="btn sm" data-deep="${i}">Глубокий разбор Claude</button></div>`;
+    return `<div class="cr has"><div class="cn"><button class="lnk" data-card="${esc(r.name)}">${esc(r.name)}</button> <span class="pill" style="--c:var(--hot)">${s.length} ${s.length === 1 ? "сигнал" : s.length < 5 ? "сигнала" : "сигналов"}</span></div>
       <ul class="sl">${s.slice(0, 12).map(x => `<li><b>${esc(x.label)}</b> <span class="m">· ${esc(x.date)} · ${esc(x.src)}</span><br>${esc(x.text)}${x.why ? `<div class="why">${esc(x.why)}</div>` : ""}${safe(x.url) ? ` <a class="m" href="${esc(x.url)}" target="_blank" rel="noopener">источник ↗</a>` : ""}</li>`).join("")}</ul>
       ${s.length > 12 ? `<div class="m">и ещё ${s.length - 12}</div>` : ""}${err}<button class="btn sm" data-deep="${i}">Глубокий разбор Claude</button></div>`;
   }).join("");
@@ -211,18 +218,20 @@ function renderDisc() {
   const minS = +$("#d-min").value || 0;
   const rows = discRows.filter(r => !r.score || r.score >= minS).sort((a, b) => String(b.date).localeCompare(String(a.date)));
   $("#d-out").innerHTML = rows.length ? rows.slice(0, 300).map(r => { const s = SR.SEGS[r.seg] || {};
-    return `<div class="cr has" style="--c:${s.c}"><div class="cn">${esc(r.company || "Компания в заголовке")} <span class="pill">${esc(s.n || "")}</span> <span class="pill" style="--c:var(--hot)">${esc(r.label)}</span></div>
+    return `<div class="cr has" style="--c:${s.c}"><div class="cn">${r.company ? `<button class="lnk" data-card="${esc(r.company)}">${esc(r.company)}</button>` : "Компания в заголовке"} <span class="pill">${esc(s.n || "")}</span> <span class="pill" style="--c:var(--hot)">${esc(r.label)}</span></div>
      <div>${esc(r.text)}</div><div class="m">${esc(r.date)} · ${esc(r.src)} ${safe(r.url) ? `· <a href="${esc(r.url)}" target="_blank" rel="noopener">источник ↗</a>` : ""}</div>
      ${r.company ? `<button class="btn sm" data-checkname="${esc(r.company)}">Все сигналы по компании</button>` : ""}</div>`; }).join("") : `<div class="empty">Пока пусто.</div>`;
   $("#d-export").hidden = !rows.length;
 }
+
+window.SRcheck = {runCheck, checkOne, serverLink, deepLink, get research() { return research; }, get serverChecks() { return serverChecks; }};
 
 /* ---------- UI ---------- */
 $("#d-sigs").innerHTML = Object.entries(SIGN).map(([k, v]) => `<label class="ck"><input type="checkbox" value="${k}" ${["funding", "platform", "regulation", "fda", "product", "partner"].includes(k) ? "checked" : ""}> ${esc(v)}</label>`).join("");
 $("#d-segs").innerHTML = Object.entries(SR.SEGS).map(([k, v]) => `<label class="ck" style="--c:${v.c}"><input type="checkbox" value="${k}" checked> ${esc(v.n)}</label>`).join("");
 document.querySelectorAll(".mtab").forEach(b => b.addEventListener("click", () => {
   document.querySelectorAll(".mtab").forEach(x => x.setAttribute("aria-selected", x === b));
-  $("#m-check").hidden = b.dataset.m !== "check"; $("#m-disc").hidden = b.dataset.m !== "disc"; }));
+  $("#m-check").hidden = b.dataset.m !== "check"; $("#m-disc").hidden = b.dataset.m !== "disc"; $("#m-clutch").hidden = b.dataset.m !== "clutch"; }));
 $("#c-form").addEventListener("submit", e => { e.preventDefault(); const v = $("#c-q").value.trim(); if (v) runCheck(v.split(/[\n;]+/)); });
 $("#c-file").addEventListener("change", async e => { const f = e.target.files[0]; if (!f) return;
   $("#c-prog").textContent = "Читаю файл…";

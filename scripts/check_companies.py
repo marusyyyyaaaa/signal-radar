@@ -11,7 +11,7 @@ import collect as C
 ROOT = C.ROOT
 LABEL = {"funding": "Раунд", "ma": "M&A", "leadership": "Смена руководства", "fda_recall": "Отзыв", "cyber": "Инцидент / уязвимость",
          "regulation": "Регуляторика", "product": "Запуск продукта", "partner": "Партнёрство", "platform": "Смена платформы",
-         "expansion": "Расширение", "hiring": "Найм", "layoffs": "Сокращения", "fda_510k": "Новый 510(k)", "trial": "Новое клин. исследование"}
+         "expansion": "Расширение", "hiring": "Найм", "layoffs": "Сокращения", "warning": "Предупреждение регулятора", "breach": "Утечка / взлом", "outage": "Сбой сервиса", "ipo": "IPO", "sunset": "Закрытие платформы", "market_entry": "Выход на новый рынок", "fda_510k": "Новый 510(k)", "trial": "Новое клин. исследование"}
 
 
 def norm(s):

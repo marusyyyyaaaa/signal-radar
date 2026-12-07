@@ -102,7 +102,7 @@ h1{font-size:clamp(48px,7vw,84px);font-weight:300;letter-spacing:-.035em}
 <section class="band tool" id="tool"><div class="wrap">
   <h2 style="font-size:clamp(28px,3.4vw,40px)">Найти сигналы</h2>
   <p class="m" style="margin-top:8px">Два режима: проверить свои компании или дать радару самому найти новые.</p>
-  <div class="mtabs" role="tablist"><button class="mtab" role="tab" data-m="check" aria-selected="true">1 · Проверить компании</button><button class="mtab" role="tab" data-m="disc" aria-selected="false">2 · Найти новые компании</button></div>
+  <div class="mtabs" role="tablist"><button class="mtab" role="tab" data-m="check" aria-selected="true">1 · Проверить компании</button><button class="mtab" role="tab" data-m="disc" aria-selected="false">2 · Найти новые компании</button><button class="mtab" role="tab" data-m="clutch" aria-selected="false">3 · Партнёры из базы Clutch</button></div>
   <div class="panel" id="m-check">
     <form class="frm" id="c-form">
       <input class="grow" id="c-q" type="search" placeholder="Название компании (или несколько через ;)" aria-label="Компания">
@@ -132,6 +132,27 @@ h1{font-size:clamp(48px,7vw,84px);font-weight:300;letter-spacing:-.035em}
     </form>
     <div class="frm"><span class="m" id="d-prog" aria-live="polite"></span><button class="btn sm" id="d-export" hidden>Копировать результаты CSV</button></div>
     <div class="res" id="d-out"></div>
+  </div>
+
+  <div class="panel" id="m-clutch" hidden>
+    <div id="cl-lock">
+      <p>База Clutch (96 237 IT-компаний) лежит в репозитории в зашифрованном виде. Введите пароль один раз, и браузер запомнит его.</p>
+      <form class="frm" id="cl-lockform"><input type="text" class="grow" id="cl-pass" placeholder="Пароль базы Clutch" autocomplete="off" aria-label="Пароль базы Clutch"><button class="btn p" id="cl-unlock" type="button">Открыть базу</button></form>
+      <p class="m" id="cl-msg" aria-live="polite"></p>
+    </div>
+    <div id="cl-ui" hidden>
+      <form class="frm grp" id="cl-form">
+        <select id="cl-pr" aria-label="Приоритет"><option value="AB">Приоритет A + B (ICP_CEE)</option><option value="A">Только A</option><option value="B">Только B</option><option value="C">C</option><option value="">Вся база</option></select>
+        <select id="cl-reg" aria-label="Регион"></select><input type="text" id="cl-country" placeholder="Страна: Poland, Ukraine…" aria-label="Страна">
+        <select id="cl-size" aria-label="Размер"></select><select id="cl-grp" aria-label="Услуги"></select>
+        <input type="text" id="cl-ind" placeholder="Индустрия: Medical, Financial…" aria-label="Индустрия"><input type="text" class="grow" id="cl-kw" placeholder="Слово в названии, сайте или услуге: embedded, Databricks…" aria-label="Ключевое слово">
+        <button class="btn p" id="cl-go" type="submit">Найти партнёров</button>
+      </form>
+      <div class="frm"><span class="m" id="cl-count"></span><span class="m" id="cl-prog" aria-live="polite"></span>
+        <button class="btn sm" id="cl-check" type="button">Проверить сигналы выбранных</button><button class="btn sm" id="cl-srv" type="button">Новости по выбранным на сервере</button><button class="btn sm" id="cl-lockbtn" type="button">Забыть пароль</button></div>
+      <p class="m">Без отметок берутся первые 50 из выдачи. Клик по названию открывает карточку компании.</p>
+      <div id="cl-out"></div>
+    </div>
   </div>
 </div></section>
 
@@ -193,6 +214,20 @@ h1{font-size:clamp(48px,7vw,84px);font-weight:300;letter-spacing:-.035em}
 @media(max-width:980px){.lib{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.lib{grid-template-columns:1fr}}
 </style>
+<section class="band" id="deadlines"><div class="wrap">
+  <h2>Календарь дедлайнов</h2>
+  <p class="m" style="margin:8px 0 18px">Регуляторные даты, под которые у компаний открываются бюджеты. Повод написать за 6–12 месяцев до даты.</p>
+  <div class="dl">
+    <div class="d" style="--c:var(--ind)"><span class="pill" style="--c:var(--ind)">Industrial · HealthTech</span><b>11.12.2027</b>Cyber Resilience Act: полное применение. С 11.09.2026 уже действует обязательная отчётность об уязвимостях.<div class="m">Оффер: Embedded & CRA review</div></div>
+    <div class="d"><span class="pill" style="--c:var(--hlt)">HealthTech · AI</span><b>02.12.2027</b>EU AI Act: требования к автономным high-risk AI-системам (Annex III), перенесены Digital Omnibus.<div class="m">Оффер: валидационный пакет AI, data governance</div></div>
+    <div class="d"><span class="pill" style="--c:var(--hlt)">HealthTech</span><b>02.08.2028</b>EU AI Act: требования к AI внутри регулируемых продуктов (Annex I), включая медизделия.<div class="m">Оффер: FDA / MDR кибер и AI-валидация</div></div>
+    <div class="d"><span class="pill" style="--c:var(--fin)">FinTech</span><b>11.10.2027</b>Переход ЕС на расчёты T+1 по ценным бумагам.<div class="m">Оффер: Wealth Platform Health Check</div></div>
+    <div class="d"><span class="pill" style="--c:var(--hlt)">HealthTech</span><b>31.12.2027 / 2028</b>Конец переходного периода MDR: класс III и IIb имплантируемые к концу 2027, остальные к концу 2028.<div class="m">Оффер: техдокументация ПО, кибер, модернизация</div></div>
+    <div class="d"><span class="pill" style="--c:var(--ind)">Industrial · FinTech</span><b>01.01.2027</b>Германия: обязательная отправка B2B e-счетов для компаний с оборотом выше €800k, для всех с 01.01.2028.<div class="m">Оффер: интеграция ERP / Odoo</div></div>
+    <div class="d"><span class="pill" style="--c:var(--fin)">FinTech</span><b class="past">17.01.2025</b>DORA действует: ICT-риски, управление подрядчиками, тестирование устойчивости.<div class="m">Оффер: аудит платформы и подрядчиков</div></div>
+    <div class="d"><span class="pill" style="--c:var(--hlt)">HealthTech</span><b class="past">действует</b>FDA, раздел 524B: кибер-требования к премаркет-подачам «cyber devices» (SBOM, план уязвимостей).<div class="m">Оффер: FDA Cyber & Software Gap Review</div></div>
+  </div>
+</div></section>
 <section class="band" id="triggers"><div class="wrap">
   <h2 style="font-size:clamp(28px,3.4vw,40px)">Что мы ловим</h2>
   <p class="m" style="margin:8px 0 18px">Библиотека триггеров по сегментам. Автосбор покрывает официальные API и новости, а ежедневный разбор Claude дополняет то, чего нет в API.</p>
@@ -256,6 +291,29 @@ h2{font-weight:300!important;font-size:clamp(32px,4vw,52px)!important}
 .radar svg text{paint-order:stroke;stroke:rgba(255,255,255,.8);stroke-width:4px}
 @media(max-width:860px){.orb.sun{width:110px}.orb.rose{width:150px}}
 </style>
+
+<style>
+#card{position:fixed;inset:0;z-index:50;background:rgba(60,40,30,.28);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);display:flex;justify-content:flex-end}
+#card[hidden]{display:none}
+.cbox{width:min(640px,100%);height:100%;overflow-y:auto;background:rgba(250,244,239,.92);-webkit-backdrop-filter:blur(30px);backdrop-filter:blur(30px);border-left:1px solid var(--edge);padding:28px clamp(18px,3vw,36px) 48px;box-shadow:-30px 0 80px -30px rgba(110,60,30,.4)}
+.cbox h3{font-size:clamp(28px,3vw,38px)}.cbox h4{font:500 18px/1.2 "Urbanist";margin:24px 0 10px}
+.ch{display:flex;gap:14px;align-items:center;margin-top:8px}
+.logo{width:56px;height:56px;border-radius:18px;background:radial-gradient(circle at 34% 30%,#fff,#f1e4da 55%,#cfae9a);display:grid;place-items:center;flex:none;overflow:hidden;box-shadow:0 10px 24px -12px rgba(110,60,30,.5);font:500 24px "Urbanist"}
+.logo img{width:32px;height:32px;grid-area:1/1}.logo img+span{display:none}
+.fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.fld.wide{grid-column:1/-1}
+.fld{background:rgba(255,255,255,.6);border:1px solid var(--edge);border-radius:16px;padding:10px 12px;position:relative;font-size:14.5px;overflow-wrap:anywhere}
+.srcl{display:inline-block;font-size:11px;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:0 7px;margin-top:4px;white-space:nowrap}
+.desc{font-size:15px;line-height:1.6;background:rgba(255,255,255,.5);border-radius:16px;padding:12px 14px;margin:10px 0 0}
+.xbtn{position:sticky;top:0;float:right;width:44px;height:44px;border-radius:50%;border:1px solid var(--edge);background:rgba(255,255,255,.8);cursor:pointer;font-size:20px}
+.lnk{background:none;border:0;padding:0;font:inherit;font-weight:600;color:inherit;cursor:pointer;text-align:left;text-decoration:underline;text-decoration-color:rgba(43,33,29,.25);text-underline-offset:3px}
+.lnk:hover{text-decoration-color:var(--hot)}
+.cltab{font-size:14px;margin-top:12px}.cltab td,.cltab th{padding:8px}.nw{white-space:nowrap}
+.dl{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.dl .d{background:rgba(255,255,255,.5);-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);border:1px solid var(--edge);border-radius:22px;padding:16px;box-shadow:var(--shadow)}
+.dl .d b{font:300 28px/1.1 "Urbanist";display:block}.dl .d .past{color:var(--mute)}
+@media(max-width:600px){.fgrid{grid-template-columns:1fr}}
+</style>
+<div id="card" hidden role="dialog" aria-modal="true" aria-label="Карточка компании"><div class="cbox"><button class="xbtn" id="card-close" aria-label="Закрыть">×</button><div id="card-body"></div></div></div>
 <script>
 {
 const SEGS={
@@ -263,7 +321,7 @@ const SEGS={
  healthtech:{n:"HealthTech",c:"var(--hlt)",hex:"#d9667a",a:90},
  industrial:{n:"Industrial",c:"var(--ind)",hex:"#e8792e",a:180},
  partners:{n:"Партнёры / аутстафф",c:"var(--prt)",hex:"#8b74d0",a:270}};
-const SIG={fda_recall:"Отзыв FDA из-за ПО",cyber:"Кибер-уязвимость",fda_510k:"Новый 510(k)",trial:"Новое клин. исследование",grant:"Грант NIH SBIR",funding:"Раунд / новый фонд",platform:"Смена платформы",regulation:"Регуляторный дедлайн",product:"Запуск продукта",expansion:"Расширение производства",tender_win:"Выиграл тендер",partner:"Рост партнёра",hiring:"Найм",leadership:"Смена руководства",ma:"M&A",none:"Новых сигналов нет"};
+const SIG={fda_recall:"Отзыв FDA из-за ПО",cyber:"Кибер-уязвимость",fda_510k:"Новый 510(k)",trial:"Новое клин. исследование",grant:"Грант NIH SBIR",funding:"Раунд / новый фонд",platform:"Смена платформы",regulation:"Регуляторный дедлайн",product:"Запуск продукта",expansion:"Расширение производства",tender_win:"Выиграл тендер",partner:"Рост партнёра",hiring:"Найм",leadership:"Смена руководства",ma:"M&A",none:"Новых сигналов нет",layoffs:"Сокращения",market_entry:"Выход на новый рынок",ipo:"IPO / листинг",warning:"Предупреждение регулятора",breach:"Утечка / взлом",outage:"Сбой сервиса",award:"Крупный контракт",office:"Новый офис / хаб",ai_launch:"Запуск AI-инициативы",sunset:"Закрытие платформы вендора"};
 const ST={new:"Новый",qualified:"Квалифицирован",contacted:"Написали",meeting:"Встреча",skip:"Не наш"};
 const ICP={
  "HLT-1":{offer:"an FDA Cyber & Software Gap Review: 2 weeks, fixed price",cases:["a connected remote-monitoring product we shipped for a US provider in 8 months (+15% engagement)","smart-watch firmware, drivers and factory validation we built via our partner Jabil"]},
@@ -272,10 +330,10 @@ const ICP={
  "FIN-1":{offer:"a 3-week Wealth Platform Health Check at a fixed price",cases:["replacing the registry provider for Cache Invest in 5 months while the platform stayed live","re-engineering ETL and Power BI on Azure Databricks for a global asset manager"]},
  "PRT":{offer:"a dedicated team or 1-5 engineers (embedded, data, .NET / Java, AI) under your brand or ours",cases:["engineers embedded with Jabil's teams across embedded, IoT and portal projects since 2019","full product teams for fintech, healthtech and industrial clients"]}};
 const LIB={
- fintech:{of:"Wealth Platform Health Check",t:["Смена ядра, кастодиана, учётной системы","Закрытие вендорской платформы (пример: Wove)","Регуляторные сроки: EU T+1, DORA, MiCA, PSD3 / FiDA","Раунд A–C, SEC Form D","Новый CTO / CIO / Head of Platform","Сбои и инциденты, рост жалоб","Найм .NET / Java под модернизацию","M&A и интеграция приобретённого бизнеса"]},
- healthtech:{of:"FDA Cyber & Software Gap Review · Data-platform review",t:["Отзыв FDA из-за ПО (openFDA)","Кибер-уязвимость медустройства (CISA ICSMA)","Новый 510(k), De Novo, CE по MDR","Старт клинического исследования устройства или AI","Грант NIH SBIR / STTR","Раунд в медтехе или биотехе","Найм firmware / embedded","Запуск companion app или удалённого мониторинга"]},
- industrial:{of:"Embedded & CRA review · 1–2 специалиста",t:["Cyber Resilience Act: отчётность с 11.09.2026, полное применение 11.12.2027","Уязвимость в прошивке (CISA ICS)","Запуск подключённого продукта или IoT-линейки","Новый завод или расширение производства","Переход с Qt 5 на Qt 6, обязательные e-счета 2027","Раунд или Form D в производстве и энергетике","Найм embedded / Yocto / RTOS","Предиктивное обслуживание, SCADA в облако"]},
- partners:{of:"Аутстафф · выделенная команда · white-label",t:["IT-агентство выиграло госконтракт ЕС (TED)","Новый венчурный фонд (Form D, новости)","Агентство растёт быстрее штата: найм, M&A","Партнёр Microsoft / Databricks / Salesforce расширяется","Tech-компания после раунда без своей инженерии","EMS / ODM с новыми embedded-проектами","Консалтинг запускает практику AI или данных","Корпоративный венчур IT-группы"]}};
+ fintech:{of:"Wealth Platform Health Check",t:["Смена ядра, кастодиана, учётной или трейдинговой системы","Закрытие платформы вендора (пример: Wove)","Регуляторные сроки: EU T+1, DORA, MiCA, PSD3 / FiDA, e-счета","Раунд A–C, SEC Form D, IPO","Новый CTO / CIO / Head of Platform / COO","Сбои, утечки, рост жалоб клиентов","Найм .NET / Java / Data под модернизацию","M&A: интеграция приобретённого бизнеса","Выход на новый рынок (ЕС, UK, США)","Запуск AI-ассистента для советников","Новый крупный клиент или мандат","Сокращения in-house команды (повод для аутсорса)"]},
+ healthtech:{of:"FDA Cyber & Software Gap Review · Data-platform review",t:["Отзыв FDA из-за ПО (openFDA)","Кибер-уязвимость медустройства (CISA ICSMA)","Новый 510(k), De Novo, PMA, CE по MDR","Предупреждающее письмо FDA, инспекция","Старт клинического исследования устройства или AI","Грант NIH SBIR / STTR, Horizon Europe","Раунд в медтехе или биотехе, Form D","Найм firmware / embedded / QA / регуляторика","Запуск companion app, удалённого мониторинга","Утечка данных пациентов, ransomware","Сроки MDR и EU AI Act (Annex I)","Выход европейского медтеха в США"]},
+ industrial:{of:"Embedded & CRA review · 1–2 специалиста",t:["Cyber Resilience Act: отчётность с 11.09.2026, всё с 11.12.2027","Уязвимость в прошивке (CISA ICS)","Запуск подключённого продукта или IoT-линейки","Новый завод, расширение производства, новый R&D-центр","Переход с Qt 5 на Qt 6, уход с устаревших MCU","E-счета в Германии с 2027, ERP / Odoo","Раунд или Form D в производстве и энергетике","Найм embedded / Yocto / RTOS / Qt","Предиктивное обслуживание, SCADA в облако","Новый CTO / CDO, программа цифровизации","Отзыв продукции, инциденты безопасности","Контракт с OEM или EMS (Jabil, Flex)"]},
+ partners:{of:"Аутстафф · выделенная команда · white-label",t:["IT-агентство выиграло госконтракт ЕС или UK (TED)","Новый венчурный фонд (Form D, новости)","Агентство растёт быстрее штата: найм, новые офисы","Партнёр Microsoft / Databricks / Salesforce расширяется","Tech-компания после раунда без своей инженерии","EMS / ODM с новыми embedded-проектами","Консалтинг запускает практику AI или данных","Корпоративный венчур IT-группы","M&A между агентствами: интеграция и нехватка людей","Компании из базы Clutch с приоритетом A","Сокращения в студии: проектам нужна замена","Новый крупный клиент у агентства"]}};
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safe=u=>typeof u==="string"&&u.startsWith("https://")?u:"";
@@ -343,7 +401,7 @@ function ledger(){
     const s=SEGS[l.seg]||SEGS.partners,u=safe(l.url),st=status[l.id]||"new";
     return `<div class="row${l.score>=80?" hot":""}" id="L-${esc(hash(l.id))}" style="--c:${s.c}">
      <div class="sc">${l.score}<small style="--w:${l.score}%"></small></div>
-     <div><div class="co">${esc(l.company||"—")}</div><div class="m"><span class="pill">${esc(s.n)}</span>${esc(l.icp||"")}${l.country?" · "+esc(l.country):""}${l.size?" · "+esc(l.size):""}</div></div>
+     <div><div class="co">${l.company?`<button class="lnk" data-card="${esc(l.company)}">${esc(l.company)}</button>`:"—"}</div><div class="m"><span class="pill">${esc(s.n)}</span>${esc(l.icp||"")}${l.country?" · "+esc(l.country):""}${l.size?" · "+esc(l.size):""}</div></div>
      <div class="sig"><b>${esc(SIG[l.signal]||l.signal)}</b> <span class="m">· ${esc(l.date)}${l.auto?" · авто":""}</span><div>${esc(l.detail)}</div><div class="why">${esc(l.angle||"")}</div>${u?`<a class="m" href="${esc(u)}" target="_blank" rel="noopener">Первоисточник ↗</a>`:""}</div>
      <div class="acts"><select data-st="${esc(l.id)}" aria-label="Статус">${Object.entries(ST).map(([k,t])=>`<option value="${k}"${k===st?" selected":""}>${t}</option>`).join("")}</select><button class="btn" data-mail="${esc(l.id)}">${openMail===l.id?"Скрыть письмо":"Письмо"}</button></div>
      ${openMail===l.id?`<div class="mail">${esc(mail(l))}\n<button class="btn p" data-copy="${esc(l.id)}">Копировать письмо</button></div>`:""}
@@ -412,5 +470,6 @@ all();
 }
 </script>
 <script src="check.js"></script>
+<script src="card.js"></script>
 </body>
 </html>

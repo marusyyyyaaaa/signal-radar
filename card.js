@@ -1,0 +1,209 @@
+/* Signal Radar: encrypted Clutch base + company card.
+   Clutch data sits in data/clutch/*.bin encrypted with AES-GCM (key from a passphrase via PBKDF2);
+   it is decrypted only in the browser of someone who enters the passphrase.
+   The company card merges everything known about a company and labels the source of each fact. */
+{
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safe = u => typeof u === "string" && u.startsWith("https://") ? u : "";
+const norm = s => String(s || "").toLowerCase().replace(/\b(inc|llc|ltd|gmbh|ag|sa|bv|plc|corp|corporation|co|company|limited|group|holdings?|technologies|sp z o o|s r o|srl)\b\.?/g, "").replace(/[^a-z0-9а-яё]+/g, " ").trim();
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+const LS = "sr-clutch-pass";
+
+/* ---------------- Clutch ---------------- */
+const Clutch = {meta: null, key: null, index: null, cols: null, byName: new Map(), bySite: new Map(), shards: {}, state: "locked"};
+async function deriveKey(pass) {
+  const m = Clutch.meta || (Clutch.meta = await (await fetch("data/clutch/meta.json")).json());
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(pass), "PBKDF2", false, ["deriveKey"]);
+  const key = await crypto.subtle.deriveKey({name: "PBKDF2", salt: b64(m.salt), iterations: m.iterations, hash: "SHA-256"}, base, {name: "AES-GCM", length: 256}, false, ["decrypt"]);
+  const ok = new TextDecoder().decode(await crypto.subtle.decrypt({name: "AES-GCM", iv: new Uint8Array(12)}, key, b64(m.check)));
+  if (ok !== "signal-radar-ok") throw new Error("bad");
+  return key;
+}
+async function openBin(file) {
+  const buf = new Uint8Array(await (await fetch("data/clutch/" + file)).arrayBuffer());
+  const plain = await crypto.subtle.decrypt({name: "AES-GCM", iv: buf.slice(0, 12)}, Clutch.key, buf.slice(12));
+  const stream = new Blob([plain]).stream().pipeThrough(new DecompressionStream("gzip"));
+  return JSON.parse(await new Response(stream).text());
+}
+Clutch.unlock = async function (pass, remember = true) {
+  Clutch.state = "loading"; uiClutch();
+  try {
+    Clutch.key = await deriveKey(pass);
+    const ix = await openBin("index.bin");
+    Clutch.cols = Object.fromEntries(ix.fields.map((f, i) => [f, i]));
+    Clutch.index = ix.rows;
+    for (const r of ix.rows) {
+      const n = norm(r[Clutch.cols.name]); if (n && !Clutch.byName.has(n)) Clutch.byName.set(n, r);
+      const s = r[Clutch.cols.site]; if (s && !Clutch.bySite.has(s)) Clutch.bySite.set(s, r);
+    }
+    if (remember) try { localStorage.setItem(LS, pass); } catch (e) {}
+    Clutch.state = "ready";
+  } catch (e) { Clutch.state = "locked"; Clutch.key = null; uiClutch(e.message === "bad" || /operation/i.test(e.message) ? "Неверный пароль" : "Не удалось загрузить базу: " + e.message); return false; }
+  uiClutch(); return true;
+};
+Clutch.lock = () => { try { localStorage.removeItem(LS); } catch (e) {} location.reload(); };
+Clutch.find = (name, site) => {
+  if (Clutch.state !== "ready") return null;
+  const s = String(site || "").toLowerCase().replace(/^https?:\/\//, "").replace(/^www\./, "").split("/")[0];
+  return (s && Clutch.bySite.get(s)) || Clutch.byName.get(norm(name)) || null;
+};
+Clutch.detail = async row => {
+  const sh = row[Clutch.cols.shard], f = "s" + String(sh).padStart(2, "0") + ".bin";
+  if (!Clutch.shards[sh]) Clutch.shards[sh] = await openBin(f);
+  const d = Clutch.shards[sh], ci = Object.fromEntries(d.fields.map((x, i) => [x, i]));
+  const hit = d.rows.find(r => r[ci.name] === row[Clutch.cols.name] && r[ci.site] === row[Clutch.cols.site]);
+  return hit ? Object.fromEntries(d.fields.map((x, i) => [x, hit[i]])) : null;
+};
+window.Clutch = Clutch;
+
+/* ---------------- Clutch partner search (tab 3) ---------------- */
+let clutchHits = [], picked = new Set();
+function uiClutch(msg) {
+  const lock = $("#cl-lock"), ui = $("#cl-ui"); if (!lock) return;
+  lock.hidden = Clutch.state === "ready"; ui.hidden = Clutch.state !== "ready";
+  $("#cl-msg").textContent = msg || (Clutch.state === "loading" ? "Расшифровываю базу… (несколько секунд)" : "");
+  if (Clutch.state === "ready" && !$("#cl-reg").options.length) {
+    const c = Clutch.cols, uniq = i => [...new Set(Clutch.index.map(r => r[i]).filter(Boolean))].sort();
+    $("#cl-reg").innerHTML = `<option value="">Любой регион</option>` + uniq(c.region).map(v => `<option>${esc(v)}</option>`).join("");
+    $("#cl-grp").innerHTML = `<option value="">Любые услуги</option>` + uniq(c.group).map(v => `<option>${esc(v)}</option>`).join("");
+    const sizes = ["2 - 9", "10 - 49", "50 - 249", "250 - 999", "1,000 - 9,999", "10,000+"];
+    $("#cl-size").innerHTML = `<option value="">Любой размер</option>` + sizes.map(v => `<option>${esc(v)}</option>`).join("");
+    $("#cl-count").textContent = `${Clutch.index.length.toLocaleString("ru")} IT-компаний, из них приоритет A: ${Clutch.meta.priorityA.toLocaleString("ru")}`;
+  }
+}
+function clutchSearch() {
+  const c = Clutch.cols, reg = $("#cl-reg").value, grp = $("#cl-grp").value, size = $("#cl-size").value, pr = $("#cl-pr").value;
+  const country = $("#cl-country").value.trim().toLowerCase(), ind = $("#cl-ind").value.trim().toLowerCase(), kw = $("#cl-kw").value.trim().toLowerCase();
+  clutchHits = Clutch.index.filter(r => (!reg || r[c.region] === reg) && (!grp || r[c.group] === grp) && (!size || r[c.employees] === size) &&
+    (!pr || (pr === "AB" ? ["A", "B"].includes(r[c.priority]) : r[c.priority] === pr)) && (!country || String(r[c.country]).toLowerCase().includes(country)) &&
+    (!ind || String(r[c.topIndustry]).toLowerCase().includes(ind)) && (!kw || (r[c.name] + " " + r[c.mainService] + " " + r[c.site]).toLowerCase().includes(kw)));
+  const rank = {A: 0, B: 1, C: 2, "": 3}; clutchHits.sort((a, b) => rank[a[c.priority]] - rank[b[c.priority]]);
+  picked.clear(); renderClutch();
+}
+function renderClutch() {
+  const c = Clutch.cols;
+  $("#cl-prog").textContent = `Найдено ${clutchHits.length.toLocaleString("ru")}${clutchHits.length > 300 ? ", показаны первые 300" : ""}. Выбрано: ${picked.size}`;
+  $("#cl-out").innerHTML = clutchHits.length ? `<div class="scroll"><table class="cltab"><thead><tr><th></th><th>Пр.</th><th>Компания</th><th>Страна</th><th>Штат</th><th>Основная услуга</th><th>Индустрия</th><th>Ставка</th></tr></thead><tbody>${clutchHits.slice(0, 300).map((r, i) =>
+    `<tr><td><input type="checkbox" data-pick="${i}" ${picked.has(i) ? "checked" : ""} aria-label="Выбрать"></td><td><b>${esc(r[c.priority] || "—")}</b></td><td><button class="lnk" data-card-clutch="${i}">${esc(r[c.name])}</button><div class="m">${esc(r[c.site])}</div></td><td>${esc(r[c.country])}</td><td class="nw">${esc(r[c.employees])}</td><td>${esc(r[c.mainService])}</td><td>${esc(r[c.topIndustry])}</td><td class="nw">${esc(r[c.rate])}</td></tr>`).join("")}</tbody></table></div>` : `<div class="empty">Ничего не нашлось.</div>`;
+}
+
+/* ---------------- Wikidata (free, CORS-enabled) ---------------- */
+async function wikidata(name) {
+  const api = "https://www.wikidata.org/w/api.php?origin=*&format=json&";
+  const s = await (await fetch(api + new URLSearchParams({action: "wbsearchentities", search: name, language: "en", type: "item", limit: "5"}))).json();
+  const cands = (s.search || []).filter(x => !/(disambiguation|family name|given name|film|album|song)/i.test(x.description || ""));
+  if (!cands.length) return null;
+  const ids = cands.map(x => x.id).join("|");
+  const e = await (await fetch(api + new URLSearchParams({action: "wbgetentities", ids, props: "claims|labels|descriptions|sitelinks", languages: "en|ru"}))).json();
+  const ORG = ["Q4830453", "Q783794", "Q891723", "Q6881511", "Q1058914", "Q43229", "Q167037", "Q2659904", "Q210167"];
+  const isOrg = en => (en.claims?.P31 || []).some(c => ORG.includes(c.mainsnak?.datavalue?.value?.id)) || en.claims?.P1128 || en.claims?.P856;
+  const ent = cands.map(c => e.entities[c.id]).find(isOrg);
+  if (!ent) return null;
+  const val = p => ent.claims?.[p]?.map(c => c.mainsnak?.datavalue?.value).filter(Boolean) || [];
+  const ids2 = [...val("P159"), ...val("P17"), ...val("P452")].map(v => v.id).filter(Boolean);
+  let labels = {};
+  if (ids2.length) { const l = await (await fetch(api + new URLSearchParams({action: "wbgetentities", ids: [...new Set(ids2)].slice(0, 40).join("|"), props: "labels", languages: "ru|en"}))).json();
+    for (const [k, v] of Object.entries(l.entities || {})) labels[k] = v.labels?.ru?.value || v.labels?.en?.value || k; }
+  const emp = val("P1128").map(v => +v.amount).filter(Boolean);
+  return {id: ent.id, label: ent.labels?.en?.value, desc: ent.descriptions?.ru?.value || ent.descriptions?.en?.value || "",
+    site: (val("P856")[0] || ""), employees: emp.length ? Math.max(...emp) : "", hq: val("P159").map(v => labels[v.id]).filter(Boolean).join(", "),
+    country: val("P17").map(v => labels[v.id]).filter(Boolean).join(", "), founded: (val("P571")[0]?.time || "").slice(1, 5),
+    industry: val("P452").map(v => labels[v.id]).filter(Boolean).slice(0, 4).join(", "),
+    wiki: ent.sitelinks?.enwiki ? "https://en.wikipedia.org/wiki/" + encodeURIComponent(ent.sitelinks.enwiki.title.replace(/ /g, "_")) : "",
+    url: "https://www.wikidata.org/wiki/" + ent.id};
+}
+async function fdaFirm(name) {
+  try {
+    const q = encodeURIComponent('"' + name.replace(/"/g, "") + '"');
+    const j = await (await fetch(`https://api.fda.gov/device/registrationlisting.json?search=registration.name:${q}&limit=1`)).json();
+    const r = j.results?.[0]?.registration; if (!r) return null;
+    return {address: [r.address_line_1, r.city, r.state_code, r.zip_code, r.iso_country_code].filter(Boolean).join(", "), fei: r.fei_number || "", reg: r.registration_number || ""};
+  } catch (e) { return null; }
+}
+
+/* ---------------- company card ---------------- */
+const signalsFor = name => {
+  const n = norm(name), m = c => { const x = norm(c); return x && n && (x === n || x.includes(n) || (n.length > 4 && n.includes(x))); };
+  const out = [];
+  for (const l of window.SR.leads) if (!l.news && m(l.company)) out.push({label: window.SR.SIG[l.signal] || l.signal, date: l.date, text: l.detail, why: l.angle, url: l.url, src: l.source === "research" ? "Исследование Claude" : sourceName(l.source), score: l.score, seg: l.seg, icp: l.icp, country: l.country, size: l.size});
+  const C = window.SRcheck || {};
+  for (const l of (C.research || [])) if (m(l.company)) out.push({label: window.SR.SIG[l.signal] || l.signal, date: l.date, text: l.detail, why: l.angle, url: l.url, src: "Исследование Claude"});
+  for (const c of (C.serverChecks || [])) for (const r of c.companies || []) if (m(r.name)) for (const x of r.signals || []) out.push(Object.assign({}, x, {src: (x.src || "") + " · серверная проверка #" + c.issue}));
+  const seen = new Set();
+  return out.filter(x => { const k = String(x.text).toLowerCase().slice(0, 60); if (seen.has(k)) return false; seen.add(k); return true; }).sort((a, b) => String(b.date).localeCompare(String(a.date)));
+};
+const sourceName = s => ({openfda: "openFDA", cisa: "CISA", ctgov: "ClinicalTrials.gov", nih: "NIH RePORTER", sec: "SEC EDGAR", ted: "TED (ЕС)", news: "Google News", research: "Исследование Claude"}[s] || s || "");
+const field = (label, value, src, href) => value ? `<div class="fld${String(value).length > 60 ? " wide" : ""}"><div class="m">${esc(label)}</div><div>${href && safe(href) ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(value)}</a>` : esc(value)}</div><span class="srcl">${esc(src)}</span></div>` : "";
+let cardName = "";
+async function openCard(name, site) {
+  cardName = name;
+  const dlg = $("#card"); dlg.hidden = false; document.body.style.overflow = "hidden";
+  const sigs = signalsFor(name), top = sigs.find(s => s.seg) || {};
+  const dom = String(site || "").replace(/^https?:\/\//, "").replace(/^www\./, "").split("/")[0];
+  $("#card-body").innerHTML = `<div class="ch"><div class="logo">${dom ? `<img alt="" src="https://icons.duckduckgo.com/ip3/${esc(dom)}.ico" onerror="this.remove()">` : ""}<span>${esc((name || "?").slice(0, 1))}</span></div>
+    <div><h3>${esc(name)}</h3><div class="m" id="card-sub">${top.seg ? esc(window.SR.SEGS[top.seg]?.n || "") + " · " + esc(top.icp || "") : ""}</div></div></div>
+    <h4>Профиль компании</h4><div class="fgrid" id="card-prof"><div class="m">Собираю данные: база радара, Clutch, Wikidata, openFDA…</div></div>
+    <div id="card-desc"></div>
+    <h4>Сигналы <span class="m">(${sigs.length})</span></h4><div id="card-sigs">${sigList(sigs)}</div>
+    ${top.why ? `<h4>Угол захода</h4><p class="why">${esc(top.why)}</p>` : ""}
+    <div class="frm" style="margin-top:16px"><button class="btn p" id="card-check">Проверить сигналы сейчас</button><button class="btn" id="card-srv">Новости на сервере</button><button class="btn" id="card-deep">Глубокий разбор Claude</button></div>`;
+  const prof = [], add = (...a) => prof.push(field(...a));
+  if (top.country) add("Страна", top.country, "База радара");
+  if (top.size) add("Размер (оценка)", top.size, "База радара");
+  let desc = "";
+  const cl = Clutch.find(name, dom);
+  if (cl) {
+    try { const d = await Clutch.detail(cl); if (d) {
+      add("Сайт", d.site, "Clutch", "https://" + d.site); add("Штат", d.employees, "Clutch"); add("Офис", [d.city, d.country].filter(Boolean).join(", "), "Clutch");
+      add("Офисов", d.offices, "Clutch"); add("Ставка", d.rate, "Clutch"); add("Мин. проект", d.minProject, "Clutch"); add("Основная услуга", d.mainService, "Clutch");
+      add("Индустрии", d.industries, "Clutch"); add("Клиенты", [d.small && `small ${d.small}%`, d.mid && `mid ${d.mid}%`, d.enterprise && `enterprise ${d.enterprise}%`].filter(Boolean).join(" · "), "Clutch");
+      add("Приоритет ICP_CEE", d.priority, "Разбор Clutch"); add("Профиль Clutch", "clutch.co/profile/" + d.clutch, "Clutch", "https://clutch.co/profile/" + d.clutch);
+      desc = `<p class="desc">${esc(d.tagline)}${d.tagline ? "<br>" : ""}${esc(d.description)} <span class="srcl">Clutch</span></p>`;
+    } } catch (e) {}
+  }
+  const [wd, fda] = await Promise.all([wikidata(name).catch(() => null), (top.seg === "healthtech" || sigs.some(s => /FDA|510/.test(s.label))) ? fdaFirm(name) : null]);
+  if (wd) {
+    if (!cl && wd.site) add("Сайт", wd.site.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""), "Wikidata", wd.site);
+    add("Сотрудников", wd.employees ? Number(wd.employees).toLocaleString("ru") : "", "Wikidata"); add("Штаб-квартира", wd.hq, "Wikidata");
+    add("Страна", top.country ? "" : wd.country, "Wikidata"); add("Основана", wd.founded, "Wikidata"); add("Отрасль", wd.industry, "Wikidata");
+    add("Wikipedia", wd.wiki ? "статья" : "", "Wikipedia", wd.wiki); add("Карточка Wikidata", wd.id, "Wikidata", wd.url);
+    if (!desc && wd.desc) desc = `<p class="desc">${esc(wd.desc)} <span class="srcl">Wikidata</span></p>`;
+    if (wd.site && !dom) { const d2 = wd.site.replace(/^https?:\/\/(www\.)?/, "").split("/")[0]; $(".logo").insertAdjacentHTML("afterbegin", `<img alt="" src="https://icons.duckduckgo.com/ip3/${esc(d2)}.ico" onerror="this.remove()">`); }
+  }
+  if (fda) { add("Адрес регистрации FDA", fda.address, "openFDA"); add("FDA registration", fda.reg, "openFDA"); }
+  if (cardName !== name) return;
+  $("#card-prof").innerHTML = prof.join("") || `<div class="m">Открытых данных о компании не нашлось. Нажмите «Глубокий разбор Claude», чтобы собрать профиль вручную.</div>`;
+  $("#card-desc").innerHTML = desc;
+}
+const sigList = s => s.length ? `<ul class="sl">${s.map(x => `<li><b>${esc(x.label)}</b> <span class="m">· ${esc(x.date)} · источник: ${esc(x.src)}</span><br>${esc(x.text)}${x.why ? `<div class="why">${esc(x.why)}</div>` : ""}${safe(x.url) ? ` <a class="m" href="${esc(x.url)}" target="_blank" rel="noopener">открыть ↗</a>` : ""}</li>`).join("")}</ul>` : `<p class="none">Сигналов пока нет. Нажмите «Проверить сигналы сейчас».</p>`;
+function closeCard() { $("#card").hidden = true; document.body.style.overflow = ""; cardName = ""; }
+
+/* ---------------- events ---------------- */
+document.addEventListener("click", async e => {
+  const t = e.target.closest("[data-card],[data-card-clutch],[data-pick],#card-close,#card-check,#card-srv,#card-deep,#cl-go,#cl-check,#cl-srv,#cl-unlock,#cl-lockbtn");
+  if (!t) { if (e.target.id === "card") closeCard(); return; }
+  if (t.dataset.card !== undefined) { e.preventDefault(); openCard(t.dataset.card, t.dataset.site || ""); }
+  else if (t.dataset.cardClutch !== undefined) { const r = clutchHits[+t.dataset.cardClutch]; openCard(r[Clutch.cols.name], r[Clutch.cols.site]); }
+  else if (t.dataset.pick !== undefined) { const i = +t.dataset.pick; t.checked ? picked.add(i) : picked.delete(i); $("#cl-prog").textContent = $("#cl-prog").textContent.replace(/Выбрано: \d+/, "Выбрано: " + picked.size); }
+  else if (t.id === "card-close") closeCard();
+  else if (t.id === "card-check") { t.disabled = true; t.textContent = "Ищу…"; const r = await window.SRcheck.checkOne(cardName, 180, {fda: true, ct: true, news: true});
+    const merged = signalsFor(cardName).concat(r.signals.map(x => Object.assign({}, x, {label: x.label, src: x.src}))); const seen = new Set();
+    const uniq = merged.filter(x => { const k = String(x.text).toLowerCase().slice(0, 60); if (seen.has(k)) return false; seen.add(k); return true; }).sort((a, b) => String(b.date).localeCompare(String(a.date)));
+    $("#card-sigs").innerHTML = sigList(uniq) + (r.errs.length ? `<p class="m bad">Недоступно: ${esc(r.errs.join("; "))}</p>` : ""); t.textContent = "Готово"; }
+  else if (t.id === "card-srv") window.open(window.SRcheck.serverLink([cardName]), "_blank", "noopener");
+  else if (t.id === "card-deep") window.open(window.SRcheck.deepLink([cardName]), "_blank", "noopener");
+  else if (t.id === "cl-unlock") Clutch.unlock($("#cl-pass").value.trim());
+  else if (t.id === "cl-lockbtn") Clutch.lock();
+  else if (t.id === "cl-go") clutchSearch();
+  else if (t.id === "cl-check" || t.id === "cl-srv") {
+    const list = (picked.size ? [...picked] : clutchHits.slice(0, 50).map((_, i) => i)).map(i => clutchHits[i][Clutch.cols.name]);
+    if (!list.length) return;
+    if (t.id === "cl-srv") window.open(window.SRcheck.serverLink(list), "_blank", "noopener");
+    else { document.querySelector('.mtab[data-m="check"]').click(); window.SRcheck.runCheck(list); $("#tool").scrollIntoView(); }
+  }
+});
+document.addEventListener("keydown", e => { if (e.key === "Escape" && !$("#card").hidden) closeCard(); });
+document.addEventListener("submit", e => { if (e.target.id === "cl-form") { e.preventDefault(); clutchSearch(); } if (e.target.id === "cl-lockform") { e.preventDefault(); Clutch.unlock($("#cl-pass").value.trim()); } });
+(async () => { let p = ""; try { p = localStorage.getItem(LS) || ""; } catch (e) {} uiClutch(); if (p) Clutch.unlock(p, false); })();
+}
