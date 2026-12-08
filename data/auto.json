@@ -1,111 +1,112 @@
 {
-"updated": "2026-12-08 16:53 UTC",
+"updated": "2026-12-08 17:05 UTC",
 "sources": {
 "FDIC (банки США)": {
 "found": 193,
-"new": 193,
+"new": 1,
 "ok": true,
-"checked": "2026-12-08 16:44 UTC"
+"checked": "2026-12-08 16:57 UTC"
 },
 "Банки фінансових центрів (Wikidata)": {
 "found": 0,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 16:45 UTC"
+"checked": "2026-12-08 16:57 UTC"
 },
 "Новини компаній з бази": {
-"found": 2,
-"new": 2,
+"found": 1,
+"new": 0,
 "ok": true,
-"checked": "2026-12-08 16:45 UTC"
+"checked": "2026-12-08 16:58 UTC"
 },
 "CPSC відкликання електроніки": {
-"found": 13,
-"new": 13,
+"found": 8,
+"new": 1,
 "ok": true,
-"checked": "2026-12-08 16:45 UTC"
+"checked": "2026-12-08 16:58 UTC"
 },
 "openFDA recalls": {
 "found": 161,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 16:45 UTC"
+"checked": "2026-12-08 16:58 UTC"
 },
 "openFDA PMA (ПЗ)": {
 "found": 57,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 16:45 UTC"
+"checked": "2026-12-08 16:58 UTC"
 },
 "NVD (CVE)": {
 "found": 5,
 "new": 5,
 "ok": true,
-"checked": "2026-12-08 16:46 UTC"
+"checked": "2026-12-08 16:58 UTC"
 },
 "USAspending (контракти США)": {
 "found": 16,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 16:46 UTC"
+"checked": "2026-12-08 16:58 UTC"
 },
 "openFDA 510(k)": {
 "found": 253,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 16:46 UTC"
+"checked": "2026-12-08 16:58 UTC"
 },
 "CISA ICS": {
 "found": 60,
-"new": 0,
+"new": 6,
 "ok": true,
-"checked": "2026-12-08 16:46 UTC"
+"checked": "2026-12-08 16:58 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 293,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 16:46 UTC"
+"checked": "2026-12-08 16:58 UTC"
 },
 "NIH SBIR": {
 "found": 500,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 16:46 UTC"
+"checked": "2026-12-08 16:58 UTC"
 },
 "SEC Form D": {
 "found": 123,
 "new": 0,
 "ok": false,
-"checked": "2026-12-08 16:49 UTC"
+"checked": "2026-12-08 17:01 UTC"
 },
 "TED awards": {
 "found": 607,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 16:50 UTC"
+"checked": "2026-12-08 17:01 UTC"
 },
 "Google News": {
-"found": 177,
-"new": 18,
-"ok": true,
-"checked": "2026-12-08 16:50 UTC"
+"found": 118,
+"new": 0,
+"ok": false,
+"checked": "2026-12-08 17:03 UTC"
 },
 "Clutch partners": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-08 16:50 UTC"
+"checked": "2026-12-08 17:03 UTC"
 },
 "Вакансії компаній": {
 "found": 4,
-"new": 1,
+"new": 0,
 "ok": true,
-"checked": "2026-12-08 16:53 UTC"
+"checked": "2026-12-08 17:05 UTC"
 }
 },
 "errors": [
 "sec idx 2026-12-07: HTTP Error 403: Forbidden",
+"google news breach/healthtech: HTTP Error 429: Too Many Requests",
 "Clutch partners: секрет CLUTCH_PASS не задано, моніторинг партнерів пропущено"
 ],
 "items": [
@@ -766,6 +767,54 @@
 "firstSeen": "2026-12-07"
 },
 {
+"id": "cisa:cefaly:cisa-advisory-cefaly-connected",
+"company": "CEFALY",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "cyber",
+"date": "2026-12-08",
+"detail": "CISA advisory: CEFALY Connected",
+"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+"angle": "Публічна вразливість у прошивці: Embedded & CRA review, secure boot, OTA, vulnerability handling",
+"score": 88,
+"size": "",
+"source": "cisa",
+"auto": true,
+"firstSeen": "2026-12-08"
+},
+{
+"id": "cisa:hitachi:cisa-advisory-hitachi-energy-r",
+"company": "Hitachi",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "cyber",
+"date": "2026-12-08",
+"detail": "CISA advisory: Hitachi Energy RTU500 series CMU",
+"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+"angle": "Публічна вразливість у прошивці: Embedded & CRA review, secure boot, OTA, vulnerability handling",
+"score": 88,
+"size": "",
+"source": "cisa",
+"auto": true,
+"firstSeen": "2026-12-08"
+},
+{
+"id": "cisa:cisa:cisa-advisory-cisa-malcolm",
+"company": "CISA",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "cyber",
+"date": "2026-12-08",
+"detail": "CISA advisory: CISA Malcolm",
+"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+"angle": "Публічна вразливість у прошивці: Embedded & CRA review, secure boot, OTA, vulnerability handling",
+"score": 88,
+"size": "",
+"source": "cisa",
+"auto": true,
+"firstSeen": "2026-12-08"
+},
+{
 "id": "careers:thunes:39-8-data-ai-2-greenhouse-ai-e",
 "company": "Thunes",
 "seg": "fintech",
@@ -916,8 +965,8 @@
 "icp": "IND-1",
 "signal": "cyber",
 "date": "2026-12-08",
-"detail": "CISA advisory: Siemens Mendix SAML Module",
-"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-302-01",
+"detail": "CISA advisory: Siemens Mendix Studio Pro",
+"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
 "angle": "Публічна вразливість у прошивці: Embedded & CRA review, secure boot, OTA, vulnerability handling",
 "score": 70,
 "size": "enterprise",
@@ -1012,8 +1061,8 @@
 "icp": "IND-1",
 "signal": "cyber",
 "date": "2026-12-08",
-"detail": "CISA advisory: Siemens RUGGEDCOM CROSSBOW",
-"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-12",
+"detail": "CISA advisory: Siemens RUGGEDCOM APE1808",
+"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
 "angle": "Публічна вразливість у прошивці: Embedded & CRA review, secure boot, OTA, vulnerability handling",
 "score": 70,
 "size": "enterprise",
@@ -1084,6 +1133,54 @@
 "source": "cisa",
 "auto": true,
 "firstSeen": "2026-12-07"
+},
+{
+"id": "cisa:siemens:cisa-advisory-siemens-mendix-r",
+"company": "Siemens",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "cyber",
+"date": "2026-12-08",
+"detail": "CISA advisory: Siemens Mendix Runtime",
+"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+"angle": "Публічна вразливість у прошивці: Embedded & CRA review, secure boot, OTA, vulnerability handling",
+"score": 70,
+"size": "enterprise",
+"source": "cisa",
+"auto": true,
+"firstSeen": "2026-12-08"
+},
+{
+"id": "cisa:siemens:cisa-advisory-siemens-desigo-c",
+"company": "Siemens",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "cyber",
+"date": "2026-12-08",
+"detail": "CISA advisory: Siemens Desigo CC, Siveillance Control",
+"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+"angle": "Публічна вразливість у прошивці: Embedded & CRA review, secure boot, OTA, vulnerability handling",
+"score": 70,
+"size": "enterprise",
+"source": "cisa",
+"auto": true,
+"firstSeen": "2026-12-08"
+},
+{
+"id": "cisa:siemens:cisa-advisory-siemens-mendix-o",
+"company": "Siemens",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "cyber",
+"date": "2026-12-08",
+"detail": "CISA advisory: Siemens Mendix OIDC Provider",
+"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+"angle": "Публічна вразливість у прошивці: Embedded & CRA review, secure boot, OTA, vulnerability handling",
+"score": 70,
+"size": "enterprise",
+"source": "cisa",
+"auto": true,
+"firstSeen": "2026-12-08"
 },
 {
 "id": "cpsc:fantasia-trading:cpsc-fantasia-trading-recalls-",
@@ -41148,6 +41245,22 @@
 "date": "2026-10-29",
 "detail": "Відкликання CPSC: DREO Recalls DR-HSH015 Space Heaters Due to Fire and Burn Hazards (ризик: The recalled space heaters can overheat and ignite, posing fire and burn hazards.)",
 "url": "https://cpsc.gov/Recalls/2027/DREO-Recalls-DR-HSH015-Space-Heaters-Due-to-Fire-and-Burn-Hazards",
+"angle": "Відкликання електронного продукту: розбір прошивки, живлення й тестів — Embedded & CRA review або 1–2 embedded-спеціалісти",
+"score": 31,
+"size": "",
+"source": "cpsc",
+"auto": true,
+"firstSeen": "2026-12-08"
+},
+{
+"id": "cpsc:ariston-canada-inc-formerly-nti-boilers-inc-of-canada:cpsc-nti-and-htp-brand-gas-boi",
+"company": "Ariston Canada Inc. (Formerly NTI Boilers Inc.), of Canada",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "recall",
+"date": "2026-10-29",
+"detail": "Відкликання CPSC: NTI and HTP Brand Gas Boilers Recalled Due to Risk of Serious Injury or Death from Fire, Carbon Monoxide (CO) Poisoning and Impact Hazards; Manufactured by Ariston, formerly NTI Bo (ризик: The condensate dish inside the boiler can crack during a delayed ignition, allowing unburned ",
+"url": "https://cpsc.gov/Recalls/2027/NTI-and-HTP-Brand-Gas-Boilers-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Carbon-Monoxide-CO-Poisoning-and-Impact-Hazards-Manufactured-by-Ariston-formerly-NTI-Boilers",
 "angle": "Відкликання електронного продукту: розбір прошивки, живлення й тестів — Embedded & CRA review або 1–2 embedded-спеціалісти",
 "score": 31,
 "size": "",
