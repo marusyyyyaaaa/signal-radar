@@ -234,7 +234,8 @@ def it_focus(r):
         w = {}
     tech, non = set(w.get("tech_words") or []), set(w.get("nontech_words") or [])
     services = sorted(tech & {"it services", "outsourc", "engineering services", "digital transformation", "software development"})
-    if r.get("deals") or (len(tech) >= 3 and len(non) <= 1) or ("VC" in r["type"] and not non and (tech or not w)):
+    is_vc = r["type"].startswith("VC")  # venture funds back technology by default
+    if r.get("deals") or (len(tech) >= 3 and len(non) <= 1) or (is_vc and not non and (tech or not w)):
         r["focus"] = "IT і технології"
     elif tech and len(tech) > len(non):
         r["focus"] = "Частково технології"

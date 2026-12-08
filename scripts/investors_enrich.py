@@ -100,7 +100,7 @@ def portfolio_names(html, base, host):
 
 
 def crawl_one(site):
-    host = site.lower().removeprefix("www.")
+    host = re.sub(r"^(https?://)?(www\.)?", "", (site or "").strip().lower()).split("/")[0]
     res = {"checked": dt.date.today().isoformat()}
     try:
         html, final = fetch("https://" + host)
