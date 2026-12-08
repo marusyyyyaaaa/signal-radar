@@ -1,107 +1,107 @@
 {
-"updated": "2026-12-08 22:05 UTC",
+"updated": "2026-12-08 22:19 UTC",
 "sources": {
 "FDIC (банки США)": {
 "found": 193,
 "new": 1,
 "ok": true,
-"checked": "2026-12-08 21:57 UTC"
+"checked": "2026-12-08 22:12 UTC"
 },
 "Банки фінансових центрів (Wikidata)": {
 "found": 0,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 21:57 UTC"
+"checked": "2026-12-08 22:13 UTC"
 },
 "Новини компаній з бази": {
 "found": 13,
-"new": 0,
+"new": 1,
 "ok": true,
-"checked": "2026-12-08 21:58 UTC"
+"checked": "2026-12-08 22:13 UTC"
 },
 "CPSC відкликання електроніки": {
 "found": 8,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 21:58 UTC"
+"checked": "2026-12-08 22:13 UTC"
 },
 "openFDA recalls": {
 "found": 161,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 21:58 UTC"
+"checked": "2026-12-08 22:13 UTC"
 },
 "openFDA PMA (ПЗ)": {
 "found": 57,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 21:58 UTC"
+"checked": "2026-12-08 22:13 UTC"
 },
 "NVD (CVE)": {
 "found": 5,
 "new": 5,
 "ok": true,
-"checked": "2026-12-08 21:59 UTC"
+"checked": "2026-12-08 22:14 UTC"
 },
 "USAspending (контракти США)": {
 "found": 16,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 21:59 UTC"
+"checked": "2026-12-08 22:14 UTC"
 },
 "openFDA 510(k)": {
 "found": 253,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 21:59 UTC"
+"checked": "2026-12-08 22:14 UTC"
 },
 "CISA ICS": {
 "found": 60,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 21:59 UTC"
+"checked": "2026-12-08 22:14 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 293,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 21:59 UTC"
+"checked": "2026-12-08 22:14 UTC"
 },
 "NIH SBIR": {
 "found": 500,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 21:59 UTC"
+"checked": "2026-12-08 22:14 UTC"
 },
 "SEC Form D": {
 "found": 123,
 "new": 0,
 "ok": false,
-"checked": "2026-12-08 22:02 UTC"
+"checked": "2026-12-08 22:17 UTC"
 },
 "TED awards": {
 "found": 607,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 22:02 UTC"
+"checked": "2026-12-08 22:17 UTC"
 },
 "Google News": {
 "found": 155,
-"new": 4,
+"new": 0,
 "ok": true,
-"checked": "2026-12-08 22:03 UTC"
+"checked": "2026-12-08 22:17 UTC"
 },
 "Clutch partners": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-08 22:03 UTC"
+"checked": "2026-12-08 22:17 UTC"
 },
 "Вакансії компаній": {
 "found": 2,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 22:05 UTC"
+"checked": "2026-12-08 22:19 UTC"
 }
 },
 "errors": [
@@ -21038,6 +21038,23 @@
 "size": "",
 "source": "pma",
 "auto": true,
+"firstSeen": "2026-12-08"
+},
+{
+"id": "news_co:bank-of-baroda:bank-of-baroda-launches-9th-ed",
+"company": "Bank of Baroda",
+"seg": "fintech",
+"icp": "FIN-2",
+"signal": "product",
+"date": "2026-11-25",
+"detail": "Bank of Baroda Launches 9th Edition of Baroda Kisan Pakhwada 2026 to Strengthen Farmer Outreach Across India",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeU1Kd2RKaFhnTDRfVkF6WTByZi1NMWM3NWlzQk1VZHc0cEZaaHpUNllkczFQMWJTVndKb1pSdTZCRy1fMzhObjZfNEFTeFQwZTJGaXZfV013MWM5c2lIdmV2RzdQQmxjb01UbHBWWnRpTDY2cUtYbjlKbU1yQmxkQ1ZiUWhBYXdzX1piaE9CdE4xWjZaUGVuQ0ZxYWFaRGJpV0E?oc=5",
+"angle": "Новий продукт банку: клієнтський портал і RM-кокпіт — Lucid Wealth",
+"score": 52,
+"size": "",
+"source": "news_co",
+"auto": true,
+"country": "США",
 "firstSeen": "2026-12-08"
 },
 {
