@@ -1,0 +1,39 @@
+name: Investors base
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 3 * * 1"
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: investors, cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      HAS_PASS: "${{ secrets.INVESTORS_PASS != '' }}"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install openpyxl cryptography
+      - name: Collect investors (SEC Form ADV, ESMA, Wikidata)
+        env: { SEC_UA: "${{ vars.SEC_UA }}" }
+        run: python scripts/investors.py "$RUNNER_TEMP/investors.json"
+      - name: Encrypt and commit (when the passphrase secret exists)
+        env:
+          INVESTORS_PASS: "${{ secrets.INVESTORS_PASS }}"
+          GH_TOKEN: "${{ github.token }}"
+        if: env.HAS_PASS == 'true'
+        run: |
+          python scripts/encrypt_investors.py "$RUNNER_TEMP/investors.json"
+          git config user.name "signal-radar-bot"; git config user.email "actions@github.com"
+          git add data/investors
+          git diff --cached --quiet || git commit -m "data: investors base"
+          git pull --rebase && git push
+          gh workflow run deploy.yml
+      - name: Hand over for encryption (no passphrase secret yet)
+        if: env.HAS_PASS != 'true'
+        uses: actions/upload-artifact@v4
+        with: { name: investors-plain, path: "${{ runner.temp }}/investors.json", retention-days: 1 }
