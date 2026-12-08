@@ -265,9 +265,9 @@ FORM_D_MAP = {
 }
 
 
-def sec_form_d(max_docs=220):
+def sec_form_d(max_docs=900):
     out, seen = [], 0
-    for back in range(0, 5):
+    for back in range(1, 11):
         day = TODAY - dt.timedelta(days=back)
         if day.weekday() >= 5:
             continue
@@ -287,7 +287,7 @@ def sec_form_d(max_docs=220):
             cik, acc = m.group(1), m.group(2)
             url = f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace('-', '')}/primary_doc.xml"
             seen += 1
-            time.sleep(0.15)
+            time.sleep(0.12)
             try:
                 x = ET.fromstring(http(url))
             except Exception:
