@@ -64,7 +64,8 @@ Clutch.detail = async row => {
   return hit ? Object.fromEntries(d.fields.map((x, i) => [x, hit[i]])) : null;
 };
 window.Clutch = Clutch;
-window.SRprof = {};
+window.SRprof = {}; window.SRuni = {};
+fetch("data/universe.json", {cache: "no-cache"}).then(r => r.ok ? r.json() : {items: []}).then(j => { for (const u of j.items || []) window.SRuni[norm(u.name)] = u; }).catch(() => {});
 fetch("data/profiles.json", {cache: "no-cache"}).then(r => r.ok ? r.json() : {}).then(j => window.SRprof = j || {}).catch(() => {});
 window.SRcard = {wikidata: (...a) => wikidata(...a), profile: (...a) => gatherProfile(...a), signals: n => signalsFor(n), sameCo};
 
@@ -179,7 +180,7 @@ const signalsFor = name => {
   return out.filter(x => { const k = String(x.text).toLowerCase().slice(0, 60); if (seen.has(k)) return false; seen.add(k); return true; })
     .sort((a, b) => (a.review ? 1 : 0) - (b.review ? 1 : 0) || String(b.date).localeCompare(String(a.date)));
 };
-const sourceName = s => ({openfda: "openFDA", cisa: "CISA", ctgov: "ClinicalTrials.gov", nih: "NIH RePORTER", sec: "SEC EDGAR", ted: "TED (ЄС)", news: "Google News", research: "Дослідження Claude", careers: "Кар’єрна сторінка", nvd: "NVD (CVE)", usaspending: "USAspending.gov", pma: "openFDA PMA", clutch: "Google News (партнер Clutch)"}[s] || s || "");
+const sourceName = s => ({fdic: "FDIC (звіт банку)", news_co: "Новини компанії", cpsc: "CPSC", openfda: "openFDA", cisa: "CISA", ctgov: "ClinicalTrials.gov", nih: "NIH RePORTER", sec: "SEC EDGAR", ted: "TED (ЄС)", news: "Google News", research: "Дослідження Claude", careers: "Кар’єрна сторінка", nvd: "NVD (CVE)", usaspending: "USAspending.gov", pma: "openFDA PMA", clutch: "Google News (партнер Clutch)"}[s] || s || "");
 const field = (label, value, src, href) => value ? `<div class="fld${String(value).length > 60 ? " wide" : ""}"><div class="m">${esc(label)}</div><div>${href && safe(href) ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(value)}</a>` : esc(value)}</div><span class="srcl">${esc(src)}</span></div>` : "";
 let cardName = "";
 /* Everything the card knows about a company, with the source of each fact. Used by the card and by the export. */
@@ -195,6 +196,10 @@ async function gatherProfile(name, dom, top) {
   if (top.country) add("Країна", top.country, "База радара");
   if (top.size) add("Розмір (оцінка)", top.size, "База радара");
   let desc = prof0 && prof0.about ? {text: prof0.about, src: "Дослідження Claude"} : null;
+  const un = window.SRuni[norm(name)];
+  if (un) { if (un.site) add("Сайт", bare(un.site), un.src, /^https?:/.test(un.site) ? un.site : "https://" + bare(un.site));
+    add("Штаб-квартира", un.hq, un.src); add("Країна", un.country, un.src);
+    if (un.assets_usd_m) add("Активи", `$${(un.assets_usd_m / 1000).toFixed(1)} млрд`, un.src, un.url); }
   const known = fields.find(f => f.label === "Сайт");
   const cb = dom || known ? null : await clearbit(name);
   const site = bare(dom || (known && (known.href || known.value)) || (cb && cb.domain));

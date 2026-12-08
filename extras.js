@@ -82,6 +82,11 @@ const WHO = {
   outage: {roles: ["CTO", "VP Engineering / SRE"], why: "Збій сервісу: надійність і рефакторинг — CTO та інженерія.", re: /cto|chief tech|engineering|reliab|sre/i},
   ipo: {roles: ["CTO", "CFO"], why: "IPO: вимоги до звітності та масштабу систем.", re: /cto|cfo|chief tech|chief fin/i},
 };
+Object.assign(WHO, {
+  loan_growth: {roles: ["Chief Risk Officer", "CFO / CEO"], why: "Кредити ростуть швидше, ніж їх бачив спад: прогноз ризиків портфеля — зона CRO, бюджет у CFO/CEO.", re: /risk|cro|cfo|financ|ceo|chief exec|president/i},
+  credit_risk: {roles: ["Chief Risk Officer / Head of Credit Risk", "CEO"], why: "Проблемні кредити ростуть: раннє попередження — для CRO і правління.", re: /risk|credit|cro|ceo|chief exec|president/i},
+  recall: {roles: ["VP Engineering / Head of Hardware", "Head of Quality"], why: "Відкликання електроніки: причину шукає інженерія (прошивка, живлення), процес — якість.", re: /engineering|hardware|firmware|quality|cto|chief tech/i},
+});
 const WHO_DEF = {roles: ["CTO", "VP Engineering"], why: "Технічні рішення і вибір підрядників — у CTO або VP Engineering.", re: /cto|chief tech|engineering|ceo/i};
 const gsearch = q => "https://www.google.com/search?q=" + encodeURIComponent(q);
 const plainName = n => String(n || "").replace(/[,.]?\s+(inc|incorporated|llc|l\.l\.c|ltd|limited|corp|corporation|co|gmbh|ag|sa|s\.a|sas|srl|s\.r\.l|spa|s\.p\.a|bv|b\.v|nv|plc|oy|ab|as|a\/s|kft|d\.o\.o|s\.r\.o|sp\. z o\.o|sp z o\.o|l\.p|lp|llp)\.?$/i, "").replace(/[,.]?\s+(inc|llc|ltd|corp)\.?$/i, "").trim();
@@ -109,7 +114,7 @@ function people(name, ppl) {
   el.innerHTML = peopleHtml(name, ppl, whoFor(signalsOf(name)));
 }
 
-const BASE = {cyber: 95, fda_recall: 92, warning: 90, breach: 88, sunset: 88, platform: 86, leadership: 84, fda_510k: 82, fda_pma: 80, funding: 80, ma: 80, tender_win: 76, award: 76, regulation: 74, product: 72, market_entry: 72, expansion: 70, office: 70, hiring: 70, layoffs: 68, partner: 66, ai_launch: 66, trial: 64, grant: 78, outage: 82, ipo: 74};
+const BASE = {credit_risk: 82, loan_growth: 78, recall: 78, cyber: 95, fda_recall: 92, warning: 90, breach: 88, sunset: 88, platform: 86, leadership: 84, fda_510k: 82, fda_pma: 80, funding: 80, ma: 80, tender_win: 76, award: 76, regulation: 74, product: 72, market_entry: 72, expansion: 70, office: 70, hiring: 70, layoffs: 68, partner: 66, ai_launch: 66, trial: 64, grant: 78, outage: 82, ipo: 74};
 function scoreBreak(all) {
   const s = all.filter(x => !x.review), top = [...s].sort((a, b) => (+b.score || 0) - (+a.score || 0))[0]; if (!top) return "";
   const size = top.size || (s.find(x => x.size) || {}).size || "";

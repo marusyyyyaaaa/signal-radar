@@ -43,7 +43,7 @@ function fromCheck() {
 }
 
 /* ---------- company profile: the same data as the company card ---------- */
-const CACHE_KEY = "sr-prof-cache4";
+const CACHE_KEY = "sr-prof-cache5";
 let cache = {};
 try { cache = JSON.parse(localStorage.getItem(CACHE_KEY)) || {}; } catch (e) { cache = {}; }
 const saveCache = () => { try { localStorage.setItem(CACHE_KEY, JSON.stringify(cache)); } catch (e) { cache = {}; } };
@@ -70,7 +70,7 @@ async function enrich(names, prog) {
 const PCOLS = [
   ["Сайт", ["Сайт"], true], ["Працівників / штат", ["Штат", "Працівників"]], ["Офіс / штаб-квартира", ["Офіс", "Штаб-квартира", "Юридична адреса / HQ"]],
   ["Країна", ["Країна"]], ["Заснована", ["Заснована"]], ["Галузь / індустрії", ["Індустрії", "Галузь"]], ["Основна послуга", ["Основна послуга"]],
-  ["Ставка", ["Ставка"]], ["Мін. проєкт", ["Мін. проєкт"]], ["Клієнти", ["Клієнти"]], ["Офісів", ["Офісів"]],
+  ["Активи (банк)", ["Активи"]], ["Ставка", ["Ставка"]], ["Мін. проєкт", ["Мін. проєкт"]], ["Клієнти", ["Клієнти"]], ["Офісів", ["Офісів"]],
   ["Юридична назва", ["Юридична назва"]], ["Юридична адреса", ["Юридична адреса / HQ"]], ["Статус юрособи", ["Статус юрособи"]],
   ["Адреса реєстрації FDA", ["Адреса реєстрації FDA"]], ["Профіль Clutch", ["Профіль Clutch"], true], ["Wikipedia", ["Wikipedia"], true], ["Wikidata", ["Картка Wikidata"], true]];
 function profile(name) {

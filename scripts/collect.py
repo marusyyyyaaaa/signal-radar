@@ -254,7 +254,7 @@ FORM_D_MAP = {
     "Biotechnology": ("healthtech", "HLT-3"), "Pharmaceuticals": ("healthtech", "HLT-3"),
     "Other Health Care": ("healthtech", "HLT-1"), "Hospitals and Physicians": ("healthtech", "HLT-1"),
     "Health Insurance": ("healthtech", "HLT-1"),
-    "Commercial Banking": ("fintech", "FIN-1"), "Investment Banking": ("fintech", "FIN-1"),
+    "Commercial Banking": ("fintech", "FIN-2"), "Investment Banking": ("fintech", "FIN-1"),
     "Other Banking and Financial Services": ("fintech", "FIN-1"), "Insurance": ("fintech", "FIN-1"),
     "Investing": ("fintech", "FIN-1"),
     "Manufacturing": ("industrial", "IND-1"), "Electric Utilities": ("industrial", "IND-1"),
@@ -526,7 +526,7 @@ def gnews(query, days=7, limit=40):
     return out
 
 
-def news(per_run=10):
+def news(per_run=8):
     """Google News throttles shared runner IPs: rotate 10 queries per run (all 28 every ~12h), stop on 503."""
     out = []
     n = len(GDELT_QUERIES)
@@ -621,7 +621,49 @@ def careers(per_run=40):
 
 import sources_more as SM
 CTX = lambda: {"lead": lead, "jget": jget, "http": http, "log": log, "TODAY": TODAY, "fda_all": fda_all}
-SOURCES = [("openFDA recalls", openfda_recalls), ("openFDA PMA (ПЗ)", lambda: SM.openfda_pma(CTX())),
+UNIVERSE = []
+
+
+def banks_fdic():
+    leads, uni = SM.fdic_banks(CTX())
+    UNIVERSE.extend(uni)
+    for l in leads:
+        l["country"] = "США"
+    return leads
+
+
+def banks_hubs():
+    UNIVERSE.extend(SM.wiki_banks(CTX()))
+    return []
+
+
+def save_universe():
+    path = os.path.join(ROOT, "data", "universe.json")
+    if not UNIVERSE:  # sources failed: keep the previous file
+        return
+    seen, items = set(), []
+    for u in UNIVERSE:
+        k = SM.norm(u["name"])
+        if k and k not in seen:
+            seen.add(k)
+            items.append(u)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump({"updated": TODAY.isoformat(), "items": items}, f, ensure_ascii=False, separators=(",", ":"))
+
+
+def account_news():
+    if not UNIVERSE:
+        try:
+            with open(os.path.join(ROOT, "data", "universe.json"), encoding="utf-8") as f:
+                UNIVERSE.extend(json.load(f)["items"])
+        except Exception:
+            pass
+    return SM.account_news(CTX(), UNIVERSE, gnews)
+
+
+SOURCES = [("FDIC (банки США)", banks_fdic), ("Банки фінансових центрів (Wikidata)", banks_hubs),
+           ("Новини компаній з бази", account_news), ("CPSC відкликання електроніки", lambda: SM.cpsc(CTX())),
+           ("openFDA recalls", openfda_recalls), ("openFDA PMA (ПЗ)", lambda: SM.openfda_pma(CTX())),
            ("NVD (CVE)", lambda: SM.nvd(CTX())), ("USAspending (контракти США)", lambda: SM.usaspending(CTX())), ("openFDA 510(k)", openfda_510k), ("CISA ICS", cisa),
            ("ClinicalTrials.gov", clinicaltrials), ("NIH SBIR", nih_sbir), ("SEC Form D", sec_form_d),
            ("TED awards", ted_awards), ("Google News", news), ("Clutch partners", clutch_partners), ("Вакансії компаній", careers)]
@@ -655,6 +697,10 @@ def main():
         status[name] = {"found": len(got), "new": added, "ok": len(log) == before,
                         "checked": dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")}
         print(f"{name}: {len(got)} found, {added} new", file=sys.stderr)
+    try:
+        save_universe()
+    except Exception as e:
+        print("WARN universe:", e, file=sys.stderr)
     cutoff = (TODAY - dt.timedelta(days=KEEP_DAYS)).isoformat()
     kept = [i for i in items.values() if i.get("date", "") >= cutoff]
     kept.sort(key=lambda i: (-i.get("score", 0), i.get("date", "")))

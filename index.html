@@ -7,7 +7,7 @@
 <meta name="description" content="Радар сигналів купівлі за матрицею CHI: FinTech, HealthTech, Industrial і партнери для аутстафу. Оновлюється автоматично.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=14">
+<link rel="stylesheet" href="app.css?v=15">
 </head>
 <body id="top">
 <nav class="nav" aria-label="Розділи"><div class="in"><a class="brand" href="#top"><i></i><span>Signal Radar</span></a><div class="links">
@@ -153,20 +153,21 @@
 <script>
 {
 const SEGS={
- fintech:{n:"FinTech",c:"var(--fin)",hex:"#007aff",a:0},
+ fintech:{n:"FinTech і банки",c:"var(--fin)",hex:"#007aff",a:0},
  healthtech:{n:"HealthTech",c:"var(--hlt)",hex:"#ff2d55",a:90},
  industrial:{n:"Industrial",c:"var(--ind)",hex:"#ff9500",a:180},
  partners:{n:"Партнери / аутстаф",c:"var(--prt)",hex:"#af52de",a:270}};
-const SIG={fda_recall:"Відкликання FDA через ПЗ",fda_pma:"Зміна ПЗ у PMA-пристрої",cyber:"Кібервразливість",fda_510k:"Новий 510(k)",trial:"Нове клін. дослідження",grant:"Грант NIH SBIR",funding:"Раунд / новий фонд",platform:"Зміна платформи",regulation:"Регуляторний дедлайн",product:"Запуск продукту",expansion:"Розширення виробництва",tender_win:"Виграв тендер",partner:"Зростання партнера",hiring:"Найм",leadership:"Зміна керівництва",ma:"M&A",none:"Нових сигналів немає",layoffs:"Скорочення",market_entry:"Вихід на новий ринок",ipo:"IPO / лістинг",warning:"Попередження регулятора",breach:"Витік / злам",outage:"Збій сервісу",award:"Великий контракт",office:"Новий офіс / хаб",ai_launch:"Запуск AI-ініціативи",sunset:"Закриття платформи вендора"};
+const SIG={fda_recall:"Відкликання FDA через ПЗ",loan_growth:"Швидке зростання кредитів",credit_risk:"Зростання проблемних кредитів",recall:"Відкликання електроніки (CPSC)",fda_pma:"Зміна ПЗ у PMA-пристрої",cyber:"Кібервразливість",fda_510k:"Новий 510(k)",trial:"Нове клін. дослідження",grant:"Грант NIH SBIR",funding:"Раунд / новий фонд",platform:"Зміна платформи",regulation:"Регуляторний дедлайн",product:"Запуск продукту",expansion:"Розширення виробництва",tender_win:"Виграв тендер",partner:"Зростання партнера",hiring:"Найм",leadership:"Зміна керівництва",ma:"M&A",none:"Нових сигналів немає",layoffs:"Скорочення",market_entry:"Вихід на новий ринок",ipo:"IPO / лістинг",warning:"Попередження регулятора",breach:"Витік / злам",outage:"Збій сервісу",award:"Великий контракт",office:"Новий офіс / хаб",ai_launch:"Запуск AI-ініціативи",sunset:"Закриття платформи вендора"};
 const ST={new:"Новий",qualified:"Кваліфіковано",contacted:"Написали",meeting:"Зустріч",skip:"Не наш"};
 const ICP={
  "HLT-1":{offer:"an FDA Cyber & Software Gap Review: 2 weeks, fixed price",cases:["a connected remote-monitoring product we shipped for a US provider in 8 months (+15% engagement)","smart-watch firmware, drivers and factory validation we built via our partner Jabil"]},
  "HLT-3":{offer:"a 2-week workflow or data-platform review",cases:["an Azure migration of a US healthcare research platform (150K+ users, $120K a year saved)","clinical-trial translation workflow automation (stages 5-15x faster)"]},
  "IND-1":{offer:"a 2-3 week Embedded & Cyber Resilience Act review, or 1-2 embedded engineers",cases:["Qt control screens on ARM / Yocto for a commercial kitchen oven line (via Jabil)","a PIM-to-GPT integration at Lapp: 65% faster answers, 40% fewer repeat tickets"]},
  "FIN-1":{offer:"a 3-week Wealth Platform Health Check at a fixed price",cases:["replacing the registry provider for Cache Invest in 5 months while the platform stayed live","re-engineering ETL and Power BI on Azure Databricks for a global asset manager"]},
+ "FIN-2":{offer:"a fixed-scope pilot: Risk & Opportunity Radar (12 weeks), Talk to Your Data (8-week Proof of Value) or Lucid Wealth discovery",cases:["a regulated investing-as-a-service platform we delivered","an investment platform running at 99.9% uptime"]},
  "PRT":{offer:"a dedicated team or 1-5 engineers (embedded, data, .NET / Java, AI) under your brand or ours",cases:["engineers embedded with Jabil's teams across embedded, IoT and portal projects since 2019","full product teams for fintech, healthtech and industrial clients"]}};
 const LIB={
- fintech:{of:"Wealth Platform Health Check",t:["Зміна ядра, кастодіана, облікової чи торгової системи","Закриття платформи вендора (приклад: Wove)","Регуляторні строки: EU T+1, DORA, MiCA, PSD3 / FiDA, e-рахунки","Раунд A–C, SEC Form D, IPO","Новий CTO / CIO / Head of Platform / COO","Збої, витоки, зростання скарг клієнтів","Найм .NET / Java / Data під модернізацію","M&A: інтеграція придбаного бізнесу","Вихід на новий ринок (ЄС, UK, США)","Запуск AI-асистента для радників","Новий великий клієнт чи мандат","Скорочення in-house команди (привід для аутсорсу)"]},
+ fintech:{of:"Wealth Platform Health Check · для банків: Risk & Opportunity Radar, Talk to Your Data, Lucid Wealth",t:["Банк: кредити ростуть на 25%+ за рік або ростуть проблемні кредити (FDIC)","Банк: злиття чи купівля іншого банку або фінтеху — дані в різних системах","Приватний банк в Андоррі, Монако, Люксембурзі, Ліхтенштейні, Швейцарії чи Сінгапурі: новий CEO / CDO, нові booking centres","Санкції, штраф регулятора, шоки ринку для клієнтського портфеля","Зміна ядра, кастодіана, облікової чи торгової системи","Закриття платформи вендора (приклад: Wove)","Регуляторні строки: EU T+1, DORA, MiCA, PSD3 / FiDA, e-рахунки","Раунд A–C, SEC Form D, IPO","Новий CTO / CIO / Head of Platform / COO","Збої, витоки, зростання скарг клієнтів","Найм .NET / Java / Data під модернізацію","M&A: інтеграція придбаного бізнесу","Вихід на новий ринок (ЄС, UK, США)","Запуск AI-асистента для радників","Новий великий клієнт чи мандат","Скорочення in-house команди (привід для аутсорсу)"]},
  healthtech:{of:"FDA Cyber & Software Gap Review · Data-platform review",t:["Відкликання FDA через ПЗ (openFDA)","Кібервразливість медвиробу (CISA ICSMA)","Новий 510(k), De Novo, PMA, CE за MDR","Попереджувальний лист FDA, інспекція","Старт клінічного дослідження пристрою чи AI","Грант NIH SBIR / STTR, Horizon Europe","Раунд у медтеху чи біотеху, Form D","Найм firmware / embedded / QA / регуляторика","Запуск companion app, віддаленого моніторингу","Витік даних пацієнтів, ransomware","Строки MDR та EU AI Act (Annex I)","Вихід європейського медтеху в США"]},
  industrial:{of:"Embedded & CRA review · 1–2 спеціалісти",t:["Cyber Resilience Act: звітність з 11.09.2026, усе — з 11.12.2027","Вразливість у прошивці (CISA ICS)","Запуск підключеного продукту чи IoT-лінійки","Новий завод, розширення виробництва, новий R&D-центр","Перехід з Qt 5 на Qt 6, відмова від застарілих MCU","E-рахунки в Німеччині з 2027, ERP / Odoo","Раунд чи Form D у виробництві та енергетиці","Найм embedded / Yocto / RTOS / Qt","Предиктивне обслуговування, SCADA у хмару","Новий CTO / CDO, програма цифровізації","Відкликання продукції, інциденти безпеки","Контракт з OEM чи EMS (Jabil, Flex)"]},
  partners:{of:"Аутстаф · виділена команда · white-label",t:["IT-агенція виграла держконтракт ЄС чи UK (TED)","Новий венчурний фонд (Form D, новини)","Агенція росте швидше за штат: найм, нові офіси","Партнер Microsoft / Databricks / Salesforce розширюється","Tech-компанія після раунду без власної інженерії","EMS / ODM з новими embedded-проєктами","Консалтинг запускає практику AI чи даних","Корпоративний венчур IT-групи","M&A між агенціями: інтеграція та брак людей","Компанії з бази Clutch з пріоритетом A","Скорочення в студії: проєктам потрібна заміна","Новий великий клієнт в агенції"]}};
@@ -251,7 +252,7 @@ function newsGrid(){
   $("#newsgrid").innerHTML=n.map(x=>{const s=SEGS[x.seg]||SEGS.partners,u=safe(x.url);
     return `<a class="n" style="--c:${s.c}" href="${esc(u)}" target="_blank" rel="noopener"><span class="pill">${esc(s.n)}</span><span class="m">${esc(SIG[x.signal]||x.signal)} · ${esc(x.date)}</span><b>${esc(x.detail)}</b><span class="m">${esc(x.source==="news"?(new URL(u||"https://x.invalid")).hostname:"")}</span></a>`}).join("");
 }
-const DESC={"openFDA recalls":"Відкликання медвиробів через ПЗ і кібер","openFDA 510(k)":"Нові допуски програмних і AI-пристроїв","CISA ICS":"Вразливості прошивок: медицина і промисловість","ClinicalTrials.gov":"Нові дослідження пристроїв і AI від індустрії","NIH SBIR":"Гранти малим компаніям на розробку","SEC Form D":"Свіжі раунди та нові венчурні фонди (США)","TED awards":"Переможці держконтрактів ЄС на IT (партнери)","Google News":"Новини за 28 запитами-тригерами","Clutch partners":"Зростання і завантаження партнерів пріоритету A з Clutch","openFDA PMA (ПЗ)":"Зміни ПЗ, прошивок і кібер у пристроях класу III (PMA-доповнення)","NVD (CVE)":"Нові CVE у прошивках, ПЛК, SCADA і медпродуктах (вендор з CPE)","USAspending (контракти США)":"Федеральні контракти США: ПЗ-підрядники, виробники медобладнання й промислового обладнання","Вакансії компаній":"Відкриті інженерні вакансії компаній з радара (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, Personio)"};
+const DESC={"FDIC (банки США)":"Банки США з активами $1–50 млрд: різке зростання кредитів, проблемні кредити, злиття (звіти FDIC)","Банки фінансових центрів (Wikidata)":"База банків Андорри, Монако, Люксембургу, Ліхтенштейну, Швейцарії, Сінгапуру, Камбоджі","Новини компаній з бази":"Новини з назвою конкретного банку: новий керівник, M&A, зміна платформи, санкції, запуск","CPSC відкликання електроніки":"Відкликання електронних продуктів у США (вогонь, батареї, ПЗ) — embedded-тригер","openFDA recalls":"Відкликання медвиробів через ПЗ і кібер","openFDA 510(k)":"Нові допуски програмних і AI-пристроїв","CISA ICS":"Вразливості прошивок: медицина і промисловість","ClinicalTrials.gov":"Нові дослідження пристроїв і AI від індустрії","NIH SBIR":"Гранти малим компаніям на розробку","SEC Form D":"Свіжі раунди та нові венчурні фонди (США)","TED awards":"Переможці держконтрактів ЄС на IT (партнери)","Google News":"Новини за 28 запитами-тригерами","Clutch partners":"Зростання і завантаження партнерів пріоритету A з Clutch","openFDA PMA (ПЗ)":"Зміни ПЗ, прошивок і кібер у пристроях класу III (PMA-доповнення)","NVD (CVE)":"Нові CVE у прошивках, ПЛК, SCADA і медпродуктах (вендор з CPE)","USAspending (контракти США)":"Федеральні контракти США: ПЗ-підрядники, виробники медобладнання й промислового обладнання","Вакансії компаній":"Відкриті інженерні вакансії компаній з радара (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, Personio)"};
 function sources(auto,cur){
   const s=auto.sources||{};let ok=0;
   const rows=Object.keys(DESC).map(k=>{const v=s[k];if(v&&v.ok)ok++;
@@ -306,10 +307,10 @@ Promise.all(["data/curated.json","data/auto.json"].map(u=>fetch(u+"?v="+Date.now
 all();
 }
 </script>
-<script src="check.js?v=14"></script>
-<script src="card.js?v=14"></script>
-<script src="extras.js?v=14"></script>
-<script src="export.js?v=14"></script>
+<script src="check.js?v=15"></script>
+<script src="card.js?v=15"></script>
+<script src="extras.js?v=15"></script>
+<script src="export.js?v=15"></script>
 
 </body>
 </html>

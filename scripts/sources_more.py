@@ -245,3 +245,179 @@ def profiles(ctx, names, path, per_run=150, retry_days=30):
     with open(path, "w", encoding="utf-8") as f:
         json.dump(store, f, ensure_ascii=False, separators=(",", ":"))
     return done, sum(1 for v in store.values() if v.get("found"))
+
+
+# ------------------------------------------------------------------ banking (FIN-2): FDIC + Wikidata universe, account news
+FIN2_ANG = {
+    "loan_growth": "Кредитний портфель росте швидше, ніж його бачив спад: Risk & Opportunity Radar (прогноз шоків і ризику по власному портфелю, 12-тижневий пілот)",
+    "credit_risk": "Проблемні кредити ростуть: Risk & Opportunity Radar — попередження за 3–6 місяців до дефолту, пілот на власних даних банку",
+    "ma": "Злиття банків: системи й дані двох банків треба звести — Talk to Your Data (єдиний AI-шар даних, Proof of Value за 8 тижнів)",
+}
+
+
+def _fdic(ctx, path, **params):
+    q = urllib.parse.urlencode(dict(params, format="json"))
+    return ctx["jget"](f"https://api.fdic.gov/banks/{path}?{q}", timeout=60)
+
+
+def fdic_banks(ctx, lo=1_000_000, hi=50_000_000):
+    """US banks with $1-50bn assets: universe (name, site, city) and three signals from call reports:
+    loan book up 25%+ in a year, noncurrent loans up sharply, and mergers processed in the last 120 days."""
+    out, uni = [], []
+    inst = _fdic(ctx, "institutions", filters=f"ACTIVE:1 AND ASSET:[{lo} TO {hi}]",
+                 fields="NAME,CITY,STALP,ASSET,WEBADDR,CERT,REPDTE", limit=10000).get("data", [])
+    banks = {}
+    for d in inst:
+        b = d["data"]
+        banks[b["CERT"]] = b
+        uni.append({"name": b["NAME"], "seg": "fintech", "icp": "FIN-2", "country": "США", "site": (b.get("WEBADDR") or "").strip(),
+                    "hq": f"{(b.get('CITY') or '').title()}, {b.get('STALP', '')}", "assets_usd_m": round((b.get("ASSET") or 0) / 1000),
+                    "src": "FDIC BankFind", "url": f"https://banks.data.fdic.gov/bankfind-suite/bankfind/details/{b['CERT']}"})
+    if not banks:
+        return out, uni
+    rep = max(b.get("REPDTE", "") for b in banks.values())  # MM/DD/YYYY
+    m, d_, y = rep.split("/")
+    now, prev = f"{y}{m}{d_}", f"{int(y) - 1}{m}{d_}"
+    fin = {}
+    for r in (now, prev):
+        rows = _fdic(ctx, "financials", filters=f"REPDTE:{r} AND ASSET:[{int(lo * 0.7)} TO {hi * 2}]",
+                     fields="CERT,REPDTE,LNLSNET,NCLNLSR,ASSET", limit=10000).get("data", [])
+        for x in rows:
+            fin[(x["data"]["CERT"], r)] = x["data"]
+    date = f"{y}-{m}-{d_}"
+    for cert, b in banks.items():
+        a, p = fin.get((cert, now)), fin.get((cert, prev))
+        if not a or not p or not p.get("LNLSNET"):
+            continue
+        g = (a["LNLSNET"] - p["LNLSNET"]) / p["LNLSNET"]
+        url = f"https://banks.data.fdic.gov/bankfind-suite/bankfind/details/{cert}"
+        if g >= 0.25:
+            out.append(ctx["lead"]("fdic", "fintech", "FIN-2", b["NAME"], "loan_growth", date,
+                                   f"Кредити +{g:.0%} за рік (до ${a['LNLSNET'] / 1e6:,.2f} млрд), активи ${a['ASSET'] / 1e6:,.1f} млрд — звіт FDIC за {date}",
+                                   url, FIN2_ANG["loan_growth"], 78))
+        nc, ncp = a.get("NCLNLSR") or 0, p.get("NCLNLSR") or 0
+        if nc >= 1.5 and nc - ncp >= 0.75:
+            out.append(ctx["lead"]("fdic", "fintech", "FIN-2", b["NAME"], "credit_risk", date,
+                                   f"Проблемні кредити {nc:.2f}% від портфеля (рік тому {ncp:.2f}%) — звіт FDIC за {date}",
+                                   url, FIN2_ANG["credit_risk"], 82))
+    since = (ctx["TODAY"] - dt.timedelta(days=120)).isoformat()
+    hist = _fdic(ctx, "history", filters=f"PROCDATE:[{since} TO *]",
+                 fields="INSTNAME,CHANGECODE_DESC,EFFDATE,ACQ_INSTNAME,OUT_INSTNAME,CERT,ACQ_CERT", limit=10000).get("data", [])
+    seen = set()
+    for x in hist:
+        h = x["data"]
+        desc = h.get("CHANGECODE_DESC") or ""
+        if not re.search(r"merg|acqui|absorb|purchase", desc, re.I) or "Branch" in desc:
+            continue
+        acq = h.get("ACQ_INSTNAME") or h.get("INSTNAME") or ""
+        tgt = h.get("OUT_INSTNAME") or ""
+        if not acq or acq == tgt or (acq, tgt) in seen:
+            continue
+        seen.add((acq, tgt))
+        out.append(ctx["lead"]("fdic", "fintech", "FIN-2", acq, "ma", (h.get("EFFDATE") or "")[:10],
+                               f"{desc}: {tgt or 'інша установа'} (FDIC)",
+                               f"https://banks.data.fdic.gov/bankfind-suite/bankfind/details/{h.get('ACQ_CERT') or h.get('CERT')}",
+                               FIN2_ANG["ma"], 80))
+    return out, uni
+
+
+HUBS = {"Q228": "Андорра", "Q235": "Монако", "Q32": "Люксембург", "Q347": "Ліхтенштейн", "Q39": "Швейцарія",
+        "Q334": "Сінгапур", "Q424": "Камбоджа"}
+
+
+def wiki_banks(ctx):
+    """Banks in the wealth hubs and target markets (Lucid Wealth, Talk to Your Data, Risk Radar) from Wikidata."""
+    q = ("SELECT ?b ?bLabel ?site ?c WHERE { ?b wdt:P31/wdt:P279* wd:Q22687; wdt:P17 ?c. VALUES ?c {"
+         + " ".join("wd:" + k for k in HUBS) + "} OPTIONAL{?b wdt:P856 ?site} FILTER NOT EXISTS {?b wdt:P576 ?d} "
+         'SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }')
+    data = ctx["jget"]("https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"query": q, "format": "json"}), timeout=90)
+    uni, seen = [], set()
+    for b in data.get("results", {}).get("bindings", []):
+        name = b["bLabel"]["value"]
+        if re.match(r"^Q\d+$", name) or norm(name) in seen:
+            continue
+        seen.add(norm(name))
+        uni.append({"name": name, "seg": "fintech", "icp": "FIN-2", "country": HUBS[b["c"]["value"].split("/")[-1]],
+                    "site": b.get("site", {}).get("value", ""), "src": "Wikidata", "url": b["b"]["value"]})
+    return uni
+
+
+NEWS_KIND = [
+    (r"\b(appoints?|names?|hires?|new (ceo|cto|cio|chief))\b", "leadership"),
+    (r"\b(acquir|merger|merge|takeover|to buy|buys)\w*", "ma"),
+    (r"\b(core banking|platform|migrat|selects|goes live|moderni[sz])\w*", "platform"),
+    (r"\b(fined?|penalt|sanction|enforcement|regulator)\w*", "warning"),
+    (r"\b(launch|unveil|introduc)\w*", "product"),
+    (r"\b(expands?|opens?|new office|enters)\b", "expansion"),
+    (r"\b(outage|breach|hack|cyber ?attack|ransomware)\w*", "breach"),
+    (r"\b(raises|funding|investment round|series [a-d])\b", "funding"),
+]
+
+
+def account_news(ctx, universe, gnews, per_run=10):
+    """Named-company news: rotate through the universe, keep only headlines that carry the company's own name."""
+    out = []
+    if not universe:
+        return out
+    pool = sorted(universe, key=lambda u: (u.get("icp") != "FIN-2" or u.get("country") == "США", u["name"]))
+    n = len(pool)
+    start = ((ctx["TODAY"].toordinal() * 6 + dt.datetime.utcnow().hour // 4) * per_run) % n
+    fails = 0
+    for u in (pool[(start + i) % n] for i in range(min(per_run, n))):
+        if fails >= 2:
+            ctx["log"].append("account news: Google News обмежив запити")
+            break
+        base = re.sub(r"\s+(AG|SA|S\.A\.|Ltd|Limited|plc|Inc\.?|N\.A\.|Bank AG)$", "", u["name"]).strip()
+        try:
+            arts = gnews(f'"{base}"', days=30, limit=30)
+        except Exception as e:
+            fails += 1
+            ctx["log"].append(f"account news {base}: {e}")
+            time.sleep(5)
+            continue
+        nb = norm(base)
+        for a in arts:
+            t = a["title"]
+            if nb not in norm(t):
+                continue
+            kind = next((k for rx, k in NEWS_KIND if re.search(rx, t, re.I)), None)
+            if not kind:
+                continue
+            ang = {"FIN-2": {"leadership": "Новий керівник у банку: перші 100 днів — Talk to Your Data або Risk & Opportunity Radar як швидкий результат",
+                             "ma": FIN2_ANG["ma"], "platform": "Зміна платформи в банку: інтеграція даних і звітність — Talk to Your Data",
+                             "warning": "Санкції чи штраф регулятора: Risk & Opportunity Radar — комплаєнс-огляд до того, як подія вдарить",
+                             "product": "Новий продукт банку: клієнтський портал і RM-кокпіт — Lucid Wealth",
+                             "expansion": "Новий ринок чи booking centre: консолідована звітність і дані — Talk to Your Data / Lucid Wealth",
+                             "breach": "Інцидент безпеки: аудит і модернізація", "funding": "Нові гроші: модернізація платформи й даних"}}
+            out.append(ctx["lead"]("news_co", u["seg"], u["icp"], u["name"], kind, a["date"], t, a["url"],
+                                   ang.get(u["icp"], {}).get(kind, "Подія в компанії: перевірити й написати під неї"), 70))
+            out[-1]["country"] = u.get("country", "")
+        time.sleep(2)
+    return out
+
+
+# ------------------------------------------------------------------ CPSC product recalls (consumer electronics, IND-1)
+EMB = re.compile(r"firmware|software|\bapp\b|wi-?fi|bluetooth|smart|connected|electronic|charger|charging|battery|batteries|"
+                 r"power bank|e-?bike|scooter|thermostat|sensor|controller|heater|appliance|speaker|camera|lithium", re.I)
+
+
+def cpsc(ctx, days=60):
+    start = (ctx["TODAY"] - dt.timedelta(days=days)).isoformat()
+    rows = ctx["jget"]("https://www.saferproducts.gov/RestWebServices/Recall?" + urllib.parse.urlencode(
+        {"format": "json", "RecallDateStart": start}), timeout=60)
+    out = []
+    for r in rows or []:
+        title = r.get("Title") or ""
+        text = title + " " + (r.get("Description") or "")
+        if not EMB.search(text):
+            continue
+        mf = [m.get("Name") for m in (r.get("Manufacturers") or []) if m.get("Name")]
+        m = re.match(r"^(.+?)\s+(Recalls|Recall of|Announces Recall)\b", title)
+        name = (mf[0] if mf else (m.group(1) if m else "")).strip()
+        if not name or len(name) > 80:
+            continue
+        hz = "; ".join(h.get("Name", "") for h in (r.get("Hazards") or []))[:120]
+        out.append(ctx["lead"]("cpsc", "industrial", "IND-1", name, "recall", r.get("RecallDate", "")[:10],
+                               f"Відкликання CPSC: {title[:180]}" + (f" (ризик: {hz})" if hz else ""), r.get("URL") or "https://www.cpsc.gov/Recalls",
+                               "Відкликання електронного продукту: розбір прошивки, живлення й тестів — Embedded & CRA review або 1–2 embedded-спеціалісти", 78))
+    return out
