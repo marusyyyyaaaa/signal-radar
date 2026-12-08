@@ -127,6 +127,16 @@ function card(name) {
     <p class="m">Публікуємо лише загальні адреси й телефон, які фірма сама розмістила на своєму сайті. Особисті пошти людей не збираємо: для партнерів — пошук LinkedIn.</p>
     <h4>Джерела</h4><p class="m">${(r.sources || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.src)} ↗</a>`).join(" · ")}${w.checked ? ` · сайт перевірено ${esc(w.checked)}` : ""}</p>`;
   $("#inv-card").hidden = false; document.body.style.overflow = "hidden";
+  if (!r.site) siteLookup(plain).then(d => { if (d && $("#inv-card-body h3")?.textContent === r.name)
+    $("#inv-card-body .fgrid").insertAdjacentHTML("afterbegin", fld("Сайт", d, "Clearbit (точний збіг назви)", "https://" + d)); });
+}
+async function siteLookup(name) {
+  try {
+    const n = name.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    const j = await (await fetch("https://autocomplete.clearbit.com/v1/companies/suggest?" + new URLSearchParams({query: name}))).json();
+    const doms = [...new Set((j || []).filter(x => x.domain && x.name.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim() === n).map(x => x.domain))];
+    return doms.length === 1 ? doms[0] : "";
+  } catch (e) { return ""; }
 }
 document.body.insertAdjacentHTML("beforeend", `<div id="inv-card" hidden role="dialog" aria-modal="true" aria-label="Картка інвестора"><div class="cbox"><button class="xbtn" id="inv-card-x" aria-label="Закрити">×</button><div id="inv-card-body"></div></div></div>`);
 document.addEventListener("click", e => {
