@@ -7,8 +7,8 @@ Sources (all public, no registration):
 - Wikidata: venture capital and private equity firms in the US and Europe (website, founded, HQ).
 - SEC Form D pooled venture funds already collected by the radar: attached as "new fund" to the matching firm.
 
-Writes investors.json (plain) to the path given as argv[1]. The workflow encrypts it, or uploads it as a
-short-lived artifact when the INVESTORS_PASS secret is not set; plain data is never committed.
+Writes investors.json (plain) to the path given as argv[1]. The workflow encrypts it with the INVESTORS_PASS
+secret; plain data is never committed.
 """
 import csv, datetime as dt, io, json, os, re, sys, time, urllib.parse, urllib.request, zipfile
 
@@ -58,7 +58,9 @@ def sheet_rows(zbytes):
     if name.lower().endswith(".xlsx"):
         import openpyxl
         wb = openpyxl.load_workbook(io.BytesIO(raw), read_only=True, data_only=True)
-        it = wb.worksheets[0].iter_rows(values_only=True)
+        ws = wb.worksheets[0]
+        ws.reset_dimensions()  # some SEC files declare a wrong sheet size and would be cut short
+        it = ws.iter_rows(values_only=True)
         head = [str(h or "").strip() for h in next(it)]
         for r in it:
             yield dict(zip(head, ["" if v is None else str(v).strip() for v in r]))
@@ -97,7 +99,9 @@ def sec_adv():
              "vc": col(head, r"2B\(1\)", r"^2B1"), "pf": col(head, r"2B\(2\)", r"^2B2"),
              "aum": col(head, r"5F\(2\)\(c\)", r"5F2c"), "pfund": col(head, r"^7B$", r"7B\b", r"^7B\(")}
         LOG.append(f"{kind} mapped: {c}")
+        n_rows = 0
         for r in [first] + list(rows):
+            n_rows += 1
             name = r.get(c["name"] or "", "") or r.get(c["legal"] or "", "")
             if not name:
                 continue
@@ -122,6 +126,7 @@ def sec_adv():
                         "city": ", ".join(x for x in (title(g("city")), g("state")) if x), "site": site.lower(),
                         "aum_usd_m": aum or "", "src": "SEC Form ADV",
                         "url": f"https://adviserinfo.sec.gov/firm/summary/{crd}" if crd else "https://adviserinfo.sec.gov/"})
+        LOG.append(f"{kind}: {n_rows} rows read, {len(out)} kept so far")
     return out
 
 
@@ -175,24 +180,25 @@ WD_COUNTRIES = {"Q30": ("США", "США"), "Q183": ("Німеччина", "Є�
 
 def wikidata():
     vals = " ".join("wd:" + k for k in WD_COUNTRIES)
-    q = f"""SELECT ?x ?xLabel ?c ?site ?founded ?hqLabel ?kind WHERE {{
-      {{ ?x wdt:P31/wdt:P279* wd:Q3487908 BIND("VC" AS ?kind) }} UNION {{ ?x wdt:P452 wd:Q219409 BIND("VC" AS ?kind) }}
-      UNION {{ ?x wdt:P31/wdt:P279* wd:Q5418962 BIND("PE" AS ?kind) }} UNION {{ ?x wdt:P452 wd:Q476115 BIND("PE" AS ?kind) }}
-      ?x wdt:P17 ?c. VALUES ?c {{ {vals} }}
-      OPTIONAL {{ ?x wdt:P856 ?site }} OPTIONAL {{ ?x wdt:P571 ?founded }} OPTIONAL {{ ?x wdt:P159 ?hq }}
-      FILTER NOT EXISTS {{ ?x wdt:P576 ?end }}
-      SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en". }} }}"""
-    d = json.loads(get("https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"query": q, "format": "json"})))
     out = []
-    for b in d["results"]["bindings"]:
-        name = b["xLabel"]["value"]
-        if re.match(r"^Q\d+$", name):
+    for kind, pat in (("VC", "wdt:P31 wd:Q3487908"), ("VC", "wdt:P452 wd:Q219409"), ("PE", "wdt:P31 wd:Q5418962"), ("PE", "wdt:P452 wd:Q476115")):
+        q = f"""SELECT ?x ?xLabel ?c ?site ?founded ?hqLabel WHERE {{ ?x {pat}; wdt:P17 ?c. VALUES ?c {{ {vals} }}
+          OPTIONAL {{ ?x wdt:P856 ?site }} OPTIONAL {{ ?x wdt:P571 ?founded }} OPTIONAL {{ ?x wdt:P159 ?hq }}
+          SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en". }} }}"""
+        try:
+            d = json.loads(get("https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"query": q, "format": "json"}), timeout=90))
+        except Exception as e:
+            LOG.append(f"wikidata {pat}: {e}")
             continue
-        ctry, reg = WD_COUNTRIES[b["c"]["value"].split("/")[-1]]
-        kind = b.get("kind", {}).get("value", "VC")
-        out.append({"name": name, "type": "VC-фонд" if kind == "VC" else "Private equity", "region": "США" if reg == "США" else "Європа",
-                    "country": ctry, "city": b.get("hqLabel", {}).get("value", ""), "site": b.get("site", {}).get("value", ""),
-                    "founded": b.get("founded", {}).get("value", "")[:4], "src": "Wikidata", "url": b["x"]["value"]})
+        for b in d["results"]["bindings"]:
+            name = b["xLabel"]["value"]
+            if re.match(r"^Q\d+$", name):
+                continue
+            ctry, reg = WD_COUNTRIES[b["c"]["value"].split("/")[-1]]
+            out.append({"name": name, "type": "VC-фонд" if kind == "VC" else "Private equity", "region": "США" if reg == "США" else "ЄС",
+                        "country": ctry, "city": b.get("hqLabel", {}).get("value", ""), "site": b.get("site", {}).get("value", ""),
+                        "founded": b.get("founded", {}).get("value", "")[:4], "src": "Wikidata", "url": b["x"]["value"]})
+        time.sleep(2)
     return out
 
 

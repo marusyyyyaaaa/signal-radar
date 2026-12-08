@@ -33,7 +33,6 @@ jobs:
           git diff --cached --quiet || git commit -m "data: investors base"
           git pull --rebase && git push
           gh workflow run deploy.yml
-      - name: Hand over for encryption (no passphrase secret yet)
+      - name: No passphrase yet
         if: env.HAS_PASS != 'true'
-        uses: actions/upload-artifact@v4
-        with: { name: investors-plain, path: "${{ runner.temp }}/investors.json", retention-days: 1 }
+        run: echo "::warning::Add the INVESTORS_PASS secret (Settings > Secrets and variables > Actions); the base is then encrypted and published."
