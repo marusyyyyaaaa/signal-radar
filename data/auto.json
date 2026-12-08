@@ -1,107 +1,107 @@
 {
-"updated": "2026-12-08 22:19 UTC",
+"updated": "2026-12-08 22:31 UTC",
 "sources": {
 "FDIC (банки США)": {
 "found": 193,
 "new": 1,
 "ok": true,
-"checked": "2026-12-08 22:12 UTC"
+"checked": "2026-12-08 22:24 UTC"
 },
 "Банки фінансових центрів (Wikidata)": {
 "found": 0,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 22:13 UTC"
+"checked": "2026-12-08 22:24 UTC"
 },
 "Новини компаній з бази": {
 "found": 13,
-"new": 1,
+"new": 0,
 "ok": true,
-"checked": "2026-12-08 22:13 UTC"
+"checked": "2026-12-08 22:25 UTC"
 },
 "CPSC відкликання електроніки": {
 "found": 8,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 22:13 UTC"
+"checked": "2026-12-08 22:25 UTC"
 },
 "openFDA recalls": {
 "found": 161,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 22:13 UTC"
+"checked": "2026-12-08 22:25 UTC"
 },
 "openFDA PMA (ПЗ)": {
 "found": 57,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 22:13 UTC"
+"checked": "2026-12-08 22:25 UTC"
 },
 "NVD (CVE)": {
 "found": 5,
 "new": 5,
 "ok": true,
-"checked": "2026-12-08 22:14 UTC"
+"checked": "2026-12-08 22:25 UTC"
 },
 "USAspending (контракти США)": {
 "found": 16,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 22:14 UTC"
+"checked": "2026-12-08 22:25 UTC"
 },
 "openFDA 510(k)": {
 "found": 253,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 22:14 UTC"
+"checked": "2026-12-08 22:25 UTC"
 },
 "CISA ICS": {
 "found": 60,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 22:14 UTC"
+"checked": "2026-12-08 22:25 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 293,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 22:14 UTC"
+"checked": "2026-12-08 22:25 UTC"
 },
 "NIH SBIR": {
 "found": 500,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 22:14 UTC"
+"checked": "2026-12-08 22:25 UTC"
 },
 "SEC Form D": {
 "found": 123,
 "new": 0,
 "ok": false,
-"checked": "2026-12-08 22:17 UTC"
+"checked": "2026-12-08 22:28 UTC"
 },
 "TED awards": {
 "found": 607,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 22:17 UTC"
+"checked": "2026-12-08 22:28 UTC"
 },
 "Google News": {
-"found": 155,
+"found": 154,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 22:17 UTC"
+"checked": "2026-12-08 22:29 UTC"
 },
 "Clutch partners": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-08 22:17 UTC"
+"checked": "2026-12-08 22:29 UTC"
 },
 "Вакансії компаній": {
 "found": 2,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 22:19 UTC"
+"checked": "2026-12-08 22:31 UTC"
 }
 },
 "errors": [
