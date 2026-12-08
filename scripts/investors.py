@@ -112,7 +112,7 @@ def sec_adv():
             else:
                 if c["pfund"] and not g("pfund").upper().startswith("Y"):
                     continue  # registered adviser without private funds: wealth/retail, not an investor in companies
-                typ = "Менеджер приватних фондів PE/VC/growth (SEC, registered)"
+                typ = "Менеджер приватних фондів PE/VC/growth/hedge (SEC, registered)"
             try:
                 aum = round(float(re.sub(r"[^\d.]", "", g("aum")) or 0) / 1e6, 1)
             except ValueError:
@@ -120,7 +120,8 @@ def sec_adv():
             ctry = g("country").upper()
             if ctry and ctry not in ("UNITED STATES", "US", "USA"):
                 continue  # US file: keep US firms; EU firms come from ESMA
-            site = g("site").split()[0] if g("site") else ""
+            social = re.compile(r"linkedin|twitter|x\.com|facebook|youtube|instagram|vimeo|medium\.com|github|crunchbase|bloomberg", re.I)
+            site = next((u for u in re.split(r"[\s,;|]+", g("site")) if u and "." in u and not social.search(u)), "")
             crd = g("crd")
             out.append({"name": title(name), "type": typ, "region": "США", "country": "США",
                         "city": ", ".join(x for x in (title(g("city")), g("state")) if x), "site": site.lower(),
