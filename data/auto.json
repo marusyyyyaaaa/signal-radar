@@ -1,65 +1,65 @@
 {
-"updated": "2026-12-08 09:17 UTC",
+"updated": "2026-12-08 09:21 UTC",
 "sources": {
 "openFDA recalls": {
 "found": 85,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 09:13 UTC"
+"checked": "2026-12-08 09:18 UTC"
 },
 "openFDA 510(k)": {
 "found": 112,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 09:13 UTC"
+"checked": "2026-12-08 09:18 UTC"
 },
 "CISA ICS": {
 "found": 60,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 09:13 UTC"
+"checked": "2026-12-08 09:18 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 104,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 09:13 UTC"
+"checked": "2026-12-08 09:18 UTC"
 },
 "NIH SBIR": {
 "found": 1,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 09:13 UTC"
+"checked": "2026-12-08 09:18 UTC"
 },
 "SEC Form D": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-08 09:13 UTC"
+"checked": "2026-12-08 09:18 UTC"
 },
 "TED awards": {
 "found": 308,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 09:13 UTC"
+"checked": "2026-12-08 09:18 UTC"
 },
 "Google News": {
-"found": 235,
-"new": 68,
+"found": 238,
+"new": 1,
 "ok": true,
-"checked": "2026-12-08 09:14 UTC"
+"checked": "2026-12-08 09:18 UTC"
 },
 "Clutch partners": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-08 09:14 UTC"
+"checked": "2026-12-08 09:18 UTC"
 },
 "Вакансії компаній": {
-"found": 6,
-"new": 6,
+"found": 4,
+"new": 1,
 "ok": true,
-"checked": "2026-12-08 09:17 UTC"
+"checked": "2026-12-08 09:21 UTC"
 }
 },
 "errors": [
@@ -740,6 +740,22 @@
 "source": "cisa",
 "auto": true,
 "firstSeen": "2026-12-07"
+},
+{
+"id": "careers:aries-global:16-5-data-ai-2-ashby-software-",
+"company": "Aries Global",
+"seg": "partners",
+"icp": "PRT",
+"signal": "hiring",
+"date": "2026-12-08",
+"detail": "Відкрито 16 вакансій (інженерних: 5, data/AI: 2) на Ashby. Напр.: Software Engineer; Data Intern; Software Engineer Intern",
+"url": "https://jobs.ashbyhq.com/ariesglobal",
+"angle": "Партнер активно наймає: запропонувати аутстаф або white-label команду",
+"score": 75,
+"size": "",
+"source": "careers",
+"auto": true,
+"firstSeen": "2026-12-08"
 },
 {
 "id": "careers:boltz:10-4-data-ai-2-ashby-research-",
@@ -10308,6 +10324,24 @@
 "firstSeen": "2026-12-08"
 },
 {
+"id": "news:donna-raises-12-million-in-series-a-round",
+"company": "",
+"seg": "healthtech",
+"icp": "HLT-3",
+"signal": "funding",
+"date": "2026-12-08",
+"detail": "Donna Raises $12 Million in Series A Round",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wZEg1MjMxT3BZM2kzdVl2VVJRLU8wb3VMNVhac3ROcTYzOVpGb0JtQm9uOC1jaklLcFNMTGpzY21ORlpCb09Ec1J3RDBadTV2WkszMEF5aHZuVGo1cGNaNEFJeE03TldJTXFyU1BvR1JTbmxDNVl5aGcyUQ?oc=5",
+"angle": "Раунд у life sciences: data platform, пайплайни, workflow automation",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Wisevoter",
+"firstSeen": "2026-12-08"
+},
+{
 "id": "openfda:dgnct-llc:510-k-k262189-diagnocat-2d-ima",
 "company": "DGNCT, LLC",
 "seg": "healthtech",
@@ -13842,24 +13876,6 @@
 "firstSeen": "2026-12-07"
 },
 {
-"id": "news:hyderabad-based-indrajaal-unveils-ai-powered-air-defence-com",
-"company": "",
-"seg": "industrial",
-"icp": "IND-1",
-"signal": "product",
-"date": "2026-12-04",
-"detail": "Hyderabad-based Indrajaal unveils AI-powered air defence commander INDRA to counter coordinated drone swarms",
-"url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdnpSWld6ZVlHelIzMkdpT2hEWGhvX1FoM3VXaE8tSmlTLWs4WjVBV2U4QkRNSFU4MUdGeERlTlBMZXNzRzh4Tmx2blZWOW1OcGQyOVFGci0tbDM2bmxGM1hDVFprTUMtTGdfQ1dpMVNHVVVhdkxXVWhzTE5wSUxuVG5LWTBOTHkxNE5qSzF2UWVUTUFfZDdRakZBM1A1MjJualBDMFZfTXBqdk5kclZpbm5xYTBPQ2V4dTJsenFFeDhOaUtiVjgyWmZwVjMyT3VTZ1dUQlFFaW40VThTZ2hBZWtGR3FYeTJBak9oZ2NR?oc=5",
-"angle": "Новий connected-продукт: firmware, Qt-екрани, OTA, fleet telemetry",
-"score": 51,
-"size": "",
-"source": "news",
-"auto": true,
-"news": true,
-"domain": "Startup Pedia",
-"firstSeen": "2026-12-07"
-},
-{
 "id": "news:list-of-21-acquisitions-by-tcs-dec-2026",
 "company": "",
 "seg": "partners",
@@ -15034,24 +15050,6 @@
 "firstSeen": "2026-12-07"
 },
 {
-"id": "news:aikido-raises-370m-series-c-at-a-4b-valuation",
-"company": "",
-"seg": "fintech",
-"icp": "FIN-1",
-"signal": "funding",
-"date": "2026-12-03",
-"detail": "Aikido Raises $370M Series C at a $4B Valuation",
-"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40ZkFSUXJvMnppOHhTUUxMNVJwWENTU1pCTXNvZ2lJdk9TZU1hQWYwRnpXMjBfSUdzcHNEOURNY3VsNHAxclZvT0MzNDhhVmlaT1BqVk5NZw?oc=5",
-"angle": "Свіжий раунд: платформа, дані, прискорення роадмапу",
-"score": 50,
-"size": "",
-"source": "news",
-"auto": true,
-"news": true,
-"domain": "Aikido Security",
-"firstSeen": "2026-12-07"
-},
-{
 "id": "news:pangram-raises-50-million-series-a-to-expand-ai-detection",
 "company": "",
 "seg": "fintech",
@@ -15913,6 +15911,24 @@
 "auto": true,
 "news": true,
 "domain": "TechJuice",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "news:hyderabad-based-indrajaal-unveils-ai-powered-air-defence-com",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "product",
+"date": "2026-12-04",
+"detail": "Hyderabad-based Indrajaal unveils AI-powered air defence commander INDRA to counter coordinated drone swarms",
+"url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdnpSWld6ZVlHelIzMkdpT2hEWGhvX1FoM3VXaE8tSmlTLWs4WjVBV2U4QkRNSFU4MUdGeERlTlBMZXNzRzh4Tmx2blZWOW1OcGQyOVFGci0tbDM2bmxGM1hDVFprTUMtTGdfQ1dpMVNHVVVhdkxXVWhzTE5wSUxuVG5LWTBOTHkxNE5qSzF2UWVUTUFfZDdRakZBM1A1MjJualBDMFZfTXBqdk5kclZpbm5xYTBPQ2V4dTJsenFFeDhOaUtiVjgyWmZwVjMyT3VTZ1dUQlFFaW40VThTZ2hBZWtGR3FYeTJBak9oZ2NR?oc=5",
+"angle": "Новий connected-продукт: firmware, Qt-екрани, OTA, fleet telemetry",
+"score": 50,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Startup Pedia",
 "firstSeen": "2026-12-07"
 },
 {
@@ -18162,6 +18178,24 @@
 "firstSeen": "2026-12-07"
 },
 {
+"id": "news:aikido-raises-370m-series-c-at-a-4b-valuation",
+"company": "",
+"seg": "fintech",
+"icp": "FIN-1",
+"signal": "funding",
+"date": "2026-12-03",
+"detail": "Aikido Raises $370M Series C at a $4B Valuation",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40ZkFSUXJvMnppOHhTUUxMNVJwWENTU1pCTXNvZ2lJdk9TZU1hQWYwRnpXMjBfSUdzcHNEOURNY3VsNHAxclZvT0MzNDhhVmlaT1BqVk5NZw?oc=5",
+"angle": "Свіжий раунд: платформа, дані, прискорення роадмапу",
+"score": 49,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Aikido Security",
+"firstSeen": "2026-12-07"
+},
+{
 "id": "news:fintech-predictions-2027-stablecoins-move-to-balance-sheets-",
 "company": "",
 "seg": "fintech",
@@ -19347,24 +19381,6 @@
 "auto": true,
 "news": true,
 "domain": "The Globe and Mail",
-"firstSeen": "2026-12-07"
-},
-{
-"id": "news:suntech-launches-st6952-solar-powered-asset-tracker-for-non-",
-"company": "",
-"seg": "industrial",
-"icp": "IND-1",
-"signal": "product",
-"date": "2026-12-01",
-"detail": "Suntech Launches ST6952 Solar-Powered Asset Tracker for Non-Powered Assets",
-"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSDgyNFg1WlFxSEJZYmV0MkliVFNtVWQyNEZmMXZlbV93aGpFOFZDTFFDQld4MjlvekkySGRZNmFiOVVYUmRmVi1tY3l4eGFHTHZTVjJPSFVYWmg5N0NDZFF0QWJ4UGxHeGhqQ1FhMWdBR2tWOXRxNjBESVNNQjRkSnc3V3pnRmtveHJoQnpFN09QeGVMNnI5OGloZk4xTE1NUnJWN3V5bWxIRHlGR05vbnYxeWpOR2ZodDBqYkQ1R1Nhb2c?oc=5",
-"angle": "Новий connected-продукт: firmware, Qt-екрани, OTA, fleet telemetry",
-"score": 48,
-"size": "",
-"source": "news",
-"auto": true,
-"news": true,
-"domain": "Ventura County Star",
 "firstSeen": "2026-12-07"
 },
 {
@@ -22161,6 +22177,24 @@
 "auto": true,
 "news": true,
 "domain": "TradingKey",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "news:suntech-launches-st6952-solar-powered-asset-tracker-for-non-",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "product",
+"date": "2026-12-01",
+"detail": "Suntech Launches ST6952 Solar-Powered Asset Tracker for Non-Powered Assets",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSDgyNFg1WlFxSEJZYmV0MkliVFNtVWQyNEZmMXZlbV93aGpFOFZDTFFDQld4MjlvekkySGRZNmFiOVVYUmRmVi1tY3l4eGFHTHZTVjJPSFVYWmg5N0NDZFF0QWJ4UGxHeGhqQ1FhMWdBR2tWOXRxNjBESVNNQjRkSnc3V3pnRmtveHJoQnpFN09QeGVMNnI5OGloZk4xTE1NUnJWN3V5bWxIRHlGR05vbnYxeWpOR2ZodDBqYkQ1R1Nhb2c?oc=5",
+"angle": "Новий connected-продукт: firmware, Qt-екрани, OTA, fleet telemetry",
+"score": 47,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Ventura County Star",
 "firstSeen": "2026-12-07"
 },
 {
