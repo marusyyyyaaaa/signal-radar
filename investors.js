@@ -7,7 +7,25 @@ const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 const LS = "sr-inv-pass";
 let meta = null, key = null, data = null, shown = 100;
-const st = {q: "", region: "", type: "", country: "", fund: false, it: true, sort: "aum"};
+const st = {q: "", region: "", type: "", country: "", focus: "", reg: "", fund: false, it: true, sort: "aum", has: new Set(), aumMin: "", aumMax: "", yMin: "", yMax: ""};
+/* "has" filters: one per field of the investor card */
+const HAS = [
+  ["contact", "Є куди писати (пошта, телефон, форма або сторінка контактів)", r => { const w = r.web || {}; return !!((w.emails || []).length || (w.phones || []).length || w.form_url || w.pitch_url || w.contact_url); }],
+  ["email", "Є загальна пошта", r => !!(r.web?.emails || []).length],
+  ["phone", "Є телефон офісу", r => !!(r.web?.phones || []).length],
+  ["form", "Є форма зворотного зв’язку", r => !!r.web?.form_url],
+  ["pitch", "Є форма для пітчу / заявки", r => !!r.web?.pitch_url],
+  ["contactpage", "Є сторінка контактів", r => !!r.web?.contact_url],
+  ["linkedin", "Є LinkedIn компанії", r => !!(r.web?.social || []).some(u => u.includes("linkedin"))],
+  ["site", "Є сайт", r => !!r.site],
+  ["desc", "Є опис", r => !!r.web?.desc],
+  ["deals", "Є угоди з новин", r => !!(r.deals || []).length],
+  ["portfolio", "Є портфель на сайті", r => !!(r.web?.portfolio || []).length],
+  ["fund", "Є свіжий фонд (Form D)", r => !!(r.funds || []).length],
+  ["services", "Інвестує в IT-послуги", r => !!r.services_focus],
+  ["aum", "Відомі активи", r => !!r.aum_usd_m],
+  ["lei", "Є LEI", r => !!r.lei],
+];
 
 async function loadMeta() {
   try { const r = await fetch("data/investors/meta.json", {cache: "no-cache"}); if (!r.ok) return null; return await r.json(); } catch (e) { return null; }
@@ -46,6 +64,10 @@ function filtered() {
   let v = data.items.filter(r => (!st.region || r.region === st.region) && (!st.type || r.type === st.type) && (!st.country || r.country === st.country)
     && (!st.fund || (r.funds && r.funds.length) || (r.deals && r.deals.length))
     && (!st.it || !r.focus || r.focus !== "Інше або невідомо")
+    && (!st.focus || r.focus === st.focus) && (!st.reg || r.regulator === st.reg)
+    && [...st.has].every(k => HAS.find(h => h[0] === k)[2](r))
+    && (st.aumMin === "" || (+r.aum_usd_m || 0) >= +st.aumMin) && (st.aumMax === "" || ((+r.aum_usd_m || 0) <= +st.aumMax && r.aum_usd_m))
+    && (st.yMin === "" || (+r.founded || 0) >= +st.yMin) && (st.yMax === "" || ((+r.founded || 9999) <= +st.yMax))
     && (!q || [r.name, r.city, r.site, r.country, r.type].join(" ").toLowerCase().includes(q)));
   if (st.sort === "aum") v.sort((a, b) => (+b.aum_usd_m || 0) - (+a.aum_usd_m || 0) || a.name.localeCompare(b.name));
   else if (st.sort === "fund") v.sort((a, b) => String(last(b)).localeCompare(String(last(a))));
@@ -66,6 +88,18 @@ function render() {
       <label class="chk" style="margin:0"><input type="checkbox" id="inv-it"${st.it ? " checked" : ""}> Лише ті, хто інвестує в IT і технології</label>
       <label class="chk" style="margin:0"><input type="checkbox" id="inv-fund"${st.fund ? " checked" : ""}> Лише зі свіжим фондом або угодою</label>
     </div>
+    <details class="invf"${st.has.size || st.focus || st.reg || st.aumMin || st.aumMax || st.yMin || st.yMax ? " open" : ""}><summary>Усі фільтри картки${st.has.size ? ` · обрано ${st.has.size}` : ""}</summary>
+      <div class="chips">${HAS.map(([k, l]) => `<label class="chip"><input type="checkbox" data-has="${k}"${st.has.has(k) ? " checked" : ""}><span>${esc(l)}</span><i data-cnt="${k}"></i></label>`).join("")}</div>
+      <div class="exgrid" style="margin-top:12px">
+        <label>Фокус<select id="inv-focus"><option value="">Будь-який</option>${uniq("focus").map(x => `<option${st.focus === x ? " selected" : ""}>${esc(x)}</option>`).join("")}</select></label>
+        <label>Регулятор (ЄС)<select id="inv-reg"><option value="">Будь-який</option>${uniq("regulator").map(x => `<option${st.reg === x ? " selected" : ""}>${esc(x)}</option>`).join("")}</select></label>
+        <label>Активи від, $ млн<input id="inv-amin" type="number" min="0" value="${esc(st.aumMin)}"></label>
+        <label>Активи до, $ млн<input id="inv-amax" type="number" min="0" value="${esc(st.aumMax)}"></label>
+        <label>Заснована від (рік)<input id="inv-ymin" type="number" min="1800" max="2030" value="${esc(st.yMin)}"></label>
+        <label>Заснована до (рік)<input id="inv-ymax" type="number" min="1800" max="2030" value="${esc(st.yMax)}"></label>
+      </div>
+      <p class="m"><button class="lnk sm" id="inv-reset">Скинути всі фільтри</button></p>
+    </details>
     <div class="frm" style="margin:0 0 8px"><span class="m" id="inv-count"></span><span style="flex:1"></span>
       <button class="btn" id="inv-csv">CSV</button><button class="btn p" id="inv-xlsx">Завантажити Excel</button><button class="btn" id="inv-lock">Закрити розділ</button></div>
     <div id="inv-list" class="inv-list"></div>
@@ -75,6 +109,7 @@ function render() {
 function list() {
   const v = filtered();
   $("#inv-count").textContent = `${v.length.toLocaleString("uk-UA")} з ${data.items.length.toLocaleString("uk-UA")} інвесторів`;
+  for (const [k, , f] of HAS) { const el = document.querySelector(`[data-cnt="${k}"]`); if (el) el.textContent = v.filter(f).length.toLocaleString("uk-UA"); }
   $("#inv-list").innerHTML = v.slice(0, shown).map(r => {
     const site = r.site ? `<a href="https://${esc(r.site)}" target="_blank" rel="noopener">${esc(r.site)}</a>` : "";
     const fund = (r.funds || [])[0];
@@ -119,6 +154,8 @@ function card(name) {
     <h4>Контакти</h4><div class="fgrid">
       ${fld("Загальна пошта", (w.emails || []).join(", "), "сайт компанії")}
       ${fld("Телефон офісу", (w.phones || []).join(", "), "сайт компанії")}
+      ${fld("Форма зворотного зв’язку", w.form_url ? "відкрити форму" : "", "сайт компанії", w.form_url)}
+      ${fld("Форма для пітчу / заявки", w.pitch_url ? "подати заявку" : "", "сайт компанії", w.pitch_url)}
       ${fld("Сторінка контактів", w.contact_url ? "відкрити" : "", "сайт компанії", w.contact_url)}
       ${fld("LinkedIn компанії", li ? "відкрити" : "", "сайт компанії", li)}
     </div>
@@ -145,11 +182,11 @@ document.addEventListener("click", e => {
 document.addEventListener("keydown", e => { if (e.key === "Escape" && !$("#inv-card").hidden) { $("#inv-card").hidden = true; document.body.style.overflow = ""; } });
 function rows() {
   return [["Назва", "Тип", "Фокус", "IT-послуги", "Регіон", "Країна", "Місто / адреса", "Сайт", "Опис", "Активи, $ млн", "Заснована", "Регулятор", "LEI",
-    "Угоди (дата · компанія · раунд · сума)", "Портфель із сайту", "Сторінка портфеля", "Загальна пошта", "Телефон офісу", "Сторінка контактів", "LinkedIn компанії", "Свіжий фонд", "Дата фонду", "Джерела"]]
+    "Угоди (дата · компанія · раунд · сума)", "Портфель із сайту", "Сторінка портфеля", "Загальна пошта", "Телефон офісу", "Форма зв’язку", "Форма пітчу", "Сторінка контактів", "LinkedIn компанії", "Свіжий фонд", "Дата фонду", "Джерела"]]
     .concat(filtered().map(r => { const f = (r.funds || [])[0] || {}, w = r.web || {};
       return [r.name, r.type, r.focus || "", (r.services_focus || []).join(", "), r.region, r.country, r.address || r.city || "", r.site ? "https://" + r.site : "", w.desc || "", r.aum_usd_m || "", r.founded || "", r.regulator || "", r.lei || "",
         (r.deals || []).map(d => [d.date, d.company, d.round, d.amount].filter(Boolean).join(" · ")).join("\n"), (w.portfolio || []).join(", "), w.portfolio_url || "",
-        (w.emails || []).join(", "), (w.phones || []).join(", "), w.contact_url || "", (w.social || []).find(u => u.includes("linkedin")) || "", f.name || "", f.date || "", (r.sources || []).map(s => `${s.src}: ${s.url}`).join("\n")]; }));
+        (w.emails || []).join(", "), (w.phones || []).join(", "), w.form_url || "", w.pitch_url || "", w.contact_url || "", (w.social || []).find(u => u.includes("linkedin")) || "", f.name || "", f.date || "", (r.sources || []).map(s => `${s.src}: ${s.url}`).join("\n")]; }));
 }
 function save(blob, name) { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000); }
 async function exportFile(fmt) {
@@ -164,18 +201,25 @@ async function exportFile(fmt) {
 }
 
 root.addEventListener("submit", e => { if (e.target.id === "inv-form") { e.preventDefault(); const p = $("#inv-pass").value.trim(); if (p) open(p, $("#inv-rem").checked); } });
-root.addEventListener("input", e => { if (e.target.id === "inv-q") { st.q = e.target.value; shown = 100; list(); } });
+root.addEventListener("input", e => {
+  const id = e.target.id, map = {"inv-q": "q", "inv-amin": "aumMin", "inv-amax": "aumMax", "inv-ymin": "yMin", "inv-ymax": "yMax"};
+  if (map[id]) { st[map[id]] = e.target.value; shown = 100; list(); }
+});
 root.addEventListener("change", e => {
   const id = e.target.id;
   if (id === "inv-region") st.region = e.target.value; else if (id === "inv-type") st.type = e.target.value;
   else if (id === "inv-country") st.country = e.target.value; else if (id === "inv-sort") st.sort = e.target.value;
-  else if (id === "inv-fund") st.fund = e.target.checked; else if (id === "inv-it") st.it = e.target.checked; else return;
+  else if (id === "inv-fund") st.fund = e.target.checked; else if (id === "inv-it") st.it = e.target.checked;
+  else if (id === "inv-focus") st.focus = e.target.value; else if (id === "inv-reg") st.reg = e.target.value;
+  else if (e.target.dataset.has) { e.target.checked ? st.has.add(e.target.dataset.has) : st.has.delete(e.target.dataset.has); }
+  else return;
   shown = 100; list();
 });
 root.addEventListener("click", e => {
   const id = e.target.id;
   const o = e.target.closest(".inv-open"); if (o) { card(o.dataset.inv); return; }
   if (id === "inv-more") { shown += 500; list(); }
+  else if (id === "inv-reset") { e.preventDefault(); Object.assign(st, {q: "", region: "", type: "", country: "", focus: "", reg: "", fund: false, it: false, has: new Set(), aumMin: "", aumMax: "", yMin: "", yMax: ""}); shown = 100; render(); }
   else if (id === "inv-csv") exportFile("csv");
   else if (id === "inv-xlsx") exportFile("xlsx").catch(er => $("#inv-count").textContent = "Не вдалося створити Excel: " + er.message);
   else if (id === "inv-lock") { try { localStorage.removeItem(LS); } catch (er) {} data = null; key = null; locked(); }

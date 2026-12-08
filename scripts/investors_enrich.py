@@ -101,7 +101,7 @@ def portfolio_names(html, base, host):
 
 def crawl_one(site):
     host = re.sub(r"^(https?://)?(www\.)?", "", (site or "").strip().lower()).split("/")[0]
-    res = {"checked": dt.date.today().isoformat()}
+    res = {"checked": dt.date.today().isoformat(), "forms_v": 1}
     try:
         html, final = fetch("https://" + host)
     except Exception:
@@ -132,6 +132,12 @@ def crawl_one(site):
         except Exception:
             pass
     words, mails, phones = set(), set(), set()
+    for h, u in pages:  # a contact or pitch form: a <form> with a message box or an e-mail field
+        if re.search(r"(?is)<form\b.*?(<textarea|type=[\"']?email|name=[\"']?(message|email))", h) and not re.search(r"(?is)<form\b[^>]*(search|newsletter|subscribe|login)", h):
+            res["form_url"] = u
+            break
+    for m in re.findall(r'(?is)<a[^>]+href=["\']([^"\']+)["\'][^>]*>[^<]{0,40}(pitch|submit (your|a) (deck|startup|company)|apply for funding|get funded)', html):
+        res.setdefault("pitch_url", urllib.parse.urljoin(final, m[0]))
     for h, _ in pages:
         t = text_of(h)
         words.update(w.lower() for w in TECH.findall(t[:60000]))
@@ -161,7 +167,7 @@ def crawl(items, prev, budget_s=3000, workers=8):
     cutoff = (dt.date.today() - dt.timedelta(days=28)).isoformat()
     for r in items:
         old = prev.get(r["name"])
-        if old and old.get("web", {}).get("checked", "") >= cutoff and not old["web"].get("error"):
+        if old and old.get("web", {}).get("checked", "") >= cutoff and not old["web"].get("error") and "forms_v" in old["web"]:
             r["web"] = old["web"]
         elif r.get("site"):
             todo.append(r)
