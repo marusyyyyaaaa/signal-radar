@@ -1,107 +1,107 @@
 {
-"updated": "2026-12-08 17:56 UTC",
+"updated": "2026-12-08 19:19 UTC",
 "sources": {
 "FDIC (банки США)": {
 "found": 193,
 "new": 1,
 "ok": true,
-"checked": "2026-12-08 17:48 UTC"
+"checked": "2026-12-08 19:11 UTC"
 },
 "Банки фінансових центрів (Wikidata)": {
 "found": 0,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:48 UTC"
+"checked": "2026-12-08 19:11 UTC"
 },
 "Новини компаній з бази": {
 "found": 1,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:48 UTC"
+"checked": "2026-12-08 19:12 UTC"
 },
 "CPSC відкликання електроніки": {
 "found": 8,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:48 UTC"
+"checked": "2026-12-08 19:12 UTC"
 },
 "openFDA recalls": {
 "found": 161,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:48 UTC"
+"checked": "2026-12-08 19:12 UTC"
 },
 "openFDA PMA (ПЗ)": {
 "found": 57,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:48 UTC"
+"checked": "2026-12-08 19:12 UTC"
 },
 "NVD (CVE)": {
 "found": 5,
 "new": 5,
 "ok": true,
-"checked": "2026-12-08 17:49 UTC"
+"checked": "2026-12-08 19:12 UTC"
 },
 "USAspending (контракти США)": {
 "found": 16,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:49 UTC"
+"checked": "2026-12-08 19:12 UTC"
 },
 "openFDA 510(k)": {
 "found": 253,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:49 UTC"
+"checked": "2026-12-08 19:12 UTC"
 },
 "CISA ICS": {
 "found": 60,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:49 UTC"
+"checked": "2026-12-08 19:12 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 293,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:49 UTC"
+"checked": "2026-12-08 19:12 UTC"
 },
 "NIH SBIR": {
 "found": 500,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:49 UTC"
+"checked": "2026-12-08 19:12 UTC"
 },
 "SEC Form D": {
 "found": 123,
 "new": 0,
 "ok": false,
-"checked": "2026-12-08 17:53 UTC"
+"checked": "2026-12-08 19:16 UTC"
 },
 "TED awards": {
 "found": 607,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:53 UTC"
+"checked": "2026-12-08 19:16 UTC"
 },
 "Google News": {
-"found": 180,
-"new": 2,
+"found": 178,
+"new": 7,
 "ok": true,
-"checked": "2026-12-08 17:54 UTC"
+"checked": "2026-12-08 19:17 UTC"
 },
 "Clutch partners": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-08 17:54 UTC"
+"checked": "2026-12-08 19:17 UTC"
 },
 "Вакансії компаній": {
 "found": 4,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:56 UTC"
+"checked": "2026-12-08 19:19 UTC"
 }
 },
 "errors": [
@@ -15422,14 +15422,14 @@
 "signal": "market_entry",
 "date": "2026-12-08",
 "detail": "Triopsy Medical to Be Featured on \"Health Uncensored with Dr. Drew\" on FOX Business in Conjunction with U.S. Launch",
-"url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOYkNUTldDMmc5VEwzUnlKT001d3A3dHk5X2tEbjI1NjhycV81Z2ktOFpaXzM4NUx6aEtCQ29UMVoyWmVrMk1DM21VNXhIUFBURDA1UF9Hd2JabzZ2OVJiVFdvdnRfQU1Db1ZPOVVWbjhmTjJzNUkxX0YtOTZhUjJVTFN6dkR2M082VEtqYmtULWtRVUN0VkRRWkY1bGFFWk1LcjRmUzdjdmxMeDg1ZldlQy1YSFhQR1pPeVZEaTluSmlMbFFLTnVUQ2QtNkNFMTNsU21CWkF4Z2VqUUUyZTF2bFZtTFAxVEl1WDhKRWp0aGVPMk5Pc0hjamdjaW1FQmpL?oc=5",
+"url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRTJObGpFWWJqcko0bFFTV0NodUxPS0NmdEFSMVZRaGxNZTh0ejF4VDUxTEZNdkZia2RCRGVqR2dDVzJfUDVLSllaRGxMYmMwZzRVZGJWek1Ud3p1YVI5dWRDVHh2OE94WDVHcWxNNGJuQXJRRGZIdXd3WW8tVlRRUFA0eHR0Ui10ZkpOeVdSNXB5bmtnd05DN0doT0dwWGtINDctNHVkMEhmaWhBeEJ5WVRJb29jT1R5TFF0N2Qzd3ljQmhqcW95TWRMUFZLQjBIVjlNNmxuVUd6NUZQRnVDMEk2RHNDc2s1SU1HTGtMZkZJTE8tQkwxNnNB?oc=5",
 "angle": "Вихід у США: FDA-кібер, інтеграції, масштаб",
 "score": 55,
 "size": "",
 "source": "news",
 "auto": true,
 "news": true,
-"domain": "Morningstar",
+"domain": "PR Newswire",
 "firstSeen": "2026-12-08"
 },
 {
@@ -15808,6 +15808,96 @@
 "auto": true,
 "news": true,
 "domain": "Briefs Finance",
+"firstSeen": "2026-12-08"
+},
+{
+"id": "news:oroville-hospital-data-breach-phi-and-pii-data-exposed",
+"company": "",
+"seg": "healthtech",
+"icp": "HLT-1",
+"signal": "breach",
+"date": "2026-12-08",
+"detail": "Oroville Hospital Data Breach: PHI and PII Data Exposed",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBudkdjUGc2blhPSUtqSjl1MF9DVHh5RlVIRktBb3ZvZDZETEN1a3ZKbmJBVUhQN1FNMl9aRUVFNGhQT0hMdXdSX2hsNW1XaThkZWRiYUFvSFVlVWhjYTVRRkRLRzcwVUdJVjRZNjIzTVNFdw?oc=5",
+"angle": "Інцидент: кібераудит, SBOM, патч-процес",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Claim Depot",
+"firstSeen": "2026-12-08"
+},
+{
+"id": "news:oroville-hospital-data-breach-lawsuit-investigation",
+"company": "",
+"seg": "healthtech",
+"icp": "HLT-1",
+"signal": "breach",
+"date": "2026-12-08",
+"detail": "Oroville Hospital Data Breach Lawsuit Investigation",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSU1SUVh4bmJzZTRIUXo3MUVoS29OZ0VvUGhKMWd0cm1mbGZ4ZGRhcHg0UXVTWHI1cVFXaUlwQk04YlNBd2lWU2N6b2Q5MnQ2STBwYVJPV3lOQ3pQT2RtSDVBMm5fSE41NU5Xc2Rvay1teWJPYlRwdDNVc2Nxb0NIenRR?oc=5",
+"angle": "Інцидент: кібераудит, SBOM, патч-процес",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Claim Depot",
+"firstSeen": "2026-12-08"
+},
+{
+"id": "news:jennifer-carroll-macneill-on-data-breach",
+"company": "",
+"seg": "healthtech",
+"icp": "HLT-1",
+"signal": "breach",
+"date": "2026-12-08",
+"detail": "Jennifer Carroll MacNeill on data breach",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZDk2OUN4d3BlZ3JwNVg4R0poT0N3VHlaUFZiMW01aEJjVldoUzk2WHNUQnhxYW8zVVVvbFRXeGhYRV80Q2htUjh4QkJ4M2pyYThwTHB4VThrRU12UlR6WmxYLW5mMy1CX2NubW1zY0xzXzVlZTNZdnpnaHlmdWUyakV0bHBReWxINXJFYXRSbV83OGMyRkE?oc=5",
+"angle": "Інцидент: кібераудит, SBOM, патч-процес",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Irish Independent",
+"firstSeen": "2026-12-08"
+},
+{
+"id": "news:why-regulatory-strategy-needs-to-begin-earlier-in-medical-de",
+"company": "",
+"seg": "healthtech",
+"icp": "HLT-1",
+"signal": "market_entry",
+"date": "2026-12-08",
+"detail": "Why Regulatory Strategy Needs To Begin Earlier In Medical Device Development",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZHZrbmU4djBYemFuUnNpcDdrMERqUUVwbDFsVE9WekRfQ2RQOEpwU2oySGRGN0FtdFlvWUxGXzQ4MEtCRUxKWE9ja2lCRHBTUUpIMzhHU3RfWnVDQ1kxZ0JLV2lTZ21LYi1JXzFneVh1MHlfU3Y4RlI1bVV1Q0JNUXFEMUpBQXVoeldsQ1YzSGVvTURKandPUWo0X1dhYmQycmFCTmxpWHFEcUtsNExRV0IyMGk3Nzg?oc=5",
+"angle": "Вихід у США: FDA-кібер, інтеграції, масштаб",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Clinical Leader",
+"firstSeen": "2026-12-08"
+},
+{
+"id": "news:unsugar-gains-fda-clearance-for-sweet-protein",
+"company": "",
+"seg": "healthtech",
+"icp": "HLT-3",
+"signal": "ai_launch",
+"date": "2026-12-08",
+"detail": "UnSugar Gains FDA Clearance for Sweet Protein",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByTXNBLWFka0IwbnhKM2RjbUhjT0Rzajdtb01zX0VwOUdVNXJSM1FjRU9aUXBmWE1qSi1weUk1aTVaZWd4WmpRd290SkdWRFZkMjVGRmVFTmN2bGE3SnNVUzIxVHNwN0tONl9SalN1Wk5vV2N4T1ZCQk5tUGNHUkk?oc=5",
+"angle": "AI-ініціатива в life sciences: data platform, workflow",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Wisevoter",
 "firstSeen": "2026-12-08"
 },
 {
@@ -16486,14 +16576,14 @@
 "signal": "breach",
 "date": "2026-12-07",
 "detail": "AI tools fuel onslaught of cyberattacks on Connecticut health providers; data breaches hit 340,000",
-"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRFBVYTNsZmNEenpacXFRQlg5aVNKYWdDcFE0Nk4wNlJjSS14cDJxRVVDMHR2RFptZV9KTE12a1Vjdk8ySkpLenVPMFZuNGVsX3Bwd0VZaXlfLVZQZW9LZG1iZV9Tc3d3TXFVTXZaQlhlMGhaQlhXTm84QjJwWDY3NmhOYWtGekw5ZkJZeVlUcDRFa3NJN0hIdjB3QUo?oc=5",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYUtpeWlxcFpfcjZ0M2tUc3NWRldlSWszNHk4am1ldmJfZ00zU1BvVlhwOE9QcUlMN3B2WVo4VXVMSE9pWllwZ183akRLRHJyeUd2NUFQalJ1N3hlcEZGU2lSREJJRWFDTGV2X1F6Ynd2V0d2cFdiSmdCMC1wYVo2SUlEX2wxa1dPRDUtRVZ2eVBLdDIzMS1heA?oc=5",
 "angle": "Інцидент: кібераудит, SBOM, патч-процес",
 "score": 54,
 "size": "",
 "source": "news",
 "auto": true,
 "news": true,
-"domain": "CT Insider",
+"domain": "CTPost",
 "firstSeen": "2026-12-07"
 },
 {
@@ -19302,6 +19392,24 @@
 "auto": true,
 "news": true,
 "domain": "PEI Private Equity",
+"firstSeen": "2026-12-08"
+},
+{
+"id": "news:premier-foods-84-million-australian-acquisition-set-to-doubl",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "ma",
+"date": "2026-12-07",
+"detail": "Premier Foods’ £84 Million Australian Acquisition Set to Double Its International Business",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KMmc4WmFNeF92MS1tSGRIaFIyOWx6SzNvMXlaNW56QTRtUVhrcGdXd0ZITjJhcHpFcWFOcENMQVVRT3hJWDZjTVhKQzZyMU56T0s5TzVKYVh5czlTbkJlUDhlMnoyQVpGczBraFFyaw?oc=5",
+"angle": "M&A: інтеграція продуктів і прошивок",
+"score": 54,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Finance Monthly",
 "firstSeen": "2026-12-08"
 },
 {
@@ -26106,6 +26214,24 @@
 "auto": true,
 "news": true,
 "domain": "RAPS",
+"firstSeen": "2026-12-08"
+},
+{
+"id": "news:recall-alert-14k-ankerwork-portable-conference-speakers-reca",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "fda_recall",
+"date": "2026-12-03",
+"detail": "Recall alert: 14K AnkerWork portable conference speakers recalled over overheating, fire hazard",
+"url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWThNQjQxVC1iMVFYOEg2bXdLdmVQM3dXSlVGUHRHN2U5djZaTjZBVGcwbGNhVjZDcHk2US03bDllRTI5Rm5YVHQtQ2g3bkxGMzZNQ2FUT1RJb1EtX1dDNVR1NndjRXF4OVphMnhIMW9WSnBNNno2SG5WRWhxTHNNNjgzdldxVEtKRXdmVzVoU2FyQkNJRDhDLVJzdVVfZWRLczMtSFNiNTltZ3dINENROEJ1aUdzQnFTZGhzQUJScWh4bTVGZXEzRjhRN0hQdS1hZi1MR0hyVW5naHhFcC1TQ0VLRXVUVzBnYlYyLW5aLURmZkJZM3Fv0gGLAkFVX3lxTE5PeWF3RElrelhGeDJxNHRHZzQ1OV9Fa0d3bVM1ZmpvbWxOTDFqVUo0ZjhIdFlOUkFCUGpEVUZfWlJyMW5RbExiSGpNbFFSNWpqczhGcERmWnVvYUJ5dEJYc1RnTGdmSWlHZ25JbW5iTms1andLczVhUlF4dVBUamo4bEFJX3NsTHBOdmRHLVlqYTgxZ043VjEwZnhXZFZQSHJwcTB1U3U3RlBUZ3h6eFF6Mkc4THE3RVE4anVpNWlRcS14R0JMM2VvQkoycHVHcnRfaVk2WFhIdElyYkh0ZmtCWmowR0tmZTZ5RDExWHhkVUFmME1QY1B4MDA4Rzk1dENwMEVtbVBCeHdnMA?oc=5",
+"angle": "Відкликання через прошивку: embedded review, OTA",
+"score": 49,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Boston 25 News",
 "firstSeen": "2026-12-08"
 },
 {
