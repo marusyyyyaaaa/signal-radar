@@ -1,107 +1,107 @@
 {
-"updated": "2026-12-08 17:33 UTC",
+"updated": "2026-12-08 17:56 UTC",
 "sources": {
 "FDIC (банки США)": {
 "found": 193,
 "new": 1,
 "ok": true,
-"checked": "2026-12-08 17:26 UTC"
+"checked": "2026-12-08 17:48 UTC"
 },
 "Банки фінансових центрів (Wikidata)": {
 "found": 0,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:26 UTC"
+"checked": "2026-12-08 17:48 UTC"
 },
 "Новини компаній з бази": {
 "found": 1,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:26 UTC"
+"checked": "2026-12-08 17:48 UTC"
 },
 "CPSC відкликання електроніки": {
 "found": 8,
-"new": 2,
+"new": 0,
 "ok": true,
-"checked": "2026-12-08 17:26 UTC"
+"checked": "2026-12-08 17:48 UTC"
 },
 "openFDA recalls": {
 "found": 161,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:26 UTC"
+"checked": "2026-12-08 17:48 UTC"
 },
 "openFDA PMA (ПЗ)": {
 "found": 57,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:26 UTC"
+"checked": "2026-12-08 17:48 UTC"
 },
 "NVD (CVE)": {
 "found": 5,
 "new": 5,
 "ok": true,
-"checked": "2026-12-08 17:27 UTC"
+"checked": "2026-12-08 17:49 UTC"
 },
 "USAspending (контракти США)": {
 "found": 16,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:27 UTC"
+"checked": "2026-12-08 17:49 UTC"
 },
 "openFDA 510(k)": {
 "found": 253,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:27 UTC"
+"checked": "2026-12-08 17:49 UTC"
 },
 "CISA ICS": {
 "found": 60,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:27 UTC"
+"checked": "2026-12-08 17:49 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 293,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:27 UTC"
+"checked": "2026-12-08 17:49 UTC"
 },
 "NIH SBIR": {
 "found": 500,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:27 UTC"
+"checked": "2026-12-08 17:49 UTC"
 },
 "SEC Form D": {
 "found": 123,
 "new": 0,
 "ok": false,
-"checked": "2026-12-08 17:30 UTC"
+"checked": "2026-12-08 17:53 UTC"
 },
 "TED awards": {
 "found": 607,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:30 UTC"
+"checked": "2026-12-08 17:53 UTC"
 },
 "Google News": {
-"found": 178,
-"new": 7,
+"found": 180,
+"new": 2,
 "ok": true,
-"checked": "2026-12-08 17:31 UTC"
+"checked": "2026-12-08 17:54 UTC"
 },
 "Clutch partners": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-08 17:31 UTC"
+"checked": "2026-12-08 17:54 UTC"
 },
 "Вакансії компаній": {
 "found": 4,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:33 UTC"
+"checked": "2026-12-08 17:56 UTC"
 }
 },
 "errors": [
@@ -15692,14 +15692,14 @@
 "signal": "breach",
 "date": "2026-12-08",
 "detail": "Woman claims cyberattack at East Tennessee hospital impacts thousands of patients, lawsuit says",
-"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN1hoMVZqdDdyQklTOG5ESlZfa1NwWFNrZU85UEhMVWluRnFxNlZFZTZWcGZNakY3SjhCY2ZSTk8yZW4xVmw1a1JJMGcxU1Fwckt5YWRkaF9NNVMzMGEwVmtFeVZtUTR3X2tCekZFNE9fMGMwcVU4RUxSNzVvLXlIbFJFbWxLXzExTVRrVWs5REQzTDJFbWVxUUtJMWpwSkRoSzYyVndsQXBIeFFEUzdzRHlXREl3Rml4RHN1QQ?oc=5",
+"url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUWJ0MUY4dUV3OTBnSTlEbFZpQ2NyRFN3WlRsV090V1h1MVdGU3EtQ2J6cGZhdncteUFxUzlCTEhQU3VxTWh0amR6WmpPVDVLeElBN0pLR1hETG45TzFhdllId3dtMG5fZmZZdXE0VFIyNVRlbVJqcld5a00yUXZ0V3hXZkl6cWdUYnJSWWROUzRpNXVINERYMGhQclRGN0I1MFJuZ2lfcVAtTC1kMXhtR3BkbE13OFltQWpoU0ZUSHB5QlE5QjhEWUJuaE9KdW5SRDlUWmJJTlVZWFpxRXpkMg?oc=5",
 "angle": "Інцидент: кібераудит, SBOM, патч-процес",
 "score": 55,
 "size": "",
 "source": "news",
 "auto": true,
 "news": true,
-"domain": "WVLT",
+"domain": "NewsBreak: Local News & Alerts",
 "firstSeen": "2026-12-08"
 },
 {
@@ -15710,7 +15710,7 @@
 "signal": "breach",
 "date": "2026-12-08",
 "detail": "Data Breach Website Blog Form",
-"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUkZSOGFzOEIzLVg1NVhHRzlfRFRmNVJZZmtyXzlYN1ZzN01RMk1vbWtnd19hUU9tem5aWUc3LTByOVY3aUZYS29NYWJNQ1QtdUd6MFpfYU1pT1Z1QmlHcVRTcVUySG1GTEVrX0ZUVEFzeE5XTnN2ME5WZjlSZC1DNTFkeFpEVUZianFsN3J4cw?oc=5",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQUowdklRSTNvQ01mTEsxOFc3RS1JSHcySll1UW1DS3BaaERUS1lENlVwS0tzazBoUGo5ZTA2QVRjM1poVC1YVjQwTHNKRzRVV2JrNlF1TnBQekFoZU96TU9hMmkyRXRnaTR0VGlNSzdYRWNveE01amJPdHBRTU10eVgyTGhmMnRYV3ExeWVnNA?oc=5",
 "angle": "Інцидент: кібераудит, SBOM, патч-процес",
 "score": 55,
 "size": "",
@@ -15772,6 +15772,42 @@
 "auto": true,
 "news": true,
 "domain": "scanx.trade",
+"firstSeen": "2026-12-08"
+},
+{
+"id": "news:schneider-electric-appoints-evp-chief-digital-officer",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "leadership",
+"date": "2026-12-08",
+"detail": "Schneider Electric Appoints EVP, Chief Digital Officer",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkZmtpcVdrWW1TOVVDR2cwWldJWm9YN0dGRHRqY0hURXRLUERac2VGYkRsMTcwdEkxWlRvbXRITEdMZFhIOWdNWXBLb0Zwei14VzBxUVJLRVFYQXJ6UWw0WGYtX3BVRDJxZi1xOUFITEhKVl95NUtvaHdHbVZfUQ?oc=5",
+"angle": "Новий CTO/CDO: програма цифровізації",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "the Electrical Distributor magazine",
+"firstSeen": "2026-12-08"
+},
+{
+"id": "news:symbotic-names-teddy-ort-cto",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "leadership",
+"date": "2026-12-08",
+"detail": "Symbotic names Teddy Ort CTO",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeUF0X2ltaVRVaGFHTmZnamFrNVpaTmhDN3A3cjAyRHJTVk54bG9vcXBnTWZ2cTB6U2NJWVNPd0c0TkUwMEZFQWtHZmlVZHIwTDhxYW9YZEh6bWN6YWZTYlppaTN0QUxsVVlUbldzNEVPRWprb2dVa1lJdDhnMWo2ZlhwRlh6YVRQLTNiZFNBTXQ?oc=5",
+"angle": "Новий CTO/CDO: програма цифровізації",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Briefs Finance",
 "firstSeen": "2026-12-08"
 },
 {
@@ -16450,14 +16486,14 @@
 "signal": "breach",
 "date": "2026-12-07",
 "detail": "AI tools fuel onslaught of cyberattacks on Connecticut health providers; data breaches hit 340,000",
-"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYUtpeWlxcFpfcjZ0M2tUc3NWRldlSWszNHk4am1ldmJfZ00zU1BvVlhwOE9QcUlMN3B2WVo4VXVMSE9pWllwZ183akRLRHJyeUd2NUFQalJ1N3hlcEZGU2lSREJJRWFDTGV2X1F6Ynd2V0d2cFdiSmdCMC1wYVo2SUlEX2wxa1dPRDUtRVZ2eVBLdDIzMS1heA?oc=5",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRFBVYTNsZmNEenpacXFRQlg5aVNKYWdDcFE0Nk4wNlJjSS14cDJxRVVDMHR2RFptZV9KTE12a1Vjdk8ySkpLenVPMFZuNGVsX3Bwd0VZaXlfLVZQZW9LZG1iZV9Tc3d3TXFVTXZaQlhlMGhaQlhXTm84QjJwWDY3NmhOYWtGekw5ZkJZeVlUcDRFa3NJN0hIdjB3QUo?oc=5",
 "angle": "Інцидент: кібераудит, SBOM, патч-процес",
 "score": 54,
 "size": "",
 "source": "news",
 "auto": true,
 "news": true,
-"domain": "CTPost",
+"domain": "CT Insider",
 "firstSeen": "2026-12-07"
 },
 {
