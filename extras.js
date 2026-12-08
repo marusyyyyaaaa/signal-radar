@@ -81,12 +81,13 @@ const WHO = {
 };
 const WHO_DEF = {roles: ["CTO", "VP Engineering"], why: "Технічні рішення і вибір підрядників — у CTO або VP Engineering.", re: /cto|chief tech|engineering|ceo/i};
 const gsearch = q => "https://www.google.com/search?q=" + encodeURIComponent(q);
+const plainName = n => String(n || "").replace(/[,.]?\s+(inc|incorporated|llc|l\.l\.c|ltd|limited|corp|corporation|co|gmbh|ag|sa|s\.a|sas|srl|s\.r\.l|spa|s\.p\.a|bv|b\.v|nv|plc|oy|ab|as|a\/s|kft|d\.o\.o|s\.r\.o|sp\. z o\.o|sp z o\.o|l\.p|lp|llp)\.?$/i, "").replace(/[,.]?\s+(inc|llc|ltd|corp)\.?$/i, "").trim();
 function whoFor(s) { const top = [...s].sort((a, b) => (+b.score || 0) - (+a.score || 0))[0] || {}; return Object.assign({sig: top.label || ""}, WHO[top.signal] || WHO_DEF); }
 function peopleHtml(name, people, w) {
   if (!people || !people.length) return `<p class="m">Імен людей з цими ролями у відкритих джерелах (SEC, Wikidata, дослідження Claude) не знайдено. Пошук нижче шукає профілі саме цих ролей у цій компанії.</p>`;
   const sorted = [...people].sort((a, b) => (w.re.test(b.role) ? 1 : 0) - (w.re.test(a.role) ? 1 : 0));
   return `<div class="ppl">${sorted.slice(0, 8).map(p => `<div class="pp${w.re.test(p.role) ? " fit" : ""}"><b>${esc(p.name)}</b><span>${esc(p.role)}${w.re.test(p.role) ? " · підходить під цей сигнал" : ""}</span>
-    <span class="m"><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.src)} ↗</a> · <a href="${gsearch(`site:linkedin.com/in "${p.name}" "${name}"`)}" target="_blank" rel="noopener">профіль LinkedIn ↗</a></span></div>`).join("")}</div>`;
+    <span class="m"><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.src)} ↗</a> · <a href="${gsearch(`site:linkedin.com/in "${p.name}" "${plainName(name)}"`)}" target="_blank" rel="noopener">профіль LinkedIn ↗</a></span></div>`).join("")}</div>`;
 }
 function people(name, ppl) {
   const el = $("#who-people"); if (!el || el.dataset.name !== name) return;
@@ -116,7 +117,7 @@ function enhance(name, sigs, top) {
     <h4>Кому писати</h4><div class="sheet who">
       <p><b>${esc(w.roles.join(" · "))}</b></p><p class="m">Чому: ${esc(w.why)}${w.sig ? ` Сигнал: ${esc(w.sig)}.` : ""}</p>
       <div id="who-people" data-name="${esc(name)}"><p class="m">Шукаю імена в SEC, Wikidata і дослідженнях Claude…</p></div>
-      <div class="roles">${w.roles.map(r => `<a href="${gsearch(`site:linkedin.com/in "${name}" (${r.split(/\s*[\/(]\s*/)[0].replace(/\)$/, "")})`)}" target="_blank" rel="noopener">Знайти: ${esc(r)} ↗</a>`).join("")}
+      <div class="roles">${w.roles.map(r => `<a href="${gsearch(`site:linkedin.com/in "${plainName(name)}" (${r.split(/\s*[\/(]\s*/)[0].replace(/\)$/, "")})`)}" target="_blank" rel="noopener">Знайти: ${esc(r)} ↗</a>`).join("")}
       <a href="#" data-who-research="${esc(name)}">Попросити Claude знайти людей ↗</a></div></div>
     <h4>Нотатки</h4><textarea id="card-notes" placeholder="Що вже відомо, з ким говорили, наступний крок…" aria-label="Нотатки">${esc(notes[key] || "")}</textarea><p class="m">Нотатки зберігаються в цьому браузері.</p>`;
   const anchor = box.querySelector(".ch");

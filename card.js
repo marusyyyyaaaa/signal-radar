@@ -197,7 +197,7 @@ async function gatherProfile(name, dom, top) {
     } } catch (e) {}
   }
   const sp = (window.SRprof || {})[nn];
-  const [wd, fda, lei] = await Promise.all([sp && sp.found ? Promise.resolve({site: sp.site, employees: sp.employees, hq: sp.hq, country: sp.country, founded: sp.founded, industry: sp.industry, desc: sp.about, id: (sp.wikidata || "").split("/").pop(), url: sp.wikidata, wiki: "", people: sp.people || []}) : wikidata(name).catch(() => null), (top.seg === "healthtech" || sigs.some(s => /FDA|510/.test(s.label))) ? fdaFirm(name) : null, gleif(name)]);
+  const [wd, fda, lei] = await Promise.all([sp && sp.found && sp.people ? Promise.resolve({site: sp.site, employees: sp.employees, hq: sp.hq, country: sp.country, founded: sp.founded, industry: sp.industry, desc: sp.about, id: (sp.wikidata || "").split("/").pop(), url: sp.wikidata, wiki: "", people: sp.people || []}) : wikidata(name).catch(() => null), (top.seg === "healthtech" || sigs.some(s => /FDA|510/.test(s.label))) ? fdaFirm(name) : null, gleif(name)]);
   if (wd) {
     if (wd.site) add("Сайт", wd.site.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""), "Wikidata", wd.site);
     add("Працівників", wd.employees ? Number(wd.employees).toLocaleString("ru") : "", "Wikidata"); add("Штаб-квартира", wd.hq, "Wikidata");

@@ -220,7 +220,7 @@ def profiles(ctx, names, path, per_run=150, retry_days=30):
             continue
         seen.add(k)
         cur = store.get(k)
-        if cur is None or (not cur.get("found") and cur.get("checked", "") < cutoff):
+        if cur is None or (not cur.get("found") and cur.get("checked", "") < cutoff) or (cur.get("found") and "people" not in cur):
             todo.append((k, nm))
     done = 0
     for k, nm in todo[:per_run]:
