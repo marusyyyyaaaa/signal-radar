@@ -44,7 +44,7 @@ def nvd(ctx, days=30):
     ]:
         url = ("https://services.nvd.nist.gov/rest/json/cves/2.0?" +
                urllib.parse.urlencode({"keywordSearch": kw, "pubStartDate": start.strftime(fmt),
-                                       "pubEndDate": end.strftime(fmt), "resultsPerPage": 500}))
+                                       "pubEndDate": end.strftime(fmt), "resultsPerPage": 500}).replace("pubStartDate", "lastModStartDate").replace("pubEndDate", "lastModEndDate"))
         try:
             data = ctx["jget"](url, timeout=60)
         except Exception as e:
@@ -97,7 +97,7 @@ def usaspending(ctx, days=30, pages=3):
                                 "naics_codes": {"require": codes},
                                 "award_amounts": [{"lower_bound": 250000}]},
                     "fields": ["Award ID", "Recipient Name", "Award Amount", "Start Date", "Description",
-                               "Awarding Agency", "generated_internal_id"],
+                               "Awarding Agency", "generated_internal_id", "Last Modified Date"],
                     "limit": 100, "page": page, "sort": "Award Amount", "order": "desc"}
             try:
                 data = ctx["jget"]("https://api.usaspending.gov/api/v2/search/spending_by_award/", data=body, timeout=60)
@@ -113,7 +113,10 @@ def usaspending(ctx, days=30, pages=3):
                 amt = r.get("Award Amount") or 0
                 gid = r.get("generated_internal_id") or ""
                 desc = (r.get("Description") or "").strip().capitalize()[:140]
-                out.append(ctx["lead"]("usaspending", seg, icp, name, sig, r.get("Start Date") or end.isoformat(),
+                d = (r.get("Start Date") or "")[:10]
+                if not (start.isoformat() <= d <= end.isoformat()):
+                    d = min((r.get("Last Modified Date") or "")[:10] or end.isoformat(), end.isoformat())
+                out.append(ctx["lead"]("usaspending", seg, icp, name, sig, d,
                                        f"Контракт ${amt:,.0f} від {title(r.get('Awarding Agency') or '')}: {desc}",
                                        f"https://www.usaspending.gov/award/{urllib.parse.quote(gid)}" if gid else "https://www.usaspending.gov/search",
                                        ang, base))
