@@ -567,9 +567,44 @@ def clutch_partners(per_run=35):
     return out
 
 
+def careers(per_run=40):
+    """Hiring scan: open roles of companies already on the radar (curated + research), rotating."""
+    import sources_extra as X
+    names = []
+    for f in ("curated.json", "research.json"):
+        try:
+            for it in json.load(open(os.path.join(ROOT, "data", f), encoding="utf-8")).get("items", []):
+                if it.get("company") and it.get("signal") != "none":
+                    names.append((it["company"], it.get("seg", "partners"), it.get("icp", "PRT"), it.get("site", "")))
+        except Exception:
+            pass
+    names = list({n[0].lower(): n for n in names}.values())
+    if not names:
+        return []
+    names.sort()
+    slot = (TODAY.toordinal() * 6 + dt.datetime.utcnow().hour // 4) % max(1, (len(names) + per_run - 1) // per_run)
+    angle = {"HLT-1": "Наймають інженерів пристроїв: запропонувати 1–2 embedded/QA інженерів або FDA Cyber & Software Gap Review",
+             "HLT-3": "Наймають data/AI: запропонувати команду для data platform і пайплайнів",
+             "IND-1": "Наймають embedded: запропонувати 1–2 embedded-спеціалісти, CRA review",
+             "FIN-1": "Наймають під модернізацію: запропонувати Wealth Platform Health Check і команду .NET/Java",
+             "PRT": "Партнер активно наймає: запропонувати аутстаф або white-label команду"}
+    out = []
+    for name, seg, icp, site in names[slot * per_run:(slot + 1) * per_run]:
+        try:
+            j = X.ats_jobs(name, site)
+        except Exception as e:
+            log.append(f"careers {name}: {e}")
+            continue
+        if j and j["eng"] >= 3:
+            out.append(lead("careers", seg, icp, name, "hiring", TODAY.isoformat(), X.hiring_text(j), j["url"],
+                            angle.get(icp, angle["PRT"]), 70 + min(20, j["eng"])))
+        time.sleep(0.5)
+    return out
+
+
 SOURCES = [("openFDA recalls", openfda_recalls), ("openFDA 510(k)", openfda_510k), ("CISA ICS", cisa),
            ("ClinicalTrials.gov", clinicaltrials), ("NIH SBIR", nih_sbir), ("SEC Form D", sec_form_d),
-           ("TED awards", ted_awards), ("Google News", news), ("Clutch partners", clutch_partners)]
+           ("TED awards", ted_awards), ("Google News", news), ("Clutch partners", clutch_partners), ("Вакансії компаній", careers)]
 
 
 def main():

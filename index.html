@@ -6,83 +6,26 @@
 <title>Signal Radar · CHI</title>
 <meta name="description" content="Радар сигналів купівлі за матрицею CHI: FinTech, HealthTech, Industrial і партнери для аутстафу. Оновлюється автоматично.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-/* VOICE: a calm, premium market radar for a sales team: soft desert dusk, glass and pearls.
-   IDEA: an air-traffic / weather radar screen: every company is a blip, the hotter it is the closer to the centre.
-   PICTURE: a large sweeping radar with four sectors (FinTech, HealthTech, Industrial, Partners).
-   COLOUR and TYPE: deep navy ground, one colour per sector, warm yellow for "hot"; Red Hat Display + Red Hat Text.
-   LAYOUT: radar + key numbers first, then filters and the lead ledger, news triggers, trigger library, sources. */
-:root{--bg:#efe5dc;--bg2:rgba(255,255,255,.46);--line:rgba(96,64,44,.13);--ink:#2b211d;--mute:#8b7a70;--fin:#4f93a8;--hlt:#d9667a;--ind:#e8792e;--prt:#8b74d0;--hot:#ff7a2e;--glass:rgba(255,255,255,.42);--edge:rgba(255,255,255,.7);--shadow:0 20px 60px -24px rgba(120,70,40,.35)}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Inter",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Urbanist",system-ui,sans-serif;font-weight:400;letter-spacing:-.02em;margin:0;line-height:1.05;text-wrap:balance}
-a{color:inherit}button,select,input{font:inherit;color:inherit}
-.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
-
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css?v=7">
 </head>
 <body id="top">
-<style>
-.nav{position:sticky;top:0;z-index:40;background:rgba(244,234,226,.72);-webkit-backdrop-filter:blur(18px) saturate(150%);backdrop-filter:blur(18px) saturate(150%);border-bottom:1px solid rgba(255,255,255,.7)}
-.nav .in{max-width:1240px;margin:0 auto;padding:10px max(5vw,16px);display:flex;align-items:center;gap:18px}
-.brand{font:600 18px/1 "Urbanist";white-space:nowrap;display:flex;align-items:center;gap:8px;text-decoration:none}
-.brand i{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffd6b0,#ff7a2e 60%,#e85d10);box-shadow:0 0 12px rgba(255,122,46,.6)}
-.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
-.links::-webkit-scrollbar{display:none}
-.links a{flex:none;text-decoration:none;font-size:14.5px;padding:8px 12px;border-radius:999px;color:#5a4a42}
-.links a:hover{background:rgba(255,255,255,.7);color:var(--ink)}
-.howto{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:8px}
-.step{background:rgba(255,255,255,.5);-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);border:1px solid var(--edge);border-radius:22px;padding:16px 18px;box-shadow:var(--shadow)}
-.step b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#221b18;color:#fff;font:500 15px "Urbanist";margin-bottom:8px}
-.step h3{font:500 19px/1.25 "Urbanist";margin:0 0 4px}.step p{margin:0;font-size:14.5px;color:#6e5d54}
-.cta{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 20px}
-.cta .btn{min-height:50px;font-size:16px;padding-inline:22px;text-decoration:none;display:inline-flex;align-items:center}
-.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13.5px;color:var(--mute);margin:6px 0 10px}
-.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px;background:var(--d)}
-.sub{color:var(--mute);margin:8px 0 18px;max-width:70ch}
-.why b{color:var(--ink);font-weight:600}
-@media(max-width:760px){.howto{grid-template-columns:1fr}.nav .in{gap:10px}.brand span{display:none}}
-</style>
 <nav class="nav" aria-label="Розділи"><div class="in"><a class="brand" href="#top"><i></i><span>Signal Radar</span></a><div class="links">
-<a href="#top">Радар</a><a href="#tool">Пошук сигналів</a><a href="#leads">Ліди</a><a href="#news">Новини</a><a href="#events">Конференції</a><a href="#deadlines">Дедлайни</a><a href="#triggers">Тригери</a><a href="#sources">Джерела</a></div></div></nav>
+<a href="#top">Радар</a><a href="#watch">Мої компанії</a><a href="#tool">Пошук сигналів</a><a href="#leads">Ліди</a><a href="#news">Новини</a><a href="#deadlines">Дедлайни</a><a href="#triggers">Тригери</a><a href="#sources">Джерела</a></div></div></nav>
 
-<style>
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center}
-.kick{color:var(--mute);font-size:14px;margin-bottom:14px}
-h1{font-size:clamp(48px,7vw,84px);font-weight:300;letter-spacing:-.035em}
-.lede{font-size:18px;color:#6e5d54;max-width:46ch;margin:16px 0 26px}
-.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
-.kpi{background:var(--bg2);padding:14px 16px}
-.kpi b{display:block;font:300 clamp(30px,3.4vw,40px)/1.1 "Urbanist";white-space:nowrap}
-.kpi span{font-size:13px;color:var(--mute)}
-.upd{font-size:13px;color:var(--mute);margin-top:12px}
-.radar{position:relative;aspect-ratio:1;width:100%;max-width:620px;justify-self:center}
-.radar svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.sweep{transform-origin:50% 50%;animation:spin 6s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-.blip{cursor:pointer;transition:r .15s}
-.blip:hover{r:9}
-.tip{position:absolute;pointer-events:none;background:rgba(255,255,255,.75);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:13px;max-width:240px;opacity:0;transition:opacity .12s;z-index:2}
-@media(max-width:860px){.hero{grid-template-columns:1fr}.radar{max-width:520px}}
-</style>
 <header class="band"><div class="wrap hero">
   <div>
-    <div class="kick">CHI Software · відділ продажів · сигнали ринку</div>
+    <div class="kick">CHI Software · сигнали ринку</div>
     <h1>Signal Radar</h1>
     <p class="lead lede">Компанії, у яких саме зараз відкрилося вікно для продажу: відкликання ПЗ, кібервразливість, новий допуск FDA, раунд, зміна платформи, новий продукт, виграний тендер. Що ближче до центру — то гарячіше.</p>
-    <div class="cta"><a class="btn p" href="#tool">Перевірити компанію</a><a class="btn" href="#leads">Гарячі ліди</a><a class="btn" href="#events">Конференції 2027</a></div>
+    <div class="cta"><a class="btn p" href="#tool">Перевірити компанію</a><a class="btn" href="#leads">Гарячі ліди</a></div>
     <div class="kpis" id="kpis">
       <div class="kpi"><b>—</b><span>сигналів у базі</span></div><div class="kpi"><b>—</b><span>нових за 7 днів</span></div>
       <div class="kpi"><b>—</b><span>гарячих (80+)</span></div><div class="kpi"><b>—</b><span>джерел онлайн</span></div>
     </div>
     <div class="upd" id="upd">Завантажую дані…</div>
   </div>
-  <div class="scene"><span class="orb rose"></span><span class="orb sun"></span><span class="orb pearl"></span><span class="orb pearl s"></span><div class="radar" id="radar" aria-label="Радар сигналів за сегментами"><svg id="rsvg" viewBox="-310 -310 620 620" role="img"></svg><div class="tip" id="tip"></div></div></div>
+  <div class="scene"><div class="radar" id="radar" aria-label="Радар сигналів за сегментами"><svg id="rsvg" viewBox="-310 -310 620 620" role="img"></svg><div class="tip" id="tip"></div></div></div>
 </div></header>
 <section class="band" style="padding-top:0"><div class="wrap">
   <div class="howto">
@@ -93,44 +36,10 @@ h1{font-size:clamp(48px,7vw,84px);font-weight:300;letter-spacing:-.035em}
 </div></section>
 
 
-<style>
-.seg-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
-.tab{border:1px solid var(--line);background:var(--bg2);border-radius:10px;padding:12px 14px;text-align:left;cursor:pointer;min-height:64px}
-.tab b{display:block;font:400 26px/1.1 "Urbanist"}
-.tab span{font-size:13px;color:var(--mute)}
-.tab[aria-pressed=true]{border-color:var(--c,var(--ink));box-shadow:inset 0 0 0 1px var(--c,var(--ink))}
-.tab i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:6px}
-.ctl{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
-.ctl input,.ctl select{min-height:44px;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:16px}
-.ctl input{flex:1 1 240px}
-.btn{min-height:44px;border:1px solid var(--line);background:var(--bg2);border-radius:8px;padding:8px 14px;cursor:pointer;font-weight:600}
-.btn.p{background:#221b18;color:#fff;border-color:#221b18}
-@media(max-width:760px){.seg-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
-
-<style>
-.tool{background:transparent}
-.mtabs{display:flex;gap:6px;margin:18px 0 0;flex-wrap:wrap}
-.mtab{border:1px solid var(--line);border-bottom:0;background:var(--bg2);border-radius:10px 10px 0 0;padding:12px 18px;cursor:pointer;font-weight:600;min-height:48px}
-.mtab[aria-selected=true]{background:var(--bg);color:var(--hot)}
-.panel{background:var(--bg);border:1px solid var(--line);border-radius:0 12px 12px 12px;padding:clamp(16px,2.4vw,28px)}
-.frm{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.frm input[type=text],.frm input[type=search],.frm select{min-height:48px;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:8px 14px;font-size:16px}
-.frm .grow{flex:1 1 280px}
-.drop{display:inline-flex;align-items:center;gap:8px;min-height:48px;border:1px dashed var(--mute);border-radius:8px;padding:8px 14px;cursor:pointer}
-.drop input{position:absolute;opacity:0;width:1px;height:1px}
-.ck{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--bg2);border-radius:999px;padding:6px 12px;min-height:40px;cursor:pointer;font-size:14px}
-.ck input{accent-color:#2b211d;width:16px;height:16px}
-.grp{margin:12px 0}.grp>.m{margin-bottom:6px}
-.res{display:grid;gap:10px;margin-top:16px}
-.cr{background:var(--bg2);border:1px solid var(--line);border-left:4px solid var(--line);border-radius:10px;padding:14px 16px}
-.cr.has{border-left-color:var(--c,var(--hot))}
-.cn{font-weight:600;font-size:17px;margin-bottom:4px}
-.none{color:#7ee08a;font-size:15px}
-.sl{margin:6px 0 8px;padding-left:18px}.sl li{margin:6px 0;font-size:14.5px}
-.btn.sm{min-height:36px;padding:4px 12px;font-size:14px;margin-top:8px}
-.bad{color:var(--hlt)}
-</style>
+<section class="band" id="watch"><div class="wrap">
+  <div class="head"><h2>Мої компанії</h2><p class="sub">Компанії, за якими ви стежите. Нові сигнали з вашого останнього візиту позначені як «нове».</p></div>
+  <div id="watch-list" class="grid3"></div>
+</div></section>
 <section class="band tool" id="tool"><div class="wrap">
   <h2>Пошук сигналів</h2>
   <p class="sub">Перевірте свої компанії або дозвольте радару знайти нові за вашими фільтрами.</p>
@@ -200,69 +109,23 @@ h1{font-size:clamp(48px,7vw,84px);font-weight:300;letter-spacing:-.035em}
   </div>
 </div></section>
 
-<style>
-.ledger{border-top:1px solid var(--line)}
-.row{display:grid;grid-template-columns:70px minmax(0,1.2fr) minmax(0,2fr) 170px;gap:18px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}
-.sc{font:300 32px/1 "Urbanist";text-align:right;font-variant-numeric:tabular-nums}
-.sc small{display:block;height:5px;border-radius:3px;background:var(--line);margin-top:8px;position:relative;overflow:hidden}
-.sc small::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--w);background:var(--c)}
-.hot .sc{color:var(--hot)}
-.co{font-weight:600;font-size:17px;line-height:1.3}
-.m{font-size:13px;color:var(--mute)}
-.pill{display:inline-block;font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--c);color:var(--c);margin-right:6px;white-space:nowrap}
-.why{font-size:14px;color:#6e5d54;margin-top:4px}
-.acts{display:flex;flex-direction:column;gap:6px}
-.acts select{min-height:40px;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:6px 8px;font-size:15px}
-.mail{grid-column:1/-1;background:var(--glass);backdrop-filter:blur(20px);border:1px solid var(--line);border-left:4px solid var(--hot);border-radius:8px;padding:16px;white-space:pre-wrap;font-size:15px}
-.more{display:block;margin:18px auto 0}.more[hidden]{display:none}
-.empty{padding:40px 0;color:var(--mute);text-align:center}
-@media(max-width:760px){.row{grid-template-columns:54px minmax(0,1fr)}.row>.sig,.row>.acts{grid-column:2}.acts{flex-direction:row;flex-wrap:wrap}.sc{font-size:22px}}
-</style>
 <section class="band" style="padding-top:0"><div class="wrap">
-  <div class="legend"><span style="--d:#ff7a2e">80+ гарячий: писати зараз</span><span style="--d:#d9a88a">60–79 теплий: в план на тиждень</span><span style="--d:#cdbdb3">до 60: стежити</span></div>
+  <div class="legend"><span style="--d:#ff3b30">80+ гарячий: писати зараз</span><span style="--d:#ff9f0a">60–79 теплий: в план на тиждень</span><span style="--d:#c7c7cc">до 60: стежити</span></div>
   <div class="m" id="cnt" aria-live="polite"></div>
   <div class="ledger" id="ledger"><div class="empty">Завантажую…</div></div>
   <button class="btn more" id="more" hidden>Показати ще</button>
   <p class="m" style="margin-top:14px">Статуси зберігаються в цьому браузері. Лист складається за шаблоном: оффер і кейси сегмента з матриці CHI з дотриманням обмежень (без ISO 13485 / IEC 62304, TISAX і SAP; кейси Blackthorn AI позначені як партнерські).</p>
 </div></section>
 
-<style>
-.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
-.n{background:var(--bg2);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:10px;padding:14px 16px;text-decoration:none;display:block}
-.n b{font-weight:600;display:block;margin:6px 0}
-.n:hover{border-color:var(--c)}
-</style>
 <section class="band" id="news"><div class="wrap">
-  <h2 style="font-size:clamp(28px,3.4vw,40px)">Новини-тригери</h2>
-  <p class="m" style="margin:8px 0 18px">Свіжі публікації за запитами-тригерами. Звідси до лідів потрапляють компанії, що пройшли кваліфікацію.</p>
+  <h2>Новини-тригери</h2>
+  <p class="sub" style="margin-bottom:24px">Свіжі публікації за запитами-тригерами. Звідси до лідів потрапляють компанії, що пройшли кваліфікацію.</p>
   <div class="news" id="newsgrid"><div class="empty">Новини з’являться після першого автозбору.</div></div>
 </div></section>
 
-<style>
-.lib{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.col{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:18px}
-.col h3{font-size:22px;color:var(--c);margin-bottom:4px}
-.col .of{font-size:13px;color:var(--mute);margin-bottom:12px}
-.col ul{margin:0;padding-left:18px}.col li{margin:5px 0;font-size:14.5px}
-@media(max-width:980px){.lib{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.lib{grid-template-columns:1fr}}
-</style>
-<style>
-.evm{font:300 30px/1.1 "Urbanist";margin:26px 0 10px}
-.evc{display:grid;grid-template-columns:130px minmax(0,1fr) auto;gap:16px;align-items:start;background:rgba(255,255,255,.5);-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);border:1px solid var(--edge);border-radius:22px;padding:14px 18px;margin:8px 0;box-shadow:var(--shadow);position:relative;overflow:hidden}
-.evc::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:4px;border-radius:4px;background:var(--c)}
-.evd{font:400 20px/1.2 "Urbanist";white-space:nowrap}.evp{margin-top:6px;display:flex;flex-wrap:wrap;gap:6px}
-@media(max-width:700px){.evc{grid-template-columns:1fr}}
-</style>
-<section class="band" id="events"><div class="wrap">
-  <h2>Конференції 2027</h2>
-  <p class="m" style="margin:8px 0 14px">Календар подій і хто на них був у минулі роки: експоненти, спонсори, спікери. Учасник минулого року із сигналом зараз — найкращий кандидат на зустріч на наступній конференції.</p>
-  <div class="frm"><input type="search" class="grow" id="ev-q" placeholder="Конференція або місто" aria-label="Пошук конференції"><select id="ev-ind" aria-label="Індустрія"></select><label class="ck"><input type="checkbox" id="ev-goal"> лише з ціллю продажів</label><span class="m" id="ev-stat"></span></div>
-  <div id="ev-list"><div class="empty">Завантажую…</div></div>
-</div></section>
 <section class="band" id="deadlines"><div class="wrap">
   <h2>Календар дедлайнів</h2>
-  <p class="m" style="margin:8px 0 18px">Регуляторні дати, під які в компаній відкриваються бюджети. Привід написати за 6–12 місяців до дати.</p>
+  <p class="sub" style="margin-bottom:24px">Регуляторні дати, під які в компаній відкриваються бюджети. Привід написати за 6–12 місяців до дати.</p>
   <div class="dl">
     <div class="d" style="--c:var(--ind)"><span class="pill" style="--c:var(--ind)">Industrial · HealthTech</span><b>11.12.2027</b>Cyber Resilience Act: повне застосування. З 11.09.2026 уже діє обов’язкова звітність про вразливості.<div class="m">Оффер: Embedded & CRA review</div></div>
     <div class="d"><span class="pill" style="--c:var(--hlt)">HealthTech · AI</span><b>02.12.2027</b>EU AI Act: вимоги до автономних high-risk AI-систем (Annex III), перенесені Digital Omnibus.<div class="m">Оффер: валідаційний пакет AI, data governance</div></div>
@@ -275,98 +138,25 @@ h1{font-size:clamp(48px,7vw,84px);font-weight:300;letter-spacing:-.035em}
   </div>
 </div></section>
 <section class="band" id="triggers"><div class="wrap">
-  <h2 style="font-size:clamp(28px,3.4vw,40px)">Що ми відстежуємо</h2>
-  <p class="m" style="margin:8px 0 18px">Бібліотека тригерів за сегментами. Автозбір покриває офіційні API та новини, а щоденний розбір від Claude додає те, чого немає в API.</p>
+  <h2>Що ми відстежуємо</h2>
+  <p class="sub" style="margin-bottom:24px">Бібліотека тригерів за сегментами. Автозбір покриває офіційні API та новини, а щоденний розбір від Claude додає те, чого немає в API.</p>
   <div class="lib" id="lib"></div>
 </div></section>
 
-<style>
-table{width:100%;border-collapse:collapse;font-size:15px}
-th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}th{color:var(--mute);font-weight:500;font-size:13px}
-td.num{text-align:right;font-variant-numeric:tabular-nums}
-.ok{color:#7ee08a}.bad{color:var(--hlt)}
-footer{color:var(--mute);font-size:13px}
-@media(max-width:600px){table{font-size:13px}}
-</style>
 <section class="band" id="sources"><div class="wrap">
-  <h2 style="font-size:clamp(28px,3.4vw,40px);margin-bottom:16px">Джерела</h2>
+  <h2>Джерела</h2>
   <div style="overflow-x:auto"><table><thead><tr><th>Джерело</th><th>Що дає</th><th class="num">Знайдено</th><th class="num">Нових</th><th>Перевірка</th></tr></thead><tbody id="srcs"></tbody></table></div>
   <footer style="margin-top:28px">Signal Radar оновлюється через GitHub Actions кожні 4 години (openFDA, CISA, ClinicalTrials.gov, NIH RePORTER, SEC EDGAR, TED, Google News) і щоденним дослідженням від Claude. Усі дані — з публічних джерел; посилання на першоджерело є в кожному рядку.</footer>
 </div></section>
 
-<style>
-/* Glass & sand layer, after the Pinterest references: warm desert dusk, frosted panels, pearl spheres, orange glow. */
-html{background:#efe3d9}
-body{background:
-  radial-gradient(900px 600px at 82% 8%,rgba(255,196,214,.55),transparent 60%),
-  radial-gradient(800px 700px at 8% 30%,rgba(198,190,226,.55),transparent 62%),
-  radial-gradient(900px 700px at 70% 70%,rgba(255,170,110,.32),transparent 60%),
-  linear-gradient(180deg,#e7dde3 0%,#efe3d9 35%,#f2e6dc 70%,#ead9cb 100%);background-attachment:fixed;color:var(--ink)}
-@supports (-webkit-touch-callout:none){body{background-attachment:scroll}}
-.kpis{background:transparent;border:0;gap:12px;overflow:visible}
-.kpi,.tab,.panel,.cr,.col,.n,.mtab,.ledger,table{background:rgba(255,255,255,.5);-webkit-backdrop-filter:blur(22px) saturate(140%);backdrop-filter:blur(22px) saturate(140%);border:1px solid var(--edge);box-shadow:var(--shadow)}
-.kpi{border-radius:22px;padding:18px 20px}
-.tab{border-radius:22px}.tab[aria-pressed=true]{background:rgba(255,255,255,.78);box-shadow:inset 0 0 0 1.5px var(--c,var(--ink)),var(--shadow)}
-.panel{border-radius:0 28px 28px 28px}.mtab{border-radius:20px 20px 0 0;border:1px solid rgba(96,64,44,.12);border-bottom:0;box-shadow:none;background:rgba(255,255,255,.4)}.mtab[aria-selected=true]{background:rgba(255,255,255,.7);color:var(--ink)}
-.ledger{border-radius:28px;padding:4px 22px;border-top:1px solid var(--edge)}
-.row{border-bottom:1px solid rgba(120,80,60,.1)}.row:last-child{border-bottom:0}
-.cr,.col,.n{border-radius:24px}
-.cr{border-left:1px solid var(--edge);position:relative;overflow:hidden}.cr.has::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:4px;border-radius:4px;background:var(--c,var(--hot))}
-.n{border-top:1px solid var(--edge);position:relative}.n::before{content:"";position:absolute;inset:0 auto auto 18px;width:44px;height:4px;border-radius:0 0 4px 4px;background:var(--c)}
-table{border-radius:24px;overflow:hidden;border-collapse:separate;border-spacing:0}th,td{border-bottom:1px solid rgba(120,80,60,.1)}th:first-child,td:first-child{padding-left:20px}
-.btn{border-radius:999px;background:rgba(255,255,255,.72);border:1px solid rgba(96,64,44,.16);box-shadow:0 6px 18px -10px rgba(110,60,30,.35);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);font-weight:500;padding-inline:18px}
-.btn:hover{background:rgba(255,255,255,.85)}.btn.p:hover{background:#000}
-.ctl input,.ctl select,.frm input[type=text],.frm input[type=search],.frm select,.acts select{background:rgba(255,255,255,.72);border:1px solid rgba(96,64,44,.16);border-radius:999px;padding-inline:18px}
-.drop{border-radius:999px;border-color:rgba(120,80,60,.35);background:rgba(255,255,255,.35)}
-.ck{background:rgba(255,255,255,.62);border:1px solid rgba(96,64,44,.14)}
-.pill{background:rgba(255,255,255,.55)}
-.sc small{background:rgba(120,80,60,.12)}
-.hot .sc{color:var(--hot);text-shadow:0 0 18px rgba(255,122,46,.45)}
-.mail{border:1px solid var(--edge);border-left:4px solid var(--hot);border-radius:20px}
-.none{color:#4d8a5a}.ok{color:#4d8a5a}
-.kick{letter-spacing:.02em}
-h2{font-weight:300!important;font-size:clamp(32px,4vw,52px)!important}
-.col h3{font-weight:500}
-.scene{position:relative;width:100%;max-width:620px;justify-self:center}
-.orb{position:absolute;border-radius:50%;pointer-events:none;z-index:0}
-.orb.pearl{width:clamp(70px,8vw,110px);aspect-ratio:1;background:radial-gradient(circle at 34% 30%,#fff,#f1e4da 52%,#b99582 100%);box-shadow:0 30px 40px -20px rgba(110,60,30,.45);right:-2%;bottom:6%}
-.orb.pearl.s{width:clamp(36px,4vw,54px);left:2%;top:10%;right:auto;bottom:auto}
-.orb.sun{width:clamp(120px,15vw,200px);aspect-ratio:1;background:radial-gradient(circle at 40% 35%,#ffd6b0,#ff8a3d 55%,#ff6a1a);filter:blur(.3px);box-shadow:0 0 80px 10px rgba(255,138,61,.45);left:-4%;bottom:-6%;opacity:.9}
-.orb.rose{width:clamp(160px,20vw,280px);aspect-ratio:1;background:radial-gradient(circle,#ffd9e6,#f7b9cf 60%,rgba(247,185,207,0) 72%);right:-8%;top:-6%;opacity:.9}
-.radar{z-index:1;filter:drop-shadow(0 40px 50px rgba(120,70,40,.25))}
-.radar svg text{paint-order:stroke;stroke:rgba(255,255,255,.8);stroke-width:4px}
-@media(max-width:860px){.orb.sun{width:110px}.orb.rose{width:150px}}
-</style>
-
-<style>
-#card{position:fixed;inset:0;z-index:50;background:rgba(60,40,30,.28);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);display:flex;justify-content:flex-end}
-#card[hidden]{display:none}
-.cbox{width:min(640px,100%);height:100%;overflow-y:auto;background:rgba(250,244,239,.92);-webkit-backdrop-filter:blur(30px);backdrop-filter:blur(30px);border-left:1px solid var(--edge);padding:28px clamp(18px,3vw,36px) 48px;box-shadow:-30px 0 80px -30px rgba(110,60,30,.4)}
-.cbox h3{font-size:clamp(28px,3vw,38px)}.cbox h4{font:500 18px/1.2 "Urbanist";margin:24px 0 10px}
-.ch{display:flex;gap:14px;align-items:center;margin-top:8px}
-.logo{width:56px;height:56px;border-radius:18px;background:radial-gradient(circle at 34% 30%,#fff,#f1e4da 55%,#cfae9a);display:grid;place-items:center;flex:none;overflow:hidden;box-shadow:0 10px 24px -12px rgba(110,60,30,.5);font:500 24px "Urbanist"}
-.logo img{width:32px;height:32px;grid-area:1/1}.logo img+span{display:none}
-.fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.fld.wide{grid-column:1/-1}
-.fld{background:rgba(255,255,255,.6);border:1px solid var(--edge);border-radius:16px;padding:10px 12px;position:relative;font-size:14.5px;overflow-wrap:anywhere}
-.srcl{display:inline-block;font-size:11px;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:0 7px;margin-top:4px;white-space:nowrap}
-.desc{font-size:15px;line-height:1.6;background:rgba(255,255,255,.5);border-radius:16px;padding:12px 14px;margin:10px 0 0}
-.xbtn{position:sticky;top:0;float:right;width:44px;height:44px;border-radius:50%;border:1px solid var(--edge);background:rgba(255,255,255,.8);cursor:pointer;font-size:20px}
-.lnk{background:none;border:0;padding:0;font:inherit;font-weight:600;color:inherit;cursor:pointer;text-align:left;text-decoration:underline;text-decoration-color:rgba(43,33,29,.25);text-underline-offset:3px}
-.lnk:hover{text-decoration-color:var(--hot)}
-.cltab{font-size:14px;margin-top:12px}.cltab td,.cltab th{padding:8px}.nw{white-space:nowrap}
-.dl{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
-.dl .d{background:rgba(255,255,255,.5);-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);border:1px solid var(--edge);border-radius:22px;padding:16px;box-shadow:var(--shadow)}
-.dl .d b{font:300 28px/1.1 "Urbanist";display:block}.dl .d .past{color:var(--mute)}
-@media(max-width:600px){.fgrid{grid-template-columns:1fr}}
-</style>
 <div id="card" hidden role="dialog" aria-modal="true" aria-label="Картка компанії"><div class="cbox"><button class="xbtn" id="card-close" aria-label="Закрити">×</button><div id="card-body"></div></div></div>
 <script>
 {
 const SEGS={
- fintech:{n:"FinTech",c:"var(--fin)",hex:"#4f93a8",a:0},
- healthtech:{n:"HealthTech",c:"var(--hlt)",hex:"#d9667a",a:90},
- industrial:{n:"Industrial",c:"var(--ind)",hex:"#e8792e",a:180},
- partners:{n:"Партнери / аутстаф",c:"var(--prt)",hex:"#8b74d0",a:270}};
+ fintech:{n:"FinTech",c:"var(--fin)",hex:"#007aff",a:0},
+ healthtech:{n:"HealthTech",c:"var(--hlt)",hex:"#ff2d55",a:90},
+ industrial:{n:"Industrial",c:"var(--ind)",hex:"#ff9500",a:180},
+ partners:{n:"Партнери / аутстаф",c:"var(--prt)",hex:"#af52de",a:270}};
 const SIG={fda_recall:"Відкликання FDA через ПЗ",cyber:"Кібервразливість",fda_510k:"Новий 510(k)",trial:"Нове клін. дослідження",grant:"Грант NIH SBIR",funding:"Раунд / новий фонд",platform:"Зміна платформи",regulation:"Регуляторний дедлайн",product:"Запуск продукту",expansion:"Розширення виробництва",tender_win:"Виграв тендер",partner:"Зростання партнера",hiring:"Найм",leadership:"Зміна керівництва",ma:"M&A",none:"Нових сигналів немає",layoffs:"Скорочення",market_entry:"Вихід на новий ринок",ipo:"IPO / лістинг",warning:"Попередження регулятора",breach:"Витік / злам",outage:"Збій сервісу",award:"Великий контракт",office:"Новий офіс / хаб",ai_launch:"Запуск AI-ініціативи",sunset:"Закриття платформи вендора"};
 const ST={new:"Новий",qualified:"Кваліфіковано",contacted:"Написали",meeting:"Зустріч",skip:"Не наш"};
 const ICP={
@@ -395,15 +185,15 @@ function hash(s){let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))|0;ret
 
 function radar(){
   const svg=$("#rsvg"),R=290;
-  let g=`<defs><radialGradient id="rg" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#ffffff" stop-opacity=".85"/><stop offset=".6" stop-color="#f6e7dc" stop-opacity=".55"/><stop offset="1" stop-color="#e9cdbb" stop-opacity=".45"/></radialGradient><linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff7a2e" stop-opacity="0"/><stop offset="1" stop-color="#ff7a2e" stop-opacity=".28"/></linearGradient><radialGradient id="pearl" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#f3e6dd"/><stop offset="1" stop-color="#c9a996"/></radialGradient><radialGradient id="sun" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#ffd2a8"/><stop offset=".5" stop-color="#ff8a3d"/><stop offset="1" stop-color="#ff6a1a"/></radialGradient><filter id="glow" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="3"/></filter></defs>`;
-  g+=`<circle r="${R}" fill="url(#rg)" stroke="rgba(255,255,255,.9)" stroke-width="2"/>`;
+  let g=`<defs><radialGradient id="rg" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f2f2f5"/></radialGradient><linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#007aff" stop-opacity="0"/><stop offset="1" stop-color="#007aff" stop-opacity=".16"/></linearGradient><radialGradient id="pearl" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#f2f2f5"/><stop offset="1" stop-color="#c7c7cc"/></radialGradient><radialGradient id="sun" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#ff8a80"/><stop offset="1" stop-color="#ff3b30"/></radialGradient><filter id="glow" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="3"/></filter></defs>`;
+  g+=`<circle r="${R}" fill="url(#rg)" stroke="#d2d2d7" stroke-width="1"/>`;
   for(const r of[72,145,218])g+=`<circle r="${r}" fill="none" stroke="rgba(120,80,60,.16)" stroke-dasharray="2 6"/>`;
   for(const[k,s]of Object.entries(SEGS)){
     const a=(s.a-90)*Math.PI/180,a2=s.a*Math.PI/180;
-    g+=`<path d="M0 0 L${R*Math.cos(a)} ${R*Math.sin(a)} A${R} ${R} 0 0 1 ${R*Math.cos(a2)} ${R*Math.sin(a2)} Z" fill="${s.hex}" fill-opacity="${fSeg===k?.14:.05}"/>`;
+    g+=`<path d="M0 0 L${R*Math.cos(a)} ${R*Math.sin(a)} A${R} ${R} 0 0 1 ${R*Math.cos(a2)} ${R*Math.sin(a2)} Z" fill="${s.hex}" fill-opacity="${fSeg===k?.10:.035}"/>`;
     g+=`<line x1="0" y1="0" x2="${R*Math.cos(a)}" y2="${R*Math.sin(a)}" stroke="rgba(120,80,60,.14)"/>`;
     const m=(s.a-45)*Math.PI/180;
-    g+=`<text x="${(R+4)*Math.cos(m)}" y="${(R+4)*Math.sin(m)}" fill="${s.hex}" font-size="16" font-weight="500" font-family="Urbanist" text-anchor="${Math.cos(m)>0?"start":"end"}" dominant-baseline="middle">${esc(s.n.split(" ")[0])}</text>`;
+    g+=`<text x="${(R+4)*Math.cos(m)}" y="${(R+4)*Math.sin(m)}" fill="${s.hex}" font-size="14" font-weight="600" font-family="-apple-system,Inter,sans-serif" text-anchor="${Math.cos(m)>0?"start":"end"}" dominant-baseline="middle">${esc(s.n.split(" ")[0])}</text>`;
   }
   g+=`<g class="sweep"><path d="M0 0 L${R} 0 A${R} ${R} 0 0 0 ${R*Math.cos(-.5)} ${R*Math.sin(-.5)} Z" fill="url(#sw)"/></g>`;
   const top=leads.filter(l=>!l.news).sort((a,b)=>b.score-a.score).slice(0,140);
@@ -412,7 +202,7 @@ function radar(){
     const h=hash(l.id),ang=(s.a-90+6+(h%78))*Math.PI/180,rad=Math.max(14,Math.min(R-12,18+(100-l.score)/100*(R-30)+((h>>7)%41-20)));
     const hot=l.score>=80;
     const cx=(rad*Math.cos(ang)).toFixed(1),cy=(rad*Math.sin(ang)).toFixed(1),dim=fSeg&&fSeg!==l.seg?.18:.95;
-    if(hot)g+=`<circle cx="${cx}" cy="${cy}" r="9" fill="#ff7a2e" opacity="${dim*.45}" filter="url(#glow)"/>`;
+    if(hot)g+=`<circle cx="${cx}" cy="${cy}" r="9" fill="#ff3b30" opacity="${dim*.35}" filter="url(#glow)"/>`;
     g+=`<circle class="blip" data-id="${esc(l.id)}" cx="${cx}" cy="${cy}" r="${hot?6:4.2}" fill="${hot?"url(#sun)":s.hex}" fill-opacity="${dim}" stroke="rgba(255,255,255,.85)" stroke-width="${hot?1.2:.8}"/>`;
   }
   g+=`<circle r="16" fill="url(#pearl)" stroke="#fff"/>`;
@@ -441,15 +231,16 @@ function mail(l){
 }
 function ledger(){
   const v=filtered();
+  const cnt={};for(const l of leads)if(!l.news&&l.company){const k=l.company.toLowerCase();cnt[k]=(cnt[k]||0)+1}
   $("#cnt").textContent=`Показано ${Math.min(v.length,shown)} з ${v.length}`;
   if(!v.length){$("#ledger").innerHTML=`<div class="empty">${leads.length?"Під ці фільтри нічого немає.":"Дані завантажуються…"}</div>`;$("#more").hidden=true;return}
   $("#ledger").innerHTML=v.slice(0,shown).map(l=>{
     const s=SEGS[l.seg]||SEGS.partners,u=safe(l.url),st=status[l.id]||"new";
     return `<div class="row${l.score>=80?" hot":""}" id="L-${esc(hash(l.id))}" style="--c:${s.c}">
      <div class="sc">${l.score}<small style="--w:${l.score}%"></small></div>
-     <div><div class="co">${l.company?`<button class="lnk" data-card="${esc(l.company)}">${esc(l.company)}</button>`:"—"}</div><div class="m"><span class="pill">${esc(s.n)}</span>${esc(l.icp||"")}${l.country?" · "+esc(l.country):""}${l.size?" · "+esc(l.size):""}</div></div>
+     <div><div class="co">${l.company?`<button class="lnk" data-card="${esc(l.company)}">${esc(l.company)}</button>`:"—"}${l.company&&cnt[l.company.toLowerCase()]>1?`<span class="multi">${cnt[l.company.toLowerCase()]} сигнали</span>`:""}</div><div class="m"><span class="pill">${esc(s.n)}</span>${esc(l.icp||"")}${l.country?" · "+esc(l.country):""}${l.size?" · "+esc(l.size):""}</div></div>
      <div class="sig"><b>${esc(SIG[l.signal]||l.signal)}</b> <span class="m">· ${esc(l.date)}${l.auto?" · авто":""}</span><div>${esc(l.detail)}</div>${l.angle?`<div class="why"><b>Чому зараз:</b> ${esc(l.angle)}</div>`:""}${u?`<a class="m" href="${esc(u)}" target="_blank" rel="noopener">Першоджерело ↗</a>`:""}</div>
-     <div class="acts"><select data-st="${esc(l.id)}" aria-label="Статус">${Object.entries(ST).map(([k,t])=>`<option value="${k}"${k===st?" selected":""}>${t}</option>`).join("")}</select><button class="btn" data-mail="${esc(l.id)}">${openMail===l.id?"Сховати лист":"Лист"}</button></div>
+     <div class="acts"><select data-st="${esc(l.id)}" aria-label="Статус">${Object.entries(ST).map(([k,t])=>`<option value="${k}"${k===st?" selected":""}>${t}</option>`).join("")}</select><button class="btn" data-mail="${esc(l.id)}">${openMail===l.id?"Сховати лист":"Лист"}</button>${l.company?`<button class="star" data-watch="${esc(l.company)}" aria-pressed="${window.SRW&&SRW.has(l.company)?"true":"false"}">${window.SRW&&SRW.has(l.company)?"Відстежується":"Стежити"}</button>`:""}</div>
      ${openMail===l.id?`<div class="mail">${esc(mail(l))}\n<button class="btn p" data-copy="${esc(l.id)}">Копіювати лист</button></div>`:""}
     </div>`}).join("");
   $("#more").hidden=v.length<=shown;
@@ -460,7 +251,7 @@ function newsGrid(){
   $("#newsgrid").innerHTML=n.map(x=>{const s=SEGS[x.seg]||SEGS.partners,u=safe(x.url);
     return `<a class="n" style="--c:${s.c}" href="${esc(u)}" target="_blank" rel="noopener"><span class="pill">${esc(s.n)}</span><span class="m">${esc(SIG[x.signal]||x.signal)} · ${esc(x.date)}</span><b>${esc(x.detail)}</b><span class="m">${esc(x.source==="news"?(new URL(u||"https://x.invalid")).hostname:"")}</span></a>`}).join("");
 }
-const DESC={"openFDA recalls":"Відкликання медвиробів через ПЗ і кібер","openFDA 510(k)":"Нові допуски програмних і AI-пристроїв","CISA ICS":"Вразливості прошивок: медицина і промисловість","ClinicalTrials.gov":"Нові дослідження пристроїв і AI від індустрії","NIH SBIR":"Гранти малим компаніям на розробку","SEC Form D":"Свіжі раунди та нові венчурні фонди (США)","TED awards":"Переможці держконтрактів ЄС на IT (партнери)","Google News":"Новини за 28 запитами-тригерами","Clutch partners":"Зростання і завантаження партнерів пріоритету A з Clutch"};
+const DESC={"openFDA recalls":"Відкликання медвиробів через ПЗ і кібер","openFDA 510(k)":"Нові допуски програмних і AI-пристроїв","CISA ICS":"Вразливості прошивок: медицина і промисловість","ClinicalTrials.gov":"Нові дослідження пристроїв і AI від індустрії","NIH SBIR":"Гранти малим компаніям на розробку","SEC Form D":"Свіжі раунди та нові венчурні фонди (США)","TED awards":"Переможці держконтрактів ЄС на IT (партнери)","Google News":"Новини за 28 запитами-тригерами","Clutch partners":"Зростання і завантаження партнерів пріоритету A з Clutch","Вакансії компаній":"Відкриті інженерні вакансії компаній з радара (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, Personio)"};
 function sources(auto,cur){
   const s=auto.sources||{};let ok=0;
   const rows=Object.keys(DESC).map(k=>{const v=s[k];if(v&&v.ok)ok++;
@@ -471,7 +262,7 @@ function sources(auto,cur){
   $("#upd").textContent=`Автозбір: ${auto.updated||"ще не запускався"} · дослідження: ${cur.updated||"—"}`;
 }
 function all(){radar();kpis();tabs();ledger();newsGrid()}
-window.SR={get leads(){return leads},SIG,SEGS,ICP};
+window.SR={get leads(){return leads},SIG,SEGS,ICP,rerender:()=>ledger()};
 
 document.addEventListener("click",e=>{
   const t=e.target.closest("button,.blip");if(!t)return;
@@ -517,6 +308,7 @@ all();
 </script>
 <script src="check.js"></script>
 <script src="card.js"></script>
-<script src="events.js"></script>
+<script src="extras.js"></script>
+
 </body>
 </html>

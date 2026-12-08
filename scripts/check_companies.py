@@ -7,6 +7,7 @@ and prints a Markdown summary for the issue comment."""
 import json, os, re, sys, time, urllib.parse, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import collect as C
+import sources_extra as X
 
 ROOT = C.ROOT
 LABEL = {"funding": "Раунд", "ma": "M&A", "leadership": "Зміна керівництва", "fda_recall": "Відкликання", "cyber": "Інцидент / вразливість",
@@ -83,6 +84,20 @@ def check(name, days):
                         "text": f"{nct}: {p.get('identificationModule', {}).get('briefTitle', '')}", "url": f"https://clinicaltrials.gov/study/{nct}", "src": "ClinicalTrials.gov"})
     except Exception as e:
         errs.append(f"ClinicalTrials.gov: {e}")
+    try:
+        j = X.ats_jobs(name)
+        if j:
+            sig.append({"type": "hiring", "label": "Найм", "date": C.TODAY.isoformat(), "text": X.hiring_text(j), "url": j["url"], "src": f"Кар'єрна сторінка ({j['ats']})"})
+    except Exception as e:
+        errs.append(f"Вакансії: {e}")
+    try:
+        nws = X.site_news(name)
+        if nws:
+            for h in nws["headlines"][:4]:
+                t = C.classify(h)
+                sig.append({"type": t if t != "news" else "news", "label": LABEL.get(t, "Новина на сайті компанії"), "date": C.TODAY.isoformat(), "text": h, "url": nws["page"], "src": "Сайт компанії"})
+    except Exception as e:
+        errs.append(f"Сайт компанії: {e}")
     uniq, seen = [], set()
     for s in sorted(sig, key=lambda x: str(x.get("date")), reverse=True):
         k = (s["type"], str(s["text"])[:50].lower())

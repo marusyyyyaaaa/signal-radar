@@ -113,6 +113,16 @@ async function wikidata(name) {
     wiki: ent.sitelinks?.enwiki ? "https://en.wikipedia.org/wiki/" + encodeURIComponent(ent.sitelinks.enwiki.title.replace(/ /g, "_")) : "",
     url: "https://www.wikidata.org/wiki/" + ent.id};
 }
+async function gleif(name) {
+  try {
+    const j = await (await fetch("https://api.gleif.org/api/v1/lei-records?" + new URLSearchParams({"filter[fulltext]": name, "page[size]": "3"}))).json();
+    const n = norm(name), rec = (j.data || []).find(r => norm(r.attributes?.entity?.legalName?.name).startsWith(n.split(" ")[0])) ;
+    if (!rec) return null;
+    const e = rec.attributes.entity, a = e.headquartersAddress || e.legalAddress || {};
+    return {legal: e.legalName?.name, lei: rec.attributes.lei, status: e.status, form: e.legalForm?.other || "",
+      address: [...(a.addressLines || []), a.city, a.postalCode, a.country].filter(Boolean).join(", "), url: "https://search.gleif.org/#/record/" + rec.attributes.lei};
+  } catch (e) { return null; }
+}
 async function fdaFirm(name) {
   try {
     const q = encodeURIComponent('"' + name.replace(/"/g, "") + '"');
@@ -133,7 +143,7 @@ const signalsFor = name => {
   const seen = new Set();
   return out.filter(x => { const k = String(x.text).toLowerCase().slice(0, 60); if (seen.has(k)) return false; seen.add(k); return true; }).sort((a, b) => String(b.date).localeCompare(String(a.date)));
 };
-const sourceName = s => ({openfda: "openFDA", cisa: "CISA", ctgov: "ClinicalTrials.gov", nih: "NIH RePORTER", sec: "SEC EDGAR", ted: "TED (ЄС)", news: "Google News", research: "Дослідження Claude"}[s] || s || "");
+const sourceName = s => ({openfda: "openFDA", cisa: "CISA", ctgov: "ClinicalTrials.gov", nih: "NIH RePORTER", sec: "SEC EDGAR", ted: "TED (ЄС)", news: "Google News", research: "Дослідження Claude", careers: "Кар’єрна сторінка", clutch: "Google News (партнер Clutch)"}[s] || s || "");
 const field = (label, value, src, href) => value ? `<div class="fld${String(value).length > 60 ? " wide" : ""}"><div class="m">${esc(label)}</div><div>${href && safe(href) ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(value)}</a>` : esc(value)}</div><span class="srcl">${esc(src)}</span></div>` : "";
 let cardName = "";
 async function openCard(name, site) {
@@ -146,11 +156,11 @@ async function openCard(name, site) {
     <h4>Профіль компанії</h4><div class="fgrid" id="card-prof"><div class="m">Збираю дані: база радара, Clutch, Wikidata, openFDA…</div></div>
     <div id="card-desc"></div>
     <h4>Сигнали <span class="m">(${sigs.length})</span></h4><div id="card-sigs">${sigList(sigs)}</div>
-    <h4>Конференції</h4><div id="card-ev"><p class="m">Шукаю в каталогах конференцій…</p></div>
+
     ${top.why ? `<h4>Кут заходу</h4><p class="why">${esc(top.why)}</p>` : ""}
     <div class="frm" style="margin-top:16px"><button class="btn p" id="card-check">Перевірити сигнали зараз</button><button class="btn" id="card-srv">Новини на сервері</button><button class="btn" id="card-deep">Глибокий розбір від Claude</button></div>`;
-  (window.SREvents ? window.SREvents.eventsFor(name) : Promise.resolve([])).then(ev => { if (cardName === name) $("#card-ev").innerHTML = ev.length ? sigList(ev) : `<p class="m">У зібраних каталогах конференцій компанії немає.</p>`; });
   const prof = [], add = (...a) => prof.push(field(...a));
+  if (window.SRX) try { window.SRX.enhance(name, sigs, top); } catch (e) {}
   const C2 = window.SRcheck || {}, nn = norm(name);
   const prof0 = [...window.SR.leads, ...(C2.research || [])].find(l => norm(l.company) === nn && (l.site || l.employees || l.hq || l.about));
   if (prof0) { add("Сайт", prof0.site, "Дослідження Claude", prof0.site && !/^https?:/.test(prof0.site) ? "https://" + prof0.site : prof0.site); add("Працівників", prof0.employees, "Дослідження Claude");
@@ -168,7 +178,7 @@ async function openCard(name, site) {
       desc = `<p class="desc">${esc(d.tagline)}${d.tagline ? "<br>" : ""}${esc(d.description)} <span class="srcl">Clutch</span></p>`;
     } } catch (e) {}
   }
-  const [wd, fda] = await Promise.all([wikidata(name).catch(() => null), (top.seg === "healthtech" || sigs.some(s => /FDA|510/.test(s.label))) ? fdaFirm(name) : null]);
+  const [wd, fda, lei] = await Promise.all([wikidata(name).catch(() => null), (top.seg === "healthtech" || sigs.some(s => /FDA|510/.test(s.label))) ? fdaFirm(name) : null, gleif(name)]);
   if (wd) {
     if (!cl && wd.site) add("Сайт", wd.site.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""), "Wikidata", wd.site);
     add("Працівників", wd.employees ? Number(wd.employees).toLocaleString("ru") : "", "Wikidata"); add("Штаб-квартира", wd.hq, "Wikidata");
@@ -178,6 +188,7 @@ async function openCard(name, site) {
     if (wd.site && !dom) { const d2 = wd.site.replace(/^https?:\/\/(www\.)?/, "").split("/")[0]; $(".logo").insertAdjacentHTML("afterbegin", `<img alt="" src="https://icons.duckduckgo.com/ip3/${esc(d2)}.ico" onerror="this.remove()">`); }
   }
   if (fda) { add("Адреса реєстрації FDA", fda.address, "openFDA"); add("FDA registration", fda.reg, "openFDA"); }
+  if (lei) { add("Юридична назва", lei.legal, "GLEIF (реєстр LEI)", lei.url); add("Юридична адреса / HQ", lei.address, "GLEIF (реєстр LEI)"); add("Статус юрособи", lei.status === "ACTIVE" ? "активна" : lei.status, "GLEIF (реєстр LEI)"); }
   if (cardName !== name) return;
   $("#card-prof").innerHTML = prof.join("") || `<div class="m">Відкритих даних про компанію не знайшлося. Натисніть «Глибокий розбір від Claude», щоб зібрати профіль вручну.</div>`;
   $("#card-desc").innerHTML = desc;

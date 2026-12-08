@@ -92,6 +92,11 @@ async function checkOne(name, days, srcs) {
     jobs.push(fda("510k", "applicant:" + fq(name), days).then(rs => rs.forEach(r => out.push({type: "fda_510k", label: "Новий 510(k)", date: String(r.decision_date || ""), text: `${r.k_number}: ${r.device_name}`, url: `https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=${r.k_number}`, src: "openFDA"}))).catch(e => errs.push("openFDA 510(k): " + e.message)));
   }
   if (srcs.ct) jobs.push(ctgov({"query.spons": name, "filter.advanced": `AREA[StudyFirstPostDate]RANGE[${cutoff},MAX]`}).then(rs => rs.map(ctRow).filter(r => match(r.sponsor)).forEach(r => out.push({type: "trial", label: "Нове клін. дослідження", date: r.date, text: `${r.nct}: ${r.title}`, url: `https://clinicaltrials.gov/study/${r.nct}`, src: "ClinicalTrials.gov"}))).catch(e => errs.push("ClinicalTrials.gov: " + e.message)));
+  if (srcs.news !== undefined) jobs.push(fetch("https://hn.algolia.com/api/v1/search_by_date?" + new URLSearchParams({query: `"${name.replace(/"/g, "")}"`, tags: "story", hitsPerPage: "30", numericFilters: "created_at_i>" + Math.floor(daysBack(days).getTime() / 1000)})).then(r => r.json()).then(j => {
+    const key = (norm(name).split(" ")[0] || "").toLowerCase();
+    for (const h of j.hits || []) { const t = h.title || ""; if (!key || !t.toLowerCase().includes(key)) continue; const [type, label] = classify(t); if (type === "news") continue;
+      out.push({type, label, date: String(h.created_at || "").slice(0, 10), text: t, url: h.url && h.url.startsWith("https://") ? h.url : "https://news.ycombinator.com/item?id=" + h.objectID, src: "Hacker News"}); }
+  }).catch(() => {}));
   if (srcs.news && gdeltDown) errs.push("Новини: браузер не має доступу до новинного API — натисніть «Новини на сервері»");
   if (srcs.news && !gdeltDown) jobs.push(gdelt(`"${name.replace(/"/g, "")}"`, Math.min(days, 90), 30).then(as => {
     const seen = new Set();
