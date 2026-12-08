@@ -1,0 +1,292 @@
+{
+ "event": "latitude59",
+ "year": 2026,
+ "participants": [
+  {
+   "company": "Latitude59",
+   "role": "speaker",
+   "booth": "",
+   "country": "EE",
+   "name": "Liisi Org",
+   "title": "CEO",
+   "talk": "Opening speech",
+   "manual": true
+  },
+  {
+   "company": "Government of Canada",
+   "role": "speaker",
+   "booth": "",
+   "country": "CA",
+   "name": "Anita Anand",
+   "title": "Minister of Foreign Affairs",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "GFTN Japan",
+   "role": "speaker",
+   "booth": "",
+   "country": "JP",
+   "name": "Takeshi Kito",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Bolt",
+   "role": "speaker",
+   "booth": "",
+   "country": "EE",
+   "name": "Triin Toimetaja",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Wolt",
+   "role": "speaker",
+   "booth": "",
+   "country": "FI",
+   "name": "Irina Kuzina",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Government of Estonia",
+   "role": "speaker",
+   "booth": "",
+   "country": "EE",
+   "name": "Keit Kasemets",
+   "title": "State Secretary",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Estonian AI",
+   "role": "speaker",
+   "booth": "",
+   "country": "EE",
+   "name": "Kirke Maar",
+   "title": "CEO",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Pactum",
+   "role": "speaker",
+   "booth": "",
+   "country": "EE",
+   "name": "Kaspar Korjus",
+   "title": "Co-founder",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Latitude59",
+   "role": "speaker",
+   "booth": "",
+   "country": "EE",
+   "name": "Krista Meinarde",
+   "title": "Head of Startup and Investor Relations",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "EstBAN",
+   "role": "investor",
+   "booth": "",
+   "country": "EE",
+   "name": "Jana Budkovskaja",
+   "title": "Board member (partner at BSV Ventures)",
+   "talk": "Lead investor",
+   "manual": true
+  },
+  {
+   "company": "EstBAN",
+   "role": "investor",
+   "booth": "",
+   "country": "EE",
+   "name": "David Clark",
+   "title": "Lead investor",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "LatBAN",
+   "role": "investor",
+   "booth": "",
+   "country": "LV",
+   "name": "Emīls Kraģis",
+   "title": "Managing Director",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "FIRSTPICK",
+   "role": "investor",
+   "booth": "",
+   "country": "LT",
+   "name": "Andra Bagdonaite",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "FiBAN",
+   "role": "investor",
+   "booth": "",
+   "country": "FI",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Granarium Technologies",
+   "role": "startup",
+   "booth": "",
+   "country": "FI",
+   "name": "",
+   "title": "",
+   "talk": "Pitch winner, up to €200k; supercapacitors",
+   "manual": true
+  },
+  {
+   "company": "DogBase",
+   "role": "startup",
+   "booth": "",
+   "country": "EE",
+   "name": "",
+   "title": "",
+   "talk": "Pitch winner, up to €100k; AI dog-training platform",
+   "manual": true
+  },
+  {
+   "company": "Backoffice",
+   "role": "startup",
+   "booth": "",
+   "country": "LT",
+   "name": "",
+   "title": "",
+   "talk": "Pitch winner, €150k from FIRSTPICK; restaurant workforce mgmt",
+   "manual": true
+  },
+  {
+   "company": "Callsy AI",
+   "role": "startup",
+   "booth": "",
+   "country": "LT",
+   "name": "",
+   "title": "",
+   "talk": "Finalist; AI workforce agents",
+   "manual": true
+  },
+  {
+   "company": "FleetFox",
+   "role": "startup",
+   "booth": "",
+   "country": "EE",
+   "name": "",
+   "title": "",
+   "talk": "Finalist; fleet management",
+   "manual": true
+  },
+  {
+   "company": "Getpin",
+   "role": "startup",
+   "booth": "",
+   "country": "EE",
+   "name": "",
+   "title": "",
+   "talk": "Finalist; AI-discovery for local businesses",
+   "manual": true
+  },
+  {
+   "company": "FPV Battleground",
+   "role": "startup",
+   "booth": "",
+   "country": "UA",
+   "name": "",
+   "title": "",
+   "talk": "Finalist; FPV drone simulator",
+   "manual": true
+  },
+  {
+   "company": "SEB",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Podcast Stage",
+   "manual": true
+  },
+  {
+   "company": "Practica Capital",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Baltic Funding Report",
+   "manual": true
+  },
+  {
+   "company": "TalentHub",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Knowzilla",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Widen Legal",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Amazon Web Services",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Google Cloud",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  }
+ ],
+ "sources": [
+  "https://latitude59.ee/latitude59-2026/",
+  "https://latitude59.ee/?p=28455",
+  "https://latitude59.ee/?p=28637"
+ ],
+ "updated": "2026-12-08 07:00 Madrid"
+}

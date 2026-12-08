@@ -1,0 +1,814 @@
+{
+ "event": "leap",
+ "year": 2026,
+ "participants": [
+  {
+   "company": "Future Strategy Group",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Mitchell Price",
+   "title": "Director",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Aston Martin Aramco Formula One Team",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Matt Roberts",
+   "title": "Business Consultant, Research & Insight",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Findexable",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Simon Hardie",
+   "title": "Founder & CEO",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "The Digit Group (TDG)",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Paul Doherty",
+   "title": "President and CEO / Co-founder",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Plant-for-the-Planet",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Sagar Aryal",
+   "title": "CTO",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "SailGP",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Melissa Lawton",
+   "title": "Chief Content Officer",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Rematch Live",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Richard Ayers",
+   "title": "Founder",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "319 Capital",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Bohumil Vosalik",
+   "title": "Founder and CIO",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Digital Digest",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Racha Ghamlouch",
+   "title": "Co-Founder",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "DO Architecture Group",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Omar Degan",
+   "title": "Principal",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Salboheds",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Patrick Hamilton Walsh",
+   "title": "Chief Innovation Officer",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Case Western Reserve University",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Jared Bendis",
+   "title": "Creative New Media Officer",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Nectar Social",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Misbah Uraizee",
+   "title": "Cofounder & CEO",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Phase IV Ventures",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Anil Cheriyan",
+   "title": "Founder, Advisor",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Google for Startups",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Laurie Fuller",
+   "title": "Business Mentor",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Birmingham City University",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Faisal Saeed",
+   "title": "Associate Professor",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Ritual",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Atif Rafiq",
+   "title": "CEO & Co-founder",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Roblox",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Mohamed El Sheakh",
+   "title": "General Manager, Middle East, North Africa, Turkiye",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Tottenham Hotspur FC",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Rob Pickering",
+   "title": "Chief Technology Officer",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "BT Group",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Julian Tan",
+   "title": "Director of Corporate Strategy",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "PwC Middle East",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Yasmeen Dabbagh",
+   "title": "Manager",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "stc",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Ali Albassam",
+   "title": "GM - Commercial Fixed Services",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "In Time Tec Arabia",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Waleed Bin Khanfoor",
+   "title": "MD",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Royal Commission for AlUla",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Noorihan Deraz",
+   "title": "Strategy and Planning Manager, AlUla Manara",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Saudi Space Agency",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Meshal Al-Shaibani",
+   "title": "General Manager of Space Sciences & Research",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "King Abdulaziz City for Science and Technology",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Dr. Majid Albahkali",
+   "title": "General Manager of Earth and Space Science Institute",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "KaarTech",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Shahinsha Abdul Basheer",
+   "title": "CEO - MENA",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "KaarTech",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Ratnakumar Nagarajan",
+   "title": "CAIO",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "SITE",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Ahmad Alzughaibi",
+   "title": "Senior Director, Cloud Development",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Abdullah Albrahim",
+   "title": "Chief Shared Services Officer, Principal Buyer",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Saudi Athletes Committee",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Lama Alfozan",
+   "title": "Vice President",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Google",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Mohamed Salama",
+   "title": "Android Enablement Lead",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "UNDP",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Elfatih Abdelraheem",
+   "title": "Regional Health and Development Advisor",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Savola World Foundation",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Bandar Arab",
+   "title": "Executive Director",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "NanoPalm",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Ahmed AlTammar",
+   "title": "Investor Relations Manager",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "UiPath",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Sara Al-Alsheikh",
+   "title": "Regional Vice President & Managing Director",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "NanoPalm",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Dr. Haidar AlMubarak",
+   "title": "CIO",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Luma AI",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Jason Day",
+   "title": "Head of EMEA",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "SparkLabs Saudi Arabia",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Ivan Grlic",
+   "title": "Co-Founder & Managing Partner",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Aone",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Shaee Almutiri",
+   "title": "Co-Founder & Chief Executive Officer",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "MCIT Saudi Arabia",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Abdullah Alswaha",
+   "title": "Minister of Communications and Information Technology",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "AMD",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Lisa Su",
+   "title": "Chair and CEO",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Cisco",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Chuck Robbins",
+   "title": "Chair and CEO",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "HUMAIN",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Tareq Amin",
+   "title": "CEO",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "LaLiga",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Javier Tebas",
+   "title": "President",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "STV",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Mazin Alzaidi",
+   "title": "General Partner",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Public Investment Fund",
+   "role": "investor",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "General Atlantic",
+   "role": "investor",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "HUMAIN",
+   "role": "investor",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Aramco Ventures",
+   "role": "investor",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Merak Capital",
+   "role": "investor",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Impact46",
+   "role": "investor",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "500 Global",
+   "role": "investor",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Sanabil Investments",
+   "role": "investor",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Raed Ventures",
+   "role": "investor",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "J.P. Morgan",
+   "role": "investor",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "STV",
+   "role": "investor",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Gobi Partners",
+   "role": "investor",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Morgan Stanley",
+   "role": "investor",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "MSA Capital",
+   "role": "investor",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Think AI",
+   "role": "startup",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Rocket Fuel 2026 top-100",
+   "manual": true
+  },
+  {
+   "company": "Zinki AI",
+   "role": "startup",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Rocket Fuel 2026 top-100",
+   "manual": true
+  },
+  {
+   "company": "Annot8",
+   "role": "startup",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Rocket Fuel 2026 top-100",
+   "manual": true
+  },
+  {
+   "company": "EleeN",
+   "role": "startup",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Rocket Fuel 2026 top-100",
+   "manual": true
+  },
+  {
+   "company": "Uvera",
+   "role": "startup",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Rocket Fuel 2026 top-100",
+   "manual": true
+  },
+  {
+   "company": "RightNowAI",
+   "role": "startup",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Rocket Fuel 2026 top-100",
+   "manual": true
+  },
+  {
+   "company": "DuoKey",
+   "role": "startup",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Rocket Fuel 2026 top-100",
+   "manual": true
+  },
+  {
+   "company": "AtomicaAI",
+   "role": "startup",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Rocket Fuel 2026 top-100",
+   "manual": true
+  },
+  {
+   "company": "Waspito",
+   "role": "startup",
+   "booth": "",
+   "country": "CM",
+   "name": "",
+   "title": "",
+   "talk": "Rocket Fuel 2026: Grand LEAP Award (telemedicine)",
+   "manual": true
+  },
+  {
+   "company": "Carevision",
+   "role": "startup",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Rocket Fuel 2026: LEAP Landing Award (AI health screening)",
+   "manual": true
+  },
+  {
+   "company": "SARsatX",
+   "role": "startup",
+   "booth": "",
+   "country": "SA",
+   "name": "",
+   "title": "",
+   "talk": "Rocket Fuel 2026: Into New Worlds Award (spacetech)",
+   "manual": true
+  },
+  {
+   "company": "Ferveret",
+   "role": "startup",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Rocket Fuel 2026: Scaling Star Award (data-centre cooling)",
+   "manual": true
+  },
+  {
+   "company": "Melt Water",
+   "role": "startup",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Rocket Fuel 2026: Tech for Humanity Award",
+   "manual": true
+  },
+  {
+   "company": "Imagine Devices",
+   "role": "startup",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Rocket Fuel 2026: Shooting Star Award (neonatal/paediatric ICU devices)",
+   "manual": true
+  },
+  {
+   "company": "Kanz",
+   "role": "startup",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Rocket Fuel 2026: Founder Award (AI talent platform)",
+   "manual": true
+  },
+  {
+   "company": "Unitree",
+   "role": "exhibitor",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Robot demos",
+   "manual": true
+  },
+  {
+   "company": "AGIBOT",
+   "role": "exhibitor",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "A2 Ultra humanoid robot",
+   "manual": true
+  },
+  {
+   "company": "COGNIXION",
+   "role": "exhibitor",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Brain-signal device control",
+   "manual": true
+  },
+  {
+   "company": "ESL FACEIT",
+   "role": "exhibitor",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Esports racing simulator",
+   "manual": true
+  },
+  {
+   "company": "Saudi Motorsport Company",
+   "role": "exhibitor",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "F1 experience",
+   "manual": true
+  }
+ ],
+ "sources": [
+  "https://onegiantleap.com/2026-speakers?page=4",
+  "https://onegiantleap.com/2026-speakers?page=52",
+  "https://www.wamda.com/2026/08/leap-2026-opens-riyadh-fifth-edition",
+  "https://www.wboc.com/online_features/press_releases/global-investors-representing-14-3-trillion-in-aum-head-to-riyadh-for-leap-2026/article_5f757f80-abea-521b-b616-ff2f7d102090.html",
+  "https://menastartupdigest.com/?p=50550"
+ ],
+ "updated": "2026-12-08 07:00 Madrid"
+}

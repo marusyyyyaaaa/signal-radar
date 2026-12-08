@@ -1,0 +1,241 @@
+{
+ "event": "latitude59",
+ "year": 2025,
+ "participants": [
+  {
+   "company": "Government of Estonia",
+   "role": "speaker",
+   "booth": "",
+   "country": "EE",
+   "name": "Hanno Pevkur",
+   "title": "Minister of Defence",
+   "talk": "Press conference 'Meet Estonia'",
+   "manual": true
+  },
+  {
+   "company": "Invest Estonia",
+   "role": "speaker",
+   "booth": "",
+   "country": "EE",
+   "name": "Joonas Vänto",
+   "title": "Director",
+   "talk": "Press conference",
+   "manual": true
+  },
+  {
+   "company": "Latitude59",
+   "role": "speaker",
+   "booth": "",
+   "country": "EE",
+   "name": "Liisi Org",
+   "title": "CEO",
+   "talk": "Opening speech",
+   "manual": true
+  },
+  {
+   "company": "Sifted",
+   "role": "speaker",
+   "booth": "",
+   "country": "GB",
+   "name": "Tom Nugent",
+   "title": "Managing Editor",
+   "talk": "Moderator",
+   "manual": true
+  },
+  {
+   "company": "Beamline Accelerator",
+   "role": "investor",
+   "booth": "",
+   "country": "EE",
+   "name": "Jana Budkovskaja",
+   "title": "CEO",
+   "talk": "Lead investor, pitch competition",
+   "manual": true
+  },
+  {
+   "company": "EstBAN",
+   "role": "investor",
+   "booth": "",
+   "country": "EE",
+   "name": "David Clark",
+   "title": "Fund member (Tera Ventures)",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "LatBAN",
+   "role": "investor",
+   "booth": "",
+   "country": "LV",
+   "name": "Emils Kragis",
+   "title": "Managing Director",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "LitBAN",
+   "role": "investor",
+   "booth": "",
+   "country": "LT",
+   "name": "Roberta Rudokienė",
+   "title": "Managing Director",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Luna Robotics",
+   "role": "startup",
+   "booth": "",
+   "country": "LT",
+   "name": "",
+   "title": "",
+   "talk": "Pitch competition winner; defence tech",
+   "manual": true
+  },
+  {
+   "company": "Adventum Tech",
+   "role": "startup",
+   "booth": "",
+   "country": "LV",
+   "name": "",
+   "title": "",
+   "talk": "Pitch competition winner; construction tech",
+   "manual": true
+  },
+  {
+   "company": "MarkeDroid",
+   "role": "startup",
+   "booth": "",
+   "country": "EE",
+   "name": "",
+   "title": "",
+   "talk": "Pitch competition winner; green energy",
+   "manual": true
+  },
+  {
+   "company": "Talenme",
+   "role": "startup",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Finalist; AI hiring platform",
+   "manual": true
+  },
+  {
+   "company": "MELP",
+   "role": "startup",
+   "booth": "",
+   "country": "LT",
+   "name": "",
+   "title": "",
+   "talk": "Finalist",
+   "manual": true
+  },
+  {
+   "company": "Muun Health",
+   "role": "startup",
+   "booth": "",
+   "country": "EE",
+   "name": "",
+   "title": "",
+   "talk": "Finalist; healthtech",
+   "manual": true
+  },
+  {
+   "company": "Google",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Cloud credits",
+   "manual": true
+  },
+  {
+   "company": "Infobip",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Walk the Talk prize",
+   "manual": true
+  },
+  {
+   "company": "SEB",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Talenthub",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Magnetic Talent Award",
+   "manual": true
+  },
+  {
+   "company": "Triniti",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Legal services",
+   "manual": true
+  },
+  {
+   "company": "Widen Legal",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Legal services",
+   "manual": true
+  },
+  {
+   "company": "Workland",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Co-working",
+   "manual": true
+  },
+  {
+   "company": "PayPal",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Speed Dating by PayPal",
+   "manual": true
+  },
+  {
+   "company": "Pegasus Ventures",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Startup World Cup",
+   "manual": true
+  }
+ ],
+ "sources": [
+  "https://latitude59.ee/l59-2025-archive/",
+  "https://latitude59.ee/?p=24912"
+ ],
+ "updated": "2026-12-08 07:00 Madrid"
+}

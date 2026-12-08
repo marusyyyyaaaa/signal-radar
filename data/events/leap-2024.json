@@ -1,0 +1,100 @@
+{
+ "event": "leap",
+ "year": 2024,
+ "participants": [
+  {
+   "company": "Reme-D",
+   "role": "startup",
+   "booth": "",
+   "country": "US",
+   "name": "",
+   "title": "",
+   "talk": "Rocket Fuel: LEAP Award winner",
+   "manual": true
+  },
+  {
+   "company": "Newtrace",
+   "role": "startup",
+   "booth": "",
+   "country": "IN",
+   "name": "",
+   "title": "",
+   "talk": "Rocket Fuel: Shooting Star Award winner",
+   "manual": true
+  },
+  {
+   "company": "Playbook",
+   "role": "startup",
+   "booth": "",
+   "country": "US",
+   "name": "",
+   "title": "",
+   "talk": "Rocket Fuel: Aviatrix Award winner",
+   "manual": true
+  },
+  {
+   "company": "Angelswing",
+   "role": "startup",
+   "booth": "",
+   "country": "KR",
+   "name": "",
+   "title": "",
+   "talk": "Rocket Fuel: Technology for Humanity Award winner",
+   "manual": true
+  },
+  {
+   "company": "Wateer",
+   "role": "startup",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Rocket Fuel: Into New Worlds Award winner",
+   "manual": true
+  },
+  {
+   "company": "Cerebra",
+   "role": "startup",
+   "booth": "",
+   "country": "IN",
+   "name": "",
+   "title": "",
+   "talk": "Rocket Fuel: AI Award winner",
+   "manual": true
+  },
+  {
+   "company": "SenseTime",
+   "role": "partner",
+   "booth": "",
+   "country": "CN",
+   "name": "",
+   "title": "",
+   "talk": "Agreement with KACST announced at LEAP 2024",
+   "manual": true
+  },
+  {
+   "company": "CDT International",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Semiconductor agreement with KACST announced at LEAP 2024",
+   "manual": true
+  },
+  {
+   "company": "Intelmatix",
+   "role": "partner",
+   "booth": "",
+   "country": "SA",
+   "name": "",
+   "title": "",
+   "talk": "Agreement with Prince Sultan University announced at LEAP 2024",
+   "manual": true
+  }
+ ],
+ "sources": [
+  "https://enterpriseam.com/ksa/2024/03/10/leap-2024-attracts-50-more-investment-than-last-years-iteration/"
+ ],
+ "updated": "2026-12-08 07:00 Madrid"
+}

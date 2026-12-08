@@ -1,0 +1,282 @@
+{
+ "event": "latitude59",
+ "year": 2024,
+ "participants": [
+  {
+   "company": "Latitude59",
+   "role": "speaker",
+   "booth": "",
+   "country": "EE",
+   "name": "Liisi Org",
+   "title": "CEO",
+   "talk": "Opening speech",
+   "manual": true
+  },
+  {
+   "company": "Government of Estonia",
+   "role": "speaker",
+   "booth": "",
+   "country": "EE",
+   "name": "Tiit Riisalo",
+   "title": "Minister of Economic Affairs and IT",
+   "talk": "Press Conference 'Meet Estonia'",
+   "manual": true
+  },
+  {
+   "company": "Enterprise Estonia",
+   "role": "speaker",
+   "booth": "",
+   "country": "EE",
+   "name": "Liina-Maria Lepik",
+   "title": "Member of the Management Board",
+   "talk": "Press Conference",
+   "manual": true
+  },
+  {
+   "company": "Specialist VC",
+   "role": "investor",
+   "booth": "",
+   "country": "EE",
+   "name": "Riivo Anton",
+   "title": "Partner",
+   "talk": "Pitch competition syndicate",
+   "manual": true
+  },
+  {
+   "company": "Specialist VC",
+   "role": "investor",
+   "booth": "",
+   "country": "EE",
+   "name": "Samela Kivilo",
+   "title": "Senior Associate",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "EstBAN",
+   "role": "investor",
+   "booth": "",
+   "country": "EE",
+   "name": "Martin Goroško",
+   "title": "Lead investor",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "EstBAN",
+   "role": "investor",
+   "booth": "",
+   "country": "EE",
+   "name": "Heidi Kakko",
+   "title": "Lead investor",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Beholder (GeoBeholder)",
+   "role": "startup",
+   "booth": "",
+   "country": "UA",
+   "name": "Daniil Lubkin",
+   "title": "Co-founder",
+   "talk": "Pitch competition winner €600k; geological atlases",
+   "manual": true
+  },
+  {
+   "company": "AskToSell",
+   "role": "startup",
+   "booth": "",
+   "country": "LT",
+   "name": "Laimonas Noreika",
+   "title": "Co-founder",
+   "talk": "Pitch competition winner €300k; AI sales software",
+   "manual": true
+  },
+  {
+   "company": "GaltTec",
+   "role": "startup",
+   "booth": "",
+   "country": "EE",
+   "name": "Laura Elise Arvisto",
+   "title": "Founder",
+   "talk": "Pitch competition winner €100k; fuel cells",
+   "manual": true
+  },
+  {
+   "company": "Migrevention",
+   "role": "startup",
+   "booth": "",
+   "country": "EE",
+   "name": "Katrina Laks",
+   "title": "Co-founder",
+   "talk": "Finalist; migraine care model",
+   "manual": true
+  },
+  {
+   "company": "Siffi",
+   "role": "startup",
+   "booth": "",
+   "country": "EE",
+   "name": "Tarmo Pihl",
+   "title": "Co-founder",
+   "talk": "Finalist; employee well-being",
+   "manual": true
+  },
+  {
+   "company": "Acento",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Google",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "SEB",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Silicon Vikings",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Slush",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Enterprise Estonia",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Workland",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Jacopo Solutions",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Talenthub",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Mooncascade",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Infobip",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "PRNEWS.IO",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "NetGroup",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "NexWin",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Fondia",
+   "role": "partner",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  }
+ ],
+ "sources": [
+  "https://latitude59.ee/?p=19336",
+  "https://latitude59.ee/latitude59-2024-is-done/",
+  "https://latitude59.ee/the-5-startups-heading-to-the-finals-of-l59-pitch-competition-2024/"
+ ],
+ "updated": "2026-12-08 07:00 Madrid"
+}

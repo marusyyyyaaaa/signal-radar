@@ -1,0 +1,304 @@
+{
+ "event": "leap",
+ "year": 2025,
+ "participants": [
+  {
+   "company": "IBM",
+   "role": "speaker",
+   "booth": "",
+   "country": "US",
+   "name": "Arvind Krishna",
+   "title": "Chairman & CEO",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Tahaluf",
+   "role": "partner",
+   "booth": "",
+   "country": "SA",
+   "name": "Michael Champion",
+   "title": "CEO",
+   "talk": "Organiser",
+   "manual": true
+  },
+  {
+   "company": "Tahaluf",
+   "role": "speaker",
+   "booth": "",
+   "country": "SA",
+   "name": "Annabelle Mander",
+   "title": "Executive Vice President",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "PwC",
+   "role": "speaker",
+   "booth": "",
+   "country": "GB",
+   "name": "Mohamed Kande",
+   "title": "Global Chairman",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Diriyah Gate",
+   "role": "speaker",
+   "booth": "",
+   "country": "SA",
+   "name": "Jerry Inzerillo",
+   "title": "Group CEO",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "BVP",
+   "role": "investor",
+   "booth": "",
+   "country": "US",
+   "name": "Finn Hatherell",
+   "title": "Venture Partner",
+   "talk": "Sports Tech Arena",
+   "manual": true
+  },
+  {
+   "company": "Engine VR",
+   "role": "speaker",
+   "booth": "",
+   "country": "",
+   "name": "Aaron Sloan",
+   "title": "Founder",
+   "talk": "Golden Gloves VR demo",
+   "manual": true
+  },
+  {
+   "company": "Adobe",
+   "role": "speaker",
+   "booth": "",
+   "country": "US",
+   "name": "TJ Rhodes",
+   "title": "Senior Research Scientist and Engineer, Project Primrose",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Groq",
+   "role": "partner",
+   "booth": "",
+   "country": "US",
+   "name": "",
+   "title": "",
+   "talk": "US$1.5bn AI inference plan with Aramco Digital",
+   "manual": true
+  },
+  {
+   "company": "Aramco Digital",
+   "role": "partner",
+   "booth": "",
+   "country": "SA",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Lenovo",
+   "role": "partner",
+   "booth": "",
+   "country": "CN",
+   "name": "",
+   "title": "",
+   "talk": "US$2bn manufacturing and technology centre with ALAT",
+   "manual": true
+  },
+  {
+   "company": "ALAT",
+   "role": "partner",
+   "booth": "",
+   "country": "SA",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Google",
+   "role": "partner",
+   "booth": "",
+   "country": "US",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "partner",
+   "booth": "",
+   "country": "US",
+   "name": "",
+   "title": "",
+   "talk": "ALLAM model on Qualcomm AI Cloud",
+   "manual": true
+  },
+  {
+   "company": "Alibaba Cloud",
+   "role": "partner",
+   "booth": "",
+   "country": "CN",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Databricks",
+   "role": "partner",
+   "booth": "",
+   "country": "US",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "SambaNova",
+   "role": "partner",
+   "booth": "",
+   "country": "US",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "KKR",
+   "role": "partner",
+   "booth": "",
+   "country": "US",
+   "name": "",
+   "title": "",
+   "talk": "With Gulf Data Hub",
+   "manual": true
+  },
+  {
+   "company": "Gulf Data Hub",
+   "role": "partner",
+   "booth": "",
+   "country": "SA",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Salesforce",
+   "role": "partner",
+   "booth": "",
+   "country": "US",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Tencent Cloud",
+   "role": "partner",
+   "booth": "",
+   "country": "CN",
+   "name": "",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "stc",
+   "role": "partner",
+   "booth": "",
+   "country": "SA",
+   "name": "",
+   "title": "",
+   "talk": "Strategic partner, booths",
+   "manual": true
+  },
+  {
+   "company": "Naver",
+   "role": "exhibitor",
+   "booth": "",
+   "country": "KR",
+   "name": "",
+   "title": "",
+   "talk": "AI for Saudi Arabia, Powered by Naver",
+   "manual": true
+  },
+  {
+   "company": "Ericsson",
+   "role": "exhibitor",
+   "booth": "",
+   "country": "SE",
+   "name": "",
+   "title": "",
+   "talk": "5G, AI, network automation",
+   "manual": true
+  },
+  {
+   "company": "Tawal Telecommunications",
+   "role": "exhibitor",
+   "booth": "",
+   "country": "SA",
+   "name": "",
+   "title": "",
+   "talk": "Dedicated pavilion",
+   "manual": true
+  },
+  {
+   "company": "EduFi",
+   "role": "startup",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Rocket Fuel 2025: LEAP Award (fintech, education finance)",
+   "manual": true
+  },
+  {
+   "company": "Daleela",
+   "role": "startup",
+   "booth": "",
+   "country": "",
+   "name": "",
+   "title": "",
+   "talk": "Rocket Fuel 2025: Tech for Humanity Award (women's health education)",
+   "manual": true
+  },
+  {
+   "company": "Lisan AI",
+   "role": "startup",
+   "booth": "",
+   "country": "SA",
+   "name": "Noor Alasadi",
+   "title": "CEO",
+   "talk": "Rocket Fuel 2025: Shooting Star Award",
+   "manual": true
+  },
+  {
+   "company": "VoxCell BioInnovation",
+   "role": "startup",
+   "booth": "",
+   "country": "CA",
+   "name": "",
+   "title": "",
+   "talk": "Rocket Fuel 2025: LEAP Landing Award (biotech)",
+   "manual": true
+  }
+ ],
+ "sources": [
+  "https://www.zawya.com/en/press-release/events-and-conferences/leap-2025-opens-with-announcement-of-record-breaking-149bln-investment-in-artificial-intelligence-vtajt075",
+  "https://www.zawya.com/en/press-release/events-and-conferences/leap-2025-closes-with-record-820mln-economic-impact-for-riyadh-and-saudi-arabia-kn696c6d",
+  "https://sharikatmubasher.com/news/article/21467599/worlds-tech-giants-announce-partaking-at-leap-2025?lang=en",
+  "https://www.insights.onegiantleap.com/blogs/rocket-fuel-winners-where-are-they-now/",
+  "https://onegiantleap.com/startup"
+ ],
+ "updated": "2026-12-08 07:00 Madrid"
+}

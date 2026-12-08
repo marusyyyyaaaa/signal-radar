@@ -17,6 +17,86 @@
 }
 }
 ],
+"humanx": [
+{
+"year": 2025,
+"file": "data/events/humanx-2025.json",
+"counts": {
+"speaker": 11,
+"sponsor": 1
+}
+},
+{
+"year": 2026,
+"file": "data/events/humanx-2026.json",
+"counts": {
+"speaker": 17
+}
+}
+],
+"latitude59": [
+{
+"year": 2024,
+"file": "data/events/latitude59-2024.json",
+"counts": {
+"speaker": 3,
+"investor": 4,
+"startup": 5,
+"partner": 15
+}
+},
+{
+"year": 2025,
+"file": "data/events/latitude59-2025.json",
+"counts": {
+"speaker": 4,
+"investor": 4,
+"startup": 6,
+"partner": 9
+}
+},
+{
+"year": 2026,
+"file": "data/events/latitude59-2026.json",
+"counts": {
+"speaker": 9,
+"investor": 5,
+"startup": 7,
+"partner": 7
+}
+}
+],
+"leap": [
+{
+"year": 2024,
+"file": "data/events/leap-2024.json",
+"counts": {
+"startup": 6,
+"partner": 3
+}
+},
+{
+"year": 2025,
+"file": "data/events/leap-2025.json",
+"counts": {
+"speaker": 6,
+"partner": 15,
+"investor": 1,
+"exhibitor": 3,
+"startup": 4
+}
+},
+{
+"year": 2026,
+"file": "data/events/leap-2026.json",
+"counts": {
+"speaker": 46,
+"investor": 14,
+"startup": 15,
+"exhibitor": 5
+}
+}
+],
 "medteclive": [
 {
 "year": 2026,

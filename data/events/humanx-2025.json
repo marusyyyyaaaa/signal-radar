@@ -1,0 +1,132 @@
+{
+ "event": "humanx",
+ "year": 2025,
+ "participants": [
+  {
+   "company": "OpenAI",
+   "role": "speaker",
+   "booth": "",
+   "country": "US",
+   "name": "Kevin Weil",
+   "title": "CPO",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Amazon",
+   "role": "speaker",
+   "booth": "",
+   "country": "US",
+   "name": "Steve Schmidt",
+   "title": "CSO",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Khosla Ventures",
+   "role": "speaker",
+   "booth": "",
+   "country": "US",
+   "name": "Vinod Khosla",
+   "title": "Founder",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Google Cloud",
+   "role": "speaker",
+   "booth": "",
+   "country": "US",
+   "name": "Alison Wagonfeld",
+   "title": "VP Marketing & Chief Marketing Officer",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Databricks",
+   "role": "speaker",
+   "booth": "",
+   "country": "US",
+   "name": "Arsalan Tavakoli-Shiraji",
+   "title": "Co-founder",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Meta",
+   "role": "speaker",
+   "booth": "",
+   "country": "US",
+   "name": "Clara Shih",
+   "title": "Head of Business AI",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Snowflake",
+   "role": "speaker",
+   "booth": "",
+   "country": "US",
+   "name": "Sridhar Ramaswamy",
+   "title": "CEO",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Mistral",
+   "role": "speaker",
+   "booth": "",
+   "country": "FR",
+   "name": "Arthur Mensch",
+   "title": "CEO",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Pika Labs",
+   "role": "speaker",
+   "booth": "",
+   "country": "US",
+   "name": "Demi Guo",
+   "title": "CEO",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "",
+   "role": "speaker",
+   "booth": "",
+   "country": "US",
+   "name": "Alfred Lin",
+   "title": "",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Feedzai",
+   "role": "speaker",
+   "booth": "",
+   "country": "PT",
+   "name": "Nuno Sebastiao",
+   "title": "Chairman",
+   "talk": "Fireside chat on advancing AI (with Kamala Harris)",
+   "manual": true
+  },
+  {
+   "company": "Google Cloud",
+   "role": "sponsor",
+   "booth": "",
+   "country": "US",
+   "name": "",
+   "title": "",
+   "talk": "Pitch competition sponsor",
+   "manual": true
+  }
+ ],
+ "sources": [
+  "https://www.businesswire.com/news/home/20250204356270/en/HumanX-Set-to-Become-Worlds-Most-Important-AI-Conference-Launches-Intimate-Sessions-with-Tech-Leaders",
+  "https://www.businesswire.com/news/home/20240916529768/en/HumanX-Announces-Preliminary-Agenda-for-2025-AI-Conference-A-New-Era-of-Insight-and-Innovation",
+  "https://www.humanx.co/hx25-in-review"
+ ],
+ "updated": "2026-12-08 07:00 Madrid"
+}

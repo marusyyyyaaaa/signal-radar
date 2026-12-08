@@ -1,0 +1,181 @@
+{
+ "event": "humanx",
+ "year": 2026,
+ "participants": [
+  {
+   "company": "Sierra",
+   "role": "speaker",
+   "booth": "",
+   "country": "US",
+   "name": "Bret Taylor",
+   "title": "Co-founder of Sierra; Chairman of the OpenAI Board",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "DeepLearning.AI",
+   "role": "speaker",
+   "booth": "",
+   "country": "US",
+   "name": "Andrew Ng",
+   "title": "Founder & CEO",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Writer",
+   "role": "speaker",
+   "booth": "",
+   "country": "US",
+   "name": "May Habib",
+   "title": "CEO",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Mercedes-Benz",
+   "role": "speaker",
+   "booth": "",
+   "country": "DE",
+   "name": "Katrin Lehmann",
+   "title": "CIO",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Databricks",
+   "role": "speaker",
+   "booth": "",
+   "country": "US",
+   "name": "Ali Ghodsi",
+   "title": "Co-founder & CEO",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Kikoff",
+   "role": "speaker",
+   "booth": "",
+   "country": "US",
+   "name": "Cynthia Chen",
+   "title": "Co-founder & CEO",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Fireworks AI",
+   "role": "speaker",
+   "booth": "",
+   "country": "US",
+   "name": "Lin Qiao",
+   "title": "Co-founder & CEO",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Financial Times",
+   "role": "speaker",
+   "booth": "",
+   "country": "GB",
+   "name": "Cristina Criddle",
+   "title": "Moderator",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Bloomberg",
+   "role": "speaker",
+   "booth": "",
+   "country": "US",
+   "name": "Shirin Ghaffary",
+   "title": "Moderator",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "The Verge",
+   "role": "speaker",
+   "booth": "",
+   "country": "US",
+   "name": "Alex Heath",
+   "title": "Moderator",
+   "talk": "",
+   "manual": true
+  },
+  {
+   "company": "Lovable",
+   "role": "speaker",
+   "booth": "",
+   "country": "SE",
+   "name": "Anton Osika",
+   "title": "",
+   "talk": "HumanX Amsterdam 2026",
+   "manual": true
+  },
+  {
+   "company": "n8n",
+   "role": "speaker",
+   "booth": "",
+   "country": "DE",
+   "name": "Jan Oberhauser",
+   "title": "",
+   "talk": "HumanX Amsterdam 2026",
+   "manual": true
+  },
+  {
+   "company": "Glean",
+   "role": "speaker",
+   "booth": "",
+   "country": "US",
+   "name": "Arvind Jain",
+   "title": "",
+   "talk": "HumanX Amsterdam 2026",
+   "manual": true
+  },
+  {
+   "company": "DeepL",
+   "role": "speaker",
+   "booth": "",
+   "country": "DE",
+   "name": "Jarek Kutylowski",
+   "title": "",
+   "talk": "HumanX Amsterdam 2026",
+   "manual": true
+  },
+  {
+   "company": "Sierra",
+   "role": "speaker",
+   "booth": "",
+   "country": "US",
+   "name": "Clay Bavor",
+   "title": "",
+   "talk": "HumanX Amsterdam 2026",
+   "manual": true
+  },
+  {
+   "company": "Intercom",
+   "role": "speaker",
+   "booth": "",
+   "country": "IE",
+   "name": "Des Traynor",
+   "title": "",
+   "talk": "HumanX Amsterdam 2026",
+   "manual": true
+  },
+  {
+   "company": "Pigment",
+   "role": "speaker",
+   "booth": "",
+   "country": "FR",
+   "name": "Eléonore Crespo",
+   "title": "",
+   "talk": "HumanX Amsterdam 2026",
+   "manual": true
+  }
+ ],
+ "sources": [
+  "https://www.businesswire.com/news/home/20250616593456/en/HumanX-Announces-First-50-World-Class-Speakers-for-2026-AI-Event",
+  "https://www.businesswire.com/news/home/20260113420858/en/HumanX-Amsterdam-Reveals-First-100-Speakers-Bringing-Global-AI-Powerhouses-to-Europe"
+ ],
+ "updated": "2026-12-08 07:00 Madrid"
+}
