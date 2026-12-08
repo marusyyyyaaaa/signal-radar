@@ -230,6 +230,8 @@ def previous():
 
 def it_focus(r):
     w = r.get("web") or {}
+    if w.get("error"):
+        w = {}
     tech, non = set(w.get("tech_words") or []), set(w.get("nontech_words") or [])
     services = sorted(tech & {"it services", "outsourc", "engineering services", "digital transformation", "software development"})
     if r.get("deals") or (len(tech) >= 3 and len(non) <= 1) or ("VC" in r["type"] and not non and (tech or not w)):
@@ -289,8 +291,9 @@ def main(path):
         old = prev.get(r["name"])
         if old:
             if old.get("deals"):
-                r["deals"] = old["deals"]
-            if old.get("web"):
+                seen = set()
+                r["deals"] = [d for d in old["deals"] if not ((d["company"].lower(), d["date"]) in seen or seen.add((d["company"].lower(), d["date"])))]
+            if old.get("web") and not old["web"].get("error"):
                 r["web"] = old["web"]
     done, todo = E.crawl(list(by.values()), {}, budget_s=int(os.environ.get("CRAWL_SECONDS", "3600")))
     counts["Сайти перевірено"] = done
@@ -300,9 +303,10 @@ def main(path):
     nd = 0
     for name, ds in got.items():
         r = by[norm(name)]
-        have = {d["url"] for d in r.get("deals", [])}
+        have = {(d["company"].lower(), d["date"]) for d in r.get("deals", [])} | {d["url"] for d in r.get("deals", [])}
         for d in ds:
-            if d["url"] not in have:
+            if d["url"] not in have and (d["company"].lower(), d["date"]) not in have:
+                have.add((d["company"].lower(), d["date"]))
                 r.setdefault("deals", []).append(d)
                 nd += 1
     counts["Нові угоди з новин"] = nd

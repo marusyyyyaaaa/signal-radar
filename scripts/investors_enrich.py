@@ -25,7 +25,17 @@ EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 PHONE = re.compile(r"(?:tel:|\+)\s?[\d][\d\s().-]{7,18}\d")
 
 
-def fetch(url, timeout=12, limit=600_000):
+def fetch(url, timeout=12, limit=600_000, retry=True):
+    try:
+        return _fetch(url, timeout, limit)
+    except Exception as e:
+        if retry and "name resolution" in str(e).lower():  # the runner's resolver throttles bursts: wait and try once more
+            time.sleep(3)
+            return _fetch(url, timeout, limit)
+        raise
+
+
+def _fetch(url, timeout, limit):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,*/*;q=0.8", "Accept-Language": "en"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         if "html" not in (r.headers.get("Content-Type") or "html"):
@@ -64,26 +74,29 @@ SKIP_LABEL = re.compile(r"^(home|about|team|people|news|blog|contact|portfolio|c
 
 
 def portfolio_names(html, base, host):
+    """Companies on a portfolio page: links that leave the investor's site, named by their text or their logo's alt text."""
     names = []
-    # external links with a label or logo alt text are the usual way portfolio pages list companies
-    for href, label in links(html, base):
-        if same_site(href, host) or not href.startswith("http"):
+    for href, inner in re.findall(r'(?is)<a[^>]+href=["\']([^"\'#]+)["\'][^>]*>(.*?)</a>', html):
+        href = urllib.parse.urljoin(base, href.strip())
+        if not href.startswith("http") or same_site(href, host):
             continue
-        if re.search(r"linkedin|twitter|x\.com|facebook|instagram|youtube|medium\.com|crunchbase|apple\.com|google\.com", href):
+        if re.search(r"linkedin|twitter|x\.com|facebook|instagram|youtube|medium\.com|crunchbase|apple\.com|google\.|vimeo|github|wikipedia|cookie|privacy", href, re.I):
             continue
-        if label and 2 <= len(label) <= 40 and not SKIP_LABEL.match(label):
+        label = text_of(inner)
+        if not label:
+            m = re.search(r'(?is)<img[^>]+alt=["\']([^"\']{2,40})["\']', inner)
+            label = re.sub(r"\s*(logo|icon|image)$", "", m.group(1).strip(), flags=re.I) if m else ""
+        if not label:
+            label = urllib.parse.urlparse(href).netloc.lower().removeprefix("www.").split(".")[0].capitalize()
+        if 2 <= len(label) <= 40 and not SKIP_LABEL.match(label):
             names.append(label)
-    for alt in re.findall(r'(?is)<img[^>]+alt=["\']([^"\']{2,40})["\']', html):
-        alt = re.sub(r"\s*(logo|icon|image)$", "", alt.strip(), flags=re.I)
-        if alt and not SKIP_LABEL.match(alt) and not re.search(r"logo of|photo|portrait|headshot|team|banner", alt, re.I):
-            names.append(alt)
     seen, out = set(), []
     for n in names:
         k = n.lower()
         if k not in seen:
             seen.add(k)
             out.append(n)
-    return out[:120]
+    return out[:150]
 
 
 def crawl_one(site):
@@ -142,13 +155,13 @@ def crawl_one(site):
     return res
 
 
-def crawl(items, prev, budget_s=3000, workers=24):
+def crawl(items, prev, budget_s=3000, workers=8):
     """Crawl investors with a site; reuse results younger than 28 days from the previous base."""
     t0, todo = time.time(), []
     cutoff = (dt.date.today() - dt.timedelta(days=28)).isoformat()
     for r in items:
         old = prev.get(r["name"])
-        if old and old.get("web", {}).get("checked", "") >= cutoff:
+        if old and old.get("web", {}).get("checked", "") >= cutoff and not old["web"].get("error"):
             r["web"] = old["web"]
         elif r.get("site"):
             todo.append(r)
@@ -250,7 +263,8 @@ def deals(index_norm, norm, budget=len(DEAL_QUERIES)):
                     continue
                 amt = AMT.search(a["title"])
                 rnd = ROUND.search(a["title"])
-                out.setdefault(index_norm[k], []).append({"company": company.strip(" '\""), "amount": amt.group(0) if amt else "",
+                company = re.sub(r"^(?:[\w-]+\s){0,3}?(?:startup|start-up|firm|company|platform|maker|provider|developer|unicorn|scaleup)\s+", "", company.strip(" '\""), flags=re.I)
+                out.setdefault(index_norm[k], []).append({"company": company, "amount": amt.group(0) if amt else "",
                                                           "round": rnd.group(0) if rnd else "", "date": a["date"], "title": a["title"],
                                                           "url": a["url"], "src": a.get("source") or "Google News"})
         time.sleep(3)

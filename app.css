@@ -232,3 +232,9 @@ footer{color:var(--faint);font-size:13px}
 .inv-row .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .inv-row a{word-break:break-all}
 @media(max-width:800px){.inv-row{grid-template-columns:1fr 1fr}.inv-row .num{text-align:left}}
+#inv-card{position:fixed;inset:0;z-index:65;background:rgba(0,0,0,.28);display:flex;justify-content:flex-end;animation:fade .2s}
+.inv-open{background:none;border:0;padding:0;font:inherit;color:var(--ink);cursor:pointer;text-align:left}
+.inv-open:hover b{color:var(--blue)}
+.tagit{color:var(--blue)}
+#inv-card table td,#inv-card table th{padding:8px 10px;font-size:14px;text-align:left;vertical-align:top}
+#inv-card table .num{text-align:right;white-space:nowrap}
