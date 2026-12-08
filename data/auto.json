@@ -1,59 +1,59 @@
 {
-"updated": "2026-12-08 05:03 UTC",
+"updated": "2026-12-08 06:01 UTC",
 "sources": {
 "openFDA recalls": {
 "found": 85,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 05:02 UTC"
+"checked": "2026-12-08 06:00 UTC"
 },
 "openFDA 510(k)": {
 "found": 112,
-"new": 13,
+"new": 0,
 "ok": true,
-"checked": "2026-12-08 05:02 UTC"
+"checked": "2026-12-08 06:00 UTC"
 },
 "CISA ICS": {
 "found": 60,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 05:02 UTC"
+"checked": "2026-12-08 06:00 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 104,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 05:02 UTC"
+"checked": "2026-12-08 06:00 UTC"
 },
 "NIH SBIR": {
 "found": 1,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 05:02 UTC"
+"checked": "2026-12-08 06:00 UTC"
 },
 "SEC Form D": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-08 05:02 UTC"
+"checked": "2026-12-08 06:00 UTC"
 },
 "TED awards": {
 "found": 308,
-"new": 159,
+"new": 0,
 "ok": true,
-"checked": "2026-12-08 05:02 UTC"
+"checked": "2026-12-08 06:00 UTC"
 },
 "Google News": {
-"found": 168,
-"new": 41,
+"found": 166,
+"new": 1,
 "ok": true,
-"checked": "2026-12-08 05:03 UTC"
+"checked": "2026-12-08 06:01 UTC"
 },
 "Clutch partners": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-08 05:03 UTC"
+"checked": "2026-12-08 06:01 UTC"
 }
 },
 "errors": [
@@ -11583,14 +11583,14 @@
 "signal": "fda_recall",
 "date": "2026-12-07",
 "detail": "Recall alert: 82K Ram trucks recalled over ABS module software issue",
-"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb0NaZjU1QXY1OW4xSjFUaVZudUxGT05yUHE2QUd2a0xwWGlZVktGYjhXTEtGLU1TbHFBTThfMjRvTXJieWdoTzB6NVhqYVFfamp1VHZ0bjZRRWRmZjU5RU1IZ29hckI1ek1PZVgzTzJKNV9KQzhVbFpSQW54QXQ3YmRzWDA1eS03cEtSSVNTSkVRRDR1ZE9vbTZJZkxSZG5Jd2ttcXg3enlfY3ZPWVRxUVFqZEp5SDdYSDY2bUxRWjRxUEYxY3lHZW9JbTU1RU5LT3J6ZNIB6AFBVV95cUxQeDVkbHA3Tk1IZmFTdms0R3ZoZmxCMkR6XzZGTWE3NnAwQkJaREhiSWl3SkZ4VEFCX1ZFdGpUV3RueGhKWkN0MlBZZ3VZNWdub2V1eGRhbEkzU1Z4d0Q3N3B2cXJvM19MdTFyMW1NVkdJMlEyMnNJTVlZSjlUa2NOX21rbnYxYkx1aWlaTUZkZ01zQlJON3QzSVFLdVNrcFNMVWhScEEtMkFOVzBUNkVtY085bmFoWXJRNDdVbDU1LW5aYThFcEV4LWM3bXM4dlFjdWRnaUhRODJaVEFLUkhqazR5bEtzQUw4?oc=5",
+"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORmVQMjJvb3RTR2xVVjRjMEkzRWFFbFhzSC04V1BPTXRWLTBvRGtMQ09seGxMRmswYUJWY09yZzdoU0lmOEthRzFGMHdZcDREeTBiQnN4ZFVvVS1LQWxfQkpRdXpHOTBOcVBlT2QzVkpfYzZzcVExVGMycllEMFAtYXB4OGlLYWoxZmJETG5mUDAtbWdyV3FwM2NiVlhfQ0hSbEx3WnF1Z1R1TVNIMFBVcjRPMEFHMzJMNFR1c1hFVldFeXJpYVFaWGZWb9IB3wFBVV95cUxQMTJlVl8tOUZmM05welg0cC1vY08xNUczbDJOTzYxYU00SExpSWxNZ1l5cmIwY1dSQ3RKRGJvZ2lqM1pvbEVvYkxIN3lnVm5yVTFwcF9VRC0xY2tCNjZqTUhZVG04aXVhY2ZZVTlFWGduUzN3dDhWMEhmak5mYTNwdWFheHdwSzZJYklrZF9WazUtSmV0MzBTTHRvbDQxZXpuTmRlNE1obVA3TlpkWjRSSzZGWWFzZmhwVGcwU1pKQlltc1FtTmFXUlEyazhVVU5zNXpoMlpwMzY4Wk1VbTdn?oc=5",
 "angle": "Відкликання через прошивку: embedded review, OTA",
 "score": 54,
 "size": "",
 "source": "news",
 "auto": true,
 "news": true,
-"domain": "Boston 25 News",
+"domain": "WSB-TV",
 "firstSeen": "2026-12-08"
 },
 {
@@ -11843,6 +11843,24 @@
 "auto": true,
 "news": true,
 "domain": "KELO-AM",
+"firstSeen": "2026-12-08"
+},
+{
+"id": "news:npera-moves-to-cut-port-inefficiencies-clarifies-regulatory-",
+"company": "",
+"seg": "partners",
+"icp": "PRT",
+"signal": "layoffs",
+"date": "2026-12-07",
+"detail": "NPERA moves to cut port inefficiencies, clarifies regulatory roles",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRWdyWmNIT3JjclpUd0FOMlhOTDNwWUdjQVdWcmNTWXJsNEhVRlA4bmVrU216enE1Zm9MTkZCYUE5cG9rN2NRUGwxLUd3UHdvVE43WGswNlBqRF9pUkVweDZuMEp6V3RZY2hWa2xmUEU3OUpXX1N4UkYwdHYzTFptam9vYllwNHNZTjE1cFQwT2dHcDk1djFjQ2t30gGfAUFVX3lxTFBBTXNmQ2YzcXE0aHc1YUlmdm5NMVZmUks0OHU4d1RSQzQyUUtISVRuZ2pFUUJTNlQ3Q0pNLXpYUGhtWDR4M1puS0M2UlN0aWlkQjRkN1lMYzRNc1ROdFNRUjBPU2Rwc0ZPSEZzem5yRjBLMm1EeDJQQzZ4R0pwQVEwZjl2TzEtTlR1eG94eDlYZmp5Vlo5enB5M29La2daYw?oc=5",
+"angle": "Скорочення в агенції: заміна людей під поточні проєкти",
+"score": 54,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Tribune Online",
 "firstSeen": "2026-12-08"
 },
 {
@@ -12203,24 +12221,6 @@
 "auto": true,
 "news": true,
 "domain": "CBS News",
-"firstSeen": "2026-12-07"
-},
-{
-"id": "news:itc-plans-to-unlock-more-value-from-3-500-cr-cpp-acquisition",
-"company": "",
-"seg": "industrial",
-"icp": "IND-1",
-"signal": "ma",
-"date": "2026-12-05",
-"detail": "ITC plans to unlock more value from ₹3,500 cr CPP acquisition",
-"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOc3VsWVJJN0dFVTNFX280TEppcXdKTnZrWkJiRjZrUXNoY2RrN3ZNc3prNWtBZXZkV3pGdE1fVE9wVDRMTlltZzdGakMwaXk1ZS1PUkdKNmM0NDVJbjJfU1RDcTJ2N3F3aUYwR2w4b0o0cDVqTnRMY2IzRmRlQkZfVU9UUmh1VE5QaWdCanZ2Qk5VWkJsLTF3SUlwNFZZYU9JS09Xb3pWNkZpaGVkTTloTFFULU5iUnpNQXhMbXFHcDhvc0Y3c2lR0gHHAUFVX3lxTE5zdWxZUkk3R0VVM0VfbzRMSmlxd0pOdmtaQmJGNmtRc2hjZGs3dk1zems1a0FldmRXekZ0TV9UT3BUNExOWW1nN0ZqQzBpeTVlLU9SR0o2YzQ0NUluMl9TVENxMnY3cXdpRjBHbDhvSjRwNWpOdExjYjNGZGVCRl9VT1RSaHVUTlBpZ0JqdnZCTlVaQmwtMXdJSXA0VllhT0lLT1dvelY2RmloZWRNOWhMUVQtTmJSek1BeExtcUdwOG9zRjdzaVE?oc=5",
-"angle": "M&A: інтеграція продуктів і прошивок",
-"score": 53,
-"size": "",
-"source": "news",
-"auto": true,
-"news": true,
-"domain": "The Hindu",
 "firstSeen": "2026-12-07"
 },
 {
@@ -14145,6 +14145,24 @@
 "auto": true,
 "news": true,
 "domain": "WABI",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "news:itc-plans-to-unlock-more-value-from-3-500-cr-cpp-acquisition",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "ma",
+"date": "2026-12-05",
+"detail": "ITC plans to unlock more value from ₹3,500 cr CPP acquisition",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOc3VsWVJJN0dFVTNFX280TEppcXdKTnZrWkJiRjZrUXNoY2RrN3ZNc3prNWtBZXZkV3pGdE1fVE9wVDRMTlltZzdGakMwaXk1ZS1PUkdKNmM0NDVJbjJfU1RDcTJ2N3F3aUYwR2w4b0o0cDVqTnRMY2IzRmRlQkZfVU9UUmh1VE5QaWdCanZ2Qk5VWkJsLTF3SUlwNFZZYU9JS09Xb3pWNkZpaGVkTTloTFFULU5iUnpNQXhMbXFHcDhvc0Y3c2lR0gHHAUFVX3lxTE5zdWxZUkk3R0VVM0VfbzRMSmlxd0pOdmtaQmJGNmtRc2hjZGs3dk1zems1a0FldmRXekZ0TV9UT3BUNExOWW1nN0ZqQzBpeTVlLU9SR0o2YzQ0NUluMl9TVENxMnY3cXdpRjBHbDhvSjRwNWpOdExjYjNGZGVCRl9VT1RSaHVUTlBpZ0JqdnZCTlVaQmwtMXdJSXA0VllhT0lLT1dvelY2RmloZWRNOWhMUVQtTmJSek1BeExtcUdwOG9zRjdzaVE?oc=5",
+"angle": "M&A: інтеграція продуктів і прошивок",
+"score": 51,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "The Hindu",
 "firstSeen": "2026-12-07"
 },
 {
@@ -18126,24 +18144,6 @@
 "firstSeen": "2026-12-07"
 },
 {
-"id": "news:thermador-subsidiary-c2ai-acquires-vend-e-distributor-diffus",
-"company": "",
-"seg": "industrial",
-"icp": "IND-1",
-"signal": "ma",
-"date": "2026-12-02",
-"detail": "Thermador: subsidiary C2AI acquires Vendée distributor Diffusion Service for €200k",
-"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWjNRQXM2RnR6VmlaUVV0TEVJMUVFQ1ZubUIxQ0RSQzJaYTVXMnVaZC1OVkRFUnZCcmlHMGtoNjg1OVdxOTRTNXhJQkViNEo5OVdmWDhGUEt2VFVMcGtiZFV0NjQxeVVPck4wdXoyaUUteFdndXZPQjB3Q1BIMHloUHZuUURvLUhxODhxRC12STIzbWJ3QmctMEdLWVZ3SWxPdHRJaUliaWYzUGFUWmlZNm1yNlVRNEEyWTRGR1I5SkRiNDllQzhlOXB6MXd4WjhHYi1EWHJocVd1QQ?oc=5",
-"angle": "M&A: інтеграція продуктів і прошивок",
-"score": 49,
-"size": "",
-"source": "news",
-"auto": true,
-"news": true,
-"domain": "Idéal Investisseur",
-"firstSeen": "2026-12-07"
-},
-{
 "id": "news:skims-cmo-mcqueen-creative-director-and-more-this-week-s-fas",
 "company": "",
 "seg": "industrial",
@@ -20049,6 +20049,24 @@
 "auto": true,
 "news": true,
 "domain": "매일경제",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "news:thermador-subsidiary-c2ai-acquires-vend-e-distributor-diffus",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "ma",
+"date": "2026-12-02",
+"detail": "Thermador: subsidiary C2AI acquires Vendée distributor Diffusion Service for €200k",
+"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWjNRQXM2RnR6VmlaUVV0TEVJMUVFQ1ZubUIxQ0RSQzJaYTVXMnVaZC1OVkRFUnZCcmlHMGtoNjg1OVdxOTRTNXhJQkViNEo5OVdmWDhGUEt2VFVMcGtiZFV0NjQxeVVPck4wdXoyaUUteFdndXZPQjB3Q1BIMHloUHZuUURvLUhxODhxRC12STIzbWJ3QmctMEdLWVZ3SWxPdHRJaUliaWYzUGFUWmlZNm1yNlVRNEEyWTRGR1I5SkRiNDllQzhlOXB6MXd4WjhHYi1EWHJocVd1QQ?oc=5",
+"angle": "M&A: інтеграція продуктів і прошивок",
+"score": 48,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Idéal Investisseur",
 "firstSeen": "2026-12-07"
 },
 {
