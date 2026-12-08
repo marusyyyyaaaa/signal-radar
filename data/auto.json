@@ -1102,22 +1102,6 @@
 "firstSeen": "2026-12-08"
 },
 {
-"id": "cpsc:hunt-arsenal:cpsc-hunt-arsenal-recalls-clim",
-"company": "Hunt Arsenal",
-"seg": "industrial",
-"icp": "IND-1",
-"signal": "recall",
-"date": "2026-12-03",
-"detail": "Відкликання CPSC: Hunt Arsenal Recalls Climbing Stick Aiders Due to Risk of Serious Injury or Death from Fall Hazard (ризик: The recalled climbing stick aiders’ support rope can pull apart or break while in use, posing a risk of serious injury o)",
-"url": "https://cpsc.gov/Recalls/2027/Hunt-Arsenal-Recalls-Climbing-Stick-Aiders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
-"angle": "Відкликання електронного продукту: розбір прошивки, живлення й тестів — Embedded & CRA review або 1–2 embedded-спеціалісти",
-"score": 69,
-"size": "",
-"source": "cpsc",
-"auto": true,
-"firstSeen": "2026-12-08"
-},
-{
 "id": "sec:auxilior-capital-partners-inc:sec-form-d-other-banking-and-f",
 "company": "Auxilior Capital Partners, Inc.",
 "seg": "fintech",
@@ -13377,23 +13361,6 @@
 "source": "ctgov",
 "auto": true,
 "firstSeen": "2026-12-07"
-},
-{
-"id": "news_co:bank-first-n-a:u-s-regulators-close-united-fi",
-"company": "Bank First, N.A.",
-"seg": "fintech",
-"icp": "FIN-2",
-"signal": "ma",
-"date": "2026-11-28",
-"detail": "U.S. regulators close United Fidelity Bank, First Citizens to acquire assets",
-"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPanVkWTUtbjFFaWU0YVFGeDVLbUF1SlYxM0tZQURfV01oVlVvWjYtcjBjdVotX1ZuZ1ZGS3BwU1ljRlJYZXl3ZDJKUlJDYVI5ZEJIaDZFZmhJeW5tYkFtUWEyM1FlaWc4QkJrai1pYzYzVE1aTERYWHBRWkJvOWNuR2hwTjROUXEy0gGcAUFVX3lxTFAxeUNiMTd6TENrV2s2WXRkX0M5dC11WTA1OWhkMGNPVWkxbXQ4TTlFMW9sbkE3YUVwMnU4cndTVU9la2FyTXB4UFphbndRSzNqQ2dtWmFRYVc2UTJlOGh2RjVzUVl1SmRHZXpGVmJwTXA4bEFxTDUwaGR4REhSdE9CSkR4YTZtTUY4bndFcm5rZks2b2lRSVRFLTBrVA?oc=5",
-"angle": "Злиття банків: системи й дані двох банків треба звести — Talk to Your Data (єдиний AI-шар даних, Proof of Value за 8 тижнів)",
-"score": 56,
-"size": "",
-"source": "news_co",
-"auto": true,
-"country": "США",
-"firstSeen": "2026-12-08"
 },
 {
 "id": "ctgov:idoven-1903-s-l:nct07971028-post-market-study-",
@@ -30764,22 +30731,6 @@
 "firstSeen": "2026-12-07"
 },
 {
-"id": "cpsc:huffy:cpsc-huffy-recalls-buzz-bicycl",
-"company": "Huffy",
-"seg": "industrial",
-"icp": "IND-1",
-"signal": "recall",
-"date": "2026-11-12",
-"detail": "Відкликання CPSC: Huffy Recalls Buzz Bicycles Cerana T2 E-Trikes Due to Risk of Serious Injury from Fall Hazard (ризик: The recalled tricycles’ rear wheels can become loose or separate from the rear frame, posing a risk of serious injury fr)",
-"url": "https://www.cpsc.gov/Recalls/2027/Huffy-Recalls-Buzz-Bicycles-Cerana-T2-E-Trikes-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
-"angle": "Відкликання електронного продукту: розбір прошивки, живлення й тестів — Embedded & CRA review або 1–2 embedded-спеціалісти",
-"score": 43,
-"size": "",
-"source": "cpsc",
-"auto": true,
-"firstSeen": "2026-12-08"
-},
-{
 "id": "cpsc:kakgold:cpsc-kakgold-recalls-4wd-remot",
 "company": "Kakgold",
 "seg": "industrial",
@@ -41197,22 +41148,6 @@
 "date": "2026-10-29",
 "detail": "Відкликання CPSC: DREO Recalls DR-HSH015 Space Heaters Due to Fire and Burn Hazards (ризик: The recalled space heaters can overheat and ignite, posing fire and burn hazards.)",
 "url": "https://cpsc.gov/Recalls/2027/DREO-Recalls-DR-HSH015-Space-Heaters-Due-to-Fire-and-Burn-Hazards",
-"angle": "Відкликання електронного продукту: розбір прошивки, живлення й тестів — Embedded & CRA review або 1–2 embedded-спеціалісти",
-"score": 31,
-"size": "",
-"source": "cpsc",
-"auto": true,
-"firstSeen": "2026-12-08"
-},
-{
-"id": "cpsc:harkla:cpsc-harkla-recalls-children-s",
-"company": "Harkla",
-"seg": "industrial",
-"icp": "IND-1",
-"signal": "recall",
-"date": "2026-10-29",
-"detail": "Відкликання CPSC: Harkla Recalls Children’s Sensory Swings Due to Risk of Serious Injury from Fall Hazard (ризик: The recalled swings’ ceiling hook can separate from its plate, posing a risk of serious injury from a fall hazard.)",
-"url": "https://cpsc.gov/Recalls/2027/Harkla-Recalls-Childrens-Sensory-Swings-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
 "angle": "Відкликання електронного продукту: розбір прошивки, живлення й тестів — Embedded & CRA review або 1–2 embedded-спеціалісти",
 "score": 31,
 "size": "",

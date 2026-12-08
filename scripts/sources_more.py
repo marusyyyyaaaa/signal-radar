@@ -375,10 +375,10 @@ def account_news(ctx, universe, gnews, per_run=10):
             ctx["log"].append(f"account news {base}: {e}")
             time.sleep(5)
             continue
-        nb = norm(base)
+        rx = re.compile(r"(?<![\w-])" + re.escape(base) + r"(?![\w-])", re.I)
         for a in arts:
             t = a["title"]
-            if nb not in norm(t):
+            if not rx.search(t):  # the company's own name, as written, not words scattered across the headline
                 continue
             kind = next((k for rx, k in NEWS_KIND if re.search(rx, t, re.I)), None)
             if not kind:
@@ -397,8 +397,9 @@ def account_news(ctx, universe, gnews, per_run=10):
 
 
 # ------------------------------------------------------------------ CPSC product recalls (consumer electronics, IND-1)
-EMB = re.compile(r"firmware|software|\bapp\b|wi-?fi|bluetooth|smart|connected|electronic|charger|charging|battery|batteries|"
-                 r"power bank|e-?bike|scooter|thermostat|sensor|controller|heater|appliance|speaker|camera|lithium", re.I)
+EMB = re.compile(r"firmware|software|wi-?fi|bluetooth|smart (home|plug|watch|lock|thermostat)|connected|electronic|charger|charging|"
+                 r"batter(y|ies)|power (bank|station|supply)|e-?bikes?|scooters?|thermostats?|sensors?|controllers?|speakers?|headphones?|"
+                 r"cameras?|lithium|lamps?|led|monitors?|routers?|drones?", re.I)
 
 
 def cpsc(ctx, days=60):
@@ -408,9 +409,8 @@ def cpsc(ctx, days=60):
     out = []
     for r in rows or []:
         title = r.get("Title") or ""
-        text = title + " " + (r.get("Description") or "")
-        if not EMB.search(text):
-            continue
+        if not EMB.search(title) or re.search(r"\b(fall|choking|drowning|entrapment|tip-?over|laceration)\b", title, re.I):
+            continue  # the product itself must be electronic; mechanical hazards are not embedded work
         mf = [m.get("Name") for m in (r.get("Manufacturers") or []) if m.get("Name")]
         m = re.match(r"^(.+?)\s+(Recalls|Recall of|Announces Recall)\b", title)
         name = (mf[0] if mf else (m.group(1) if m else "")).strip()
