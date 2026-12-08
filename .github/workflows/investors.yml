@@ -1,6 +1,8 @@
 name: Investors base
 on:
   workflow_dispatch:
+    inputs:
+      crawl_seconds: { description: "Seconds for the website crawl", default: "4200" }
   schedule:
     - cron: "23 3 * * 1"
 permissions:
@@ -10,7 +12,7 @@ concurrency: { group: investors, cancel-in-progress: false }
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 110
     env:
       HAS_PASS: "${{ secrets.INVESTORS_PASS != '' }}"
     steps:
@@ -19,7 +21,10 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install openpyxl cryptography
       - name: Collect investors (SEC Form ADV, ESMA, Wikidata)
-        env: { SEC_UA: "${{ vars.SEC_UA }}" }
+        env:
+          SEC_UA: "${{ vars.SEC_UA }}"
+          INVESTORS_PASS: "${{ secrets.INVESTORS_PASS }}"
+          CRAWL_SECONDS: "${{ inputs.crawl_seconds || '4200' }}"
         run: python scripts/investors.py "$RUNNER_TEMP/investors.json"
       - name: Encrypt and commit (when the passphrase secret exists)
         env:

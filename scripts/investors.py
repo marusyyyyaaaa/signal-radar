@@ -208,7 +208,43 @@ def bare(u):
     return re.sub(r"^(https?://)?(www\.)?", "", (u or "").lower()).split("/")[0]
 
 
+def previous():
+    """The last published base, decrypted with the team passphrase, so crawl results and deal history carry over."""
+    pw = os.environ.get("INVESTORS_PASS")
+    if not pw:
+        return {}
+    try:
+        import base64, gzip
+        from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+        from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        from cryptography.hazmat.primitives import hashes
+        m = json.load(open(os.path.join(ROOT, "data", "investors", "meta.json")))
+        k = PBKDF2HMAC(algorithm=hashes.SHA256(), length=32, salt=base64.b64decode(m["salt"]), iterations=m["iterations"]).derive(pw.encode())
+        b = open(os.path.join(ROOT, "data", "investors", "data.bin"), "rb").read()
+        d = json.loads(gzip.decompress(AESGCM(k).decrypt(b[:12], b[12:], None)))
+        return {r["name"]: r for r in d.get("items", [])}
+    except Exception as e:
+        LOG.append(f"previous base: {e}")
+        return {}
+
+
+def it_focus(r):
+    w = r.get("web") or {}
+    tech, non = set(w.get("tech_words") or []), set(w.get("nontech_words") or [])
+    services = sorted(tech & {"it services", "outsourc", "engineering services", "digital transformation", "software development"})
+    if r.get("deals") or (len(tech) >= 3 and len(non) <= 1) or ("VC" in r["type"] and not non and (tech or not w)):
+        r["focus"] = "IT і технології"
+    elif tech and len(tech) > len(non):
+        r["focus"] = "Частково технології"
+    else:
+        r["focus"] = "Інше або невідомо"
+    if services:
+        r["services_focus"] = services  # backs IT services / engineering firms: closest to CHI
+    r["evidence"] = sorted(tech)[:8]
+
+
 def main(path):
+    import investors_enrich as E
     found, counts = [], {}
     for name, fn in (("SEC Form ADV", sec_adv), ("ESMA register", esma), ("Wikidata", wikidata)):
         try:
@@ -248,6 +284,30 @@ def main(path):
         hit = next((k for k in names if len(k) >= 5 and (fn == k or fn.startswith(k + " "))), None)
         if hit:
             by[hit].setdefault("funds", []).append({"name": it["company"], "date": it["date"], "detail": it["detail"], "url": it["url"]})
+    prev = previous()
+    for r in by.values():  # carry over deals and older crawl results
+        old = prev.get(r["name"])
+        if old:
+            if old.get("deals"):
+                r["deals"] = old["deals"]
+            if old.get("web"):
+                r["web"] = old["web"]
+    done, todo = E.crawl(list(by.values()), {}, budget_s=int(os.environ.get("CRAWL_SECONDS", "3600")))
+    counts["Сайти перевірено"] = done
+    LOG.append(f"crawl: {done} of {todo} sites")
+    idx = {k: v["name"] for k, v in by.items() if len(k) >= 5}
+    got = E.deals(idx, norm)
+    nd = 0
+    for name, ds in got.items():
+        r = by[norm(name)]
+        have = {d["url"] for d in r.get("deals", [])}
+        for d in ds:
+            if d["url"] not in have:
+                r.setdefault("deals", []).append(d)
+                nd += 1
+    counts["Нові угоди з новин"] = nd
+    for r in by.values():
+        it_focus(r)
     items = sorted(by.values(), key=lambda r: (-(r.get("aum_usd_m") or 0) if isinstance(r.get("aum_usd_m"), (int, float)) else 0, r["name"]))
     for r in items:
         if r.get("site"):
