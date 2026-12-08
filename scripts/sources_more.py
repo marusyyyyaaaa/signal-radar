@@ -279,7 +279,7 @@ def profiles(ctx, names, path, per_run=150, retry_days=30, sites=None):
     for k, nm in todo[:per_run]:
         cur = store.get(k) or {}
         try:
-            p = wd_profile(ctx, nm) if not cur.get("found") or "people" not in cur else {x: v for x, v in cur.items() if x not in ("found", "checked")}
+            p = wd_profile(ctx, nm) if not cur.get("found") or "people" not in cur else {x: v for x, v in cur.items() if x not in ("found", "checked", "site_error", "linkedin", "site_desc", "domain", "domain_src", "web_v")}
         except Exception as e:
             ctx["log"].append(f"profiles {nm}: {e}")
             p = None
