@@ -1,107 +1,107 @@
 {
-"updated": "2026-12-08 19:19 UTC",
+"updated": "2026-12-08 19:39 UTC",
 "sources": {
 "FDIC (банки США)": {
 "found": 193,
 "new": 1,
 "ok": true,
-"checked": "2026-12-08 19:11 UTC"
+"checked": "2026-12-08 19:32 UTC"
 },
 "Банки фінансових центрів (Wikidata)": {
 "found": 0,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 19:11 UTC"
+"checked": "2026-12-08 19:33 UTC"
 },
 "Новини компаній з бази": {
 "found": 1,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 19:12 UTC"
+"checked": "2026-12-08 19:33 UTC"
 },
 "CPSC відкликання електроніки": {
 "found": 8,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 19:12 UTC"
+"checked": "2026-12-08 19:33 UTC"
 },
 "openFDA recalls": {
 "found": 161,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 19:12 UTC"
+"checked": "2026-12-08 19:33 UTC"
 },
 "openFDA PMA (ПЗ)": {
 "found": 57,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 19:12 UTC"
+"checked": "2026-12-08 19:33 UTC"
 },
 "NVD (CVE)": {
 "found": 5,
 "new": 5,
 "ok": true,
-"checked": "2026-12-08 19:12 UTC"
+"checked": "2026-12-08 19:34 UTC"
 },
 "USAspending (контракти США)": {
 "found": 16,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 19:12 UTC"
+"checked": "2026-12-08 19:34 UTC"
 },
 "openFDA 510(k)": {
 "found": 253,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 19:12 UTC"
+"checked": "2026-12-08 19:34 UTC"
 },
 "CISA ICS": {
 "found": 60,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 19:12 UTC"
+"checked": "2026-12-08 19:34 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 293,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 19:12 UTC"
+"checked": "2026-12-08 19:34 UTC"
 },
 "NIH SBIR": {
 "found": 500,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 19:12 UTC"
+"checked": "2026-12-08 19:34 UTC"
 },
 "SEC Form D": {
 "found": 123,
 "new": 0,
 "ok": false,
-"checked": "2026-12-08 19:16 UTC"
+"checked": "2026-12-08 19:37 UTC"
 },
 "TED awards": {
 "found": 607,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 19:16 UTC"
+"checked": "2026-12-08 19:37 UTC"
 },
 "Google News": {
-"found": 178,
-"new": 7,
+"found": 177,
+"new": 0,
 "ok": true,
-"checked": "2026-12-08 19:17 UTC"
+"checked": "2026-12-08 19:37 UTC"
 },
 "Clutch partners": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-08 19:17 UTC"
+"checked": "2026-12-08 19:37 UTC"
 },
 "Вакансії компаній": {
 "found": 4,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 19:19 UTC"
+"checked": "2026-12-08 19:39 UTC"
 }
 },
 "errors": [
@@ -15901,6 +15901,24 @@
 "firstSeen": "2026-12-08"
 },
 {
+"id": "news:sigma-group-restructures-enters-us-market-invests-in-ai-and-",
+"company": "",
+"seg": "healthtech",
+"icp": "HLT-1",
+"signal": "market_entry",
+"date": "2026-12-08",
+"detail": "SiGMA Group restructures, enters US market, invests in AI and growth",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUnVaUTFhUGVuM0M4SDBEVnBxaHdJVVhKZXJHdVJKRXEwZ2dhMjIzeFY5N2NCUWlBQXAydzlHUVVjZnpibGNBMnB6QnRIZVhGRVFKbGYwTkpBNHRlZGs0STc3Wnk4NV9HQ3FYbThaaU9ZZnFEc196TG9jTFVpUkJ6SHZwQ01OZnB3Umk0UFMzVkNRYkdiemlZZ3EydWsySGQ2VjNnYTRZcE4?oc=5",
+"angle": "Вихід у США: FDA-кібер, інтеграції, масштаб",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "isa-guide",
+"firstSeen": "2026-12-07"
+},
+{
 "id": "openfda:dgnct-llc:510-k-k262189-diagnocat-2d-ima",
 "company": "DGNCT, LLC",
 "seg": "healthtech",
@@ -16576,14 +16594,14 @@
 "signal": "breach",
 "date": "2026-12-07",
 "detail": "AI tools fuel onslaught of cyberattacks on Connecticut health providers; data breaches hit 340,000",
-"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYUtpeWlxcFpfcjZ0M2tUc3NWRldlSWszNHk4am1ldmJfZ00zU1BvVlhwOE9QcUlMN3B2WVo4VXVMSE9pWllwZ183akRLRHJyeUd2NUFQalJ1N3hlcEZGU2lSREJJRWFDTGV2X1F6Ynd2V0d2cFdiSmdCMC1wYVo2SUlEX2wxa1dPRDUtRVZ2eVBLdDIzMS1heA?oc=5",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRFBVYTNsZmNEenpacXFRQlg5aVNKYWdDcFE0Nk4wNlJjSS14cDJxRVVDMHR2RFptZV9KTE12a1Vjdk8ySkpLenVPMFZuNGVsX3Bwd0VZaXlfLVZQZW9LZG1iZV9Tc3d3TXFVTXZaQlhlMGhaQlhXTm84QjJwWDY3NmhOYWtGekw5ZkJZeVlUcDRFa3NJN0hIdjB3QUo?oc=5",
 "angle": "Інцидент: кібераудит, SBOM, патч-процес",
 "score": 54,
 "size": "",
 "source": "news",
 "auto": true,
 "news": true,
-"domain": "CTPost",
+"domain": "CT Insider",
 "firstSeen": "2026-12-07"
 },
 {
@@ -17736,24 +17754,6 @@
 "auto": true,
 "news": true,
 "domain": "bsinews.id",
-"firstSeen": "2026-12-07"
-},
-{
-"id": "news:sigma-group-restructures-enters-us-market-invests-in-ai-and-",
-"company": "",
-"seg": "healthtech",
-"icp": "HLT-1",
-"signal": "market_entry",
-"date": "2026-12-07",
-"detail": "SiGMA Group restructures, enters US market, invests in AI and growth",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jVTQ1MWFsbnQydVhxT0w4al95RU12WVBJNXdzVTYzV0xTMWF1V1VQNDVrMnZHZWZYNklHT2VMSGdCQXJEU1ZrLVV1WTZ6Zk83RWdNbGMtbXh0cEllY3ROSnowZ3pnUUZaLWpJ?oc=5",
-"angle": "Вихід у США: FDA-кібер, інтеграції, масштаб",
-"score": 54,
-"size": "",
-"source": "news",
-"auto": true,
-"news": true,
-"domain": "Focus Gaming News",
 "firstSeen": "2026-12-07"
 },
 {
