@@ -36,7 +36,7 @@ function fromCheck() {
 }
 
 /* ---------- company profile: the same data as the company card ---------- */
-const CACHE_KEY = "sr-prof-cache2";
+const CACHE_KEY = "sr-prof-cache3";
 let cache = {};
 try { cache = JSON.parse(localStorage.getItem(CACHE_KEY)) || {}; } catch (e) { cache = {}; }
 const saveCache = () => { try { localStorage.setItem(CACHE_KEY, JSON.stringify(cache)); } catch (e) { cache = {}; } };
@@ -55,7 +55,7 @@ async function enrich(names, prog) {
   stopFlag = false;
   const worker = async () => { while (i < todo.length && !stopFlag) { const n = todo[i++];
     const top = window.SR.leads.find(l => !l.news && norm(l.company) === norm(n)) || {};
-    try { const p = await f(n, "", top); cache[norm(n)] = {t: Date.now(), cl: clutchOn(), f: p.fields, d: p.desc}; } catch (e) {}
+    try { const p = await f(n, "", top); cache[norm(n)] = {t: Date.now(), cl: clutchOn(), f: p.fields, d: p.desc, p: p.people || []}; } catch (e) {}
     done++; if (done % 10 === 0) saveCache(); prog(`Збираю профілі, як у картці компанії: ${done} з ${todo.length}`); } };
   await Promise.all(Array.from({length: 6}, worker));
   saveCache();
@@ -93,7 +93,7 @@ function counts() {
 }
 
 /* ---------- table ---------- */
-const PHEAD = ["Компанія", "Сегмент", "ICP", "Розмір (оцінка)", ...PCOLS.map(c => c[0]), "Про компанію", "Джерела профілю"];
+const PHEAD = ["Компанія", "Сегмент", "ICP", "Розмір (оцінка)", ...PCOLS.map(c => c[0]), "Про компанію", "Джерела профілю", "Кому писати (роль)", "Чому ця роль", "Відомі люди (з джерел)"];
 const HEAD_SIG = [...PHEAD,
   "Тригер", "Дата сигналу", "Що сталося", "Чому зараз / кут заходу", "Оцінка", "Джерело сигналу", "Посилання на джерело", "Сигналів у компанії", "Статус", "Нотатка", "LinkedIn", "Картка в радарі"];
 const HEAD_CO = [...PHEAD,
@@ -106,7 +106,10 @@ function table(rows, perCompany) {
   const coal = (r, f) => r[f] || ((groups.get(norm(r.company)) || []).find(x => x[f]) || {})[f] || ((all.get(norm(r.company)) || []).find(x => x[f]) || {})[f] || "";
   const head = r => { const p = profile(r.company);
     if (!p["Країна"]) p["Країна"] = coal(r, "country");
-    return [r.company, SEGS[coal(r, "seg")]?.n || coal(r, "seg"), coal(r, "icp"), coal(r, "size"), ...PCOLS.map(c => p[c[0]]), p.about, p.srcs]; };
+    const sg = (groups.get(norm(r.company)) || [r]).map(x => ({signal: x.type, score: x.score, label: x.label}));
+    const w = window.SRX && window.SRX.whoFor ? window.SRX.whoFor(sg) : {roles: [], why: "", re: /$^/};
+    const ppl = ((cache[norm(r.company)] || {}).p || []).map(x => `${x.name} — ${x.role} (${x.src}: ${x.url})`).join("\n");
+    return [r.company, SEGS[coal(r, "seg")]?.n || coal(r, "seg"), coal(r, "icp"), coal(r, "size"), ...PCOLS.map(c => p[c[0]]), p.about, p.srcs, w.roles.join("; "), w.why, ppl]; };
   const tail = r => { const k = norm(r.company);
     return [notes[k] || "", "https://www.linkedin.com/search/results/companies/?keywords=" + encodeURIComponent(r.company), SITE + "#company=" + encodeURIComponent(r.company)]; };
   if (!perCompany) return [HEAD_SIG, ...rows.sort((a, b) => (+b.score || 0) - (+a.score || 0) || String(b.date).localeCompare(String(a.date)))
@@ -143,7 +146,7 @@ async function run(fmt) {
     } else {
       await loadXLSX();
       const X = window.XLSX, ws = X.utils.aoa_to_sheet(t), H = t[0];
-      ws["!cols"] = H.map(h => ({wch: /Про компанію|Що сталося|Чому|Усі сигнали|Найсильніший/.test(h) ? 60 : /Посилання|LinkedIn|Картка|Clutch|Wikipedia|Wikidata/.test(h) ? 40 : /Компанія|Тригер|Сайт|Штаб/.test(h) ? 24 : 14}));
+      ws["!cols"] = H.map(h => ({wch: /Про компанію|Що сталося|Чому|Усі сигнали|Найсильніший|Відомі люди/.test(h) ? 60 : /Посилання|LinkedIn|Картка|Clutch|Wikipedia|Wikidata/.test(h) ? 40 : /Компанія|Тригер|Сайт|Штаб/.test(h) ? 24 : 14}));
       ws["!autofilter"] = {ref: X.utils.encode_range({s: {r: 0, c: 0}, e: {r: t.length - 1, c: H.length - 1}})};
       ws["!freeze"] = {xSplit: 1, ySplit: 1};
       H.forEach((h, c) => { if (!/Посилання|LinkedIn|Картка|Сайт|Профіль Clutch|Wikipedia|Wikidata/.test(h)) return;

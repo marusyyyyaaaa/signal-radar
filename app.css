@@ -214,3 +214,11 @@ footer{color:var(--faint);font-size:13px}
 .exbar{position:sticky;bottom:-60px;display:flex;gap:10px;align-items:center;justify-content:flex-end;flex-wrap:wrap;margin-top:22px;padding:14px 0;background:var(--bg);border-top:1px solid var(--line)}
 .exbar .m{margin-right:auto}
 @media(max-width:600px){.exgrid{grid-template-columns:1fr}}
+
+/* who to write to */
+.who p{margin:0 0 6px}
+.ppl{display:grid;gap:8px;margin:12px 0}
+.pp{display:flex;flex-direction:column;gap:2px;padding:10px 12px;border-radius:12px;background:var(--bg)}
+.pp.fit{box-shadow:inset 3px 0 0 var(--blue)}
+.pp span{font-size:13px}
+.who .roles{margin-top:10px}

@@ -105,17 +105,20 @@ async function wikidata(name) {
   const ent = cands.map(c => e.entities[c.id]).find(isOrg);
   if (!ent) return null;
   const val = p => ent.claims?.[p]?.map(c => c.mainsnak?.datavalue?.value).filter(Boolean) || [];
-  const ids2 = [...val("P159"), ...val("P17"), ...val("P452")].map(v => v.id).filter(Boolean);
-  let labels = {};
-  if (ids2.length) { const l = await (await fetch(api + new URLSearchParams({action: "wbgetentities", ids: [...new Set(ids2)].slice(0, 40).join("|"), props: "labels", languages: "ru|en"}))).json();
-    for (const [k, v] of Object.entries(l.entities || {})) labels[k] = v.labels?.ru?.value || v.labels?.en?.value || k; }
+  const PEOPLE = [["P169", "CEO"], ["P1037", "Керівник"], ["P488", "Голова ради"], ["P112", "Засновник"]];
+  const pids = PEOPLE.flatMap(([p]) => val(p).map(v => v.id)).filter(Boolean);
+  const ids2 = [...val("P159"), ...val("P17"), ...val("P452"), ...pids].map(v => v.id || v).filter(Boolean);
+  let labels = {}, labelsEn = {};
+  if (ids2.length) { const l = await (await fetch(api + new URLSearchParams({action: "wbgetentities", ids: [...new Set(ids2)].slice(0, 40).join("|"), props: "labels", languages: "uk|ru|en"}))).json();
+    for (const [k, v] of Object.entries(l.entities || {})) { labels[k] = v.labels?.uk?.value || v.labels?.ru?.value || v.labels?.en?.value || k; labelsEn[k] = v.labels?.en?.value || labels[k]; } }
   const emp = val("P1128").map(v => +v.amount).filter(Boolean);
   return {id: ent.id, label: ent.labels?.en?.value, desc: ent.descriptions?.ru?.value || ent.descriptions?.en?.value || "",
     site: (val("P856")[0] || ""), employees: emp.length ? Math.max(...emp) : "", hq: val("P159").map(v => labels[v.id]).filter(Boolean).join(", "),
     country: val("P17").map(v => labels[v.id]).filter(Boolean).join(", "), founded: (val("P571")[0]?.time || "").slice(1, 5),
     industry: val("P452").map(v => labels[v.id]).filter(Boolean).slice(0, 4).join(", "),
     wiki: ent.sitelinks?.enwiki ? "https://en.wikipedia.org/wiki/" + encodeURIComponent(ent.sitelinks.enwiki.title.replace(/ /g, "_")) : "",
-    url: "https://www.wikidata.org/wiki/" + ent.id};
+    url: "https://www.wikidata.org/wiki/" + ent.id,
+    people: PEOPLE.flatMap(([p, role]) => val(p).map(v => labelsEn[v.id] && labelsEn[v.id] !== v.id ? {name: labelsEn[v.id], role, src: "Wikidata", url: "https://www.wikidata.org/wiki/" + v.id} : null)).filter(Boolean)};
 }
 async function gleif(name) {
   try {
@@ -194,7 +197,7 @@ async function gatherProfile(name, dom, top) {
     } } catch (e) {}
   }
   const sp = (window.SRprof || {})[nn];
-  const [wd, fda, lei] = await Promise.all([sp && sp.found ? Promise.resolve({site: sp.site, employees: sp.employees, hq: sp.hq, country: sp.country, founded: sp.founded, industry: sp.industry, desc: sp.about, id: (sp.wikidata || "").split("/").pop(), url: sp.wikidata, wiki: ""}) : wikidata(name).catch(() => null), (top.seg === "healthtech" || sigs.some(s => /FDA|510/.test(s.label))) ? fdaFirm(name) : null, gleif(name)]);
+  const [wd, fda, lei] = await Promise.all([sp && sp.found ? Promise.resolve({site: sp.site, employees: sp.employees, hq: sp.hq, country: sp.country, founded: sp.founded, industry: sp.industry, desc: sp.about, id: (sp.wikidata || "").split("/").pop(), url: sp.wikidata, wiki: "", people: sp.people || []}) : wikidata(name).catch(() => null), (top.seg === "healthtech" || sigs.some(s => /FDA|510/.test(s.label))) ? fdaFirm(name) : null, gleif(name)]);
   if (wd) {
     if (wd.site) add("Сайт", wd.site.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""), "Wikidata", wd.site);
     add("Працівників", wd.employees ? Number(wd.employees).toLocaleString("ru") : "", "Wikidata"); add("Штаб-квартира", wd.hq, "Wikidata");
@@ -205,7 +208,11 @@ async function gatherProfile(name, dom, top) {
   }
   if (fda) { add("Адреса реєстрації FDA", fda.address, "openFDA"); add("FDA registration", fda.reg, "openFDA"); }
   if (lei) { add("Юридична назва", lei.legal, "GLEIF (реєстр LEI)", lei.url); add("Юридична адреса / HQ", lei.address, "GLEIF (реєстр LEI)"); add("Статус юрособи", lei.status === "ACTIVE" ? "активна" : lei.status, "GLEIF (реєстр LEI)"); }
-  return {fields, desc, logo};
+  const people = [], seenP = new Set();
+  for (const l of [...window.SR.leads, ...((window.SRcheck || {}).research || [])]) if (norm(l.company) === nn) for (const p of (l.people || [])) people.push(p);
+  if (wd && wd.people) people.push(...wd.people);
+  const uniq = people.filter(p => { const k = norm(p.name); if (!k || seenP.has(k)) return false; seenP.add(k); return true; });
+  return {fields, desc, logo, people: uniq};
 }
 async function openCard(name, site) {
   cardName = name;
@@ -223,6 +230,7 @@ async function openCard(name, site) {
   if (window.SRX) try { window.SRX.enhance(name, sigs, top); } catch (e) {}
   const P = await gatherProfile(name, dom, top);
   if (P.logo && !dom) $(".logo").insertAdjacentHTML("afterbegin", `<img alt="" src="https://icons.duckduckgo.com/ip3/${esc(P.logo)}.ico" onerror="this.remove()">`);
+  if (window.SRX && window.SRX.people) try { window.SRX.people(name, P.people, P.fields); } catch (e) {}
   const prof = P.fields.map(f => field(f.label, f.value, f.src, f.href));
   const desc = P.desc ? `<p class="desc">${esc(P.desc.text).replace(/\n/g, "<br>")} <span class="srcl">${esc(P.desc.src)}</span></p>` : "";
   if (cardName !== name) return;

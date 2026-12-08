@@ -183,13 +183,15 @@ def wd_profile(ctx, name):
         return None
     cl = ent.get("claims", {})
     val = lambda p: [c.get("mainsnak", {}).get("datavalue", {}).get("value") for c in cl.get(p, []) if c.get("mainsnak", {}).get("datavalue")]
-    ids = list(dict.fromkeys(v.get("id") for p in ("P159", "P17", "P452") for v in val(p) if isinstance(v, dict) and v.get("id")))[:40]
+    PEOPLE = [("P169", "CEO"), ("P1037", "Керівник"), ("P488", "Голова ради"), ("P112", "Засновник")]
+    ids = list(dict.fromkeys(v.get("id") for p in ("P159", "P17", "P452") + tuple(x[0] for x in PEOPLE) for v in val(p) if isinstance(v, dict) and v.get("id")))[:50]
     labels = {}
     if ids:
-        l = ctx["jget"](api + urllib.parse.urlencode({"action": "wbgetentities", "ids": "|".join(ids), "props": "labels", "languages": "uk|en"}))
+        l = ctx["jget"](api + urllib.parse.urlencode({"action": "wbgetentities", "ids": "|".join(ids), "props": "labels", "languages": "en|uk"}))
         for k, v in l.get("entities", {}).items():
             lb = v.get("labels", {})
             labels[k] = (lb.get("uk") or lb.get("en") or {}).get("value", "")
+            labels["en:" + k] = (lb.get("en") or lb.get("uk") or {}).get("value", "")
     emp = [float(v.get("amount", 0)) for v in val("P1128") if isinstance(v, dict)]
     lab = lambda p: ", ".join(filter(None, (labels.get(v.get("id")) for v in val(p) if isinstance(v, dict))))
     d = ent.get("descriptions", {})
@@ -197,7 +199,9 @@ def wd_profile(ctx, name):
             "employees": int(max(emp)) if emp else "", "hq": lab("P159"), "country": lab("P17"),
             "founded": (next((v.get("time", "") for v in val("P571") if isinstance(v, dict)), "") or "")[1:5],
             "industry": lab("P452"), "about": (d.get("uk") or d.get("en") or {}).get("value", ""),
-            "wikidata": "https://www.wikidata.org/wiki/" + ent.get("id", "")}
+            "wikidata": "https://www.wikidata.org/wiki/" + ent.get("id", ""),
+            "people": [{"name": labels["en:" + v["id"]], "role": role, "src": "Wikidata", "url": "https://www.wikidata.org/wiki/" + v["id"]}
+                       for p, role in PEOPLE for v in val(p) if isinstance(v, dict) and labels.get("en:" + str(v.get("id")))]}
 
 
 def profiles(ctx, names, path, per_run=150, retry_days=30):

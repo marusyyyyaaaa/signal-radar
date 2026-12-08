@@ -328,6 +328,20 @@ def sec_form_d(max_docs=900):
                             f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={cik}&type=D",
                             ang, base))
             out[-1].update({"hq": ", ".join(x.title() for x in (city, country) if x), "founded": yinc})
+            if not fund:  # officers of operating companies, as filed with the SEC (name and role only)
+                ppl = []
+                for rp in x.findall(".//relatedPersonsList/relatedPersonInfo"):
+                    fn = (rp.findtext("relatedPersonName/firstName") or "").strip()
+                    ln = (rp.findtext("relatedPersonName/lastName") or "").strip()
+                    rel = [r.text for r in rp.findall("relatedPersonRelationshipList/relationship") if r.text]
+                    clar = (rp.findtext("relationshipClarification") or "").strip()
+                    if not ln or "Promoter" in rel and len(rel) == 1:
+                        continue
+                    role = clar or " / ".join(rel)
+                    ppl.append({"name": " ".join(w.capitalize() if w.isupper() else w for w in f"{fn} {ln}".split()),
+                                "role": role, "src": "SEC Form D", "url": out[-1]["url"]})
+                if ppl:
+                    out[-1]["people"] = ppl[:8]
     return out
 
 

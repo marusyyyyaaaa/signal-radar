@@ -49,13 +49,50 @@ function refresh() {
 }
 
 /* ---------- card enhancements ---------- */
-const ROLES = {
-  "HLT-1": ["VP Engineering", "Head of Software", "Director of R&D", "Product Security", "Head of Regulatory Affairs", "CTO"],
-  "HLT-3": ["Head of Data", "Head of Bioinformatics", "VP R&D IT", "Head of Data Science", "CIO", "CTO"],
-  "IND-1": ["Head of Embedded", "Firmware Manager", "VP Engineering", "Product Security Officer", "Head of R&D", "CTO"],
-  "FIN-1": ["CTO", "CIO", "Head of Platform", "Head of Data", "COO", "Head of Engineering"],
-  "PRT": ["CEO", "Head of Delivery", "VP Engineering", "Partnerships Manager", "Resource Manager", "COO"],
+/* Who to write to, chosen by the strongest signal rather than by segment.
+   roles: what to look for; why: the reason this person owns the problem now; re: matches job titles of known people. */
+const WHO = {
+  fda_recall: {roles: ["VP Quality / Regulatory Affairs", "Head of Software Engineering"], why: "Відкликання через ПЗ: CAPA і повторну подачу веде якість/регуляторка, виправлення робить software-команда.", re: /quality|regulat|software|engineering|r&d|cto|chief tech/i},
+  warning: {roles: ["VP Quality / Regulatory Affairs", "Head of Software Engineering"], why: "Попередження регулятора: відповідає якість/регуляторка, усувати — інженерія.", re: /quality|regulat|software|engineering|cto/i},
+  fda_pma: {roles: ["Director of R&D", "Head of Software"], why: "Зміни ПЗ у пристрої класу III: верифікація і документація лягають на R&D та software.", re: /r&d|research|software|engineering|cto|chief tech/i},
+  fda_510k: {roles: ["VP Engineering", "Head of Product"], why: "Після допуску — масштабування продукту, застосунок, інтеграції: рішення в інженерії та продукті.", re: /engineering|product|cto|chief tech|r&d/i},
+  cyber: {roles: ["Product Security Officer / CISO", "VP Engineering"], why: "Публічна вразливість: патч, SBOM і процес обробки вразливостей — зона продуктової безпеки.", re: /security|ciso|engineering|cto|chief tech/i},
+  breach: {roles: ["CISO", "CTO"], why: "Злам: розслідування і посилення захисту веде безпека разом із CTO.", re: /security|ciso|cto|chief tech/i},
+  funding: {roles: ["CTO / VP Engineering", "CEO (якщо до 50 людей)"], why: "Гроші щойно зайшли: найм і roadmap на 12–18 місяців вирішує технічний лідер, у малих компаніях — CEO.", re: /cto|chief tech|engineering|ceo|chief exec|founder|president/i},
+  grant: {roles: ["CEO / засновник", "CSO / Principal Investigator"], why: "Грант SBIR: розробку за грантом замовляє засновник або науковий керівник.", re: /ceo|chief exec|founder|president|scien|cso|research/i},
+  trial: {roles: ["Head of Clinical Data", "VP Clinical Operations"], why: "Нове дослідження: збір і обробка клінічних даних — data-команда і клінічні операції.", re: /clinical|data|medical|cso|scien/i},
+  tender_win: {roles: ["Head of Delivery / Project Director", "COO"], why: "Контракт виграно, тепер його треба виконати в строк: людей під проєкт шукає delivery.", re: /deliver|project|program|operat|coo|ceo|president/i},
+  award: {roles: ["Head of Delivery / Program Manager", "COO"], why: "Великий контракт: команду під виконання збирає delivery або операційний директор.", re: /deliver|program|project|operat|coo|ceo|president/i},
+  platform: {roles: ["CTO / CIO", "Head of Platform"], why: "Міграція платформи: архітектура і бюджет — у CTO або CIO.", re: /cto|cio|chief tech|chief info|platform|architect|engineering/i},
+  sunset: {roles: ["CTO / CIO", "Head of Platform"], why: "Вендор закриває платформу: міграцію з дедлайном веде CTO/CIO.", re: /cto|cio|chief tech|chief info|platform|engineering/i},
+  leadership: {roles: ["Новий керівник із сигналу"], why: "Новий CTO/CIO перші 90 днів переглядає вендорів і команди — пишіть саме йому.", re: /cto|cio|chief|vp|head/i},
+  ma: {roles: ["CTO", "Head of Integration / PMO"], why: "Після угоди треба інтегрувати системи й продукти — це CTO і офіс інтеграції.", re: /cto|chief tech|integrat|engineering|coo|ceo/i},
+  hiring: {roles: ["VP Engineering / Engineering Manager", "Head of Talent"], why: "Відкритих вакансій більше, ніж встигають закрити: аутстаф закриває їх швидше.", re: /engineering|cto|chief tech|talent|people|hr/i},
+  layoffs: {roles: ["CTO", "VP Engineering"], why: "Штат скоротили, а roadmap лишився: гнучка команда замість найму.", re: /cto|chief tech|engineering/i},
+  product: {roles: ["Head of Product", "VP Engineering"], why: "Запуск продукту: доробки й масштабування — продукт та інженерія.", re: /product|engineering|cto|chief tech/i},
+  ai_launch: {roles: ["Head of AI / Data", "CTO"], why: "AI-ініціатива: потрібні data/ML-інженери під неї.", re: /ai|data|machine|cto|chief tech/i},
+  regulation: {roles: ["Head of Compliance", "CTO"], why: "Регуляторний дедлайн: вимоги формулює комплаєнс, впроваджує технічна команда.", re: /complian|regulat|risk|cto|chief tech/i},
+  expansion: {roles: ["COO", "VP Engineering"], why: "Розширення: нові лінії й сайти потребують автоматизації та інтеграцій.", re: /coo|operat|engineering|cto/i},
+  office: {roles: ["COO", "VP Engineering"], why: "Новий офіс/хаб: команда росте, можна закрити частину ролей аутстафом.", re: /coo|operat|engineering|cto/i},
+  market_entry: {roles: ["COO", "Head of Product"], why: "Вихід на новий ринок: локалізація й інтеграції під нові вимоги.", re: /coo|operat|product|cto/i},
+  partner: {roles: ["CEO", "Head of Delivery / Partnerships"], why: "Партнер росте швидше за штат: white-label команда або аутстаф.", re: /ceo|chief exec|founder|deliver|partner|president/i},
+  outage: {roles: ["CTO", "VP Engineering / SRE"], why: "Збій сервісу: надійність і рефакторинг — CTO та інженерія.", re: /cto|chief tech|engineering|reliab|sre/i},
+  ipo: {roles: ["CTO", "CFO"], why: "IPO: вимоги до звітності та масштабу систем.", re: /cto|cfo|chief tech|chief fin/i},
 };
+const WHO_DEF = {roles: ["CTO", "VP Engineering"], why: "Технічні рішення і вибір підрядників — у CTO або VP Engineering.", re: /cto|chief tech|engineering|ceo/i};
+const gsearch = q => "https://www.google.com/search?q=" + encodeURIComponent(q);
+function whoFor(s) { const top = [...s].sort((a, b) => (+b.score || 0) - (+a.score || 0))[0] || {}; return Object.assign({sig: top.label || ""}, WHO[top.signal] || WHO_DEF); }
+function peopleHtml(name, people, w) {
+  if (!people || !people.length) return `<p class="m">Імен людей з цими ролями у відкритих джерелах (SEC, Wikidata, дослідження Claude) не знайдено. Пошук нижче шукає профілі саме цих ролей у цій компанії.</p>`;
+  const sorted = [...people].sort((a, b) => (w.re.test(b.role) ? 1 : 0) - (w.re.test(a.role) ? 1 : 0));
+  return `<div class="ppl">${sorted.slice(0, 8).map(p => `<div class="pp${w.re.test(p.role) ? " fit" : ""}"><b>${esc(p.name)}</b><span>${esc(p.role)}${w.re.test(p.role) ? " · підходить під цей сигнал" : ""}</span>
+    <span class="m"><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.src)} ↗</a> · <a href="${gsearch(`site:linkedin.com/in "${p.name}" "${name}"`)}" target="_blank" rel="noopener">профіль LinkedIn ↗</a></span></div>`).join("")}</div>`;
+}
+function people(name, ppl) {
+  const el = $("#who-people"); if (!el || el.dataset.name !== name) return;
+  el.innerHTML = peopleHtml(name, ppl, whoFor(signalsOf(name)));
+}
+
 const BASE = {cyber: 95, fda_recall: 92, warning: 90, breach: 88, sunset: 88, platform: 86, leadership: 84, fda_510k: 82, fda_pma: 80, funding: 80, ma: 80, tender_win: 76, award: 76, regulation: 74, product: 72, market_entry: 72, expansion: 70, office: 70, hiring: 70, layoffs: 68, partner: 66, ai_launch: 66, trial: 64, grant: 78, outage: 82, ipo: 74};
 function scoreBreak(s) {
   const top = s.find(x => x.score) || s[0]; if (!top) return "";
@@ -72,12 +109,15 @@ function scoreBreak(s) {
 function enhance(name, sigs, top) {
   const box = $("#card-body"); if (!box) return;
   const s = signalsOf(name), icp = (top && top.icp) || (s.find(x => x.icp) || {}).icp || "";
-  const roles = ROLES[icp] || ROLES["FIN-1"];
+  const w = whoFor(s);
   const notes = ls.get("sr-notes", {}), key = norm(name);
   const html = `<div class="frm" style="margin:10px 0 0"><button class="star" data-watch="${esc(name)}" aria-pressed="${SRW.has(name)}">${SRW.has(name) ? "Відстежується" : "Стежити"}</button><button class="btn sm" id="card-share">Скопіювати посилання на картку</button></div>
     ${scoreBreak(s)}
-    <h4>Кому писати</h4><div class="roles">${roles.map(r => `<a href="https://www.linkedin.com/search/results/people/?keywords=${encodeURIComponent(name + " " + r)}" target="_blank" rel="noopener">${esc(r)} ↗</a>`).join("")}</div>
-    <p class="m">Посилання відкривають пошук LinkedIn за компанією та роллю. Ролі підібрані під сегмент ${esc(icp || "")}.</p>
+    <h4>Кому писати</h4><div class="sheet who">
+      <p><b>${esc(w.roles.join(" · "))}</b></p><p class="m">Чому: ${esc(w.why)}${w.sig ? ` Сигнал: ${esc(w.sig)}.` : ""}</p>
+      <div id="who-people" data-name="${esc(name)}"><p class="m">Шукаю імена в SEC, Wikidata і дослідженнях Claude…</p></div>
+      <div class="roles">${w.roles.map(r => `<a href="${gsearch(`site:linkedin.com/in "${name}" (${r.split(/\s*[\/(]\s*/)[0].replace(/\)$/, "")})`)}" target="_blank" rel="noopener">Знайти: ${esc(r)} ↗</a>`).join("")}
+      <a href="#" data-who-research="${esc(name)}">Попросити Claude знайти людей ↗</a></div></div>
     <h4>Нотатки</h4><textarea id="card-notes" placeholder="Що вже відомо, з ким говорили, наступний крок…" aria-label="Нотатки">${esc(notes[key] || "")}</textarea><p class="m">Нотатки зберігаються в цьому браузері.</p>`;
   const anchor = box.querySelector(".ch");
   if (anchor) anchor.insertAdjacentHTML("afterend", `<div id="card-extra-top"></div>`);
@@ -87,12 +127,16 @@ function enhance(name, sigs, top) {
   ta.addEventListener("input", () => { clearTimeout(t); t = setTimeout(() => { const n = ls.get("sr-notes", {}); n[key] = ta.value; ls.set("sr-notes", n); }, 400); });
   try { history.replaceState(null, "", "#company=" + encodeURIComponent(name)); } catch (e) {}
 }
-window.SRX = {enhance};
+window.SRX = {enhance, people, whoFor};
 
 /* ---------- events ---------- */
 document.addEventListener("click", e => {
   const w = e.target.closest("[data-watch]"); if (w) { e.preventDefault(); SRW.toggle(w.dataset.watch); return; }
   const c = e.target.closest("[data-wcheck]"); if (c) { document.querySelector('.mtab[data-m="check"]').click(); window.SRcheck.runCheck([c.dataset.wcheck]); $("#tool").scrollIntoView(); return; }
+  const wr = e.target.closest("[data-who-research]");
+  if (wr) { e.preventDefault(); const n = wr.dataset.whoResearch, w = whoFor(signalsOf(n));
+    const body = `Знайди, кому писати в компанії ${n}.\n\nСигнал: ${w.sig}. Потрібні ролі: ${w.roles.join(", ")}.\nДля кожної людини: ім'я, посада, з якого джерела (сайт компанії, прес-реліз, реєстр, новина) і посилання. Лише люди, що працюють там зараз; без особистих контактів (пошта, телефон).`;
+    window.open("https://github.com/marusyyyyaaaa/signal-radar/issues/new?" + new URLSearchParams({title: "Research: " + n + " — кому писати", body, labels: "research"}), "_blank", "noopener"); return; }
   if (e.target.id === "card-share") { const u = location.origin + location.pathname + location.hash; navigator.clipboard.writeText(u).then(() => e.target.textContent = "Посилання скопійовано", () => e.target.textContent = u); }
   if (e.target.id === "card-close" || e.target.id === "card") { try { history.replaceState(null, "", location.pathname); } catch (er) {} }
 });
