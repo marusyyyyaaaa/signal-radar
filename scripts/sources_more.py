@@ -14,10 +14,16 @@ SKIP = re.compile(r"\b(microsoft|apple|google|alphabet|amazon|meta|oracle|ibm|ci
                   r"kpmg|pwc|pricewaterhouse|ernst|mckinsey|bae systems|l3harris|peraton|humana|cerner|epic systems)\b", re.I)
 
 
+LEGAL = re.compile(r"\b(incorporated|inc|llc|l l c|ltd|limited|gmbh|mbh|co kg|kg|ag|se|sa|s a|sas|sarl|sl|s l|slu|s l u|bv|b v|nv|n v|plc|corp|corporation|co|company|group|holdings?|technologies|lp|l p|llp|oy|oyj|ab|as|a s|aps|asa|spa|s p a|srl|s r l|sro|s r o|kft|zrt|doo|d o o|ad|sp z o o|sp zoo|spolka z ograniczona odpowiedzialnoscia|spolka akcyjna|sp k|sp j|pty|pte|bhd|kk)\b")
+
+
 def norm(s):
-    s = (s or "").lower()
-    s = re.sub(r"\b(inc|llc|ltd|gmbh|ag|sa|bv|plc|corp|corporation|co|company|limited|group|holdings?|technologies|sp z o o|s r o|srl)\b\.?", "", s)
-    return re.sub(r"[^a-z0-9а-яёіїєґ]+", " ", s).strip()
+    import unicodedata
+    s = (s or "").lower().replace("ł", "l").replace("ø", "o").replace("æ", "ae").replace("ß", "ss")
+    s = "".join(c for c in unicodedata.normalize("NFD", s) if not unicodedata.combining(c))
+    s = re.sub(r"[^a-z0-9а-яёіїєґ]+", " ", s)
+    s = LEGAL.sub(" ", s)
+    return re.sub(r"\s+", " ", s).strip()
 
 
 def title(s):

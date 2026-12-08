@@ -6,7 +6,8 @@
 const $ = s => document.querySelector(s);
 const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safe = u => typeof u === "string" && u.startsWith("https://") ? u : "";
-const norm = s => String(s || "").toLowerCase().replace(/\b(inc|llc|ltd|gmbh|ag|sa|bv|plc|corp|corporation|co|company|limited|group|holdings?|technologies|sp z o o|s r o|srl)\b\.?/g, "").replace(/[^a-z0-9а-яёіїєґ]+/g, " ").trim();
+const LEGAL = /\b(incorporated|inc|llc|l l c|ltd|limited|gmbh|mbh|co kg|kg|ag|se|sa|s a|sas|sarl|sl|s l|slu|s l u|bv|b v|nv|n v|plc|corp|corporation|co|company|group|holdings?|technologies|lp|l p|llp|oy|oyj|ab|as|a s|aps|asa|spa|s p a|srl|s r l|sro|s r o|kft|zrt|doo|d o o|ad|sp z o o|sp zoo|spolka z ograniczona odpowiedzialnoscia|spolka akcyjna|sp k|sp j|pty|pte|bhd|kk)\b/g;
+const norm = s => String(s || "").toLowerCase().replace(/ł/g, "l").replace(/ø/g, "o").replace(/æ/g, "ae").replace(/ß/g, "ss").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9а-яёіїєґ]+/g, " ").replace(LEGAL, " ").replace(/\s+/g, " ").trim();
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 const LS = "sr-clutch-pass";
 
@@ -126,6 +127,16 @@ async function gleif(name) {
       address: [...(a.addressLines || []), a.city, a.postalCode, a.country].filter(Boolean).join(", "), url: "https://search.gleif.org/#/record/" + rec.attributes.lei};
   } catch (e) { return null; }
 }
+/* Company domain from Clearbit's public autocomplete: only an exact name match with a single domain counts. */
+async function clearbit(name) {
+  try {
+    const j = await (await fetch("https://autocomplete.clearbit.com/v1/companies/suggest?" + new URLSearchParams({query: name}))).json();
+    const n = norm(name), hits = (j || []).filter(x => norm(x.name) === n && x.domain);
+    const doms = [...new Set(hits.map(x => x.domain.toLowerCase()))];
+    return doms.length === 1 ? {domain: doms[0], name: hits[0].name} : null;
+  } catch (e) { return null; }
+}
+const bare = d => String(d || "").toLowerCase().replace(/^https?:\/\//, "").replace(/^www\./, "").split("/")[0];
 async function fdaFirm(name) {
   try {
     const q = encodeURIComponent('"' + name.replace(/"/g, "") + '"');
@@ -162,20 +173,27 @@ async function gatherProfile(name, dom, top) {
   if (top.country) add("Країна", top.country, "База радара");
   if (top.size) add("Розмір (оцінка)", top.size, "База радара");
   let desc = prof0 && prof0.about ? {text: prof0.about, src: "Дослідження Claude"} : null;
-  const cl = Clutch.find(name, dom);
+  const known = fields.find(f => f.label === "Сайт");
+  const cb = dom || known ? null : await clearbit(name);
+  const site = bare(dom || (known && (known.href || known.value)) || (cb && cb.domain));
+  if (cb) add("Сайт", cb.domain, "Clearbit (точний збіг назви)", "https://" + cb.domain);
+  let cl = Clutch.find(name, site), clNote = "Clutch";
+  if (cl) { const cs = bare(cl[Clutch.cols.site]);
+    if (site && cs && cs !== site) cl = null;          // a different company with the same name
+    else if (!site || !cs) clNote = "Clutch (збіг лише за назвою — перевірте)"; }
   if (cl) {
     try { const d = await Clutch.detail(cl); if (d) {
-      add("Сайт", d.site, "Clutch", "https://" + d.site); add("Штат", d.employees, "Clutch"); add("Офіс", [d.city, d.country].filter(Boolean).join(", "), "Clutch");
-      add("Офісів", d.offices, "Clutch"); add("Ставка", d.rate, "Clutch"); add("Мін. проєкт", d.minProject, "Clutch"); add("Основна послуга", d.mainService, "Clutch");
-      add("Індустрії", d.industries, "Clutch"); add("Клієнти", [d.small && `small ${d.small}%`, d.mid && `mid ${d.mid}%`, d.enterprise && `enterprise ${d.enterprise}%`].filter(Boolean).join(" · "), "Clutch");
-      add("Пріоритет ICP_CEE", d.priority, "Розбір Clutch"); add("Профіль Clutch", "clutch.co/profile/" + d.clutch, "Clutch", "https://clutch.co/profile/" + d.clutch);
-      desc = (d.tagline || d.description) ? {text: [d.tagline, d.description].filter(Boolean).join("\n"), src: "Clutch"} : desc;
+      add("Сайт", d.site, clNote, "https://" + d.site); add("Штат", d.employees, clNote); add("Офіс", [d.city, d.country].filter(Boolean).join(", "), clNote);
+      add("Офісів", d.offices, clNote); add("Ставка", d.rate, clNote); add("Мін. проєкт", d.minProject, clNote); add("Основна послуга", d.mainService, clNote);
+      add("Індустрії", d.industries, clNote); add("Клієнти", [d.small && `small ${d.small}%`, d.mid && `mid ${d.mid}%`, d.enterprise && `enterprise ${d.enterprise}%`].filter(Boolean).join(" · "), clNote);
+      add("Пріоритет ICP_CEE", d.priority, "Розбір Clutch"); add("Профіль Clutch", "clutch.co/profile/" + d.clutch, clNote, "https://clutch.co/profile/" + d.clutch);
+      desc = (d.tagline || d.description) ? {text: [d.tagline, d.description].filter(Boolean).join("\n"), src: clNote} : desc;
     } } catch (e) {}
   }
   const sp = (window.SRprof || {})[nn];
   const [wd, fda, lei] = await Promise.all([sp && sp.found ? Promise.resolve({site: sp.site, employees: sp.employees, hq: sp.hq, country: sp.country, founded: sp.founded, industry: sp.industry, desc: sp.about, id: (sp.wikidata || "").split("/").pop(), url: sp.wikidata, wiki: ""}) : wikidata(name).catch(() => null), (top.seg === "healthtech" || sigs.some(s => /FDA|510/.test(s.label))) ? fdaFirm(name) : null, gleif(name)]);
   if (wd) {
-    if (!cl && wd.site) add("Сайт", wd.site.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""), "Wikidata", wd.site);
+    if (wd.site) add("Сайт", wd.site.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""), "Wikidata", wd.site);
     add("Працівників", wd.employees ? Number(wd.employees).toLocaleString("ru") : "", "Wikidata"); add("Штаб-квартира", wd.hq, "Wikidata");
     add("Країна", top.country ? "" : wd.country, "Wikidata"); add("Заснована", wd.founded, "Wikidata"); add("Галузь", wd.industry, "Wikidata");
     add("Wikipedia", wd.wiki ? "стаття" : "", "Wikipedia", wd.wiki); add("Картка Wikidata", wd.id, "Wikidata", wd.url);
