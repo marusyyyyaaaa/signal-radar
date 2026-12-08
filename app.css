@@ -222,3 +222,6 @@ footer{color:var(--faint);font-size:13px}
 .pp.fit{box-shadow:inset 3px 0 0 var(--blue)}
 .pp span{font-size:13px}
 .who .roles{margin-top:10px}
+.pp.intro{opacity:.75}
+.sl li.rev{opacity:.55}
+.sl li .revn{font-size:12px;color:var(--hot);margin-bottom:2px}

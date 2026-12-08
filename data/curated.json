@@ -1076,10 +1076,28 @@
    "signal": "funding",
    "date": "2026-12-01",
    "detail": "$500 млн (General Catalyst) на купівлю B2B-софтверних бізнесів і впровадження AI; 400+ працівників, найм у Лондоні, Нью-Йорку, Берліні",
-   "angle": "Платформа поглинань без великої власної інженерії в кожній компанії: dedicated-команди для AI-модернізації портфельних продуктів",
+   "angle": "Своя deployed engineering team вже є, а $500 млн ідуть на нові поглинання й AI-трансформацію портфельних компаній: додаткова capacity поруч з їхньою інженерією (dedicated-команди під конкретні продукти портфеля), не заміна",
    "score": 82,
    "url": "https://tech.eu/2026/12/01/aries-global-secures-500m-to-accelerate-ai-transformation-across-b2b-technology-businesses/",
-   "source": "research"
+   "source": "research",
+   "hq": "Лондон",
+   "employees": "400+",
+   "founded": "2024",
+   "about": "Купує B2B-софтверні компанії і переводить їхні продукти на AI (agentic); 6 000+ клієнтів у EMEA та Північній Америці",
+   "people": [
+    {
+     "name": "Michael Mitterlehner",
+     "role": "CEO, co-founder",
+     "src": "Tech.eu",
+     "url": "https://tech.eu/2026/12/01/aries-global-secures-500m-to-accelerate-ai-transformation-across-b2b-technology-businesses/"
+    },
+    {
+     "name": "Thibaut Ceyrolle",
+     "role": "Co-founder",
+     "src": "Tech.eu",
+     "url": "https://tech.eu/2026/12/01/aries-global-secures-500m-to-accelerate-ai-transformation-across-b2b-technology-businesses/"
+    }
+   ]
   },
   {
    "id": "cur:founda-health",

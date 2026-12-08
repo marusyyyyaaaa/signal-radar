@@ -3,7 +3,15 @@
 const $ = s => document.querySelector(s);
 const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safe = u => typeof u === "string" && u.startsWith("https://") ? u : "";
-const norm = s => String(s || "").toLowerCase().replace(/\b(inc|llc|ltd|gmbh|ag|sa|bv|plc|corp|corporation|co|company|limited|group)\b\.?/g, "").replace(/[^a-z0-9а-яёіїєґ]+/g, " ").trim();
+const LEGAL = /\b(incorporated|inc|llc|l l c|ltd|limited|gmbh|mbh|co kg|kg|ag|se|sa|s a|sas|sarl|sl|s l|slu|s l u|bv|b v|nv|n v|plc|corp|corporation|co|company|group|holdings?|technologies|lp|l p|llp|oy|oyj|ab|as|a s|aps|asa|spa|s p a|srl|s r l|sro|s r o|kft|zrt|doo|d o o|ad|sp z o o|sp zoo|spolka z ograniczona odpowiedzialnoscia|spolka akcyjna|sp k|sp j|pty|pte|bhd|kk)\b/g;
+const LEGAL_T = new RegExp("\\s(" + LEGAL.source.slice(3, -3) + ")$");
+/* lower-case, no accents or punctuation; legal forms are stripped from the END only, so "N.V.I. Inc." stays "n v i" */
+const norm = s => { let x = String(s || "").toLowerCase().replace(/ł/g, "l").replace(/ø/g, "o").replace(/æ/g, "ae").replace(/ß/g, "ss").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9а-яёіїєґ]+/g, " ").trim(), p;
+  do { p = x; x = x.replace(LEGAL_T, "").trim(); } while (p !== x); return x; };
+/* same company? "exact" | "partial" (the shorter name opens the longer one word by word) | "" */
+const sameCo = (a, b) => { const x = norm(a), y = norm(b); if (!x || !y) return ""; if (x === y) return "exact";
+  const [s, l] = x.length < y.length ? [x, y] : [y, x], st = s.split(" "), lt = l.split(" ");
+  return s.length >= 4 && st.some(w => w.length >= 4) && st.every((w, i) => lt[i] === w) ? "partial" : ""; };
 const ls = {get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }};
 
 /* last visit: the previous visit date stays fixed for this session */
@@ -17,13 +25,8 @@ const SRW = window.SRW = {
   toggle(n) { const k = norm(n); if (watch[k]) delete watch[k]; else watch[k] = {name: n, added: new Date().toISOString().slice(0, 10)}; ls.set("sr-watch", watch); refresh(); },
 };
 function signalsOf(name) {
-  const n = norm(name), m = c => { const x = norm(c); return x && n && (x === n || x.includes(n) || (n.length > 4 && n.includes(x))); };
-  const out = [];
-  for (const l of (window.SR ? window.SR.leads : [])) if (!l.news && m(l.company)) out.push({date: l.date, seen: l.firstSeen || l.date, label: window.SR.SIG[l.signal] || l.signal, text: l.detail, url: l.url, score: l.score, seg: l.seg, icp: l.icp, size: l.size, signal: l.signal});
-  const C = window.SRcheck || {};
-  for (const l of (C.research || [])) if (m(l.company)) out.push({date: l.date, seen: l.date, label: window.SR.SIG[l.signal] || l.signal, text: l.detail, url: l.url, signal: l.signal});
-  for (const c of (C.serverChecks || [])) for (const r of c.companies || []) if (m(r.name)) for (const x of r.signals || []) out.push({date: x.date, seen: (c.created || "").slice(0, 10), label: x.label, text: x.text, url: x.url, signal: x.type});
-  return out.sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  // the card's matcher: exact or partial name, with partial / contradicting signals marked review
+  return window.SRcard && window.SRcard.signals ? window.SRcard.signals(name) : [];
 }
 const isNew = s => prevVisit && String(s.seen || s.date) > prevVisit;
 function renderWatch() {
@@ -82,12 +85,24 @@ const WHO = {
 const WHO_DEF = {roles: ["CTO", "VP Engineering"], why: "Технічні рішення і вибір підрядників — у CTO або VP Engineering.", re: /cto|chief tech|engineering|ceo/i};
 const gsearch = q => "https://www.google.com/search?q=" + encodeURIComponent(q);
 const plainName = n => String(n || "").replace(/[,.]?\s+(inc|incorporated|llc|l\.l\.c|ltd|limited|corp|corporation|co|gmbh|ag|sa|s\.a|sas|srl|s\.r\.l|spa|s\.p\.a|bv|b\.v|nv|plc|oy|ab|as|a\/s|kft|d\.o\.o|s\.r\.o|sp\. z o\.o|sp z o\.o|l\.p|lp|llp)\.?$/i, "").replace(/[,.]?\s+(inc|llc|ltd|corp)\.?$/i, "").trim();
-function whoFor(s) { const top = [...s].sort((a, b) => (+b.score || 0) - (+a.score || 0))[0] || {}; return Object.assign({sig: top.label || ""}, WHO[top.signal] || WHO_DEF); }
+const GENERIC = /\s+(global|group|holdings?|systems|solutions|software|technologies|technology|tech|labs?|health|healthcare|medical|capital|partners|digital|consulting|services|international|worldwide|ai)$/i;
+const coVariants = n => { const a = plainName(n), b = a.replace(GENERIC, "").trim(); return b && b !== a && b.length >= 3 ? `("${a}" OR "${b}")` : `"${a}"`; };
+const TITLE_SYN = [[/^CTO\b|Chief Technology/i, '"Chief Technology Officer" OR CTO'], [/VP Engineering|Head of Engineering|Engineering Manager/i, '"VP Engineering" OR "Vice President of Engineering" OR "Head of Engineering" OR "Director of Engineering"'],
+  [/^CEO\b|засновник/i, 'CEO OR "Chief Executive Officer" OR Founder OR "Co-founder"'], [/CIO/i, 'CIO OR "Chief Information Officer" OR CTO'], [/CISO|Product Security/i, 'CISO OR "Chief Information Security Officer" OR "Product Security" OR "Head of Security"'],
+  [/Quality|Regulatory/i, '"VP Quality" OR "Head of Quality" OR "Regulatory Affairs" OR "VP Regulatory"'], [/Head of Software/i, '"Head of Software" OR "Director of Software" OR "Software Engineering Manager"'],
+  [/R&D/i, '"Director of R&D" OR "VP R&D" OR "Head of R&D"'], [/Delivery|Project Director|Program/i, '"Head of Delivery" OR "Delivery Director" OR "Program Manager" OR "Project Director"'],
+  [/COO/i, 'COO OR "Chief Operating Officer"'], [/Product/i, '"Head of Product" OR "VP Product" OR "Chief Product Officer"'], [/Platform/i, '"Head of Platform" OR "Platform Engineering"'],
+  [/Talent/i, '"Head of Talent" OR "Talent Acquisition"'], [/Clinical/i, '"Clinical Data" OR "Clinical Operations"'], [/Compliance/i, '"Head of Compliance" OR "Chief Compliance Officer"'],
+  [/AI|Data/i, '"Head of AI" OR "Head of Data" OR "Chief Data Officer"'], [/Integration|PMO/i, '"Integration" OR PMO'], [/Partnership/i, '"Head of Partnerships" OR "Partnerships"'], [/CFO/i, 'CFO OR "Chief Financial Officer"'], [/SRE/i, 'SRE OR "Site Reliability"']];
+const roleQuery = r => r.split(/\s*\/\s*/).map(x => (TITLE_SYN.find(([re]) => re.test(x)) || [0, `"${x.replace(/\s*\(.*\)$/, "")}"`])[1]).join(" OR ");
+const INTRO = /^(director|board|non-executive|голова ради|chair)/i;
+function whoFor(s) { const top = [...s.filter(x => !x.review)].sort((a, b) => (+b.score || 0) - (+a.score || 0))[0] || {}; return Object.assign({sig: top.label || ""}, WHO[top.signal] || WHO_DEF); }
 function peopleHtml(name, people, w) {
   if (!people || !people.length) return `<p class="m">Імен людей з цими ролями у відкритих джерелах (SEC, Wikidata, дослідження Claude) не знайдено. Пошук нижче шукає профілі саме цих ролей у цій компанії.</p>`;
-  const sorted = [...people].sort((a, b) => (w.re.test(b.role) ? 1 : 0) - (w.re.test(a.role) ? 1 : 0));
-  return `<div class="ppl">${sorted.slice(0, 8).map(p => `<div class="pp${w.re.test(p.role) ? " fit" : ""}"><b>${esc(p.name)}</b><span>${esc(p.role)}${w.re.test(p.role) ? " · підходить під цей сигнал" : ""}</span>
-    <span class="m"><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.src)} ↗</a> · <a href="${gsearch(`site:linkedin.com/in "${p.name}" "${plainName(name)}"`)}" target="_blank" rel="noopener">профіль LinkedIn ↗</a></span></div>`).join("")}</div>`;
+  const kind = p => INTRO.test(p.role) && !/executive|officer|ceo|cto|president/i.test(p.role) ? "intro" : w.re.test(p.role) ? "fit" : "";
+  const rank = {fit: 2, "": 1, intro: 0}, sorted = [...people].sort((a, b) => rank[kind(b)] - rank[kind(a)]);
+  return `<div class="ppl">${sorted.slice(0, 8).map(p => `<div class="pp ${kind(p)}"><b>${esc(p.name)}</b><span>${esc(p.role)}${kind(p) === "fit" ? " · кому писати під цей сигнал" : kind(p) === "intro" ? " · рада директорів: може представити, а не основний контакт" : ""}</span>
+    <span class="m"><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.src)} ↗</a> · <a href="${gsearch(`site:linkedin.com/in "${p.name}" ${coVariants(name)}`)}" target="_blank" rel="noopener">профіль LinkedIn ↗</a></span></div>`).join("")}</div>`;
 }
 function people(name, ppl) {
   const el = $("#who-people"); if (!el || el.dataset.name !== name) return;
@@ -95,16 +110,19 @@ function people(name, ppl) {
 }
 
 const BASE = {cyber: 95, fda_recall: 92, warning: 90, breach: 88, sunset: 88, platform: 86, leadership: 84, fda_510k: 82, fda_pma: 80, funding: 80, ma: 80, tender_win: 76, award: 76, regulation: 74, product: 72, market_entry: 72, expansion: 70, office: 70, hiring: 70, layoffs: 68, partner: 66, ai_launch: 66, trial: 64, grant: 78, outage: 82, ipo: 74};
-function scoreBreak(s) {
-  const top = s.find(x => x.score) || s[0]; if (!top) return "";
+function scoreBreak(all) {
+  const s = all.filter(x => !x.review), top = [...s].sort((a, b) => (+b.score || 0) - (+a.score || 0))[0]; if (!top) return "";
+  const size = top.size || (s.find(x => x.size) || {}).size || "";
+  const emp = (s.map(x => String(x.text).match(/(\d[\d,\s]*)\+?\s*(працівник|співробітник|employees|people|staff)/i)).find(Boolean) || [])[1];
   const age = Math.max(0, (Date.now() - Date.parse(String(top.date).slice(0, 10))) / 864e5) || 30;
   const strength = BASE[top.signal] || 60, fresh = Math.round(100 * Math.pow(.5, age / 30));
-  const fit = top.size === "enterprise" ? 55 : top.size === "mid" ? 85 : top.size === "startup" ? 90 : 75;
+  const fit = size === "enterprise" ? 55 : size === "mid" ? 85 : size === "startup" ? 90 : 75;
   const kinds = new Set(s.map(x => x.signal)).size, stack = Math.min(100, kinds * 34);
   const row = (n, v, t) => `<span>${n}</span><i style="--w:${v}%"></i><span class="m">${t}</span>`;
   return `<h4>Чому така оцінка${top.score ? ` · ${top.score}` : ""}</h4><div class="sheet"><div class="score-break">
     ${row("Сила сигналу", strength, esc(top.label))}${row("Свіжість", fresh, isFinite(age) ? Math.round(age) + " дн. тому" : "—")}
-    ${row("Відповідність ICP", fit, top.size === "enterprise" ? "велика корпорація" : top.size ? top.size : "розмір невідомий")}${row("Кілька сигналів", stack, kinds + " тип(и)")}</div>
+    ${row("Відповідність ICP", fit, (size === "enterprise" ? "велика корпорація" : size || "розмір невідомий") + (emp ? ` · ${emp.replace(/\s/g, "")}+ працівників` : ""))}${row("Кілька сигналів", stack, kinds + " тип(и)")}</div>
+    ${all.length > s.length ? `<p class="m" style="margin:8px 0 0">Не враховано: ${all.length - s.length} сигнал(и) на перевірку — див. список сигналів.</p>` : ""}
     <p class="m" style="margin:10px 0 0">Оцінка — орієнтир: сила сигналу, помножена на свіжість (вдвічі менше кожні 30 днів), мінус для великих корпорацій, плюс за різні сигнали в однієї компанії.</p></div>`;
 }
 function enhance(name, sigs, top) {
@@ -117,7 +135,7 @@ function enhance(name, sigs, top) {
     <h4>Кому писати</h4><div class="sheet who">
       <p><b>${esc(w.roles.join(" · "))}</b></p><p class="m">Чому: ${esc(w.why)}${w.sig ? ` Сигнал: ${esc(w.sig)}.` : ""}</p>
       <div id="who-people" data-name="${esc(name)}"><p class="m">Шукаю імена в SEC, Wikidata і дослідженнях Claude…</p></div>
-      <div class="roles">${w.roles.map(r => `<a href="${gsearch(`site:linkedin.com/in "${plainName(name)}" (${r.split(/\s*[\/(]\s*/)[0].replace(/\)$/, "")})`)}" target="_blank" rel="noopener">Знайти: ${esc(r)} ↗</a>`).join("")}
+      <div class="roles">${w.roles.map(r => `<a href="${gsearch(`site:linkedin.com/in ${coVariants(name)} (${roleQuery(r)})`)}" target="_blank" rel="noopener">Знайти: ${esc(r)} ↗</a>`).join("")}
       <a href="#" data-who-research="${esc(name)}">Попросити Claude знайти людей ↗</a></div></div>
     <h4>Нотатки</h4><textarea id="card-notes" placeholder="Що вже відомо, з ким говорили, наступний крок…" aria-label="Нотатки">${esc(notes[key] || "")}</textarea><p class="m">Нотатки зберігаються в цьому браузері.</p>`;
   const anchor = box.querySelector(".ch");

@@ -18,12 +18,17 @@ LEGAL = re.compile(r"\b(incorporated|inc|llc|l l c|ltd|limited|gmbh|mbh|co kg|kg
 
 
 def norm(s):
+    """Lower-case, no accents or punctuation, legal forms stripped from the END only
+    (so "N.V.I. Inc." stays "n v i", not "i")."""
     import unicodedata
     s = (s or "").lower().replace("ł", "l").replace("ø", "o").replace("æ", "ae").replace("ß", "ss")
     s = "".join(c for c in unicodedata.normalize("NFD", s) if not unicodedata.combining(c))
-    s = re.sub(r"[^a-z0-9а-яёіїєґ]+", " ", s)
-    s = LEGAL.sub(" ", s)
-    return re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"[^a-z0-9а-яёіїєґ]+", " ", s).strip()
+    tail = re.compile(r"\s(" + LEGAL.pattern[3:-3] + r")$")
+    prev = None
+    while prev != s:
+        prev, s = s, tail.sub("", s).strip()
+    return re.sub(r"\s+", " ", s)
 
 
 def title(s):
@@ -115,13 +120,18 @@ def usaspending(ctx, days=30, pages=3):
                 name = title(r.get("Recipient Name") or "")
                 if not name or SKIP.search(name) or norm(name) in seen or "MULTIPLE RECIPIENTS" in name.upper():
                     continue
-                seen.add(norm(name))
                 amt = r.get("Award Amount") or 0
+                if amt <= 0:
+                    continue
+                seen.add(norm(name))
                 gid = r.get("generated_internal_id") or ""
                 desc = (r.get("Description") or "").strip().capitalize()[:140]
                 d = (r.get("Start Date") or "")[:10]
-                if not (start.isoformat() <= d <= end.isoformat()):
-                    d = min((r.get("Last Modified Date") or "")[:10] or end.isoformat(), end.isoformat())
+                # an action inside the window can be a $0 administrative change to a contract from years ago:
+                # count only contracts whose performance period starts inside the window (a new award)
+                if not (start.isoformat() <= d <= (end + dt.timedelta(days=60)).isoformat()):
+                    continue
+                d = min(d, end.isoformat())
                 out.append(ctx["lead"]("usaspending", seg, icp, name, sig, d,
                                        f"Контракт ${amt:,.0f} від {title(r.get('Awarding Agency') or '')}: {desc}",
                                        f"https://www.usaspending.gov/award/{urllib.parse.quote(gid)}" if gid else "https://www.usaspending.gov/search",

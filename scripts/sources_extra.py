@@ -1,3 +1,4 @@
+import re
 """Extra signal sources that need a server (no CORS): public job boards of applicant tracking systems
 and the company's own news / press page. Standard library only."""
 import json, re, urllib.request, urllib.parse
@@ -60,8 +61,10 @@ def ats_jobs(name, site=""):
 
 def summarize(ats, board, jobs):
     titles = [unescape(t) for t, _ in jobs if t]
-    eng = [t for t in titles if ENG.search(t)]
-    return {"ats": ats, "url": board, "total": len(titles), "eng": len(eng),
+    intern = re.compile(r"\b(intern|internship|trainee|working student|werkstudent|praktikant|stagiaire|apprentice)\b", re.I)
+    eng_all = [t for t in titles if ENG.search(t)]
+    eng = [t for t in eng_all if not intern.search(t)]   # internships do not show a capacity gap
+    return {"ats": ats, "url": board, "total": len(titles), "eng": len(eng), "interns": len(eng_all) - len(eng),
             "embedded": sum(1 for t in titles if EMB.search(t)), "data": sum(1 for t in titles if DATA.search(t)),
             "legacy": sum(1 for t in titles if LEGACY.search(t)), "sample": eng[:5] or titles[:5]}
 
@@ -74,6 +77,8 @@ def hiring_text(j):
         parts.append(f"data/AI: {j['data']}")
     if j["legacy"]:
         parts.append(f".NET/Java/міграції: {j['legacy']}")
+    if j.get("interns"):
+        parts.append(f"стажувань (не враховано): {j['interns']}")
     return f"Відкрито {j['total']} вакансій ({', '.join(parts)}) на {j['ats']}. Напр.: {'; '.join(j['sample'][:3])}"
 
 
