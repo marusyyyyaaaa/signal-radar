@@ -1,83 +1,83 @@
 {
-"updated": "2026-12-08 10:08 UTC",
+"updated": "2026-12-08 10:29 UTC",
 "sources": {
 "openFDA recalls": {
 "found": 161,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 10:00 UTC"
+"checked": "2026-12-08 10:23 UTC"
 },
 "openFDA PMA (ПЗ)": {
 "found": 57,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 10:00 UTC"
+"checked": "2026-12-08 10:23 UTC"
 },
 "NVD (CVE)": {
 "found": 4,
 "new": 4,
 "ok": true,
-"checked": "2026-12-08 10:01 UTC"
+"checked": "2026-12-08 10:24 UTC"
 },
 "USAspending (контракти США)": {
 "found": 240,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 10:01 UTC"
+"checked": "2026-12-08 10:24 UTC"
 },
 "openFDA 510(k)": {
 "found": 253,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 10:01 UTC"
+"checked": "2026-12-08 10:24 UTC"
 },
 "CISA ICS": {
 "found": 60,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 10:01 UTC"
+"checked": "2026-12-08 10:24 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 289,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 10:01 UTC"
+"checked": "2026-12-08 10:24 UTC"
 },
 "NIH SBIR": {
 "found": 500,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 10:01 UTC"
+"checked": "2026-12-08 10:24 UTC"
 },
 "SEC Form D": {
 "found": 123,
 "new": 0,
 "ok": false,
-"checked": "2026-12-08 10:04 UTC"
+"checked": "2026-12-08 10:26 UTC"
 },
 "TED awards": {
 "found": 607,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 10:04 UTC"
+"checked": "2026-12-08 10:26 UTC"
 },
 "Google News": {
-"found": 239,
-"new": 2,
+"found": 238,
+"new": 0,
 "ok": true,
-"checked": "2026-12-08 10:05 UTC"
+"checked": "2026-12-08 10:27 UTC"
 },
 "Clutch partners": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-08 10:05 UTC"
+"checked": "2026-12-08 10:27 UTC"
 },
 "Вакансії компаній": {
 "found": 4,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 10:08 UTC"
+"checked": "2026-12-08 10:29 UTC"
 }
 },
 "errors": [
@@ -13760,24 +13760,6 @@
 "firstSeen": "2026-12-08"
 },
 {
-"id": "news:the-quantum-repricing-of-bitcoin-started-before-the-code-bro",
-"company": "",
-"seg": "fintech",
-"icp": "FIN-1",
-"signal": "platform",
-"date": "2026-12-08",
-"detail": "The quantum repricing of Bitcoin started before the code broke",
-"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUXdOMEJ5NDdJaDB2dEhNbUYwRW9hb29jN3BDY1dXaVZwYTRtb1hJTEc5M2lxZThVTW11WVhua1pjU2ZBNHN1bDRGc21GUjI4WXE0SmIwek53bmhPR2hwTkJhWUd4Y1FLdHFQTDBpQXYyeDZraW5vcUw3cUVYZEdKRzVZdlE4WnA1X0phSzVqclA4RVlvY0J0SzNVcmhvQQ?oc=5",
-"angle": "Зміна платформи: Wealth Platform Health Check і міграція без простою",
-"score": 55,
-"size": "",
-"source": "news",
-"auto": true,
-"news": true,
-"domain": "IT Business Net",
-"firstSeen": "2026-12-07"
-},
-{
 "id": "news:belize-bank-selects-aqua-global-to-modernise-payment-process",
 "company": "",
 "seg": "fintech",
@@ -14835,6 +14817,24 @@
 "auto": true,
 "news": true,
 "domain": "Dimsum Daily",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "news:the-quantum-repricing-of-bitcoin-started-before-the-code-bro",
+"company": "",
+"seg": "fintech",
+"icp": "FIN-1",
+"signal": "platform",
+"date": "2026-12-07",
+"detail": "The Quantum Repricing Of Bitcoin Started Before The Code Broke",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcHVYZlF5VG5waFNmWnFJdVROd05Ldy01RlI0QlcyNExrd3JlWENIbjRKWmhqUmhYWlF3NU9tcEd5ZDVFb2VyNlI4ZERVT00xVDVrR2tlUWRPRkJlOTBtZkRjcm5ObGlNb3Z6cDRPSEZsMWFFSEVOTmprLXg4UXhnS1k4YUU5bXpaY1FTd0FGWXU5R3Joc0lF?oc=5",
+"angle": "Зміна платформи: Wealth Platform Health Check і міграція без простою",
+"score": 54,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "MENAFN.com",
 "firstSeen": "2026-12-07"
 },
 {
