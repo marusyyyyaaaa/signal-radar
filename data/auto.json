@@ -710,22 +710,6 @@
 "firstSeen": "2026-12-07"
 },
 {
-"id": "careers:merge-healthcare:19-7-data-ai-1-ashby-senior-so",
-"company": "Merge Healthcare",
-"seg": "healthtech",
-"icp": "HLT-1",
-"signal": "hiring",
-"date": "2026-12-08",
-"detail": "Відкрито 19 вакансій (інженерних: 7, data/AI: 1) на Ashby. Напр.: Senior Software Engineer ; Software Engineer; Security Engineer",
-"url": "https://jobs.ashbyhq.com/merge",
-"angle": "Наймають інженерів пристроїв: запропонувати 1–2 embedded/QA інженерів або FDA Cyber & Software Gap Review",
-"score": 77,
-"size": "",
-"source": "careers",
-"auto": true,
-"firstSeen": "2026-12-08"
-},
-{
 "id": "cisa:fujifilm:cisa-advisory-fujifilm-healthc",
 "company": "FUJIFILM",
 "seg": "healthtech",
@@ -756,38 +740,6 @@
 "source": "cisa",
 "auto": true,
 "firstSeen": "2026-12-07"
-},
-{
-"id": "careers:intelerad-medical-systems:20-6-data-ai-2-net-java-2-smar",
-"company": "Intelerad Medical Systems",
-"seg": "healthtech",
-"icp": "HLT-1",
-"signal": "hiring",
-"date": "2026-12-08",
-"detail": "Відкрито 20 вакансій (інженерних: 6, data/AI: 2, .NET/Java/міграції: 2) на SmartRecruiters. Напр.: Marketing Lead - B2B / ABM - Commercial Strategy & Account Growth - Healthcare Software (SaaS); Développeur/Développeuse Logiciel Senior (Java/Agentic AI); Senior Software Developer (Java/Agentic AI)",
-"url": "https://jobs.smartrecruiters.com/intelerad",
-"angle": "Наймають інженерів пристроїв: запропонувати 1–2 embedded/QA інженерів або FDA Cyber & Software Gap Review",
-"score": 76,
-"size": "",
-"source": "careers",
-"auto": true,
-"firstSeen": "2026-12-08"
-},
-{
-"id": "careers:aries-global:16-5-data-ai-2-ashby-software-",
-"company": "Aries Global",
-"seg": "partners",
-"icp": "PRT",
-"signal": "hiring",
-"date": "2026-12-08",
-"detail": "Відкрито 16 вакансій (інженерних: 5, data/AI: 2) на Ashby. Напр.: Software Engineer; Data Intern; Software Engineer Intern",
-"url": "https://jobs.ashbyhq.com/ariesglobal",
-"angle": "Партнер активно наймає: запропонувати аутстаф або white-label команду",
-"score": 75,
-"size": "",
-"source": "careers",
-"auto": true,
-"firstSeen": "2026-12-08"
 },
 {
 "id": "careers:boltz:10-4-data-ai-2-ashby-research-",

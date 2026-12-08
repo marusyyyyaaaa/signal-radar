@@ -25,7 +25,9 @@ def slugs(name, site=""):
     if site:
         out.append(re.sub(r"^www\.", "", site.lower()).split(".")[0])
     if words:
-        out += ["".join(words), "-".join(words), words[0]]
+        out += ["".join(words), "-".join(words)]
+        if len(words) == 1 or (len(words) == 2 and words[1] in ("health", "medical", "ai", "bio", "labs")) is False and len(words[0]) >= 6 and False:
+            out.append(words[0])  # first word alone matches other companies too often; only exact name slugs
     return [s for s in dict.fromkeys(out) if len(s) >= 3][:3]
 
 
