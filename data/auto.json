@@ -1,107 +1,107 @@
 {
-"updated": "2026-12-08 20:36 UTC",
+"updated": "2026-12-08 22:05 UTC",
 "sources": {
 "FDIC (банки США)": {
 "found": 193,
 "new": 1,
 "ok": true,
-"checked": "2026-12-08 20:28 UTC"
+"checked": "2026-12-08 21:57 UTC"
 },
 "Банки фінансових центрів (Wikidata)": {
 "found": 0,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 20:28 UTC"
+"checked": "2026-12-08 21:57 UTC"
 },
 "Новини компаній з бази": {
 "found": 13,
-"new": 13,
+"new": 0,
 "ok": true,
-"checked": "2026-12-08 20:29 UTC"
+"checked": "2026-12-08 21:58 UTC"
 },
 "CPSC відкликання електроніки": {
 "found": 8,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 20:29 UTC"
+"checked": "2026-12-08 21:58 UTC"
 },
 "openFDA recalls": {
 "found": 161,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 20:29 UTC"
+"checked": "2026-12-08 21:58 UTC"
 },
 "openFDA PMA (ПЗ)": {
 "found": 57,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 20:29 UTC"
+"checked": "2026-12-08 21:58 UTC"
 },
 "NVD (CVE)": {
 "found": 5,
 "new": 5,
 "ok": true,
-"checked": "2026-12-08 20:29 UTC"
+"checked": "2026-12-08 21:59 UTC"
 },
 "USAspending (контракти США)": {
 "found": 16,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 20:29 UTC"
+"checked": "2026-12-08 21:59 UTC"
 },
 "openFDA 510(k)": {
 "found": 253,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 20:29 UTC"
+"checked": "2026-12-08 21:59 UTC"
 },
 "CISA ICS": {
 "found": 60,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 20:29 UTC"
+"checked": "2026-12-08 21:59 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 293,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 20:29 UTC"
+"checked": "2026-12-08 21:59 UTC"
 },
 "NIH SBIR": {
 "found": 500,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 20:29 UTC"
+"checked": "2026-12-08 21:59 UTC"
 },
 "SEC Form D": {
 "found": 123,
 "new": 0,
 "ok": false,
-"checked": "2026-12-08 20:33 UTC"
+"checked": "2026-12-08 22:02 UTC"
 },
 "TED awards": {
 "found": 607,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 20:33 UTC"
+"checked": "2026-12-08 22:02 UTC"
 },
 "Google News": {
-"found": 154,
-"new": 36,
+"found": 155,
+"new": 4,
 "ok": true,
-"checked": "2026-12-08 20:34 UTC"
+"checked": "2026-12-08 22:03 UTC"
 },
 "Clutch partners": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-08 20:34 UTC"
+"checked": "2026-12-08 22:03 UTC"
 },
 "Вакансії компаній": {
 "found": 2,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 20:36 UTC"
+"checked": "2026-12-08 22:05 UTC"
 }
 },
 "errors": [
@@ -16100,14 +16100,14 @@
 "signal": "layoffs",
 "date": "2026-12-08",
 "detail": "Creative chiefs Judy John, Kate Stanners out at Edelman",
-"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc1lrS3JVeFU1cHdsdVQ3RDNoN3FGMXdTTGhZSlF2dm16VHdJVlowWURJdVBXZUFVaHU3bWNxdW9qa0VscjhVSllTb0M0ZkZIUkFSWVE4WTlqY0dZaE9YeHp5amY5bkJSdGJCVEtOU3BhVGFpb3UyTnNxZkF4QjJGc0FEcjZEQmE0TlhHUmhOZEdudw?oc=5",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQzZBUDZ6aU1KZktyUzdRbldHdTIzTmxYZE9HYnJWLTFtYktrTmI0MHc2SlhaWnlFREpwVnV0SU1XdV9SOTNrOTd2ZGJLMnk4R3lPdXYtRGhBMEZhODE1dnNRdVlvUEZVWnhhM21SVnNJQlk4UTBlTkRQckMyRnktbHRaZDJxZW9rNl9xU2FrNA?oc=5",
 "angle": "Скорочення в агенції: заміна людей під поточні проєкти",
 "score": 55,
 "size": "",
 "source": "news",
 "auto": true,
 "news": true,
-"domain": "PR Week UK",
+"domain": "PRWeek",
 "firstSeen": "2026-12-08"
 },
 {
@@ -16558,6 +16558,60 @@
 "auto": true,
 "news": true,
 "domain": "citybiz",
+"firstSeen": "2026-12-08"
+},
+{
+"id": "news:deutsch-builds-momentum-with-ai-innovation-and-a-flawless-pi",
+"company": "",
+"seg": "partners",
+"icp": "PRT",
+"signal": "layoffs",
+"date": "2026-12-08",
+"detail": "Deutsch Builds Momentum With AI Innovation and a Flawless Pitch Record",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSmNqRGdURmJScmZSbDFKTWlkNEVqb21XMXNBWHFZS3U2UmljelZENDk3N0JRQ3RIME0wZ0NvNWlmVkRqWmUzLU1VSTJzbzByY0hsaXZjRTA0Y0czTWV3OWllTnlTZThZUHBOQVg0X19KS2RwN1ktVmt0OTYzdGh4eUdmZlZ1U1ZreDFUelk2MVJhN0t0OUNoaDBJWmE0SUNHS3M3MGJ3?oc=5",
+"angle": "Скорочення в агенції: заміна людей під поточні проєкти",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "ADWEEK",
+"firstSeen": "2026-12-08"
+},
+{
+"id": "news:moneygram-completes-move-of-all-applications-to-cloud",
+"company": "",
+"seg": "fintech",
+"icp": "FIN-1",
+"signal": "platform",
+"date": "2026-12-08",
+"detail": "MoneyGram Completes Move of All Applications to Cloud",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55dm53bXFMS21JRHFocklVMnV0TGlScU43WTBGVVloNkhEZVh1T3I0NWpNbzlFU3ZQdmpEVFBOYXhXX1Zkb3NZT0VUbWlCMlNJbU5HWk5fQzRNRkRhRS1RVlhFRDhiVDdNWG5jXzEzUkFabmRkT2ZwS2pRTk8tYWc?oc=5",
+"angle": "Зміна платформи: Wealth Platform Health Check і міграція без простою",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Wisevoter",
+"firstSeen": "2026-12-08"
+},
+{
+"id": "news:opmed-raises-30m-to-expand-ai-hospital-operations-platform",
+"company": "",
+"seg": "healthtech",
+"icp": "HLT-1",
+"signal": "funding",
+"date": "2026-12-08",
+"detail": "Opmed raises $30M to expand AI hospital operations platform",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWlY0U0dsSjgzY3Z3Wk9qM1JWSmdjQkFsUl9odTVWeF9FNklCeWR5UFB5U3JJMXhWQWUyNkhaVFc5Vjg4QmJvQzduRHQ1SFFWMVZzZGFpWlVpVEo0cDA3bzRsZWlkQ1Q1U1MzQzRZbklUNFA4ZFAwVk44MEdwZnhxd04wczBoNUg1T3o1Q19Ebno0amprSXc?oc=5",
+"angle": "Свіжий раунд медтеху: embedded, companion app, FDA-кіберпакет",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "MobiHealthNews",
 "firstSeen": "2026-12-08"
 },
 {
@@ -22300,6 +22354,24 @@
 "firstSeen": "2026-12-08"
 },
 {
+"id": "news:asteel-proposes-diversification-into-it-services-and-technol",
+"company": "",
+"seg": "partners",
+"icp": "PRT",
+"signal": "layoffs",
+"date": "2026-12-05",
+"detail": "ASTEEL Proposes Diversification Into IT Services and Technology Trading",
+"url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTUJLSE9aZWVySk5aLWMxbm9TVkFDeFEyRlE5N1RhZVRyY3gxV0prNWlXYXdnVkZCbGdQdGlvSWxpd0gwMDBhR29IbWI2bXhtZTBTVkNYcF9SMnptSFhLcHk3b0pxQTUyQlhIcGVlNmNoZm56cUZxQ3lpY21OcmNTdDU2WnNzMkV3N2FnSEd4WkIwZi04N3FtcHJWamFMNHVSUVZOa09YZHNSRzFJTFNTYlFBTHlzQnhTMm43ZnI5b3RZU2hjT3h4OWMzcm5xb0sxdXFpVFh3U2hHRzZDY1I4NzlJM3VVeGs?oc=5",
+"angle": "Скорочення в агенції: заміна людей під поточні проєкти",
+"score": 51,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "The Globe and Mail",
+"firstSeen": "2026-12-08"
+},
+{
 "id": "pma:guardant-health-inc:pma-p230009s012-shield-approva",
 "company": "Guardant Health, Inc.",
 "seg": "healthtech",
@@ -24407,7 +24479,7 @@
 "signal": "layoffs",
 "date": "2026-12-04",
 "detail": "Wilson calls for audits of South Carolina agencies before taking office",
-"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNWdiZlpYTkJrQ2NzLXZING1QVjlGNDBVeTBVTnpkNW9iTGw2MlF0WUhvcWk0em1Ha1RtbGd6NmRnVDFNRXp3ek1pVzhSNENfaDRPOUhicE1jTDZhdkFoRUV0SFk5dk9QY2tpdzFMQ3hydXBsSzc4NHRBeGU2dFhEN09XaGwxOEE4cHlwV2xwcS1CeGQ2ZHlQdzdkNWljLXhMU0RpQ09nMHRIanpWNjc0VDBDVUdoa2VqSGRvUmdRYkZkNWlseVpfU3k0bXJKZw?oc=5",
+"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOc2t3VWNPS0hwdmozbnFhSWVqZ3dvSWdqR0FrZG9HVGdVeTVZak1iY3U3VjYwRlhGTmR5dnJsUElES09zVk5ZRzltdWJReGpEaVduZXJoalEySHdvU0RVbUZaYnl2U003TjhXRmRSMnJydXNvTmpuRTVRYVMwbE5iQ01xZTZRM0Npa2FwWnBNbjNORDFhUjNFdldLdGdrcDZwUktzb1JtUGdRMWc3UmpGMGFxR1pqTFpMVnBBWUZLVGlEb1VLWlc5MnNxeEEtczc2TExOVjhR?oc=5",
 "angle": "Скорочення в агенції: заміна людей під поточні проєкти",
 "score": 50,
 "size": "",
@@ -25803,14 +25875,14 @@
 "signal": "funding",
 "date": "2026-12-03",
 "detail": "Roger Healthcare Raises $30M for AI to Give Home Health Clinicians Their Evenings Back",
-"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOakxwWWhyN2UtcU4tMm55NG44aEcyR0RZeERLbDFBZWwxMU94eDhSOVdIM3QyV1EyQjdjdGV4a3V5MEFEVENRcDF3RzdCcjdrekxmdDd2TlVxTmlDR1h0aGN0dUhjalpZVHBlZHQzNko3ck1WcjREUHlUMHR2MGJhc3RVc19KMEhOT2ZLaTV2anpKRi1ieExBY0pUOUlDajZ2NDc4OWJ4VDItSnZHandHeHRoRkFaRG05d1hNY2t5aHlnUndQaS1kYmxVaXJFUDA0cWpn?oc=5",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeDZlNUZhdkl3ekZjWldzZlAwRGR6c2VWeFg3U1QyY3pZSXh2bE5IdjNtWjgybU1nYnc3bF8xTXlKTE1UT0MwSHFvOXRlOVV6cHZNYTl2VTgwNU5zU1hkX2E0ZjRLbkFqOEJQVmI4dlFaYW5RUmJyQUo4Zml6MFVKXzN4S3p5OW1wLWJOaG1pcXBDMHM?oc=5",
 "angle": "Свіжий раунд медтеху: embedded, companion app, FDA-кіберпакет",
 "score": 49,
 "size": "",
 "source": "news",
 "auto": true,
 "news": true,
-"domain": "USA Today",
+"domain": "Fortune",
 "firstSeen": "2026-12-07"
 },
 {
