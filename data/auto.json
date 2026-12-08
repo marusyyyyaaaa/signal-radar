@@ -1,112 +1,111 @@
 {
-"updated": "2026-12-08 17:05 UTC",
+"updated": "2026-12-08 17:33 UTC",
 "sources": {
 "FDIC (банки США)": {
 "found": 193,
 "new": 1,
 "ok": true,
-"checked": "2026-12-08 16:57 UTC"
+"checked": "2026-12-08 17:26 UTC"
 },
 "Банки фінансових центрів (Wikidata)": {
 "found": 0,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 16:57 UTC"
+"checked": "2026-12-08 17:26 UTC"
 },
 "Новини компаній з бази": {
 "found": 1,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 16:58 UTC"
+"checked": "2026-12-08 17:26 UTC"
 },
 "CPSC відкликання електроніки": {
 "found": 8,
-"new": 1,
+"new": 2,
 "ok": true,
-"checked": "2026-12-08 16:58 UTC"
+"checked": "2026-12-08 17:26 UTC"
 },
 "openFDA recalls": {
 "found": 161,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 16:58 UTC"
+"checked": "2026-12-08 17:26 UTC"
 },
 "openFDA PMA (ПЗ)": {
 "found": 57,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 16:58 UTC"
+"checked": "2026-12-08 17:26 UTC"
 },
 "NVD (CVE)": {
 "found": 5,
 "new": 5,
 "ok": true,
-"checked": "2026-12-08 16:58 UTC"
+"checked": "2026-12-08 17:27 UTC"
 },
 "USAspending (контракти США)": {
 "found": 16,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 16:58 UTC"
+"checked": "2026-12-08 17:27 UTC"
 },
 "openFDA 510(k)": {
 "found": 253,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 16:58 UTC"
+"checked": "2026-12-08 17:27 UTC"
 },
 "CISA ICS": {
 "found": 60,
-"new": 6,
+"new": 0,
 "ok": true,
-"checked": "2026-12-08 16:58 UTC"
+"checked": "2026-12-08 17:27 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 293,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 16:58 UTC"
+"checked": "2026-12-08 17:27 UTC"
 },
 "NIH SBIR": {
 "found": 500,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 16:58 UTC"
+"checked": "2026-12-08 17:27 UTC"
 },
 "SEC Form D": {
 "found": 123,
 "new": 0,
 "ok": false,
-"checked": "2026-12-08 17:01 UTC"
+"checked": "2026-12-08 17:30 UTC"
 },
 "TED awards": {
 "found": 607,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:01 UTC"
+"checked": "2026-12-08 17:30 UTC"
 },
 "Google News": {
-"found": 118,
-"new": 0,
-"ok": false,
-"checked": "2026-12-08 17:03 UTC"
+"found": 178,
+"new": 7,
+"ok": true,
+"checked": "2026-12-08 17:31 UTC"
 },
 "Clutch partners": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-08 17:03 UTC"
+"checked": "2026-12-08 17:31 UTC"
 },
 "Вакансії компаній": {
 "found": 4,
 "new": 0,
 "ok": true,
-"checked": "2026-12-08 17:05 UTC"
+"checked": "2026-12-08 17:33 UTC"
 }
 },
 "errors": [
 "sec idx 2026-12-07: HTTP Error 403: Forbidden",
-"google news breach/healthtech: HTTP Error 429: Too Many Requests",
 "Clutch partners: секрет CLUTCH_PASS не задано, моніторинг партнерів пропущено"
 ],
 "items": [
@@ -15686,6 +15685,96 @@
 "firstSeen": "2026-12-08"
 },
 {
+"id": "news:woman-claims-cyberattack-at-east-tennessee-hospital-impacts-",
+"company": "",
+"seg": "healthtech",
+"icp": "HLT-1",
+"signal": "breach",
+"date": "2026-12-08",
+"detail": "Woman claims cyberattack at East Tennessee hospital impacts thousands of patients, lawsuit says",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN1hoMVZqdDdyQklTOG5ESlZfa1NwWFNrZU85UEhMVWluRnFxNlZFZTZWcGZNakY3SjhCY2ZSTk8yZW4xVmw1a1JJMGcxU1Fwckt5YWRkaF9NNVMzMGEwVmtFeVZtUTR3X2tCekZFNE9fMGMwcVU4RUxSNzVvLXlIbFJFbWxLXzExTVRrVWs5REQzTDJFbWVxUUtJMWpwSkRoSzYyVndsQXBIeFFEUzdzRHlXREl3Rml4RHN1QQ?oc=5",
+"angle": "Інцидент: кібераудит, SBOM, патч-процес",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "WVLT",
+"firstSeen": "2026-12-08"
+},
+{
+"id": "news:data-breach-website-blog-form",
+"company": "",
+"seg": "healthtech",
+"icp": "HLT-1",
+"signal": "breach",
+"date": "2026-12-08",
+"detail": "Data Breach Website Blog Form",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUkZSOGFzOEIzLVg1NVhHRzlfRFRmNVJZZmtyXzlYN1ZzN01RMk1vbWtnd19hUU9tem5aWUc3LTByOVY3aUZYS29NYWJNQ1QtdUd6MFpfYU1pT1Z1QmlHcVRTcVUySG1GTEVrX0ZUVEFzeE5XTnN2ME5WZjlSZC1DNTFkeFpEVUZianFsN3J4cw?oc=5",
+"angle": "Інцидент: кібераудит, SBOM, патч-процес",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Strauss Borrelli PLLC",
+"firstSeen": "2026-12-08"
+},
+{
+"id": "news:physicswallah-appoints-puneet-kala-as-cto-and-senior-managem",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "leadership",
+"date": "2026-12-08",
+"detail": "Physicswallah appoints Puneet Kala as CTO and Senior Management Personnel",
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWGtpRVBBWXIzSWdRbUpNZjhwNk92Y0M5UmR5S1padmZHaGpKSENOQ1JUeEt5Q1FtNjRkczZuelpDQVdBWmIyR0gtcW1lZGkzSXNrZzlUUXFBLUtERW5rTGFnWXc2RmdaSUNYbTY4cHY2Q3hWY19JUHZjMFZ0VkNHSWR2LXBobS1wNURCZXQyLTNtSElrTTBjZkJRMXBlYzNoTzN6blhJeDNpZ0pkN2lPUnJ0Zm9sNUo2RVFYZlAyOW8?oc=5",
+"angle": "Новий CTO/CDO: програма цифровізації",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "scanx.trade",
+"firstSeen": "2026-12-08"
+},
+{
+"id": "news:fda-classifies-abbott-freestyle-libre-3-and-lingo-app-recall",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "fda_recall",
+"date": "2026-12-08",
+"detail": "FDA classifies Abbott FreeStyle Libre 3 and Lingo app recall affecting 1.84M downloads as Class I",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbVZxU0dweklhckxaY2dwVzIxend4Tm0xc3dVeldfVktDRjU3MkNPaUdhT0xTcmlCNVZBa1hMMDhHQVNZb1ZVczBVcE1mT2NyN3hDV2kyaG1DbS1kX3RQSGNfZVRwX256a09TWURoYW16eUZuUUp3aldVcGFxa2JkdkhCNjhsSUZQWVhlOG0zb0EtWGI0ZmpNbkRVQjRJWEJ0X256QWlBNXVoTnZKclRMclIyc2RJS1NG?oc=5",
+"angle": "Відкликання через прошивку: embedded review, OTA",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "MLQ.ai",
+"firstSeen": "2026-12-08"
+},
+{
+"id": "news:batliboi-acquires-penta-automation-for-19-8-crore",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "ma",
+"date": "2026-12-08",
+"detail": "Batliboi acquires Penta Automation for ₹19.8 crore",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRDRqcVZKMGVLc2RxRkw2cHVRRnpXaWpRRVEyb3oybE1OeHdndUZZemJnZFpiMkJ2alFwVXFiN09yS3VYWTU1WFFQM1NhNjhnam55Z2s1M2ZTRktmZ0oxMzdFM1gyNTdSM19TQ0FGUVNCXzBDSUgtU1RBQTFVbFlET0JqZElucU8xbFFVVXpISk1sd01raVZTMnlkXzloQTJ3NHBCZVJqLXEycUl1?oc=5",
+"angle": "M&A: інтеграція продуктів і прошивок",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "scanx.trade",
+"firstSeen": "2026-12-08"
+},
+{
 "id": "openfda:dgnct-llc:510-k-k262189-diagnocat-2d-ima",
 "company": "DGNCT, LLC",
 "seg": "healthtech",
@@ -16361,14 +16450,14 @@
 "signal": "breach",
 "date": "2026-12-07",
 "detail": "AI tools fuel onslaught of cyberattacks on Connecticut health providers; data breaches hit 340,000",
-"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRFBVYTNsZmNEenpacXFRQlg5aVNKYWdDcFE0Nk4wNlJjSS14cDJxRVVDMHR2RFptZV9KTE12a1Vjdk8ySkpLenVPMFZuNGVsX3Bwd0VZaXlfLVZQZW9LZG1iZV9Tc3d3TXFVTXZaQlhlMGhaQlhXTm84QjJwWDY3NmhOYWtGekw5ZkJZeVlUcDRFa3NJN0hIdjB3QUo?oc=5",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYUtpeWlxcFpfcjZ0M2tUc3NWRldlSWszNHk4am1ldmJfZ00zU1BvVlhwOE9QcUlMN3B2WVo4VXVMSE9pWllwZ183akRLRHJyeUd2NUFQalJ1N3hlcEZGU2lSREJJRWFDTGV2X1F6Ynd2V0d2cFdiSmdCMC1wYVo2SUlEX2wxa1dPRDUtRVZ2eVBLdDIzMS1heA?oc=5",
 "angle": "Інцидент: кібераудит, SBOM, патч-процес",
 "score": 54,
 "size": "",
 "source": "news",
 "auto": true,
 "news": true,
-"domain": "CT Insider",
+"domain": "CTPost",
 "firstSeen": "2026-12-07"
 },
 {
@@ -19162,6 +19251,24 @@
 "firstSeen": "2026-12-08"
 },
 {
+"id": "news:peak-rock-s-alex-dabbous-outlines-add-on-plans-for-food-ingr",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "ma",
+"date": "2026-12-07",
+"detail": "Peak Rock’s Alex Dabbous outlines add-on plans for food ingredients biz JR Dalziel; Triton to buy power transmission company Flender from Carlyle",
+"url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQZXRFVGFRR1JMbDlIM3dkeVBZOTgzTHJwbThYTi1mcm5TanQ1Q3VqVExMc0t3TlVPWDVtZm9ZX0pZTVBMVXRkTXVTeEsxdExESWxMRzlvRTNEVTBCOS1kWF9DU0k3b1hXN2ZSZkgyVXF1NUZWellJVzdpTGw5NVJIU1ltMWdVTDZoaEdzcnVMeGdrODIzSEtvb0FveThSa1ZUcmREcUdxTXhCMDgzLUxjeDJ3MG5CRDYwVFV6bm9OaU05dnZVTmtaS1ZMMmFleFpoMVRMVFlud19mT0lrWmtTcmVBS2V5cWh5ek9hS0ZxMFVBTVFrckZ3RXZSWExPLUEyUjhWWDBBbFQ3cjdZNVpsY053Wl9BUQ?oc=5",
+"angle": "M&A: інтеграція продуктів і прошивок",
+"score": 54,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "PEI Private Equity",
+"firstSeen": "2026-12-08"
+},
+{
 "id": "news:kpi-green-energy-promoter-group-acquires-1-01-crore-shares-v",
 "company": "",
 "seg": "partners",
@@ -21394,6 +21501,22 @@
 "date": "2026-11-19",
 "detail": "Відкликання CPSC: Ororo Recalls Rechargeable Lithium-Ion Battery Packs Due to Risk of Serious Injury from Fire and Burn Hazards (ризик: The recalled lithium-ion battery packs can overheat, posing a risk of serious injury from fire and burn hazards.)",
 "url": "https://cpsc.gov/Recalls/2027/Ororo-Recalls-Rechargeable-Lithium-Ion-Battery-Packs-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards",
+"angle": "Відкликання електронного продукту: розбір прошивки, живлення й тестів — Embedded & CRA review або 1–2 embedded-спеціалісти",
+"score": 50,
+"size": "",
+"source": "cpsc",
+"auto": true,
+"firstSeen": "2026-12-08"
+},
+{
+"id": "cpsc:hultafors-group-north-america-inc:cpsc-hultafors-group-north-ame",
+"company": "Hultafors Group North America, Inc.",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "recall",
+"date": "2026-11-19",
+"detail": "Відкликання CPSC: Hultafors Group North America Recalls Lighted Portfolios, Angle Locators, Calipers and Calculators Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory  (ризик: The various trade tools violate the mandatory safety standard for consumer products with butt",
+"url": "https://cpsc.gov/Recalls/2027/Hultafors-Group-North-America-Recalls-Lighted-Portfolios-Angle-Locators-Calipers-and-Calculators-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries",
 "angle": "Відкликання електронного продукту: розбір прошивки, живлення й тестів — Embedded & CRA review або 1–2 embedded-спеціалісти",
 "score": 50,
 "size": "",
@@ -25929,6 +26052,24 @@
 "auto": true,
 "news": true,
 "domain": "Manufacturing Chemist",
+"firstSeen": "2026-12-08"
+},
+{
+"id": "news:recon-fda-approves-treatments-for-renal-denervation-wrist-ac",
+"company": "",
+"seg": "healthtech",
+"icp": "HLT-1",
+"signal": "warning",
+"date": "2026-12-03",
+"detail": "Recon: FDA approves treatments for renal denervation wrist access, LAA occluder; Bravera Bio plans $1.2B deal for Chinese myeloma trispecific candidate",
+"url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNX2FOMDQxUkswc2NwT1VheEpQUy02Y19IU3pzOVMxeE1SSmxZUVY1eHl1UTMzelZCNE1kOUhBeUlISVJtNnZ5MjYxT240THNQZEJWaFhqbUEzUHg0QXlCczhycVRERDVZdzNacUo5cXNQaExRRFBobDQ5N0F2bWVkTGdJcVM3XzMtWGNVQTVHajZaclZPbnVKTVdGX0FfbXhRSFhDMG5QdGpYVjZaS3FMSmV1X3pNZ1cwMVhDa1JpSUVnT1J4RWpxX2pMWUxVMjN2SmE3dmRMdS1LZGZOaGJQbEtsT0xIS2lmVG9fQVNCb09LakNPcno3aUV1b25PMnVleWxGdXVPb21PWC1MdVE?oc=5",
+"angle": "Попередження FDA: gap review процесів ПЗ",
+"score": 49,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "RAPS",
 "firstSeen": "2026-12-08"
 },
 {
@@ -41255,6 +41396,22 @@
 {
 "id": "cpsc:ariston-canada-inc-formerly-nti-boilers-inc-of-canada:cpsc-nti-and-htp-brand-gas-boi",
 "company": "Ariston Canada Inc. (Formerly NTI Boilers Inc.), of Canada",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "recall",
+"date": "2026-10-29",
+"detail": "Відкликання CPSC: NTI and HTP Brand Gas Boilers Recalled Due to Risk of Serious Injury or Death from Fire, Carbon Monoxide (CO) Poisoning and Impact Hazards; Manufactured by Ariston, formerly NTI Bo (ризик: The condensate dish inside the boiler can crack during a delayed ignition, allowing unburned ",
+"url": "https://cpsc.gov/Recalls/2027/NTI-and-HTP-Brand-Gas-Boilers-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Carbon-Monoxide-CO-Poisoning-and-Impact-Hazards-Manufactured-by-Ariston-formerly-NTI-Boilers",
+"angle": "Відкликання електронного продукту: розбір прошивки, живлення й тестів — Embedded & CRA review або 1–2 embedded-спеціалісти",
+"score": 31,
+"size": "",
+"source": "cpsc",
+"auto": true,
+"firstSeen": "2026-12-08"
+},
+{
+"id": "cpsc:ariston-canada-inc-formerly-nti-boilers-inc:cpsc-nti-and-htp-brand-gas-boi",
+"company": "Ariston Canada Inc. (Formerly NTI Boilers Inc.)",
 "seg": "industrial",
 "icp": "IND-1",
 "signal": "recall",
