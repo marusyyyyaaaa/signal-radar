@@ -161,7 +161,7 @@ async function fdaFirm(name) {
 }
 
 /* ---------------- company card ---------------- */
-const US = /США|Сполучені Штати|United States|USA/i;
+const US = /США|Сполучені Штати|United States|USA|Соединённые Штаты/i;
 /* All signals for a company. A signal that only partly matches the name, or whose country contradicts
    the company's, is kept but marked review: it is shown greyed with the reason and does not count in the score. */
 const signalsFor = name => {
@@ -218,7 +218,14 @@ async function gatherProfile(name, dom, top) {
     } } catch (e) {}
   }
   const sp = (window.SRprof || {})[nn];
-  const [wd, fda, lei] = await Promise.all([sp && sp.found && sp.people ? Promise.resolve({site: sp.site, employees: sp.employees, hq: sp.hq, country: sp.country, founded: sp.founded, industry: sp.industry, desc: sp.about, id: (sp.wikidata || "").split("/").pop(), url: sp.wikidata, wiki: "", people: sp.people || []}) : wikidata(name).catch(() => null), (top.seg === "healthtech" || sigs.some(s => /FDA|510/.test(s.label))) ? fdaFirm(name) : null, gleif(name)]);
+  let [wd, fda, lei] = await Promise.all([sp && sp.found && sp.people ? Promise.resolve({site: sp.site, employees: sp.employees, hq: sp.hq, country: sp.country, founded: sp.founded, industry: sp.industry, desc: sp.about, id: (sp.wikidata || "").split("/").pop(), url: sp.wikidata, wiki: "", people: sp.people || []}) : wikidata(name).catch(() => null), (top.seg === "healthtech" || sigs.some(s => /FDA|510/.test(s.label))) ? fdaFirm(name) : null, gleif(name)]);
+  if (wd) {  // a namesake in another country or with another website is a different company
+    const knownSite = bare((fields.find(f => f.label === "Сайт") || {}).href || (fields.find(f => f.label === "Сайт") || {}).value || "");
+    const knownCountry = (fields.find(f => f.label === "Країна") || {}).value || top.country || "";
+    const sameCountry = (a, b) => { const x = String(a).toLowerCase(), y = String(b).toLowerCase(); return !x || !y || x.includes(y) || y.includes(x) || (US.test(a) && US.test(b)); };
+    const root = d => d.split(".").slice(-2).join(".");
+    if ((knownSite && wd.site && root(bare(wd.site)) !== root(knownSite)) || (knownCountry && wd.country && !sameCountry(knownCountry, wd.country))) wd = null;
+  }
   if (wd) {
     if (wd.site) add("Сайт", wd.site.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""), "Wikidata", wd.site);
     add("Працівників", wd.employees ? Number(wd.employees).toLocaleString("ru") : "", "Wikidata"); add("Штаб-квартира", wd.hq, "Wikidata");
