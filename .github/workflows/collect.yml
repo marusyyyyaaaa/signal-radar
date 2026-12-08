@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths-ignore: ["data/auto.json"]
+    paths-ignore: ["data/auto.json", "data/profiles.json"]
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
@@ -38,7 +38,7 @@ jobs:
         run: |
           git config user.name "signal-radar-bot"
           git config user.email "signal-radar-bot@users.noreply.github.com"
-          git add data/auto.json
+          git add data/auto.json data/profiles.json 2>/dev/null || git add data/auto.json
           git diff --cached --quiet || git commit -m "data: auto refresh $(date -u +'%Y-%m-%d %H:%M')"
           git pull --rebase --autostash || true
           git push || true

@@ -15,7 +15,7 @@ AUTO = os.path.join(ROOT, "data", "auto.json")
 UA = "Mozilla/5.0 (compatible; SignalRadar/1.0; +https://marusyyyyaaaa.github.io/signal-radar/)"
 SEC_UA = os.environ.get("SEC_UA") or "CHI Software Signal Radar marusyyyyaaaa@users.noreply.github.com"
 TODAY = dt.date.today()
-KEEP_DAYS = 120
+KEEP_DAYS = 240
 log = []
 
 
@@ -121,7 +121,7 @@ def window(days):
 # ---------------------------------------------------------------- sources
 
 def openfda_recalls():
-    a, b = window(120)
+    a, b = window(240)
     out = []
     for q, sig, ang, base in [
         ("root_cause_description:software", "fda_recall",
@@ -148,13 +148,13 @@ def openfda_recalls():
 
 
 def openfda_510k():
-    a, b = window(90)
+    a, b = window(180)
     q = ("(advisory_committee:RA+OR+device_name:software+OR+device_name:algorithm+OR+"
          "device_name:artificial+OR+device_name:wearable+OR+device_name:remote)")
     url = (f"https://api.fda.gov/device/510k.json?search={q}+AND+decision_date:[{a:%Y%m%d}+TO+{b:%Y%m%d}]")
     out = []
     try:
-        for r in fda_all(url, 600):
+        for r in fda_all(url, 1500):
             k = r.get("k_number", "")
             out.append(lead("openfda", "healthtech", "HLT-1", r.get("applicant", ""), "fda_510k",
                             r.get("decision_date"), f"510(k) {k}: {r.get('device_name','')}",
@@ -189,7 +189,7 @@ def cisa():
 
 
 def clinicaltrials():
-    a, _ = window(21)
+    a, _ = window(60)
     out = []
     for term, icp, seg_ang in [
         ("AREA[InterventionType]DEVICE", "HLT-1", "Нове дослідження пристрою: дані, companion app, віддалений моніторинг"),
@@ -203,7 +203,7 @@ def clinicaltrials():
         }
         try:
             studies, token = [], None
-            for _ in range(4):
+            for _ in range(8):
                 if token:
                     params["pageToken"] = token
                 data = jget("https://clinicaltrials.gov/api/v2/studies?" + urllib.parse.urlencode(params))
@@ -225,7 +225,7 @@ def clinicaltrials():
 
 
 def nih_sbir():
-    a, b = window(60)
+    a, b = window(180)
     body = {
         "criteria": {
             "award_notice_date": {"from_date": a.isoformat(), "to_date": b.isoformat()},
@@ -234,7 +234,7 @@ def nih_sbir():
                                      "search_text": "software artificial intelligence machine learning device wearable platform"},
         },
         "include_fields": ["Organization", "ProjectTitle", "AwardAmount", "AwardNoticeDate", "ApplId"],
-        "limit": 250,
+        "limit": 500,
     }
     out = []
     try:
@@ -330,7 +330,7 @@ def sec_form_d(max_docs=220):
 
 def ted_awards():
     """EU contract awards for IT services: winners are agencies that just got work -> partner / outstaff."""
-    a, _ = window(10)
+    a, _ = window(30)
     q = (f"classification-cpv IN (72000000 72200000 72212000 48000000) AND publication-date>={a:%Y%m%d} "
          f"AND notice-type IN (can-standard can-social can-modif)")
     out = []
@@ -339,7 +339,7 @@ def ted_awards():
                    ["publication-number", "notice-title", "buyer-name", "winner-name", "publication-date"]):
         try:
             data = {"notices": []}
-            for page in range(1, 4):
+            for page in range(1, 7):
                 part = jget("https://api.ted.europa.eu/v3/notices/search",
                             data={"query": q, "fields": fields, "limit": 100, "page": page,
                                   "scope": "ACTIVE", "paginationMode": "PAGE_NUMBER"})
@@ -602,7 +602,10 @@ def careers(per_run=40):
     return out
 
 
-SOURCES = [("openFDA recalls", openfda_recalls), ("openFDA 510(k)", openfda_510k), ("CISA ICS", cisa),
+import sources_more as SM
+CTX = lambda: {"lead": lead, "jget": jget, "http": http, "log": log, "TODAY": TODAY, "fda_all": fda_all}
+SOURCES = [("openFDA recalls", openfda_recalls), ("openFDA PMA (ПЗ)", lambda: SM.openfda_pma(CTX())),
+           ("NVD (CVE)", lambda: SM.nvd(CTX())), ("USAspending (контракти США)", lambda: SM.usaspending(CTX())), ("openFDA 510(k)", openfda_510k), ("CISA ICS", cisa),
            ("ClinicalTrials.gov", clinicaltrials), ("NIH SBIR", nih_sbir), ("SEC Form D", sec_form_d),
            ("TED awards", ted_awards), ("Google News", news), ("Clutch partners", clutch_partners), ("Вакансії компаній", careers)]
 
@@ -642,6 +645,20 @@ def main():
              "errors": log[-30:], "items": kept[:8000]}
     with open(AUTO, "w", encoding="utf-8") as f:
         json.dump(store, f, ensure_ascii=False, indent=0)
+    try:
+        cur = []
+        for fn in ("curated.json", "research.json"):
+            try:
+                with open(os.path.join(ROOT, "data", fn), encoding="utf-8") as f:
+                    d = json.load(f)
+                cur += [i.get("company", "") for i in (d.get("items", []) if isinstance(d, dict) else d)]
+            except Exception:
+                pass
+        names = cur + [i["company"] for i in kept if not i.get("news")]
+        done, found = SM.profiles(CTX(), names, os.path.join(ROOT, "data", "profiles.json"))
+        print(f"Profiles: {done} checked, {found} with data", file=sys.stderr)
+    except Exception as e:
+        print("WARN profiles:", e, file=sys.stderr)
     for line in log:
         print("WARN", line, file=sys.stderr)
 

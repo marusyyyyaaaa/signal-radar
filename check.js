@@ -161,7 +161,7 @@ function exportCheck() {
   for (const r of checkRows) { if (!r.res) continue;
     if (!r.res.signals.length) lines.push([r.name, "нових сигналів немає", "", "", "", "", ""].map(q).join(","));
     for (const s of r.res.signals) lines.push([r.name, "є сигнали", s.label, s.date, s.text, s.src, s.url].map(q).join(",")); }
-  navigator.clipboard.writeText(lines.join("\n")).then(() => $("#c-export").textContent = "Скопійовано", () => $("#c-export").textContent = "Не вдалося").finally(() => setTimeout(() => $("#c-export").textContent = "Копіювати результати CSV", 1500));
+  navigator.clipboard.writeText(lines.join("\n")).then(() => $("#c-export").textContent = "Скопійовано", () => $("#c-export").textContent = "Не вдалося").finally(() => setTimeout(() => $("#c-export").textContent = "Вивантажити Excel / CSV", 1500));
 }
 function deepLink(names) {
   const body = `Зроби глибокий розбір сигналів по компаніях (усі тригери, актуальні дані, кут заходу за матрицею CHI):\n\n${names.slice(0, 120).map(n => "- " + n).join("\n")}\n\nПеріод: останні ${$("#c-days").value} днів.`;
@@ -229,7 +229,7 @@ function renderDisc() {
   $("#d-export").hidden = !rows.length;
 }
 
-window.SRcheck = {runCheck, checkOne, serverLink, deepLink, get research() { return research; }, get serverChecks() { return serverChecks; }};
+window.SRcheck = {runCheck, checkOne, serverLink, deepLink, get rows() { return checkRows; }, get research() { return research; }, get serverChecks() { return serverChecks; }};
 
 /* ---------- UI ---------- */
 $("#d-sigs").innerHTML = Object.entries(SIGN).map(([k, v]) => `<label class="ck"><input type="checkbox" value="${k}" ${["funding", "platform", "regulation", "fda", "product", "partner"].includes(k) ? "checked" : ""}> ${esc(v)}</label>`).join("");
@@ -252,7 +252,7 @@ $("#d-min").addEventListener("input", renderDisc);
 $("#d-export").addEventListener("click", () => {
   const q = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
   const t = [["company", "segment", "signal", "date", "detail", "source", "url"].join(",")].concat(discRows.map(r => [r.company, SR.SEGS[r.seg]?.n, r.label, r.date, r.text, r.src, r.url].map(q).join(","))).join("\n");
-  navigator.clipboard.writeText(t).then(() => $("#d-export").textContent = "Скопійовано").finally(() => setTimeout(() => $("#d-export").textContent = "Копіювати результати CSV", 1500)); });
+  navigator.clipboard.writeText(t).then(() => $("#d-export").textContent = "Скопійовано").finally(() => setTimeout(() => $("#d-export").textContent = "Вивантажити Excel / CSV", 1500)); });
 document.addEventListener("click", e => {
   if (e.target.id === "d-more") { dShown += 300; renderDisc(); return; }
   const sv = e.target.closest("[data-srv]"); if (sv) { const c = serverChecks[+sv.dataset.srv]; if (c) { checkRows = c.companies.map(r => ({name: r.name, res: {name: r.name, signals: r.signals.map(x => Object.assign({}, x, {src: x.src + " · серверна перевірка #" + c.issue})), errs: r.errors || []}})); renderCheck(); } return; }

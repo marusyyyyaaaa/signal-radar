@@ -56,7 +56,7 @@ const ROLES = {
   "FIN-1": ["CTO", "CIO", "Head of Platform", "Head of Data", "COO", "Head of Engineering"],
   "PRT": ["CEO", "Head of Delivery", "VP Engineering", "Partnerships Manager", "Resource Manager", "COO"],
 };
-const BASE = {cyber: 95, fda_recall: 92, warning: 90, breach: 88, sunset: 88, platform: 86, leadership: 84, fda_510k: 82, funding: 80, ma: 80, tender_win: 76, award: 76, regulation: 74, product: 72, market_entry: 72, expansion: 70, office: 70, hiring: 70, layoffs: 68, partner: 66, ai_launch: 66, trial: 64, grant: 78, outage: 82, ipo: 74};
+const BASE = {cyber: 95, fda_recall: 92, warning: 90, breach: 88, sunset: 88, platform: 86, leadership: 84, fda_510k: 82, fda_pma: 80, funding: 80, ma: 80, tender_win: 76, award: 76, regulation: 74, product: 72, market_entry: 72, expansion: 70, office: 70, hiring: 70, layoffs: 68, partner: 66, ai_launch: 66, trial: 64, grant: 78, outage: 82, ipo: 74};
 function scoreBreak(s) {
   const top = s.find(x => x.score) || s[0]; if (!top) return "";
   const age = Math.max(0, (Date.now() - Date.parse(String(top.date).slice(0, 10))) / 864e5) || 30;

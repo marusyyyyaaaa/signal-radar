@@ -56,6 +56,7 @@ Clutch.detail = async row => {
   return hit ? Object.fromEntries(d.fields.map((x, i) => [x, hit[i]])) : null;
 };
 window.Clutch = Clutch;
+window.SRcard = {wikidata: (...a) => wikidata(...a)};
 
 /* ---------------- Clutch partner search (tab 3) ---------------- */
 let clutchHits = [], picked = new Set(), clShown = 300;
@@ -143,7 +144,7 @@ const signalsFor = name => {
   const seen = new Set();
   return out.filter(x => { const k = String(x.text).toLowerCase().slice(0, 60); if (seen.has(k)) return false; seen.add(k); return true; }).sort((a, b) => String(b.date).localeCompare(String(a.date)));
 };
-const sourceName = s => ({openfda: "openFDA", cisa: "CISA", ctgov: "ClinicalTrials.gov", nih: "NIH RePORTER", sec: "SEC EDGAR", ted: "TED (ЄС)", news: "Google News", research: "Дослідження Claude", careers: "Кар’єрна сторінка", clutch: "Google News (партнер Clutch)"}[s] || s || "");
+const sourceName = s => ({openfda: "openFDA", cisa: "CISA", ctgov: "ClinicalTrials.gov", nih: "NIH RePORTER", sec: "SEC EDGAR", ted: "TED (ЄС)", news: "Google News", research: "Дослідження Claude", careers: "Кар’єрна сторінка", nvd: "NVD (CVE)", usaspending: "USAspending.gov", pma: "openFDA PMA", clutch: "Google News (партнер Clutch)"}[s] || s || "");
 const field = (label, value, src, href) => value ? `<div class="fld${String(value).length > 60 ? " wide" : ""}"><div class="m">${esc(label)}</div><div>${href && safe(href) ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(value)}</a>` : esc(value)}</div><span class="srcl">${esc(src)}</span></div>` : "";
 let cardName = "";
 async function openCard(name, site) {

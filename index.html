@@ -7,7 +7,7 @@
 <meta name="description" content="Радар сигналів купівлі за матрицею CHI: FinTech, HealthTech, Industrial і партнери для аутстафу. Оновлюється автоматично.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=7">
+<link rel="stylesheet" href="app.css?v=8">
 </head>
 <body id="top">
 <nav class="nav" aria-label="Розділи"><div class="in"><a class="brand" href="#top"><i></i><span>Signal Radar</span></a><div class="links">
@@ -55,7 +55,7 @@
       <label class="ck"><input type="checkbox" id="c-fda" checked> openFDA</label><label class="ck"><input type="checkbox" id="c-ct" checked> ClinicalTrials.gov</label><label class="ck"><input type="checkbox" id="c-news"> Новини з браузера (часто блокуються — краще «Новини на сервері»)</label>
     </div>
     <p class="m">У файлі береться колонка company / компанія / name, інакше перша. До 1000 компаній за раз. Новини браузер отримати не може — натисніть «Новини на сервері»: відкриється задача на GitHub, натисніть Create, і за 1–3 хвилини результати з’являться тут.</p>
-    <div class="frm"><span class="m" id="c-prog" aria-live="polite"></span><button class="btn sm" id="c-stop" hidden>Зупинити</button><button class="btn sm" id="c-export" hidden>Копіювати результати CSV</button><button class="btn sm" id="c-srvbtn">Новини на сервері (Google News)</button><button class="btn sm" id="c-deepall">Глибокий розбір списку від Claude</button></div>
+    <div class="frm"><span class="m" id="c-prog" aria-live="polite"></span><button class="btn sm" id="c-stop" hidden>Зупинити</button><button class="btn sm" id="c-export" hidden>⬇ Вивантажити Excel / CSV</button><button class="btn sm" id="c-srvbtn">Новини на сервері (Google News)</button><button class="btn sm" id="c-deepall">Глибокий розбір списку від Claude</button></div>
     <div class="frm" id="c-server" style="margin-top:8px"></div>
     <div class="res" id="c-out"></div>
   </div>
@@ -105,7 +105,7 @@
     <select id="sig" aria-label="Тип сигналу"><option value="">Усі сигнали</option></select>
     <select id="st" aria-label="Статус"><option value="">Усі статуси</option></select>
     <select id="sort" aria-label="Сортування"><option value="score">За силою</option><option value="date">За датою</option></select>
-    <button class="btn" id="csv">Копіювати CSV</button>
+    <button class="btn" id="csv">⬇ Вивантажити Excel / CSV</button>
   </div>
 </div></section>
 
@@ -146,7 +146,7 @@
 <section class="band" id="sources"><div class="wrap">
   <h2>Джерела</h2>
   <div style="overflow-x:auto"><table><thead><tr><th>Джерело</th><th>Що дає</th><th class="num">Знайдено</th><th class="num">Нових</th><th>Перевірка</th></tr></thead><tbody id="srcs"></tbody></table></div>
-  <footer style="margin-top:28px">Signal Radar оновлюється через GitHub Actions кожні 4 години (openFDA, CISA, ClinicalTrials.gov, NIH RePORTER, SEC EDGAR, TED, Google News) і щоденним дослідженням від Claude. Усі дані — з публічних джерел; посилання на першоджерело є в кожному рядку.</footer>
+  <footer style="margin-top:28px">Signal Radar оновлюється через GitHub Actions кожні 4 години (openFDA, CISA, NVD, ClinicalTrials.gov, NIH RePORTER, USAspending, SEC EDGAR, TED, Google News, кар’єрні сторінки) і щоденним дослідженням від Claude. Усі дані — з публічних джерел; посилання на першоджерело є в кожному рядку.</footer>
 </div></section>
 
 <div id="card" hidden role="dialog" aria-modal="true" aria-label="Картка компанії"><div class="cbox"><button class="xbtn" id="card-close" aria-label="Закрити">×</button><div id="card-body"></div></div></div>
@@ -157,7 +157,7 @@ const SEGS={
  healthtech:{n:"HealthTech",c:"var(--hlt)",hex:"#ff2d55",a:90},
  industrial:{n:"Industrial",c:"var(--ind)",hex:"#ff9500",a:180},
  partners:{n:"Партнери / аутстаф",c:"var(--prt)",hex:"#af52de",a:270}};
-const SIG={fda_recall:"Відкликання FDA через ПЗ",cyber:"Кібервразливість",fda_510k:"Новий 510(k)",trial:"Нове клін. дослідження",grant:"Грант NIH SBIR",funding:"Раунд / новий фонд",platform:"Зміна платформи",regulation:"Регуляторний дедлайн",product:"Запуск продукту",expansion:"Розширення виробництва",tender_win:"Виграв тендер",partner:"Зростання партнера",hiring:"Найм",leadership:"Зміна керівництва",ma:"M&A",none:"Нових сигналів немає",layoffs:"Скорочення",market_entry:"Вихід на новий ринок",ipo:"IPO / лістинг",warning:"Попередження регулятора",breach:"Витік / злам",outage:"Збій сервісу",award:"Великий контракт",office:"Новий офіс / хаб",ai_launch:"Запуск AI-ініціативи",sunset:"Закриття платформи вендора"};
+const SIG={fda_recall:"Відкликання FDA через ПЗ",fda_pma:"Зміна ПЗ у PMA-пристрої",cyber:"Кібервразливість",fda_510k:"Новий 510(k)",trial:"Нове клін. дослідження",grant:"Грант NIH SBIR",funding:"Раунд / новий фонд",platform:"Зміна платформи",regulation:"Регуляторний дедлайн",product:"Запуск продукту",expansion:"Розширення виробництва",tender_win:"Виграв тендер",partner:"Зростання партнера",hiring:"Найм",leadership:"Зміна керівництва",ma:"M&A",none:"Нових сигналів немає",layoffs:"Скорочення",market_entry:"Вихід на новий ринок",ipo:"IPO / лістинг",warning:"Попередження регулятора",breach:"Витік / злам",outage:"Збій сервісу",award:"Великий контракт",office:"Новий офіс / хаб",ai_launch:"Запуск AI-ініціативи",sunset:"Закриття платформи вендора"};
 const ST={new:"Новий",qualified:"Кваліфіковано",contacted:"Написали",meeting:"Зустріч",skip:"Не наш"};
 const ICP={
  "HLT-1":{offer:"an FDA Cyber & Software Gap Review: 2 weeks, fixed price",cases:["a connected remote-monitoring product we shipped for a US provider in 8 months (+15% engagement)","smart-watch firmware, drivers and factory validation we built via our partner Jabil"]},
@@ -251,7 +251,7 @@ function newsGrid(){
   $("#newsgrid").innerHTML=n.map(x=>{const s=SEGS[x.seg]||SEGS.partners,u=safe(x.url);
     return `<a class="n" style="--c:${s.c}" href="${esc(u)}" target="_blank" rel="noopener"><span class="pill">${esc(s.n)}</span><span class="m">${esc(SIG[x.signal]||x.signal)} · ${esc(x.date)}</span><b>${esc(x.detail)}</b><span class="m">${esc(x.source==="news"?(new URL(u||"https://x.invalid")).hostname:"")}</span></a>`}).join("");
 }
-const DESC={"openFDA recalls":"Відкликання медвиробів через ПЗ і кібер","openFDA 510(k)":"Нові допуски програмних і AI-пристроїв","CISA ICS":"Вразливості прошивок: медицина і промисловість","ClinicalTrials.gov":"Нові дослідження пристроїв і AI від індустрії","NIH SBIR":"Гранти малим компаніям на розробку","SEC Form D":"Свіжі раунди та нові венчурні фонди (США)","TED awards":"Переможці держконтрактів ЄС на IT (партнери)","Google News":"Новини за 28 запитами-тригерами","Clutch partners":"Зростання і завантаження партнерів пріоритету A з Clutch","Вакансії компаній":"Відкриті інженерні вакансії компаній з радара (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, Personio)"};
+const DESC={"openFDA recalls":"Відкликання медвиробів через ПЗ і кібер","openFDA 510(k)":"Нові допуски програмних і AI-пристроїв","CISA ICS":"Вразливості прошивок: медицина і промисловість","ClinicalTrials.gov":"Нові дослідження пристроїв і AI від індустрії","NIH SBIR":"Гранти малим компаніям на розробку","SEC Form D":"Свіжі раунди та нові венчурні фонди (США)","TED awards":"Переможці держконтрактів ЄС на IT (партнери)","Google News":"Новини за 28 запитами-тригерами","Clutch partners":"Зростання і завантаження партнерів пріоритету A з Clutch","openFDA PMA (ПЗ)":"Зміни ПЗ, прошивок і кібер у пристроях класу III (PMA-доповнення)","NVD (CVE)":"Нові CVE у прошивках, ПЛК, SCADA і медпродуктах (вендор з CPE)","USAspending (контракти США)":"Федеральні контракти США: ПЗ-підрядники, виробники медобладнання й промислового обладнання","Вакансії компаній":"Відкриті інженерні вакансії компаній з радара (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, Personio)"};
 function sources(auto,cur){
   const s=auto.sources||{};let ok=0;
   const rows=Object.keys(DESC).map(k=>{const v=s[k];if(v&&v.ok)ok++;
@@ -309,6 +309,7 @@ all();
 <script src="check.js"></script>
 <script src="card.js"></script>
 <script src="extras.js"></script>
+<script src="export.js"></script>
 
 </body>
 </html>
