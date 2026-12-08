@@ -413,7 +413,7 @@ def cpsc(ctx, days=60):
             continue  # the product itself must be electronic; mechanical hazards are not embedded work
         mf = [m.get("Name") for m in (r.get("Manufacturers") or []) if m.get("Name")]
         m = re.match(r"^(.+?)\s+(Recalls|Recall of|Announces Recall)\b", title)
-        name = (mf[0] if mf else (m.group(1) if m else "")).strip()
+        name = re.split(r",\s+of\s+", (mf[0] if mf else (m.group(1) if m else "")))[0].strip()
         if not name or len(name) > 80:
             continue
         hz = "; ".join(h.get("Name", "") for h in (r.get("Hazards") or []))[:120]
