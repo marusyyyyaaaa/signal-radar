@@ -321,10 +321,13 @@ def sec_form_d(max_docs=900):
             else:
                 continue
             amt = f"${amount/1e6:,.1f}M" if amount else "сума не вказана"
+            city = g(".//primaryIssuer/issuerAddress/city")
+            yinc = g(".//primaryIssuer/yearOfInc/value")
             out.append(lead("sec", seg, icp, name.title() if name.isupper() else name, "funding",
                             day.isoformat(), f"SEC Form D: {ind}{' / ' + fund if fund else ''}, {amt}, {country}",
                             f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={cik}&type=D",
                             ang, base))
+            out[-1].update({"hq": ", ".join(x.title() for x in (city, country) if x), "founded": yinc})
     return out
 
 
@@ -655,7 +658,7 @@ def main():
             except Exception:
                 pass
         names = cur + [i["company"] for i in kept if not i.get("news")]
-        done, found = SM.profiles(CTX(), names, os.path.join(ROOT, "data", "profiles.json"))
+        done, found = SM.profiles(CTX(), names, os.path.join(ROOT, "data", "profiles.json"), per_run=400)
         print(f"Profiles: {done} checked, {found} with data", file=sys.stderr)
     except Exception as e:
         print("WARN profiles:", e, file=sys.stderr)

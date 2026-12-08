@@ -13,8 +13,7 @@ const SRC = {openfda: "openFDA", cisa: "CISA", ctgov: "ClinicalTrials.gov", nih:
   usaspending: "USAspending.gov", pma: "openFDA PMA"};
 const SITE = location.origin + location.pathname;
 
-let mode = "leads", base = [], PROF = {};
-fetch("data/profiles.json", {cache: "no-cache"}).then(r => r.ok ? r.json() : {}).then(j => PROF = j || {}).catch(() => {});
+let mode = "leads", base = [];
 
 /* ---------- collect rows from the current source ---------- */
 function fromLeads() {
@@ -35,32 +34,48 @@ function fromCheck() {
   return out;
 }
 
-/* ---------- company profile ---------- */
-const wdCache = {};
-function profile(name, p) {
-  const out = {site: "", employees: "", hq: "", founded: "", industry: "", about: "", srcs: new Set()};
-  const put = (k, v, s) => { if (v && !out[k]) { out[k] = String(v); out.srcs.add(s); } };
-  const research = (window.SRcheck && window.SRcheck.research) || [], n = norm(name);
-  const pr = [p, ...window.SR.leads.filter(l => !l.news && norm(l.company) === n), ...research.filter(l => norm(l.company) === n)];
-  for (const x of pr) if (x) { const s = x.source === "research" || research.includes(x) ? "Дослідження Claude" : "База радара";
-    put("site", x.site, s); put("employees", x.employees, s); put("hq", x.hq, s); put("founded", x.founded, s); put("about", x.about, s); }
-  const C = window.Clutch;
-  if (C && C.state === "ready" && C.cols) { const r = C.byName.get(n);
-    if (r) { put("site", r[C.cols.site], "Clutch"); put("employees", r[C.cols.employees], "Clutch"); put("hq", r[C.cols.country], "Clutch"); put("industry", r[C.cols.topIndustry], "Clutch"); } }
-  const sp = PROF[n];
-  if (sp && sp.found) { put("site", sp.site, "Wikidata"); put("employees", sp.employees, "Wikidata"); put("hq", sp.hq || sp.country, "Wikidata");
-    put("founded", sp.founded, "Wikidata"); put("industry", sp.industry, "Wikidata"); put("about", sp.about, "Wikidata"); }
-  const w = wdCache[n];
-  if (w) { put("site", w.site, "Wikidata"); put("employees", w.employees, "Wikidata"); put("hq", w.hq || w.country, "Wikidata"); put("founded", w.founded, "Wikidata");
-    put("industry", w.industry, "Wikidata"); put("about", w.desc, "Wikidata"); }
-  return out;
+/* ---------- company profile: the same data as the company card ---------- */
+const CACHE_KEY = "sr-prof-cache";
+let cache = {};
+try { cache = JSON.parse(localStorage.getItem(CACHE_KEY)) || {}; } catch (e) { cache = {}; }
+const saveCache = () => { try { localStorage.setItem(CACHE_KEY, JSON.stringify(cache)); } catch (e) { cache = {}; } };
+const clutchOn = () => !!(window.Clutch && window.Clutch.state === "ready");
+function cached(name) {
+  const c = cache[norm(name)];
+  if (!c) return null;
+  if (Date.now() - c.t > 14 * 864e5) return null;
+  if (clutchOn() && !c.cl) return null;  // gathered before the Clutch base was opened
+  return c;
 }
+let stopFlag = false;
 async function enrich(names, prog) {
-  const f = window.SRcard && window.SRcard.wikidata; if (!f) return;
-  const todo = names.filter(n => !(norm(n) in wdCache) && !(PROF[norm(n)] && PROF[norm(n)].found)).slice(0, 150); let i = 0;
-  const worker = async () => { while (i < todo.length) { const n = todo[i++];
-    try { wdCache[norm(n)] = await f(n); } catch (e) { wdCache[norm(n)] = null; } prog(`Дотягую профілі з Wikidata: ${Math.min(i, todo.length)} з ${todo.length}`); } };
-  await Promise.all([worker(), worker(), worker(), worker()]);
+  const f = window.SRcard && window.SRcard.profile; if (!f) return;
+  const todo = [...new Set(names)].filter(n => !cached(n)); let i = 0, done = 0;
+  stopFlag = false;
+  const worker = async () => { while (i < todo.length && !stopFlag) { const n = todo[i++];
+    const top = window.SR.leads.find(l => !l.news && norm(l.company) === norm(n)) || {};
+    try { const p = await f(n, "", top); cache[norm(n)] = {t: Date.now(), cl: clutchOn(), f: p.fields, d: p.desc}; } catch (e) {}
+    done++; if (done % 10 === 0) saveCache(); prog(`Збираю профілі, як у картці компанії: ${done} з ${todo.length}`); } };
+  await Promise.all(Array.from({length: 6}, worker));
+  saveCache();
+}
+const PCOLS = [
+  ["Сайт", ["Сайт"], true], ["Працівників / штат", ["Штат", "Працівників"]], ["Офіс / штаб-квартира", ["Офіс", "Штаб-квартира", "Юридична адреса / HQ"]],
+  ["Країна", ["Країна"]], ["Заснована", ["Заснована"]], ["Галузь / індустрії", ["Індустрії", "Галузь"]], ["Основна послуга", ["Основна послуга"]],
+  ["Ставка", ["Ставка"]], ["Мін. проєкт", ["Мін. проєкт"]], ["Клієнти", ["Клієнти"]], ["Офісів", ["Офісів"]],
+  ["Юридична назва", ["Юридична назва"]], ["Юридична адреса", ["Юридична адреса / HQ"]], ["Статус юрособи", ["Статус юрособи"]],
+  ["Адреса реєстрації FDA", ["Адреса реєстрації FDA"]], ["Профіль Clutch", ["Профіль Clutch"], true], ["Wikipedia", ["Wikipedia"], true], ["Wikidata", ["Картка Wikidata"], true]];
+function profile(name) {
+  const c = cached(name) || cache[norm(name)] || {f: [], d: null}, out = {}, srcs = new Set();
+  for (const [col, labels, link] of PCOLS) {
+    const fld = labels.map(l => c.f.find(x => x.label === l)).find(Boolean);
+    if (!fld) { out[col] = ""; continue; }
+    out[col] = link ? (fld.href || fld.value) : fld.value; srcs.add(fld.src);
+  }
+  if (out["Сайт"] && !/^https?:/.test(out["Сайт"])) out["Сайт"] = "https://" + out["Сайт"];
+  out.about = c.d ? c.d.text.replace(/\n/g, " ") : ""; if (c.d) srcs.add(c.d.src);
+  out.srcs = [...srcs].join(", ");
+  return out;
 }
 
 /* ---------- filters ---------- */
@@ -77,9 +92,10 @@ function counts() {
 }
 
 /* ---------- table ---------- */
-const HEAD_SIG = ["Компанія", "Сегмент", "ICP", "Країна", "Розмір", "Сайт", "Працівників", "Штаб-квартира / офіс", "Заснована", "Галузь", "Про компанію", "Джерела профілю",
+const PHEAD = ["Компанія", "Сегмент", "ICP", "Розмір (оцінка)", ...PCOLS.map(c => c[0]), "Про компанію", "Джерела профілю"];
+const HEAD_SIG = [...PHEAD,
   "Тригер", "Дата сигналу", "Що сталося", "Чому зараз / кут заходу", "Оцінка", "Джерело сигналу", "Посилання на джерело", "Сигналів у компанії", "Статус", "Нотатка", "LinkedIn", "Картка в радарі"];
-const HEAD_CO = ["Компанія", "Сегмент", "ICP", "Країна", "Розмір", "Сайт", "Працівників", "Штаб-квартира / офіс", "Заснована", "Галузь", "Про компанію", "Джерела профілю",
+const HEAD_CO = [...PHEAD,
   "Тригери", "Сигналів", "Найвища оцінка", "Останній сигнал", "Найсильніший сигнал", "Чому зараз / кут заходу", "Усі сигнали", "Посилання на джерела", "Статус", "Нотатка", "LinkedIn", "Картка в радарі"];
 function table(rows, perCompany) {
   const notes = ls("sr-notes"), SEGS = window.SR.SEGS, groups = new Map();
@@ -87,8 +103,9 @@ function table(rows, perCompany) {
   const all = new Map();
   for (const l of window.SR.leads) if (!l.news) { const k = norm(l.company); if (!all.has(k)) all.set(k, []); all.get(k).push(l); }
   const coal = (r, f) => r[f] || ((groups.get(norm(r.company)) || []).find(x => x[f]) || {})[f] || ((all.get(norm(r.company)) || []).find(x => x[f]) || {})[f] || "";
-  const head = r => { const p = profile(r.company, r.prof), sp = PROF[norm(r.company)] || {};
-    return [r.company, SEGS[coal(r, "seg")]?.n || coal(r, "seg"), coal(r, "icp"), coal(r, "country") || (sp.found ? sp.country : ""), coal(r, "size"), p.site, p.employees, p.hq, p.founded, p.industry, p.about, [...p.srcs].join(", ")]; };
+  const head = r => { const p = profile(r.company);
+    if (!p["Країна"]) p["Країна"] = coal(r, "country");
+    return [r.company, SEGS[coal(r, "seg")]?.n || coal(r, "seg"), coal(r, "icp"), coal(r, "size"), ...PCOLS.map(c => p[c[0]]), p.about, p.srcs]; };
   const tail = r => { const k = norm(r.company);
     return [notes[k] || "", "https://www.linkedin.com/search/results/companies/?keywords=" + encodeURIComponent(r.company), SITE + "#company=" + encodeURIComponent(r.company)]; };
   if (!perCompany) return [HEAD_SIG, ...rows.sort((a, b) => (+b.score || 0) - (+a.score || 0) || String(b.date).localeCompare(String(a.date)))
@@ -103,7 +120,7 @@ function table(rows, perCompany) {
       s.length ? `${top.label}: ${top.detail}` : "", top.why, byDate.map(x => `${x.date} · ${x.label}: ${x.detail}`).join("\n"),
       [...new Set(byDate.map(x => x.url).filter(Boolean))].join("\n"), top.status, ...tail(top)]);
   }
-  out.sort((a, b) => (+b[14] || 0) - (+a[14] || 0));
+  const si = HEAD_CO.indexOf("Найвища оцінка"); out.sort((a, b) => (+b[si] || 0) - (+a[si] || 0));
   return [HEAD_CO, ...out];
 }
 function fname(ext) { return `signal-radar-${mode === "leads" ? "leads" : "check"}-${new Date().toISOString().slice(0, 10)}.${ext}`; }
@@ -116,7 +133,7 @@ async function run(fmt) {
   const msg = $("#ex-msg"), rows = selection(), per = $("#ex-group").value === "co";
   if (!rows.length) return;
   try {
-    if ($("#ex-wd").checked) await enrich([...new Set(rows.map(r => r.company))], t => msg.textContent = t);
+    if ($("#ex-wd").checked) { $("#ex-stop").hidden = false; await enrich(rows.sort((a, b) => (+b.score || 0) - (+a.score || 0)).map(r => r.company), t => msg.textContent = t); $("#ex-stop").hidden = true; }
     msg.textContent = "Формую файл…";
     const t = table(rows, per);
     if (fmt === "csv") {
@@ -125,18 +142,18 @@ async function run(fmt) {
     } else {
       await loadXLSX();
       const X = window.XLSX, ws = X.utils.aoa_to_sheet(t), H = t[0];
-      ws["!cols"] = H.map(h => ({wch: /Про компанію|Що сталося|Чому|Усі сигнали|Найсильніший/.test(h) ? 60 : /Посилання|LinkedIn|Картка/.test(h) ? 40 : /Компанія|Тригер|Сайт|Штаб/.test(h) ? 24 : 14}));
+      ws["!cols"] = H.map(h => ({wch: /Про компанію|Що сталося|Чому|Усі сигнали|Найсильніший/.test(h) ? 60 : /Посилання|LinkedIn|Картка|Clutch|Wikipedia|Wikidata/.test(h) ? 40 : /Компанія|Тригер|Сайт|Штаб/.test(h) ? 24 : 14}));
       ws["!autofilter"] = {ref: X.utils.encode_range({s: {r: 0, c: 0}, e: {r: t.length - 1, c: H.length - 1}})};
       ws["!freeze"] = {xSplit: 1, ySplit: 1};
-      H.forEach((h, c) => { if (!/Посилання|LinkedIn|Картка|Сайт/.test(h)) return;
+      H.forEach((h, c) => { if (!/Посилання|LinkedIn|Картка|Сайт|Профіль Clutch|Wikipedia|Wikidata/.test(h)) return;
         for (let r = 1; r < t.length; r++) { const ref = X.utils.encode_cell({r, c}), v = String(t[r][c] || "").split("\n")[0];
-          if (!v) continue; const u = /^https?:/.test(v) ? v : (h === "Сайт" ? "https://" + v : ""); if (u && ws[ref]) ws[ref].l = {Target: u}; } });
+          if (!v) continue; const u = /^https?:/.test(v) ? v : ""; if (u && ws[ref]) ws[ref].l = {Target: u}; } });
       const about = [["Signal Radar · CHI Software"], ["Вивантажено", new Date().toLocaleString("uk-UA")], ["Режим", mode === "leads" ? "Ліди радара" : "Результати перевірки списку"],
         ["Рядки", per ? "Одна компанія — один рядок" : "Один сигнал — один рядок"], ["Тригери", picked("t").map(k => window.SR.SIG[k] || k).join("; ")],
         ...(mode === "leads" ? [["Сегменти", picked("s").map(k => window.SR.SEGS[k]?.n || k).join("; ")]] : []),
         ["Період", $("#ex-days").selectedOptions[0].textContent], ["Мінімальна оцінка", $("#ex-min").value || "0"], [],
         ["Оцінка", "80+ гарячий: писати зараз; 60–79 теплий; до 60 стежити"],
-        ["Джерела профілю", "База радара і Дослідження Claude — з сайту радара; Clutch — з зашифрованої бази (якщо відкрита); Wikidata — відкриті дані"],
+        ["Джерела профілю", "Ті самі, що в картці компанії: Дослідження Claude, Clutch (якщо база відкрита), Wikidata, GLEIF (реєстр LEI), openFDA. Порожня клітинка — у відкритих джерелах даних немає"],
         ["Перед контактом", "Перевірте сигнал за посиланням на джерело: дати й суми беруться з першоджерела"]];
       const wb = X.utils.book_new(); X.utils.book_append_sheet(wb, ws, per ? "Компанії" : "Сигнали");
       const ws2 = X.utils.aoa_to_sheet(about); ws2["!cols"] = [{wch: 22}, {wch: 90}]; X.utils.book_append_sheet(wb, ws2, "Про вивантаження");
@@ -164,8 +181,8 @@ function open(m) {
       <label>Мінімальна оцінка<input id="ex-min" type="number" min="0" max="99" step="5" value="0"></label>
       <label>Рядки у файлі<select id="ex-group"><option value="sig">Сигнал на рядок</option><option value="co">Компанія на рядок</option></select></label>
     </div>
-    <label class="chk"><input type="checkbox" id="ex-wd"> Дотягнути профіль з Wikidata зараз для компаній, яких ще немає в базі профілів (до 150, близько хвилини). Решту профілів сервер оновлює сам кожні 4 години</label>
-    <div class="exbar"><span class="m" id="ex-count"></span><button class="btn" id="ex-csv">CSV</button><button class="btn p" id="ex-xlsx">Завантажити Excel</button></div>
+    <label class="chk"><input type="checkbox" id="ex-wd" checked> Повний профіль компанії, як у картці: сайт, штат, офіс, ставка й послуги (Clutch${clutchOn() ? "" : " — відкрийте базу Clutch у вкладці «Партнери», щоб додати"}), юрназва й адреса (GLEIF), рік і галузь (Wikidata), адреса FDA. Перший раз займає близько 1 хв на 100 компаній, потім береться з кешу.</label>
+    <div class="exbar"><span class="m" id="ex-count"></span><button class="btn" id="ex-stop" hidden>Зупинити й вивантажити</button><button class="btn" id="ex-csv">CSV</button><button class="btn p" id="ex-xlsx">Завантажити Excel</button></div>
     <p class="m" id="ex-msg" aria-live="polite"></p>`;
   $("#ex").hidden = false; document.body.style.overflow = "hidden"; counts();
 }
@@ -181,6 +198,7 @@ document.addEventListener("click", e => {
   if (t.dataset.all || t.dataset.none) { document.querySelectorAll(`#ex input[name="${t.dataset.all || t.dataset.none}"]`).forEach(x => x.checked = !!t.dataset.all); counts(); }
   if (t.id === "ex-xlsx") run("xlsx");
   if (t.id === "ex-csv") run("csv");
+  if (t.id === "ex-stop") stopFlag = true;
 }, true);
 document.addEventListener("change", e => { if (e.target.closest("#ex")) counts(); });
 document.addEventListener("input", e => { if (e.target.id === "ex-min") counts(); });

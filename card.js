@@ -56,7 +56,9 @@ Clutch.detail = async row => {
   return hit ? Object.fromEntries(d.fields.map((x, i) => [x, hit[i]])) : null;
 };
 window.Clutch = Clutch;
-window.SRcard = {wikidata: (...a) => wikidata(...a)};
+window.SRprof = {};
+fetch("data/profiles.json", {cache: "no-cache"}).then(r => r.ok ? r.json() : {}).then(j => window.SRprof = j || {}).catch(() => {});
+window.SRcard = {wikidata: (...a) => wikidata(...a), profile: (...a) => gatherProfile(...a)};
 
 /* ---------------- Clutch partner search (tab 3) ---------------- */
 let clutchHits = [], picked = new Set(), clShown = 300;
@@ -93,12 +95,12 @@ function renderClutch() {
 async function wikidata(name) {
   const api = "https://www.wikidata.org/w/api.php?origin=*&format=json&";
   const s = await (await fetch(api + new URLSearchParams({action: "wbsearchentities", search: name, language: "en", type: "item", limit: "5"}))).json();
-  const cands = (s.search || []).filter(x => !/(disambiguation|family name|given name|film|album|song)/i.test(x.description || ""));
+  const nn = norm(name), cands = (s.search || []).filter(x => !/(disambiguation|family name|given name|film|album|song)/i.test(x.description || "") && (norm(x.label) === nn || norm(x.match?.text) === nn));
   if (!cands.length) return null;
   const ids = cands.map(x => x.id).join("|");
   const e = await (await fetch(api + new URLSearchParams({action: "wbgetentities", ids, props: "claims|labels|descriptions|sitelinks", languages: "en|ru"}))).json();
-  const ORG = ["Q4830453", "Q783794", "Q891723", "Q6881511", "Q1058914", "Q43229", "Q167037", "Q2659904", "Q210167"];
-  const isOrg = en => (en.claims?.P31 || []).some(c => ORG.includes(c.mainsnak?.datavalue?.value?.id)) || en.claims?.P1128 || en.claims?.P856;
+  const ORG = ["Q4830453","Q783794","Q891723","Q6881511","Q1058914","Q43229","Q167037","Q2659904","Q210167","Q18388277","Q1137109","Q15711870","Q658255","Q2085381","Q1589009","Q31855","Q163740","Q15911314","Q13235160","Q1664720","Q206361","Q18127","Q161726","Q1785733","Q22687","Q19644607","Q17377208","Q1331793","Q4287745","Q10689397"];
+  const isOrg = en => (en.claims?.P31 || []).some(c => ORG.includes(c.mainsnak?.datavalue?.value?.id)) || en.claims?.P1128;
   const ent = cands.map(c => e.entities[c.id]).find(isOrg);
   if (!ent) return null;
   const val = p => ent.claims?.[p]?.map(c => c.mainsnak?.datavalue?.value).filter(Boolean) || [];
@@ -117,7 +119,7 @@ async function wikidata(name) {
 async function gleif(name) {
   try {
     const j = await (await fetch("https://api.gleif.org/api/v1/lei-records?" + new URLSearchParams({"filter[fulltext]": name, "page[size]": "3"}))).json();
-    const n = norm(name), rec = (j.data || []).find(r => norm(r.attributes?.entity?.legalName?.name).startsWith(n.split(" ")[0])) ;
+    const n = norm(name), rec = (j.data || []).find(r => norm(r.attributes?.entity?.legalName?.name) === n || (r.attributes?.entity?.otherNames || []).some(o => norm(o.name) === n));
     if (!rec) return null;
     const e = rec.attributes.entity, a = e.headquartersAddress || e.legalAddress || {};
     return {legal: e.legalName?.name, lei: rec.attributes.lei, status: e.status, form: e.legalForm?.other || "",
@@ -147,6 +149,43 @@ const signalsFor = name => {
 const sourceName = s => ({openfda: "openFDA", cisa: "CISA", ctgov: "ClinicalTrials.gov", nih: "NIH RePORTER", sec: "SEC EDGAR", ted: "TED (ЄС)", news: "Google News", research: "Дослідження Claude", careers: "Кар’єрна сторінка", nvd: "NVD (CVE)", usaspending: "USAspending.gov", pma: "openFDA PMA", clutch: "Google News (партнер Clutch)"}[s] || s || "");
 const field = (label, value, src, href) => value ? `<div class="fld${String(value).length > 60 ? " wide" : ""}"><div class="m">${esc(label)}</div><div>${href && safe(href) ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(value)}</a>` : esc(value)}</div><span class="srcl">${esc(src)}</span></div>` : "";
 let cardName = "";
+/* Everything the card knows about a company, with the source of each fact. Used by the card and by the export. */
+async function gatherProfile(name, dom, top) {
+  top = top || {};
+  const fields = [], add = (label, value, src, href) => { if (value !== "" && value != null && !fields.some(f => f.label === label)) fields.push({label, value: String(value), src, href: href || ""}); };
+  let logo = "";
+  const sigs = signalsFor(name);
+  const C2 = window.SRcheck || {}, nn = norm(name);
+  const prof0 = [...window.SR.leads, ...(C2.research || [])].find(l => norm(l.company) === nn && (l.site || l.employees || l.hq || l.about));
+  if (prof0) { add("Сайт", prof0.site, "Дослідження Claude", prof0.site && !/^https?:/.test(prof0.site) ? "https://" + prof0.site : prof0.site); add("Працівників", prof0.employees, "Дослідження Claude");
+    add("Штаб-квартира", prof0.hq, "Дослідження Claude"); add("Заснована", prof0.founded, "Дослідження Claude"); }
+  if (top.country) add("Країна", top.country, "База радара");
+  if (top.size) add("Розмір (оцінка)", top.size, "База радара");
+  let desc = prof0 && prof0.about ? {text: prof0.about, src: "Дослідження Claude"} : null;
+  const cl = Clutch.find(name, dom);
+  if (cl) {
+    try { const d = await Clutch.detail(cl); if (d) {
+      add("Сайт", d.site, "Clutch", "https://" + d.site); add("Штат", d.employees, "Clutch"); add("Офіс", [d.city, d.country].filter(Boolean).join(", "), "Clutch");
+      add("Офісів", d.offices, "Clutch"); add("Ставка", d.rate, "Clutch"); add("Мін. проєкт", d.minProject, "Clutch"); add("Основна послуга", d.mainService, "Clutch");
+      add("Індустрії", d.industries, "Clutch"); add("Клієнти", [d.small && `small ${d.small}%`, d.mid && `mid ${d.mid}%`, d.enterprise && `enterprise ${d.enterprise}%`].filter(Boolean).join(" · "), "Clutch");
+      add("Пріоритет ICP_CEE", d.priority, "Розбір Clutch"); add("Профіль Clutch", "clutch.co/profile/" + d.clutch, "Clutch", "https://clutch.co/profile/" + d.clutch);
+      desc = (d.tagline || d.description) ? {text: [d.tagline, d.description].filter(Boolean).join("\n"), src: "Clutch"} : desc;
+    } } catch (e) {}
+  }
+  const sp = (window.SRprof || {})[nn];
+  const [wd, fda, lei] = await Promise.all([sp && sp.found ? Promise.resolve({site: sp.site, employees: sp.employees, hq: sp.hq, country: sp.country, founded: sp.founded, industry: sp.industry, desc: sp.about, id: (sp.wikidata || "").split("/").pop(), url: sp.wikidata, wiki: ""}) : wikidata(name).catch(() => null), (top.seg === "healthtech" || sigs.some(s => /FDA|510/.test(s.label))) ? fdaFirm(name) : null, gleif(name)]);
+  if (wd) {
+    if (!cl && wd.site) add("Сайт", wd.site.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""), "Wikidata", wd.site);
+    add("Працівників", wd.employees ? Number(wd.employees).toLocaleString("ru") : "", "Wikidata"); add("Штаб-квартира", wd.hq, "Wikidata");
+    add("Країна", top.country ? "" : wd.country, "Wikidata"); add("Заснована", wd.founded, "Wikidata"); add("Галузь", wd.industry, "Wikidata");
+    add("Wikipedia", wd.wiki ? "стаття" : "", "Wikipedia", wd.wiki); add("Картка Wikidata", wd.id, "Wikidata", wd.url);
+    if (!desc && wd.desc) desc = {text: wd.desc, src: "Wikidata"};
+    if (wd.site) logo = wd.site.replace(/^https?:\/\/(www\.)?/, "").split("/")[0];
+  }
+  if (fda) { add("Адреса реєстрації FDA", fda.address, "openFDA"); add("FDA registration", fda.reg, "openFDA"); }
+  if (lei) { add("Юридична назва", lei.legal, "GLEIF (реєстр LEI)", lei.url); add("Юридична адреса / HQ", lei.address, "GLEIF (реєстр LEI)"); add("Статус юрособи", lei.status === "ACTIVE" ? "активна" : lei.status, "GLEIF (реєстр LEI)"); }
+  return {fields, desc, logo};
+}
 async function openCard(name, site) {
   cardName = name;
   const dlg = $("#card"); dlg.hidden = false; document.body.style.overflow = "hidden";
@@ -160,36 +199,11 @@ async function openCard(name, site) {
 
     ${top.why ? `<h4>Кут заходу</h4><p class="why">${esc(top.why)}</p>` : ""}
     <div class="frm" style="margin-top:16px"><button class="btn p" id="card-check">Перевірити сигнали зараз</button><button class="btn" id="card-srv">Новини на сервері</button><button class="btn" id="card-deep">Глибокий розбір від Claude</button></div>`;
-  const prof = [], add = (...a) => prof.push(field(...a));
   if (window.SRX) try { window.SRX.enhance(name, sigs, top); } catch (e) {}
-  const C2 = window.SRcheck || {}, nn = norm(name);
-  const prof0 = [...window.SR.leads, ...(C2.research || [])].find(l => norm(l.company) === nn && (l.site || l.employees || l.hq || l.about));
-  if (prof0) { add("Сайт", prof0.site, "Дослідження Claude", prof0.site && !/^https?:/.test(prof0.site) ? "https://" + prof0.site : prof0.site); add("Працівників", prof0.employees, "Дослідження Claude");
-    add("Штаб-квартира", prof0.hq, "Дослідження Claude"); add("Заснована", prof0.founded, "Дослідження Claude"); }
-  if (top.country) add("Країна", top.country, "База радара");
-  if (top.size) add("Розмір (оцінка)", top.size, "База радара");
-  let desc = prof0 && prof0.about ? `<p class="desc">${esc(prof0.about)} <span class="srcl">Дослідження Claude</span></p>` : "";
-  const cl = Clutch.find(name, dom);
-  if (cl) {
-    try { const d = await Clutch.detail(cl); if (d) {
-      add("Сайт", d.site, "Clutch", "https://" + d.site); add("Штат", d.employees, "Clutch"); add("Офіс", [d.city, d.country].filter(Boolean).join(", "), "Clutch");
-      add("Офісів", d.offices, "Clutch"); add("Ставка", d.rate, "Clutch"); add("Мін. проєкт", d.minProject, "Clutch"); add("Основна послуга", d.mainService, "Clutch");
-      add("Індустрії", d.industries, "Clutch"); add("Клієнти", [d.small && `small ${d.small}%`, d.mid && `mid ${d.mid}%`, d.enterprise && `enterprise ${d.enterprise}%`].filter(Boolean).join(" · "), "Clutch");
-      add("Пріоритет ICP_CEE", d.priority, "Розбір Clutch"); add("Профіль Clutch", "clutch.co/profile/" + d.clutch, "Clutch", "https://clutch.co/profile/" + d.clutch);
-      desc = `<p class="desc">${esc(d.tagline)}${d.tagline ? "<br>" : ""}${esc(d.description)} <span class="srcl">Clutch</span></p>`;
-    } } catch (e) {}
-  }
-  const [wd, fda, lei] = await Promise.all([wikidata(name).catch(() => null), (top.seg === "healthtech" || sigs.some(s => /FDA|510/.test(s.label))) ? fdaFirm(name) : null, gleif(name)]);
-  if (wd) {
-    if (!cl && wd.site) add("Сайт", wd.site.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""), "Wikidata", wd.site);
-    add("Працівників", wd.employees ? Number(wd.employees).toLocaleString("ru") : "", "Wikidata"); add("Штаб-квартира", wd.hq, "Wikidata");
-    add("Країна", top.country ? "" : wd.country, "Wikidata"); add("Заснована", wd.founded, "Wikidata"); add("Галузь", wd.industry, "Wikidata");
-    add("Wikipedia", wd.wiki ? "стаття" : "", "Wikipedia", wd.wiki); add("Картка Wikidata", wd.id, "Wikidata", wd.url);
-    if (!desc && wd.desc) desc = `<p class="desc">${esc(wd.desc)} <span class="srcl">Wikidata</span></p>`;
-    if (wd.site && !dom) { const d2 = wd.site.replace(/^https?:\/\/(www\.)?/, "").split("/")[0]; $(".logo").insertAdjacentHTML("afterbegin", `<img alt="" src="https://icons.duckduckgo.com/ip3/${esc(d2)}.ico" onerror="this.remove()">`); }
-  }
-  if (fda) { add("Адреса реєстрації FDA", fda.address, "openFDA"); add("FDA registration", fda.reg, "openFDA"); }
-  if (lei) { add("Юридична назва", lei.legal, "GLEIF (реєстр LEI)", lei.url); add("Юридична адреса / HQ", lei.address, "GLEIF (реєстр LEI)"); add("Статус юрособи", lei.status === "ACTIVE" ? "активна" : lei.status, "GLEIF (реєстр LEI)"); }
+  const P = await gatherProfile(name, dom, top);
+  if (P.logo && !dom) $(".logo").insertAdjacentHTML("afterbegin", `<img alt="" src="https://icons.duckduckgo.com/ip3/${esc(P.logo)}.ico" onerror="this.remove()">`);
+  const prof = P.fields.map(f => field(f.label, f.value, f.src, f.href));
+  const desc = P.desc ? `<p class="desc">${esc(P.desc.text).replace(/\n/g, "<br>")} <span class="srcl">${esc(P.desc.src)}</span></p>` : "";
   if (cardName !== name) return;
   $("#card-prof").innerHTML = prof.join("") || `<div class="m">Відкритих даних про компанію не знайшлося. Натисніть «Глибокий розбір від Claude», щоб зібрати профіль вручну.</div>`;
   $("#card-desc").innerHTML = desc;

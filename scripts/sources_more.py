@@ -152,8 +152,7 @@ def openfda_pma(ctx, days=180):
 
 
 # ------------------------------------------------------------------ company profiles from Wikidata
-ORG = {"Q4830453", "Q783794", "Q891723", "Q6881511", "Q1058914", "Q43229", "Q167037", "Q2659904", "Q210167",
-       "Q18388277", "Q1137109", "Q15711870", "Q658255", "Q2085381"}
+ORG = {"Q4830453","Q783794","Q891723","Q6881511","Q1058914","Q43229","Q167037","Q2659904","Q210167","Q18388277","Q1137109","Q15711870","Q658255","Q2085381","Q1589009","Q31855","Q163740","Q15911314","Q13235160","Q1664720","Q206361","Q18127","Q161726","Q1785733","Q22687","Q19644607","Q17377208","Q1331793","Q4287745","Q10689397"}
 
 
 def wd_profile(ctx, name):
@@ -171,7 +170,7 @@ def wd_profile(ctx, name):
         en = e.get("entities", {}).get(x["id"], {})
         cl = en.get("claims", {})
         kinds = {c.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id") for c in cl.get("P31", [])}
-        if kinds & ORG or "P1128" in cl or "P856" in cl:
+        if kinds & ORG or "P1128" in cl:
             ent = en
             break
     if not ent:
