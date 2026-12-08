@@ -130,8 +130,11 @@ async function gleif(name) {
 /* Company domain from Clearbit's public autocomplete: only an exact name match with a single domain counts. */
 async function clearbit(name) {
   try {
-    const j = await (await fetch("https://autocomplete.clearbit.com/v1/companies/suggest?" + new URLSearchParams({query: name}))).json();
-    const n = norm(name), hits = (j || []).filter(x => norm(x.name) === n && x.domain);
+    const n = norm(name); if (n.length < 3) return null;
+    const j = await (await fetch("https://autocomplete.clearbit.com/v1/companies/suggest?" + new URLSearchParams({query: n}))).json();
+    const plain = x => String(x || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    let hits = (j || []).filter(x => x.domain && norm(x.name) === n);
+    if (new Set(hits.map(x => x.domain.toLowerCase())).size > 1) hits = hits.filter(x => plain(x.name) === n);
     const doms = [...new Set(hits.map(x => x.domain.toLowerCase()))];
     return doms.length === 1 ? {domain: doms[0], name: hits[0].name} : null;
   } catch (e) { return null; }
