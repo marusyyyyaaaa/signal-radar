@@ -235,10 +235,10 @@ def site_links(ctx, domain):
     """The company's LinkedIn page and description, read from its own home page."""
     out = {}
     try:
-        html = ctx["http"]("https://" + domain, timeout=15).decode("utf-8", "ignore")[:800000]
+        html = ctx["http"]("https://" + domain, timeout=15, headers={"Accept": "text/html,*/*"})[:800000]
     except Exception:
         try:
-            html = ctx["http"]("https://www." + domain, timeout=15).decode("utf-8", "ignore")[:800000]
+            html = ctx["http"]("https://www." + domain, timeout=15, headers={"Accept": "text/html,*/*"})[:800000]
         except Exception as e:
             out["site_error"] = str(e)[:60]
             return out
@@ -273,7 +273,7 @@ def profiles(ctx, names, path, per_run=150, retry_days=30, sites=None):
             continue
         seen.add(k)
         cur = store.get(k)
-        if cur is None or "web_v" not in cur or (not cur.get("found") and cur.get("checked", "") < cutoff):
+        if cur is None or cur.get("web_v", 0) < 2 or (not cur.get("found") and cur.get("checked", "") < cutoff):
             todo.append((k, nm))
     done = 0
     for k, nm in todo[:per_run]:
@@ -283,7 +283,7 @@ def profiles(ctx, names, path, per_run=150, retry_days=30, sites=None):
         except Exception as e:
             ctx["log"].append(f"profiles {nm}: {e}")
             p = None
-        rec = dict(p or {"name": nm}, found=bool(p), checked=today, web_v=1)
+        rec = dict(p or {"name": nm}, found=bool(p), checked=today, web_v=2)
         dom = bare_site(sites.get(k) or (p or {}).get("site") or "")
         dom_src = "known" if sites.get(k) else "Wikidata" if dom else ""
         if not dom:
