@@ -200,6 +200,10 @@ async function gatherProfile(name, dom, top) {
   if (un) { if (un.site) add("Сайт", bare(un.site), un.src, /^https?:/.test(un.site) ? un.site : "https://" + bare(un.site));
     add("Штаб-квартира", un.hq, un.src); add("Країна", un.country, un.src);
     if (un.assets_usd_m) add("Активи", `$${(un.assets_usd_m / 1000).toFixed(1)} млрд`, un.src, un.url); }
+  const spw = (window.SRprof || {})[norm(name)] || {};
+  if (spw.domain) add("Сайт", spw.domain, spw.domain_src === "Clearbit" ? "Clearbit (точний збіг назви)" : spw.domain_src === "Wikidata" ? "Wikidata" : "База радара", "https://" + spw.domain);
+  if (spw.linkedin) add("LinkedIn", spw.linkedin.replace(/^https:\/\/(www\.)?/, ""), "сайт компанії", spw.linkedin);
+  if (!desc && spw.site_desc) desc = {text: spw.site_desc, src: "сайт компанії"};
   const known = fields.find(f => f.label === "Сайт");
   const cb = dom || known ? null : await clearbit(name);
   const site = bare(dom || (known && (known.href || known.value)) || (cb && cb.domain));
@@ -240,7 +244,26 @@ async function gatherProfile(name, dom, top) {
   for (const l of [...window.SR.leads, ...((window.SRcheck || {}).research || [])]) if (sameCo(l.company, name) === "exact") for (const p of (l.people || [])) people.push(p);
   if (wd && wd.people) people.push(...wd.people);
   const uniq = people.filter(p => { const k = norm(p.name); if (!k || seenP.has(k)) return false; seenP.add(k); return true; });
-  return {fields, desc, logo, people: uniq};
+  return {fields, desc, logo, people: uniq, linkedin: spw.linkedin || ""};
+}
+/* Site, LinkedIn and Sales Navigator for every company: the real page when known, a precise search otherwise. */
+const LI = {
+  company: n => "https://www.linkedin.com/search/results/companies/?keywords=" + encodeURIComponent(n),
+  people: q => "https://www.linkedin.com/search/results/people/?keywords=" + encodeURIComponent(q),
+  snCompany: n => "https://www.linkedin.com/sales/search/company?query=" + encodeURIComponent(`(keywords:${String(n).replace(/[(),:"]/g, " ")})`),
+  snPeople: q => "https://www.linkedin.com/sales/search/people?query=" + encodeURIComponent(`(keywords:${String(q).replace(/[(),:"]/g, " ")})`),
+};
+const plainCo = n => String(n || "").replace(/[,.]?\s+(inc|incorporated|llc|l\.l\.c|ltd|limited|corp|corporation|co|gmbh|ag|sa|s\.a|sas|srl|spa|bv|b\.v|nv|plc|oy|ab|as|a\/s|kft|lp|l\.p|llp|n\.a)\.?$/i, "").trim();
+window.SRli = LI; window.SRplainCo = plainCo;
+function companyLinks(name, P) {
+  const n = plainCo(name), site = (P.fields.find(f => f.label === "Сайт") || {});
+  const href = site.href || (site.value ? "https://" + bare(site.value) : "");
+  const a = (u, t, cls) => `<a class="cl${cls ? " " + cls : ""}" href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
+  return [href ? a(href, "Сайт ↗") : a("https://www.google.com/search?q=" + encodeURIComponent(`"${n}" official site`), "Знайти сайт ↗", "ghost"),
+    P.linkedin ? a(P.linkedin, "LinkedIn компанії ↗") : a(LI.company(n), "LinkedIn: знайти компанію ↗", "ghost"),
+    a(LI.people(n), "Люди компанії в LinkedIn ↗"),
+    a(LI.snCompany(n), "Sales Navigator: акаунт ↗"),
+    a(LI.snPeople(n), "Sales Navigator: люди ↗")].join("");
 }
 async function openCard(name, site) {
   cardName = name;
@@ -249,6 +272,7 @@ async function openCard(name, site) {
   const dom = String(site || "").replace(/^https?:\/\//, "").replace(/^www\./, "").split("/")[0];
   $("#card-body").innerHTML = `<div class="ch"><div class="logo">${dom ? `<img alt="" src="https://icons.duckduckgo.com/ip3/${esc(dom)}.ico" onerror="this.remove()">` : ""}<span>${esc((name || "?").slice(0, 1))}</span></div>
     <div><h3>${esc(name)}</h3><div class="m" id="card-sub">${top.seg ? esc(window.SR.SEGS[top.seg]?.n || "") + " · " + esc(top.icp || "") : ""}</div></div></div>
+    <div class="clinks" id="card-links"></div>
     <h4>Профіль компанії</h4><div class="fgrid" id="card-prof"><div class="m">Збираю дані: база радара, Clutch, Wikidata, openFDA…</div></div>
     <div id="card-desc"></div>
     <h4>Сигнали <span class="m">(${ok.length}${sigs.length > ok.length ? ` + ${sigs.length - ok.length} на перевірку` : ""})</span></h4><div id="card-sigs">${sigList(sigs)}</div>
@@ -259,6 +283,7 @@ async function openCard(name, site) {
   const P = await gatherProfile(name, dom, top);
   if (P.logo && !dom) $(".logo").insertAdjacentHTML("afterbegin", `<img alt="" src="https://icons.duckduckgo.com/ip3/${esc(P.logo)}.ico" onerror="this.remove()">`);
   if (window.SRX && window.SRX.people) try { window.SRX.people(name, P.people, P.fields); } catch (e) {}
+  if (cardName === name) $("#card-links").innerHTML = companyLinks(name, P);
   const prof = P.fields.map(f => field(f.label, f.value, f.src, f.href));
   const desc = P.desc ? `<p class="desc">${esc(P.desc.text).replace(/\n/g, "<br>")} <span class="srcl">${esc(P.desc.src)}</span></p>` : "";
   if (cardName !== name) return;

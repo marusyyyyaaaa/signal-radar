@@ -718,7 +718,17 @@ def main():
             except Exception:
                 pass
         names = cur + [i["company"] for i in kept if not i.get("news")]
-        done, found = SM.profiles(CTX(), names, os.path.join(ROOT, "data", "profiles.json"), per_run=400)
+        sites = {}
+        for fn in ("curated.json", "research.json", "universe.json"):
+            try:
+                with open(os.path.join(ROOT, "data", fn), encoding="utf-8") as f:
+                    d = json.load(f)
+                for i in (d.get("items", []) if isinstance(d, dict) else d):
+                    if i.get("site"):
+                        sites[SM.norm(i.get("company") or i.get("name"))] = i["site"]
+            except Exception:
+                pass
+        done, found = SM.profiles(CTX(), names, os.path.join(ROOT, "data", "profiles.json"), per_run=300, sites=sites)
         print(f"Profiles: {done} checked, {found} with data", file=sys.stderr)
     except Exception as e:
         print("WARN profiles:", e, file=sys.stderr)

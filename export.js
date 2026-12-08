@@ -43,7 +43,7 @@ function fromCheck() {
 }
 
 /* ---------- company profile: the same data as the company card ---------- */
-const CACHE_KEY = "sr-prof-cache5";
+const CACHE_KEY = "sr-prof-cache6";
 let cache = {};
 try { cache = JSON.parse(localStorage.getItem(CACHE_KEY)) || {}; } catch (e) { cache = {}; }
 const saveCache = () => { try { localStorage.setItem(CACHE_KEY, JSON.stringify(cache)); } catch (e) { cache = {}; } };
@@ -72,7 +72,7 @@ const PCOLS = [
   ["Країна", ["Країна"]], ["Заснована", ["Заснована"]], ["Галузь / індустрії", ["Індустрії", "Галузь"]], ["Основна послуга", ["Основна послуга"]],
   ["Активи (банк)", ["Активи"]], ["Ставка", ["Ставка"]], ["Мін. проєкт", ["Мін. проєкт"]], ["Клієнти", ["Клієнти"]], ["Офісів", ["Офісів"]],
   ["Юридична назва", ["Юридична назва"]], ["Юридична адреса", ["Юридична адреса / HQ"]], ["Статус юрособи", ["Статус юрособи"]],
-  ["Адреса реєстрації FDA", ["Адреса реєстрації FDA"]], ["Профіль Clutch", ["Профіль Clutch"], true], ["Wikipedia", ["Wikipedia"], true], ["Wikidata", ["Картка Wikidata"], true]];
+  ["Адреса реєстрації FDA", ["Адреса реєстрації FDA"]], ["Профіль Clutch", ["Профіль Clutch"], true], ["Wikipedia", ["Wikipedia"], true], ["Wikidata", ["Картка Wikidata"], true], ["LinkedIn компанії", ["LinkedIn"], true]];
 function profile(name) {
   const c = cached(name) || cache[norm(name)] || {f: [], d: null}, out = {}, srcs = new Set();
   for (const [col, labels, link] of PCOLS) {
@@ -102,9 +102,9 @@ function counts() {
 /* ---------- table ---------- */
 const PHEAD = ["Компанія", "Сегмент", "ICP", "Розмір (оцінка)", ...PCOLS.map(c => c[0]), "Про компанію", "Джерела профілю", "Кому писати (роль)", "Чому ця роль", "Відомі люди (з джерел)"];
 const HEAD_SIG = [...PHEAD,
-  "Тригер", "Дата сигналу", "Що сталося", "Чому зараз / кут заходу", "Оцінка", "Джерело сигналу", "Посилання на джерело", "Сигналів у компанії", "Статус", "Нотатка", "LinkedIn", "Картка в радарі"];
+  "Тригер", "Дата сигналу", "Що сталося", "Чому зараз / кут заходу", "Оцінка", "Джерело сигналу", "Посилання на джерело", "Сигналів у компанії", "Статус", "Нотатка", "LinkedIn: люди компанії", "Sales Navigator: люди", "Картка в радарі"];
 const HEAD_CO = [...PHEAD,
-  "Тригери", "Сигналів", "Найвища оцінка", "Останній сигнал", "Найсильніший сигнал", "Чому зараз / кут заходу", "Усі сигнали", "Посилання на джерела", "Статус", "Нотатка", "LinkedIn", "Картка в радарі"];
+  "Тригери", "Сигналів", "Найвища оцінка", "Останній сигнал", "Найсильніший сигнал", "Чому зараз / кут заходу", "Усі сигнали", "Посилання на джерела", "Статус", "Нотатка", "LinkedIn: люди компанії", "Sales Navigator: люди", "Картка в радарі"];
 function table(rows, perCompany) {
   const notes = ls("sr-notes"), SEGS = window.SR.SEGS, groups = new Map();
   for (const r of base) { const k = norm(r.company); if (!groups.has(k)) groups.set(k, []); groups.get(k).push(r); }
@@ -118,7 +118,7 @@ function table(rows, perCompany) {
     const ppl = ((cache[norm(r.company)] || {}).p || []).map(x => `${x.name} — ${x.role} (${x.src}: ${x.url})`).join("\n");
     return [r.company, SEGS[coal(r, "seg")]?.n || coal(r, "seg"), coal(r, "icp"), coal(r, "size"), ...PCOLS.map(c => p[c[0]]), p.about, p.srcs, w.roles.join("; "), w.why, ppl]; };
   const tail = r => { const k = norm(r.company);
-    return [notes[k] || "", "https://www.linkedin.com/search/results/companies/?keywords=" + encodeURIComponent(r.company), SITE + "#company=" + encodeURIComponent(r.company)]; };
+    return [notes[k] || "", window.SRli.people(window.SRplainCo(r.company)), window.SRli.snPeople(window.SRplainCo(r.company)), SITE + "#company=" + encodeURIComponent(r.company)]; };
   if (!perCompany) return [HEAD_SIG, ...rows.sort((a, b) => (+b.score || 0) - (+a.score || 0) || String(b.date).localeCompare(String(a.date)))
     .map(r => [...head(r), r.label, r.date, r.detail, r.why, r.score === "" ? "" : +r.score, r.src, r.url, (groups.get(norm(r.company)) || []).filter(x => x.type !== "none").length, r.status, ...tail(r)])];
   const out = [];
@@ -153,10 +153,10 @@ async function run(fmt) {
     } else {
       await loadXLSX();
       const X = window.XLSX, ws = X.utils.aoa_to_sheet(t), H = t[0];
-      ws["!cols"] = H.map(h => ({wch: /Про компанію|Що сталося|Чому|Усі сигнали|Найсильніший|Відомі люди/.test(h) ? 60 : /Посилання|LinkedIn|Картка|Clutch|Wikipedia|Wikidata/.test(h) ? 40 : /Компанія|Тригер|Сайт|Штаб/.test(h) ? 24 : 14}));
+      ws["!cols"] = H.map(h => ({wch: /Про компанію|Що сталося|Чому|Усі сигнали|Найсильніший|Відомі люди/.test(h) ? 60 : /Посилання|LinkedIn|Sales Navigator|Картка|Clutch|Wikipedia|Wikidata/.test(h) ? 40 : /Компанія|Тригер|Сайт|Штаб/.test(h) ? 24 : 14}));
       ws["!autofilter"] = {ref: X.utils.encode_range({s: {r: 0, c: 0}, e: {r: t.length - 1, c: H.length - 1}})};
       ws["!freeze"] = {xSplit: 1, ySplit: 1};
-      H.forEach((h, c) => { if (!/Посилання|LinkedIn|Картка|Сайт|Профіль Clutch|Wikipedia|Wikidata/.test(h)) return;
+      H.forEach((h, c) => { if (!/Посилання|LinkedIn|Sales Navigator|Картка|Сайт|Профіль Clutch|Wikipedia|Wikidata/.test(h)) return;
         for (let r = 1; r < t.length; r++) { const ref = X.utils.encode_cell({r, c}), v = String(t[r][c] || "").split("\n")[0];
           if (!v) continue; const u = /^https?:/.test(v) ? v : ""; if (u && ws[ref]) ws[ref].l = {Target: u}; } });
       const about = [["Signal Radar · CHI Software"], ["Вивантажено", new Date().toLocaleString("uk-UA")], ["Режим", mode === "leads" ? "Ліди радара" : "Результати перевірки списку"],

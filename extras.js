@@ -107,7 +107,7 @@ function peopleHtml(name, people, w) {
   const kind = p => INTRO.test(p.role) && !/executive|officer|ceo|cto|president/i.test(p.role) ? "intro" : w.re.test(p.role) ? "fit" : "";
   const rank = {fit: 2, "": 1, intro: 0}, sorted = [...people].sort((a, b) => rank[kind(b)] - rank[kind(a)]);
   return `<div class="ppl">${sorted.slice(0, 8).map(p => `<div class="pp ${kind(p)}"><b>${esc(p.name)}</b><span>${esc(p.role)}${kind(p) === "fit" ? " · кому писати під цей сигнал" : kind(p) === "intro" ? " · рада директорів: може представити, а не основний контакт" : ""}</span>
-    <span class="m"><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.src)} ↗</a> · <a href="${gsearch(`site:linkedin.com/in "${p.name}" ${coVariants(name)}`)}" target="_blank" rel="noopener">профіль LinkedIn ↗</a></span></div>`).join("")}</div>`;
+    <span class="m"><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.src)} ↗</a> · <a href="${window.SRli.people(p.name + " " + plainName(name))}" target="_blank" rel="noopener">LinkedIn ↗</a> · <a href="${window.SRli.snPeople(p.name + " " + plainName(name))}" target="_blank" rel="noopener">Sales Navigator ↗</a> · <a href="${gsearch(`site:linkedin.com/in "${p.name}" ${coVariants(name)}`)}" target="_blank" rel="noopener">Google ↗</a></span></div>`).join("")}</div>`;
 }
 function people(name, ppl) {
   const el = $("#who-people"); if (!el || el.dataset.name !== name) return;
@@ -140,7 +140,9 @@ function enhance(name, sigs, top) {
     <h4>Кому писати</h4><div class="sheet who">
       <p><b>${esc(w.roles.join(" · "))}</b></p><p class="m">Чому: ${esc(w.why)}${w.sig ? ` Сигнал: ${esc(w.sig)}.` : ""}</p>
       <div id="who-people" data-name="${esc(name)}"><p class="m">Шукаю імена в SEC, Wikidata і дослідженнях Claude…</p></div>
-      <div class="roles">${w.roles.map(r => `<a href="${gsearch(`site:linkedin.com/in ${coVariants(name)} (${roleQuery(r)})`)}" target="_blank" rel="noopener">Знайти: ${esc(r)} ↗</a>`).join("")}
+      <div class="whor">${w.roles.map(r => { const t = r.split(/\s*[\/(]\s*/)[0].trim(), q = plainName(name) + " " + t;
+        return `<div class="wr"><b>${esc(r)}</b><span><a href="${window.SRli.people(q)}" target="_blank" rel="noopener">LinkedIn ↗</a> · <a href="${window.SRli.snPeople(q)}" target="_blank" rel="noopener">Sales Navigator ↗</a> · <a href="${gsearch(`site:linkedin.com/in ${coVariants(name)} (${roleQuery(r)})`)}" target="_blank" rel="noopener">Google ↗</a></span></div>`; }).join("")}</div>
+      <div class="roles">
       <a href="#" data-who-research="${esc(name)}">Попросити Claude знайти людей ↗</a></div></div>
     <h4>Нотатки</h4><textarea id="card-notes" placeholder="Що вже відомо, з ким говорили, наступний крок…" aria-label="Нотатки">${esc(notes[key] || "")}</textarea><p class="m">Нотатки зберігаються в цьому браузері.</p>`;
   const anchor = box.querySelector(".ch");

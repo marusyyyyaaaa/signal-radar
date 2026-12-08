@@ -214,8 +214,51 @@ def wd_profile(ctx, name):
                        for p, role in PEOPLE for v in val(p) if isinstance(v, dict) and labels.get("en:" + str(v.get("id")))]}
 
 
-def profiles(ctx, names, path, per_run=150, retry_days=30):
-    """Keeps data/profiles.json: one Wikidata profile per company (exact-name match only), misses retried after a month."""
+def clearbit_domain(ctx, name):
+    """Company domain from Clearbit's public autocomplete: exact name match with a single domain only."""
+    n = norm(name)
+    if len(n) < 3:
+        return ""
+    try:
+        j = ctx["jget"]("https://autocomplete.clearbit.com/v1/companies/suggest?" + urllib.parse.urlencode({"query": n}), timeout=20)
+    except Exception:
+        return ""
+    plain = lambda x: re.sub(r"[^a-z0-9]+", " ", (x or "").lower()).strip()
+    hits = [x for x in (j or []) if x.get("domain") and norm(x.get("name")) == n]
+    if len({h["domain"].lower() for h in hits}) > 1:
+        hits = [x for x in hits if plain(x.get("name")) == n]
+    doms = {h["domain"].lower() for h in hits}
+    return doms.pop() if len(doms) == 1 else ""
+
+
+def site_links(ctx, domain):
+    """The company's LinkedIn page and description, read from its own home page."""
+    out = {}
+    try:
+        html = ctx["http"]("https://" + domain, timeout=15).decode("utf-8", "ignore")[:800000]
+    except Exception:
+        try:
+            html = ctx["http"]("https://www." + domain, timeout=15).decode("utf-8", "ignore")[:800000]
+        except Exception as e:
+            out["site_error"] = str(e)[:60]
+            return out
+    m = re.search(r'https?://(?:[a-z]{2,3}\.)?linkedin\.com/(?:company|showcase|school)/[A-Za-z0-9_%.\-]+', html)
+    if m:
+        out["linkedin"] = m.group(0).split("?")[0].rstrip("/").replace("http://", "https://")
+    d = re.search(r'(?is)<meta[^>]+(?:name|property)=["\'](?:description|og:description)["\'][^>]+content=["\']([^"\']{30,400})', html)
+    if d:
+        out["site_desc"] = re.sub(r"\s+", " ", d.group(1)).strip()
+    return out
+
+
+def bare_site(u):
+    return re.sub(r"^(https?://)?(www\.)?", "", (u or "").strip().lower()).split("/")[0]
+
+
+def profiles(ctx, names, path, per_run=150, retry_days=30, sites=None):
+    """Keeps data/profiles.json: Wikidata profile (exact-name match only), the company domain (known site,
+    Wikidata or an exact Clearbit match) and its LinkedIn page read from the company's own site."""
+    sites = sites or {}
     try:
         with open(path, encoding="utf-8") as f:
             store = json.load(f)
@@ -230,18 +273,28 @@ def profiles(ctx, names, path, per_run=150, retry_days=30):
             continue
         seen.add(k)
         cur = store.get(k)
-        if cur is None or (not cur.get("found") and cur.get("checked", "") < cutoff) or (cur.get("found") and "people" not in cur):
+        if cur is None or "web_v" not in cur or (not cur.get("found") and cur.get("checked", "") < cutoff):
             todo.append((k, nm))
     done = 0
     for k, nm in todo[:per_run]:
+        cur = store.get(k) or {}
         try:
-            p = wd_profile(ctx, nm)
+            p = wd_profile(ctx, nm) if not cur.get("found") or "people" not in cur else {x: v for x, v in cur.items() if x not in ("found", "checked")}
         except Exception as e:
             ctx["log"].append(f"profiles {nm}: {e}")
-            continue
-        store[k] = dict(p or {"name": nm}, found=bool(p), checked=today)
+            p = None
+        rec = dict(p or {"name": nm}, found=bool(p), checked=today, web_v=1)
+        dom = bare_site(sites.get(k) or (p or {}).get("site") or "")
+        dom_src = "known" if sites.get(k) else "Wikidata" if dom else ""
+        if not dom:
+            dom = clearbit_domain(ctx, nm)
+            dom_src = "Clearbit" if dom else ""
+        if dom:
+            rec["domain"], rec["domain_src"] = dom, dom_src
+            rec.update(site_links(ctx, dom))
+        store[k] = rec
         done += 1
-        time.sleep(0.3)
+        time.sleep(0.2)
     with open(path, "w", encoding="utf-8") as f:
         json.dump(store, f, ensure_ascii=False, separators=(",", ":"))
     return done, sum(1 for v in store.values() if v.get("found"))
