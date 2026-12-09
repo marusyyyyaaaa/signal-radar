@@ -42,12 +42,12 @@ def tune(i):
         if big or not SOFT.search(text):
             return None
         i["score"] = min(i.get("score") or 0, 60)
-        i["angle"] = "Продукт щойно отримав допуск FDA: вихід на ринок — інтеграції, хмара, companion app, масштабування команди (слабкий сигнал)"
+        i["angle"] = "The product just got FDA clearance: going to market — integrations, cloud, companion app, scaling the team (weak signal)"
     elif src == "pma":
         if big:
             return None
         i["score"] = min(i.get("score") or 0, 58)
-        i["angle"] = "Компанія регулярно оновлює ПЗ пристрою класу III: потрібна стабільна software-команда (слабкий сигнал)"
+        i["angle"] = "The company updates its class III device software regularly: it needs a steady software team (weak signal)"
     elif src == "ctgov":
         if not SOFT.search(text) or DRUG.search(text):
             return None  # drug studies and devices without software are not our work
@@ -71,7 +71,7 @@ def tune(i):
         if "Biotechnology" in d:
             i["score"] = min(i.get("score") or 0, 60)
             i["icp"] = "HLT-3"
-            i["angle"] = "Біотех після раунду: data-платформа для досліджень, пайплайни, автоматизація лабораторних процесів (лише якщо є цифрова складова)"
+            i["angle"] = "Biotech after a round: research data platform, pipelines, lab process automation (only with a digital component)"
     elif src == "cpsc":
         if re.search(r"\btoys?\b|children|kids|baby|infant", text, re.I):
             return None  # toy and baby-product importers are not engineering buyers
@@ -79,7 +79,7 @@ def tune(i):
             pass
         elif CPSC_POWER.search(text):
             i["score"] = min(i.get("score") or 0, 62)
-            i["angle"] = "Відкликання через батарею / заряджання: firmware керування живленням, BMS, тестування (слабший сигнал)"
+            i["angle"] = "Battery or charging recall: power-management firmware, BMS, testing (weaker signal)"
         else:
             return None
     elif src == "news_co":

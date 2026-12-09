@@ -1,168 +1,168 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Signal Radar · CHI</title>
-<meta name="description" content="Радар сигналів купівлі за матрицею CHI: FinTech, HealthTech, Industrial і партнери для аутстафу. Оновлюється автоматично.">
+<meta name="description" content="Buying-signal radar across FinTech & banking, HealthTech, Industrial and outstaffing partners. Updates automatically.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=17">
+<link rel="stylesheet" href="app.css?v=18">
 </head>
 <body id="top">
-<nav class="nav" aria-label="Розділи"><div class="in"><a class="brand" href="#top"><i></i><span>Signal Radar</span></a><div class="links">
-<a href="#top">Радар</a><a href="#watch">Мої компанії</a><a href="#tool">Пошук сигналів</a><a href="#leads">Ліди</a><a href="#investors">Інвестори</a><a href="#news">Новини</a><a href="#deadlines">Дедлайни</a><a href="#triggers">Тригери</a><a href="#sources">Джерела</a></div></div></nav>
+<nav class="nav" aria-label="Sections"><div class="in"><a class="brand" href="#top"><i></i><span>Signal Radar</span></a><div class="links">
+<a href="#top">Radar</a><a href="#watch">My companies</a><a href="#tool">Signal search</a><a href="#leads">Leads</a><a href="#investors">Investors</a><a href="#news">News</a><a href="#deadlines">Deadlines</a><a href="#triggers">Triggers</a><a href="#sources">Sources</a></div></div></nav>
 
 <header class="band"><div class="wrap hero">
   <div>
-    <div class="kick">CHI Software · сигнали ринку</div>
+    <div class="kick">Market signals</div>
     <h1>Signal Radar</h1>
-    <p class="lead lede">Компанії, у яких саме зараз відкрилося вікно для продажу: відкликання ПЗ, кібервразливість, новий допуск FDA, раунд, зміна платформи, новий продукт, виграний тендер. Що ближче до центру — то гарячіше.</p>
-    <div class="cta"><a class="btn p" href="#tool">Перевірити компанію</a><a class="btn" href="#leads">Гарячі ліди</a></div>
+    <p class="lead lede">Companies with a buying window open right now: a software recall, a vulnerability, a funding round, a merger, a platform change, a won tender. The closer to the centre, the hotter.</p>
+    <div class="cta"><a class="btn p" href="#tool">Check a company</a><a class="btn" href="#leads">Hot leads</a></div>
     <div class="kpis" id="kpis">
-      <div class="kpi"><b>—</b><span>сигналів у базі</span></div><div class="kpi"><b>—</b><span>нових за 7 днів</span></div>
-      <div class="kpi"><b>—</b><span>гарячих (80+)</span></div><div class="kpi"><b>—</b><span>джерел онлайн</span></div>
+      <div class="kpi"><b>—</b><span>signals in base</span></div><div class="kpi"><b>—</b><span>new in 7 days</span></div>
+      <div class="kpi"><b>—</b><span>hot (80+)</span></div><div class="kpi"><b>—</b><span>sources online</span></div>
     </div>
-    <div class="upd" id="upd">Завантажую дані…</div>
+    <div class="upd" id="upd">Loading data…</div>
   </div>
-  <div class="scene"><div class="radar" id="radar" aria-label="Радар сигналів за сегментами"><svg id="rsvg" viewBox="-310 -310 620 620" role="img"></svg><div class="tip" id="tip"></div></div></div>
+  <div class="scene"><div class="radar" id="radar" aria-label="Signal radar by segment"><svg id="rsvg" viewBox="-310 -310 620 620" role="img"></svg><div class="tip" id="tip"></div></div></div>
 </div></header>
 <section class="band" style="padding-top:0"><div class="wrap">
   <div class="howto">
-    <div class="step"><b>1</b><h3>Подивіться гарячі ліди</h3><p>Радар щодня збирає компанії з приводом для розмови. Оцінка 80+ означає «писати зараз».</p></div>
-    <div class="step"><b>2</b><h3>Перевірте свої компанії</h3><p>Введіть назву або завантажте CSV / Excel — побачите всі свіжі сигнали або «нових сигналів немає».</p></div>
-    <div class="step"><b>3</b><h3>Відкрийте картку й напишіть</h3><p>Клік по назві: профіль, сигнали, конференції, кут заходу і готовий лист з оффером.</p></div>
+    <div class="step"><b>1</b><h3>See hot leads</h3><p>Every day the radar collects companies with a reason to talk. A score of 80+ means “reach out now”.</p></div>
+    <div class="step"><b>2</b><h3>Check your companies</h3><p>Type a name or upload a CSV / Excel file to see every fresh signal, or “no new signals”.</p></div>
+    <div class="step"><b>3</b><h3>Open the card and reach out</h3><p>Click a name: profile, signals, approach angle and a ready e-mail with the offer.</p></div>
   </div>
 </div></section>
 
 
 <section class="band" id="watch"><div class="wrap">
-  <div class="head"><h2>Мої компанії</h2><p class="sub">Компанії, за якими ви стежите. Нові сигнали з вашого останнього візиту позначені як «нове».</p></div>
+  <div class="head"><h2>My companies</h2><p class="sub">Companies you watch. Signals new since your last visit are marked “new”.</p></div>
   <div id="watch-list" class="grid3"></div>
 </div></section>
 <section class="band tool" id="tool"><div class="wrap">
-  <h2>Пошук сигналів</h2>
-  <p class="sub">Перевірте свої компанії або дозвольте радару знайти нові за вашими фільтрами.</p>
-  <div class="mtabs" role="tablist"><button class="mtab" role="tab" data-m="check" aria-selected="true">1 · Перевірити компанії</button><button class="mtab" role="tab" data-m="disc" aria-selected="false">2 · Знайти нові компанії</button><button class="mtab" role="tab" data-m="clutch" aria-selected="false">3 · Партнери з бази Clutch</button></div>
+  <h2>Signal search</h2>
+  <p class="sub">Check your own companies or let the radar find new ones by your filters.</p>
+  <div class="mtabs" role="tablist"><button class="mtab" role="tab" data-m="check" aria-selected="true">1 · Check companies</button><button class="mtab" role="tab" data-m="disc" aria-selected="false">2 · Find new companies</button><button class="mtab" role="tab" data-m="clutch" aria-selected="false">3 · Partners from Clutch</button></div>
   <div class="panel" id="m-check">
     <form class="frm" id="c-form">
-      <input class="grow" id="c-q" type="search" placeholder="Назва компанії (або кілька через ;)" aria-label="Компанія">
-      <button class="btn p" type="submit">Перевірити</button>
-      <label class="drop"><input id="c-file" type="file" accept=".csv,.txt,.xlsx,.xls">⬆ Завантажити CSV / Excel</label>
+      <input class="grow" id="c-q" type="search" placeholder="Company name (or several separated by ;)" aria-label="Company">
+      <button class="btn p" type="submit">Check</button>
+      <label class="drop"><input id="c-file" type="file" accept=".csv,.txt,.xlsx,.xls">⬆ Upload CSV / Excel</label>
     </form>
     <div class="frm grp">
-      <span class="m">Період</span><select id="c-days" aria-label="Період"><option value="30">30 днів</option><option value="90" selected>90 днів</option><option value="180">180 днів</option><option value="365">12 місяців</option></select>
-      <label class="ck"><input type="checkbox" id="c-fda" checked> openFDA</label><label class="ck"><input type="checkbox" id="c-ct" checked> ClinicalTrials.gov</label><label class="ck"><input type="checkbox" id="c-news"> Новини з браузера (часто блокуються — краще «Новини на сервері»)</label>
+      <span class="m">Period</span><select id="c-days" aria-label="Period"><option value="30">30 days</option><option value="90" selected>90 days</option><option value="180">180 days</option><option value="365">12 months</option></select>
+      <label class="ck"><input type="checkbox" id="c-fda" checked> openFDA</label><label class="ck"><input type="checkbox" id="c-ct" checked> ClinicalTrials.gov</label><label class="ck"><input type="checkbox" id="c-news"> News from the browser (often blocked — prefer “News on server”)</label>
     </div>
-    <p class="m">У файлі береться колонка company / компанія / name, інакше перша. До 1000 компаній за раз. Новини браузер отримати не може — натисніть «Новини на сервері»: відкриється задача на GitHub, натисніть Create, і за 1–3 хвилини результати з’являться тут.</p>
-    <div class="frm"><span class="m" id="c-prog" aria-live="polite"></span><button class="btn sm" id="c-stop" hidden>Зупинити</button><button class="btn sm" id="c-export" hidden>⬇ Вивантажити Excel / CSV</button><button class="btn sm" id="c-srvbtn">Новини на сервері (Google News)</button><button class="btn sm" id="c-deepall">Глибокий розбір списку від Claude</button></div>
+    <p class="m">The file's company / name column is used, otherwise the first column. Up to 1,000 companies at a time. The browser cannot fetch news: press “News on server”, a GitHub issue opens, press Create, and results appear here in 1–3 minutes.</p>
+    <div class="frm"><span class="m" id="c-prog" aria-live="polite"></span><button class="btn sm" id="c-stop" hidden>Stop</button><button class="btn sm" id="c-export" hidden>⬇ Export Excel / CSV</button><button class="btn sm" id="c-srvbtn">News on server (Google News)</button><button class="btn sm" id="c-deepall">Deep research of the list by Claude</button></div>
     <div class="frm" id="c-server" style="margin-top:8px"></div>
     <div class="res" id="c-out"></div>
   </div>
   <div class="panel" id="m-disc" hidden>
     <form id="d-form">
-      <div class="grp"><div class="m">Сегменти</div><div class="frm" id="d-segs"></div></div>
-      <div class="grp"><div class="m">Сигнали</div><div class="frm" id="d-sigs"></div></div>
+      <div class="grp"><div class="m">Segments</div><div class="frm" id="d-segs"></div></div>
+      <div class="grp"><div class="m">Signals</div><div class="frm" id="d-sigs"></div></div>
       <div class="frm grp">
-        <select id="d-reg" aria-label="Регіон"><option value="any">Будь-який регіон</option><option value="eu">ЄС</option><option value="dach">DACH</option><option value="nordics">Північна Європа</option><option value="uk">UK</option><option value="us">США</option></select>
-        <select id="d-days" aria-label="Період"><option value="7">7 днів</option><option value="30" selected>30 днів</option><option value="90">90 днів</option></select>
-        <input type="text" class="grow" id="d-kw" placeholder="Ключові слова: Yocto, Databricks, insulin pump…" aria-label="Ключові слова">
-        <span class="m">Мін. оцінка</span><select id="d-min" aria-label="Мінімальна оцінка"><option value="0">будь-яка</option><option value="60">60+</option><option value="80">80+</option></select>
-        <button class="btn p" type="submit">Знайти компанії</button>
+        <select id="d-reg" aria-label="Region"><option value="any">Any region</option><option value="eu">EU</option><option value="dach">DACH</option><option value="nordics">Northern Europe</option><option value="uk">UK</option><option value="us">US</option></select>
+        <select id="d-days" aria-label="Period"><option value="7">7 days</option><option value="30" selected>30 days</option><option value="90">90 days</option></select>
+        <input type="text" class="grow" id="d-kw" placeholder="Keywords: Yocto, Databricks, insulin pump…" aria-label="Keywords">
+        <span class="m">Min. score</span><select id="d-min" aria-label="Minimum score"><option value="0">any</option><option value="60">60+</option><option value="80">80+</option></select>
+        <button class="btn p" type="submit">Find companies</button>
       </div>
     </form>
-    <div class="frm"><span class="m" id="d-prog" aria-live="polite"></span><button class="btn sm" id="d-export" hidden>Копіювати результати CSV</button></div>
+    <div class="frm"><span class="m" id="d-prog" aria-live="polite"></span><button class="btn sm" id="d-export" hidden>Copy results as CSV</button></div>
     <div class="res" id="d-out"></div>
   </div>
 
   <div class="panel" id="m-clutch" hidden>
     <div id="cl-lock">
-      <p>База Clutch (96 237 IT-компаній) зберігається в зашифрованому вигляді. Введіть пароль один раз — браузер його запам’ятає.</p>
-      <form class="frm" id="cl-lockform"><input type="text" class="grow" id="cl-pass" placeholder="Пароль бази Clutch" autocomplete="off" aria-label="Пароль бази Clutch"><button class="btn p" id="cl-unlock" type="button">Відкрити базу</button></form>
+      <p>The Clutch base (96,237 IT companies) is stored encrypted. Enter the password once and the browser will remember it.</p>
+      <form class="frm" id="cl-lockform"><input type="text" class="grow" id="cl-pass" placeholder="Clutch base password" autocomplete="off" aria-label="Clutch base password"><button class="btn p" id="cl-unlock" type="button">Open the base</button></form>
       <p class="m" id="cl-msg" aria-live="polite"></p>
     </div>
     <div id="cl-ui" hidden>
       <form class="frm grp" id="cl-form">
-        <select id="cl-pr" aria-label="Пріоритет"><option value="AB">Пріоритет A + B (ICP_CEE)</option><option value="A">Лише A</option><option value="B">Лише B</option><option value="C">C</option><option value="">Уся база</option></select>
-        <select id="cl-reg" aria-label="Регіон"></select><input type="text" id="cl-country" placeholder="Країна: Poland, Ukraine…" aria-label="Країна">
-        <select id="cl-size" aria-label="Розмір"></select><select id="cl-grp" aria-label="Послуги"></select>
-        <input type="text" id="cl-ind" placeholder="Індустрія: Medical, Financial…" aria-label="Індустрія"><input type="text" class="grow" id="cl-kw" placeholder="Слово в назві, сайті чи послузі: embedded, Databricks…" aria-label="Ключове слово">
-        <button class="btn p" id="cl-go" type="submit">Знайти партнерів</button>
+        <select id="cl-pr" aria-label="Priority"><option value="AB">Priority A + B (ICP_CEE)</option><option value="A">A only</option><option value="B">B only</option><option value="C">C</option><option value="">Whole base</option></select>
+        <select id="cl-reg" aria-label="Region"></select><input type="text" id="cl-country" placeholder="Country: Poland, Ukraine…" aria-label="Country">
+        <select id="cl-size" aria-label="Size"></select><select id="cl-grp" aria-label="Services"></select>
+        <input type="text" id="cl-ind" placeholder="Industry: Medical, Financial…" aria-label="Industry"><input type="text" class="grow" id="cl-kw" placeholder="Word in name, website or service: embedded, Databricks…" aria-label="Keyword">
+        <button class="btn p" id="cl-go" type="submit">Find partners</button>
       </form>
       <div class="frm"><span class="m" id="cl-count"></span><span class="m" id="cl-prog" aria-live="polite"></span>
-        <button class="btn sm" id="cl-check" type="button">Перевірити сигнали вибраних</button><button class="btn sm" id="cl-srv" type="button">Новини по вибраних на сервері</button><button class="btn sm" id="cl-lockbtn" type="button">Забути пароль</button></div>
-      <p class="m">Без позначок беруться компанії з видачі. Клік по назві відкриває картку компанії.</p>
+        <button class="btn sm" id="cl-check" type="button">Check selected</button><button class="btn sm" id="cl-srv" type="button">News for selected on server</button><button class="btn sm" id="cl-lockbtn" type="button">Forget password</button></div>
+      <p class="m">With nothing ticked, the companies in the results are used. Click a name to open the company card.</p>
       <div id="cl-out"></div>
     </div>
   </div>
 </div></section>
 
 <section class="band" id="leads" style="padding-top:0"><div class="wrap">
-  <h2>Ліди за матрицею</h2><p class="sub">Усі компанії з сигналами, розкладені за сегментами CHI. Оберіть сегмент, тип сигналу чи статус; клік по назві відкриває картку компанії.</p>
-  <div class="seg-tabs" id="tabs" role="group" aria-label="Сегменти"></div>
+  <h2>Leads by segment</h2><p class="sub">All companies with signals, by segment. Pick a segment, signal type or status; click a name to open the company card.</p>
+  <div class="seg-tabs" id="tabs" role="group" aria-label="Segments"></div>
   <div class="ctl">
-    <input id="q" type="search" placeholder="Компанія, країна, сигнал…" aria-label="Пошук">
-    <select id="sig" aria-label="Тип сигналу"><option value="">Усі сигнали</option></select>
-    <select id="st" aria-label="Статус"><option value="">Усі статуси</option></select>
-    <select id="sort" aria-label="Сортування"><option value="score">За силою</option><option value="date">За датою</option></select>
-    <button class="btn" id="csv">⬇ Вивантажити Excel / CSV</button>
+    <input id="q" type="search" placeholder="Company, country, signal…" aria-label="Search">
+    <select id="sig" aria-label="Signal type"><option value="">All signals</option></select>
+    <select id="st" aria-label="Status"><option value="">All statuses</option></select>
+    <select id="sort" aria-label="Sort"><option value="score">By strength</option><option value="date">By date</option></select>
+    <button class="btn" id="csv">⬇ Export Excel / CSV</button>
   </div>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
-  <div class="legend"><span style="--d:#ff3b30">80+ гарячий: писати зараз</span><span style="--d:#ff9f0a">60–79 теплий: в план на тиждень</span><span style="--d:#c7c7cc">до 60: стежити</span></div>
+  <div class="legend"><span style="--d:#ff3b30">80+ hot: reach out now</span><span style="--d:#ff9f0a">60–79 warm: plan for this week</span><span style="--d:#c7c7cc">below 60: watch</span></div>
   <div class="m" id="cnt" aria-live="polite"></div>
-  <div class="ledger" id="ledger"><div class="empty">Завантажую…</div></div>
-  <button class="btn more" id="more" hidden>Показати ще</button>
-  <p class="m" style="margin-top:14px">Статуси зберігаються в цьому браузері. Лист складається за шаблоном: оффер і кейси сегмента з матриці CHI з дотриманням обмежень (без ISO 13485 / IEC 62304, TISAX і SAP; кейси Blackthorn AI позначені як партнерські).</p>
+  <div class="ledger" id="ledger"><div class="empty">Loading…</div></div>
+  <button class="btn more" id="more" hidden>Show more</button>
+  <p class="m" style="margin-top:14px">Statuses are kept in this browser. The e-mail follows a template: the segment's offer and cases, within the stated limits (no ISO 13485 / IEC 62304, TISAX or SAP claims; partner cases marked as such).</p>
 </div></section>
 
 <section class="band" id="investors"><div class="wrap">
-  <h2>Інвестори</h2><p class="sub">Компанії, що інвестують в інші компанії: венчурні фонди, private equity, менеджери приватних і альтернативних фондів у США та ЄС. Джерела: SEC Form ADV, реєстр ESMA, Wikidata, свіжі фонди з SEC Form D. Розділ закритий паролем.</p>
+  <h2>Investors</h2><p class="sub">Firms that invest in other companies: venture capital, private equity, private and alternative fund managers in the US and EU. Sources: SEC Form ADV, the ESMA register, Wikidata, new funds from SEC Form D. Password protected.</p>
   <div id="inv-root" class="panel"></div>
 </div></section>
 <section class="band" id="news"><div class="wrap">
-  <h2>Новини-тригери</h2>
-  <p class="sub" style="margin-bottom:24px">Свіжі публікації за запитами-тригерами. Звідси до лідів потрапляють компанії, що пройшли кваліфікацію.</p>
-  <div class="news" id="newsgrid"><div class="empty">Новини з’являться після першого автозбору.</div></div>
+  <h2>Trigger news</h2>
+  <p class="sub" style="margin-bottom:24px">Fresh articles for the trigger queries. Companies that pass qualification move from here to leads.</p>
+  <div class="news" id="newsgrid"><div class="empty">News appears after the first auto-collection.</div></div>
 </div></section>
 
 <section class="band" id="deadlines"><div class="wrap">
-  <h2>Календар дедлайнів</h2>
-  <p class="sub" style="margin-bottom:24px">Регуляторні дати, під які в компаній відкриваються бюджети. Привід написати за 6–12 місяців до дати.</p>
+  <h2>Deadline calendar</h2>
+  <p class="sub" style="margin-bottom:24px">Regulatory dates that open budgets. A reason to write 6–12 months ahead.</p>
   <div class="dl">
-    <div class="d" style="--c:var(--ind)"><span class="pill" style="--c:var(--ind)">Industrial · HealthTech</span><b>11.12.2027</b>Cyber Resilience Act: повне застосування. З 11.09.2026 уже діє обов’язкова звітність про вразливості.<div class="m">Оффер: Embedded & CRA review</div></div>
-    <div class="d"><span class="pill" style="--c:var(--hlt)">HealthTech · AI</span><b>02.12.2027</b>EU AI Act: вимоги до автономних high-risk AI-систем (Annex III), перенесені Digital Omnibus.<div class="m">Оффер: валідаційний пакет AI, data governance</div></div>
-    <div class="d"><span class="pill" style="--c:var(--hlt)">HealthTech</span><b>02.08.2028</b>EU AI Act: вимоги до AI у регульованих продуктах (Annex I), зокрема медвиробах.<div class="m">Оффер: FDA / MDR кібер і AI-валідація</div></div>
-    <div class="d"><span class="pill" style="--c:var(--fin)">FinTech</span><b>11.10.2027</b>Перехід ЄС на розрахунки T+1 за цінними паперами.<div class="m">Оффер: Wealth Platform Health Check</div></div>
-    <div class="d"><span class="pill" style="--c:var(--hlt)">HealthTech</span><b>31.12.2027 / 2028</b>Кінець перехідного періоду MDR: клас III та імплантовані IIb — до кінця 2027, решта — до кінця 2028.<div class="m">Оффер: техдокументація ПЗ, кібер, модернізація</div></div>
-    <div class="d"><span class="pill" style="--c:var(--ind)">Industrial · FinTech</span><b>01.01.2027</b>Німеччина: обов’язкове надсилання B2B e-рахунків для компаній з оборотом понад €800k, для всіх — з 01.01.2028.<div class="m">Оффер: інтеграція ERP / Odoo</div></div>
-    <div class="d"><span class="pill" style="--c:var(--fin)">FinTech</span><b class="past">17.01.2025</b>DORA діє: ICT-ризики, керування підрядниками, тестування стійкості.<div class="m">Оффер: аудит платформи та підрядників</div></div>
-    <div class="d"><span class="pill" style="--c:var(--hlt)">HealthTech</span><b class="past">діє</b>FDA, розділ 524B: кібервимоги до премаркет-подань «cyber devices» (SBOM, план роботи з вразливостями).<div class="m">Оффер: FDA Cyber & Software Gap Review</div></div>
+    <div class="d" style="--c:var(--ind)"><span class="pill" style="--c:var(--ind)">Industrial · HealthTech</span><b>11.12.2027</b>Cyber Resilience Act fully applies. Mandatory vulnerability reporting has applied since 11 Sep 2026.<div class="m">Offer: Embedded & CRA review</div></div>
+    <div class="d"><span class="pill" style="--c:var(--hlt)">HealthTech · AI</span><b>02.12.2027</b>EU AI Act: requirements for stand-alone high-risk AI systems (Annex III), moved by the Digital Omnibus.<div class="m">Offer: AI validation pack, data governance</div></div>
+    <div class="d"><span class="pill" style="--c:var(--hlt)">HealthTech</span><b>02.08.2028</b>EU AI Act: requirements for AI in regulated products (Annex I), including medical devices.<div class="m">Offer: FDA / MDR cyber and AI validation</div></div>
+    <div class="d"><span class="pill" style="--c:var(--fin)">FinTech</span><b>11.10.2027</b>EU move to T+1 securities settlement.<div class="m">Offer: Wealth Platform Health Check</div></div>
+    <div class="d"><span class="pill" style="--c:var(--hlt)">HealthTech</span><b>31.12.2027 / 2028</b>MDR transition ends: class III and implantable IIb by end of 2027, the rest by end of 2028.<div class="m">Offer: software technical file, cyber, modernisation</div></div>
+    <div class="d"><span class="pill" style="--c:var(--ind)">Industrial · FinTech</span><b>01.01.2027</b>Germany: mandatory B2B e-invoicing for companies with turnover above €800k; for all from 1 Jan 2028.<div class="m">Offer: ERP / Odoo integration</div></div>
+    <div class="d"><span class="pill" style="--c:var(--fin)">FinTech</span><b class="past">17.01.2025</b>DORA applies: ICT risk, third-party management, resilience testing.<div class="m">Offer: platform and vendor audit</div></div>
+    <div class="d"><span class="pill" style="--c:var(--hlt)">HealthTech</span><b class="past">in force</b>FDA section 524B: cyber requirements for premarket submissions of cyber devices (SBOM, vulnerability plan).<div class="m">Offer: FDA Cyber & Software Gap Review</div></div>
   </div>
 </div></section>
 <section class="band" id="triggers"><div class="wrap">
-  <h2>Що ми відстежуємо</h2>
-  <p class="sub" style="margin-bottom:24px">Бібліотека тригерів за сегментами. Автозбір покриває офіційні API та новини, а щоденний розбір від Claude додає те, чого немає в API.</p>
+  <h2>What we track</h2>
+  <p class="sub" style="margin-bottom:24px">Trigger library by segment. Auto-collection covers official APIs and news; Claude's daily research adds what no API has.</p>
   <div class="lib" id="lib"></div>
 </div></section>
 
 <section class="band" id="sources"><div class="wrap">
-  <h2>Джерела</h2>
-  <div style="overflow-x:auto"><table><thead><tr><th>Джерело</th><th>Що дає</th><th class="num">Знайдено</th><th class="num">Нових</th><th>Перевірка</th></tr></thead><tbody id="srcs"></tbody></table></div>
-  <footer style="margin-top:28px">Signal Radar оновлюється через GitHub Actions кожні 4 години (openFDA, CISA, NVD, ClinicalTrials.gov, NIH RePORTER, USAspending, SEC EDGAR, TED, Google News, кар’єрні сторінки) і щоденним дослідженням від Claude. Усі дані — з публічних джерел; посилання на першоджерело є в кожному рядку.</footer>
+  <h2>Sources</h2>
+  <div style="overflow-x:auto"><table><thead><tr><th>Source</th><th>What it gives</th><th class="num">Found</th><th class="num">New</th><th>Check</th></tr></thead><tbody id="srcs"></tbody></table></div>
+  <footer style="margin-top:28px">Signal Radar refreshes every 4 hours through GitHub Actions (openFDA, CISA, NVD, ClinicalTrials.gov, NIH RePORTER, USAspending, SEC EDGAR, TED, FDIC, CPSC, Google News, careers pages) and with daily research by Claude. All data comes from public sources; every row links to its primary source.</footer>
 </div></section>
 
-<div id="card" hidden role="dialog" aria-modal="true" aria-label="Картка компанії"><div class="cbox"><button class="xbtn" id="card-close" aria-label="Закрити">×</button><div id="card-body"></div></div></div>
+<div id="card" hidden role="dialog" aria-modal="true" aria-label="Company card"><div class="cbox"><button class="xbtn" id="card-close" aria-label="Close">×</button><div id="card-body"></div></div></div>
 <script>
 {
 const SEGS={
- fintech:{n:"FinTech і банки",c:"var(--fin)",hex:"#007aff",a:0},
+ fintech:{n:"FinTech & banking",c:"var(--fin)",hex:"#007aff",a:0},
  healthtech:{n:"HealthTech",c:"var(--hlt)",hex:"#ff2d55",a:90},
  industrial:{n:"Industrial",c:"var(--ind)",hex:"#ff9500",a:180},
- partners:{n:"Партнери / аутстаф",c:"var(--prt)",hex:"#af52de",a:270}};
-const SIG={fda_recall:"Відкликання FDA через ПЗ",loan_growth:"Швидке зростання кредитів",credit_risk:"Зростання проблемних кредитів",recall:"Відкликання електроніки (CPSC)",fda_pma:"Зміна ПЗ у PMA-пристрої",cyber:"Кібервразливість",fda_510k:"Новий 510(k)",trial:"Нове клін. дослідження",grant:"Грант NIH SBIR",funding:"Раунд / новий фонд",platform:"Зміна платформи",regulation:"Регуляторний дедлайн",product:"Запуск продукту",expansion:"Розширення виробництва",tender_win:"Виграв тендер",partner:"Зростання партнера",hiring:"Найм",leadership:"Зміна керівництва",ma:"M&A",none:"Нових сигналів немає",layoffs:"Скорочення",market_entry:"Вихід на новий ринок",ipo:"IPO / лістинг",warning:"Попередження регулятора",breach:"Витік / злам",outage:"Збій сервісу",award:"Великий контракт",office:"Новий офіс / хаб",ai_launch:"Запуск AI-ініціативи",sunset:"Закриття платформи вендора"};
-const ST={new:"Новий",qualified:"Кваліфіковано",contacted:"Написали",meeting:"Зустріч",skip:"Не наш"};
+ partners:{n:"Partners / outstaffing",c:"var(--prt)",hex:"#af52de",a:270}};
+const SIG={fda_recall:"FDA software recall",loan_growth:"Rapid loan growth",credit_risk:"Rising bad loans",recall:"Electronics recall (CPSC)",fda_pma:"Software change in a PMA device",cyber:"Cyber vulnerability",fda_510k:"New 510(k)",trial:"New clinical study",grant:"NIH SBIR grant",funding:"Round / new fund",platform:"Platform change",regulation:"Regulatory deadline",product:"Product launch",expansion:"Production expansion",tender_win:"Tender won",partner:"Partner growth",hiring:"Hiring",leadership:"Leadership change",ma:"M&A",none:"No new signals",layoffs:"Layoffs",market_entry:"New market entry",ipo:"IPO / listing",warning:"Regulator warning",breach:"Breach",outage:"Service outage",award:"Large contract",office:"New office / hub",ai_launch:"AI initiative launch",sunset:"Vendor platform sunset"};
+const ST={new:"New",qualified:"Qualified",contacted:"Contacted",meeting:"Meeting",skip:"Not a fit"};
 const ICP={
  "HLT-1":{offer:"an FDA Cyber & Software Gap Review: 2 weeks, fixed price",cases:["a connected remote-monitoring product we shipped for a US provider in 8 months (+15% engagement)","smart-watch firmware, drivers and factory validation we built via our partner Jabil"]},
  "HLT-3":{offer:"a 2-week workflow or data-platform review",cases:["an Azure migration of a US healthcare research platform (150K+ users, $120K a year saved)","clinical-trial translation workflow automation (stages 5-15x faster)"]},
@@ -171,10 +171,10 @@ const ICP={
  "FIN-2":{offer:"a fixed-scope pilot: Risk & Opportunity Radar (12 weeks), Talk to Your Data (8-week Proof of Value) or Lucid Wealth discovery",cases:["a regulated investing-as-a-service platform we delivered","an investment platform running at 99.9% uptime"]},
  "PRT":{offer:"a dedicated team or 1-5 engineers (embedded, data, .NET / Java, AI) under your brand or ours",cases:["engineers embedded with Jabil's teams across embedded, IoT and portal projects since 2019","full product teams for fintech, healthtech and industrial clients"]}};
 const LIB={
- fintech:{of:"Wealth Platform Health Check · для банків: Risk & Opportunity Radar, Talk to Your Data, Lucid Wealth",t:["Банк: кредити ростуть на 25%+ за рік або ростуть проблемні кредити (FDIC)","Банк: злиття чи купівля іншого банку або фінтеху — дані в різних системах","Приватний банк в Андоррі, Монако, Люксембурзі, Ліхтенштейні, Швейцарії чи Сінгапурі: новий CEO / CDO, нові booking centres","Санкції, штраф регулятора, шоки ринку для клієнтського портфеля","Зміна ядра, кастодіана, облікової чи торгової системи","Закриття платформи вендора (приклад: Wove)","Регуляторні строки: EU T+1, DORA, MiCA, PSD3 / FiDA, e-рахунки","Раунд A–C, SEC Form D, IPO","Новий CTO / CIO / Head of Platform / COO","Збої, витоки, зростання скарг клієнтів","Найм .NET / Java / Data під модернізацію","M&A: інтеграція придбаного бізнесу","Вихід на новий ринок (ЄС, UK, США)","Запуск AI-асистента для радників","Новий великий клієнт чи мандат","Скорочення in-house команди (привід для аутсорсу)"]},
- healthtech:{of:"FDA Cyber & Software Gap Review · Data-platform review",t:["Відкликання FDA через ПЗ (openFDA)","Кібервразливість медвиробу (CISA ICSMA)","Перший допуск FDA для ПЗ невеликої компанії (слабкий сигнал: вихід на ринок)","Попереджувальний лист FDA, інспекція","Дослідження цифрового чи AI-пристрою (не ліків)","Грант NIH SBIR / STTR, Horizon Europe","Раунд у медтеху; біотех — лише з цифровою складовою","Найм firmware / embedded / QA / регуляторика","Запуск companion app, віддаленого моніторингу","Витік даних пацієнтів, ransomware","Строки MDR та EU AI Act (Annex I)","Вихід європейського медтеху в США"]},
- industrial:{of:"Embedded & CRA review · 1–2 спеціалісти",t:["Cyber Resilience Act: звітність з 11.09.2026, усе — з 11.12.2027","Вразливість у прошивці (CISA ICS)","Запуск підключеного продукту чи IoT-лінійки","Новий завод, розширення виробництва, новий R&D-центр","Перехід з Qt 5 на Qt 6, відмова від застарілих MCU","E-рахунки в Німеччині з 2027, ERP / Odoo","Раунд чи Form D у виробництві та енергетиці","Найм embedded / Yocto / RTOS / Qt","Предиктивне обслуговування, SCADA у хмару","Новий CTO / CDO, програма цифровізації","Відкликання продукції, інциденти безпеки","Контракт з OEM чи EMS (Jabil, Flex)"]},
- partners:{of:"Аутстаф · виділена команда · white-label",t:["IT-агенція виграла держконтракт ЄС чи UK (TED)","Новий венчурний фонд (Form D, новини)","Агенція росте швидше за штат: найм, нові офіси","Партнер Microsoft / Databricks / Salesforce розширюється","Tech-компанія після раунду без власної інженерії","EMS / ODM з новими embedded-проєктами","Консалтинг запускає практику AI чи даних","Корпоративний венчур IT-групи","M&A між агенціями: інтеграція та брак людей","Компанії з бази Clutch з пріоритетом A","Скорочення в студії: проєктам потрібна заміна","Новий великий клієнт в агенції"]}};
+ fintech:{of:"Wealth Platform Health Check · for banks: Risk & Opportunity Radar, Talk to Your Data, Lucid Wealth",t:["Bank: loans up 25%+ a year or bad loans rising (FDIC)","Bank: merger or purchase of another bank or fintech — data in separate systems","Private bank in Andorra, Monaco, Luxembourg, Liechtenstein, Switzerland or Singapore: new CEO / CDO, new booking centres","Sanctions, regulator fines, market shocks to client portfolios","Core, custodian, accounting or trading system change","Vendor platform sunset (e.g. Wove)","Regulatory deadlines: EU T+1, DORA, MiCA, PSD3 / FiDA, e-invoicing","Round A–C, SEC Form D, IPO","New CTO / CIO / Head of Platform / COO","Outages, breaches, rising customer complaints",".NET / Java / data hiring for modernisation","M&A: integrating the acquired business","New market entry (EU, UK, US)","AI assistant launch for advisers","New large client or mandate","In-house team cuts (a reason to outsource)"]},
+ healthtech:{of:"FDA Cyber & Software Gap Review · Data-platform review",t:["FDA software recall (openFDA)","Medical device vulnerability (CISA ICSMA)","First FDA clearance for a smaller company's software (weak signal: going to market)","FDA warning letter, inspection","Study of a digital or AI device (not a drug)","NIH SBIR / STTR grant, Horizon Europe","Medtech round; biotech only with a digital component","Firmware / embedded / QA / regulatory hiring","Companion app or remote monitoring launch","Patient data breach, ransomware","MDR and EU AI Act (Annex I) deadlines","European medtech entering the US"]},
+ industrial:{of:"Embedded & CRA review · 1–2 specialists",t:["Cyber Resilience Act: reporting from 11 Sep 2026, everything from 11 Dec 2027","Firmware vulnerability (CISA ICS)","Connected product or IoT line launch","New plant, production expansion, new R&D centre","Qt 5 to Qt 6 migration, retiring legacy MCUs","E-invoicing in Germany from 2027, ERP / Odoo","Round or Form D in manufacturing and energy","Embedded / Yocto / RTOS / Qt hiring","Predictive maintenance, SCADA to the cloud","New CTO / CDO, digitisation programme","Product recalls, security incidents","Contract with an OEM or EMS (Jabil, Flex)"]},
+ partners:{of:"Outstaffing · dedicated team · white-label",t:["IT agency won an EU or UK public contract (TED)","New venture fund (Form D, news)","Agency growing faster than headcount: hiring, new offices","Microsoft / Databricks / Salesforce partner expanding","Tech company after a round without in-house engineering","EMS / ODM with new embedded projects","Consultancy launching an AI or data practice","Corporate venture arm of an IT group","Agency M&A: integration and staff shortage","Priority-A companies from Clutch","Studio layoffs: projects need replacements","New large client at an agency"]}};
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safe=u=>typeof u==="string"&&u.startsWith("https://")?u:"";
@@ -220,7 +220,7 @@ function kpis(){
 }
 function tabs(){
   const L=leads.filter(l=>!l.news);
-  $("#tabs").innerHTML=`<button class="tab" data-seg="" aria-pressed="${!fSeg}" style="--c:var(--ink)"><b>${L.length}</b><span>Усі сегменти</span></button>`+
+  $("#tabs").innerHTML=`<button class="tab" data-seg="" aria-pressed="${!fSeg}" style="--c:var(--ink)"><b>${L.length}</b><span>All segments</span></button>`+
    Object.entries(SEGS).map(([k,s])=>`<button class="tab" data-seg="${k}" aria-pressed="${fSeg===k}" style="--c:${s.c}"><b>${L.filter(l=>l.seg===k).length}</b><span><i></i>${esc(s.n)}</span></button>`).join("");
 }
 function filtered(){
@@ -237,16 +237,16 @@ function mail(l){
 function ledger(){
   const v=filtered();
   const cnt={};for(const l of leads)if(!l.news&&l.company){const k=l.company.toLowerCase();cnt[k]=(cnt[k]||0)+1}
-  $("#cnt").textContent=`Показано ${Math.min(v.length,shown)} з ${v.length}`;
-  if(!v.length){$("#ledger").innerHTML=`<div class="empty">${leads.length?"Під ці фільтри нічого немає.":"Дані завантажуються…"}</div>`;$("#more").hidden=true;return}
+  $("#cnt").textContent=`Showing ${Math.min(v.length,shown)} of ${v.length}`;
+  if(!v.length){$("#ledger").innerHTML=`<div class="empty">${leads.length?"Nothing matches these filters.":"Loading data…"}</div>`;$("#more").hidden=true;return}
   $("#ledger").innerHTML=v.slice(0,shown).map(l=>{
     const s=SEGS[l.seg]||SEGS.partners,u=safe(l.url),st=status[l.id]||"new";
     return `<div class="row${l.score>=80?" hot":""}" id="L-${esc(hash(l.id))}" style="--c:${s.c}">
      <div class="sc">${l.score}<small style="--w:${l.score}%"></small></div>
-     <div><div class="co">${l.company?`<button class="lnk" data-card="${esc(l.company)}">${esc(l.company)}</button>`:"—"}${l.company&&cnt[l.company.toLowerCase()]>1?`<span class="multi">${cnt[l.company.toLowerCase()]} сигнали</span>`:""}</div><div class="m"><span class="pill">${esc(s.n)}</span>${esc(l.icp||"")}${l.country?" · "+esc(l.country):""}${l.size?" · "+esc(l.size):""}</div></div>
-     <div class="sig"><b>${esc(SIG[l.signal]||l.signal)}</b> <span class="m">· ${esc(l.date)}${l.auto?" · авто":""}</span><div>${esc(l.detail)}</div>${l.angle?`<div class="why"><b>Чому зараз:</b> ${esc(l.angle)}</div>`:""}${u?`<a class="m" href="${esc(u)}" target="_blank" rel="noopener">Першоджерело ↗</a>`:""}</div>
-     <div class="acts"><select data-st="${esc(l.id)}" aria-label="Статус">${Object.entries(ST).map(([k,t])=>`<option value="${k}"${k===st?" selected":""}>${t}</option>`).join("")}</select><button class="btn" data-mail="${esc(l.id)}">${openMail===l.id?"Сховати лист":"Лист"}</button>${l.company?`<button class="star" data-watch="${esc(l.company)}" aria-pressed="${window.SRW&&SRW.has(l.company)?"true":"false"}">${window.SRW&&SRW.has(l.company)?"Відстежується":"Стежити"}</button>`:""}</div>
-     ${openMail===l.id?`<div class="mail">${esc(mail(l))}\n<button class="btn p" data-copy="${esc(l.id)}">Копіювати лист</button></div>`:""}
+     <div><div class="co">${l.company?`<button class="lnk" data-card="${esc(l.company)}">${esc(l.company)}</button>`:"—"}${l.company&&cnt[l.company.toLowerCase()]>1?`<span class="multi">${cnt[l.company.toLowerCase()]} signals</span>`:""}</div><div class="m"><span class="pill">${esc(s.n)}</span>${esc(l.icp||"")}${l.country?" · "+esc(l.country):""}${l.size?" · "+esc(l.size):""}</div></div>
+     <div class="sig"><b>${esc(SIG[l.signal]||l.signal)}</b> <span class="m">· ${esc(l.date)}${l.auto?" · auto":""}</span><div>${esc(l.detail)}</div>${l.angle?`<div class="why"><b>Why now:</b> ${esc(l.angle)}</div>`:""}${u?`<a class="m" href="${esc(u)}" target="_blank" rel="noopener">Primary source ↗</a>`:""}</div>
+     <div class="acts"><select data-st="${esc(l.id)}" aria-label="Status">${Object.entries(ST).map(([k,t])=>`<option value="${k}"${k===st?" selected":""}>${t}</option>`).join("")}</select><button class="btn" data-mail="${esc(l.id)}">${openMail===l.id?"Hide e-mail":"E-mail"}</button>${l.company?`<button class="star" data-watch="${esc(l.company)}" aria-pressed="${window.SRW&&SRW.has(l.company)?"true":"false"}">${window.SRW&&SRW.has(l.company)?"Watching":"Watch"}</button>`:""}</div>
+     ${openMail===l.id?`<div class="mail">${esc(mail(l))}\n<button class="btn p" data-copy="${esc(l.id)}">Copy e-mail</button></div>`:""}
     </div>`}).join("");
   $("#more").hidden=v.length<=shown;
 }
@@ -256,15 +256,15 @@ function newsGrid(){
   $("#newsgrid").innerHTML=n.map(x=>{const s=SEGS[x.seg]||SEGS.partners,u=safe(x.url);
     return `<a class="n" style="--c:${s.c}" href="${esc(u)}" target="_blank" rel="noopener"><span class="pill">${esc(s.n)}</span><span class="m">${esc(SIG[x.signal]||x.signal)} · ${esc(x.date)}</span><b>${esc(x.detail)}</b><span class="m">${esc(x.source==="news"?(new URL(u||"https://x.invalid")).hostname:"")}</span></a>`}).join("");
 }
-const DESC={"FDIC (банки США)":"Банки США з активами $1–50 млрд: різке зростання кредитів, проблемні кредити, злиття (звіти FDIC)","Банки фінансових центрів (Wikidata)":"База банків Андорри, Монако, Люксембургу, Ліхтенштейну, Швейцарії, Сінгапуру, Камбоджі","Новини компаній з бази":"Новини з назвою конкретного банку: новий керівник, M&A, зміна платформи, санкції, запуск","CPSC відкликання електроніки":"Відкликання електронних продуктів у США (вогонь, батареї, ПЗ) — embedded-тригер","openFDA recalls":"Відкликання медвиробів через ПЗ і кібер","openFDA 510(k)":"Допуски ПЗ-пристроїв невеликих компаній — слабкий сигнал виходу на ринок (допуски ліків не відстежуємо)","CISA ICS":"Вразливості прошивок: медицина і промисловість","ClinicalTrials.gov":"Дослідження цифрових і AI-пристроїв (дослідження ліків відсіюються)","NIH SBIR":"Гранти малим компаніям на розробку пристроїв і ПЗ (без ліків і чистої біології)","SEC Form D":"Свіжі раунди та нові венчурні фонди (США)","TED awards":"Переможці держконтрактів ЄС на IT (партнери)","Google News":"Новини за 28 запитами-тригерами","Clutch partners":"Зростання і завантаження партнерів пріоритету A з Clutch","openFDA PMA (ПЗ)":"Оновлення ПЗ у пристроях класу III у невеликих компаніях — слабкий сигнал","NVD (CVE)":"Нові CVE у прошивках, ПЛК, SCADA і медпродуктах (вендор з CPE)","USAspending (контракти США)":"Федеральні контракти США: ПЗ-підрядники, виробники медобладнання й промислового обладнання","Вакансії компаній":"Відкриті інженерні вакансії компаній з радара (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, Personio)"};
+const DESC={"FDIC (US banks)":"US banks with assets of $1–50bn: rapid loan growth, rising bad loans, mergers (FDIC call reports)","Banks in financial centres (Wikidata)":"Banks in Andorra, Monaco, Luxembourg, Liechtenstein, Switzerland, Singapore and Cambodia","Company news from the base":"News naming a specific bank: new leader, M&A, platform change, sanctions, launch","CPSC electronics recalls":"US recalls of electronic products (fire, batteries, software) — an embedded trigger","openFDA recalls":"Medical device recalls for software and cyber","openFDA 510(k)":"Clearances of software devices at smaller companies — a weak go-to-market signal (drug approvals are not tracked)","CISA ICS":"Firmware vulnerabilities: medical and industrial","ClinicalTrials.gov":"Studies of digital and AI devices (drug studies are filtered out)","NIH SBIR":"Grants to small companies for devices and software (no drugs or pure biology)","SEC Form D":"Fresh rounds and new venture funds (US)","TED awards":"Winners of EU public IT contracts (partners)","Google News":"News for 28 trigger queries","Clutch partners":"Growth and workload of priority-A partners from Clutch","openFDA PMA (software)":"Software updates in class III devices at smaller companies — a weak signal","NVD (CVE)":"New CVEs in firmware, PLCs, SCADA and medical products (vendor from CPE)","USAspending (US contracts)":"US federal contracts: new software contracts","Company job openings":"Open engineering roles at radar companies (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, Personio)"};
 function sources(auto,cur){
   const s=auto.sources||{};let ok=0;
   const rows=Object.keys(DESC).map(k=>{const v=s[k];if(v&&v.ok)ok++;
-    return `<tr><td>${esc(k)}</td><td>${esc(DESC[k])}</td><td class="num">${v?v.found:"—"}</td><td class="num">${v?v.new:"—"}</td><td class="${v?(v.ok?"ok":"bad"):""}">${v?esc(v.checked)+(v.ok?"":" · помилка"):"чекає першого запуску"}</td></tr>`});
-  rows.push(`<tr><td>Дослідження Claude</td><td>Ручна кваліфікація, кути заходу, новини без API</td><td class="num">${(cur.items||[]).length}</td><td class="num">—</td><td class="ok">${esc(cur.updated||"")}</td></tr>`);
+    return `<tr><td>${esc(k)}</td><td>${esc(DESC[k])}</td><td class="num">${v?v.found:"—"}</td><td class="num">${v?v.new:"—"}</td><td class="${v?(v.ok?"ok":"bad"):""}">${v?esc(v.checked)+(v.ok?"":" · error"):"waiting for the first run"}</td></tr>`});
+  rows.push(`<tr><td>Claude research</td><td>Manual qualification, approach angles, news without an API</td><td class="num">${(cur.items||[]).length}</td><td class="num">—</td><td class="ok">${esc(cur.updated||"")}</td></tr>`);
   $("#srcs").innerHTML=rows.join("");
   window.__srcOk=Object.keys(s).length?`${ok}/${Object.keys(DESC).length}`:"—";
-  $("#upd").textContent=`Автозбір: ${auto.updated||"ще не запускався"} · дослідження: ${cur.updated||"—"}`;
+  $("#upd").textContent=`Auto-collection: ${auto.updated||"not run yet"} · research: ${cur.updated||"—"}`;
 }
 function all(){radar();kpis();tabs();ledger();newsGrid()}
 window.SR={get leads(){return leads},SIG,SEGS,ICP,rerender:()=>ledger()};
@@ -273,12 +273,12 @@ document.addEventListener("click",e=>{
   const t=e.target.closest("button,.blip");if(!t)return;
   if(t.dataset.seg!==undefined){fSeg=t.dataset.seg;shown=60;all()}
   else if(t.dataset.mail){openMail=openMail===t.dataset.mail?"":t.dataset.mail;ledger()}
-  else if(t.dataset.copy){const l=leads.find(x=>x.id===t.dataset.copy);navigator.clipboard.writeText(mail(l)).then(()=>t.textContent="Скопійовано",()=>t.textContent="Не вдалося")}
+  else if(t.dataset.copy){const l=leads.find(x=>x.id===t.dataset.copy);navigator.clipboard.writeText(mail(l)).then(()=>t.textContent="Copied",()=>t.textContent="Failed")}
   else if(t.id==="more"){shown+=60;ledger()}
   else if(t.id==="csv"){
     const q=v=>`"${String(v??"").replace(/"/g,'""')}"`;
     const txt=[["score","company","segment","icp","country","signal","date","detail","angle","status","url"].join(",")].concat(filtered().map(l=>[l.score,l.company,SEGS[l.seg]?.n,l.icp,l.country,SIG[l.signal]||l.signal,l.date,l.detail,l.angle,ST[status[l.id]||"new"],l.url].map(q).join(","))).join("\n");
-    navigator.clipboard.writeText(txt).then(()=>t.textContent="Скопійовано",()=>t.textContent="Не вдалося").finally(()=>setTimeout(()=>t.textContent="Копіювати CSV",1500));
+    navigator.clipboard.writeText(txt).then(()=>t.textContent="Copied",()=>t.textContent="Failed").finally(()=>setTimeout(()=>t.textContent="Copy CSV",1500));
   }
   else if(t.classList.contains("blip")){
     const l=leads.find(x=>x.id===t.dataset.id);if(!l)return;
@@ -311,11 +311,11 @@ Promise.all(["data/curated.json","data/auto.json"].map(u=>fetch(u+"?v="+Date.now
 all();
 }
 </script>
-<script src="check.js?v=17"></script>
-<script src="card.js?v=17"></script>
-<script src="extras.js?v=17"></script>
-<script src="export.js?v=17"></script>
-<script src="investors.js?v=4"></script>
+<script src="check.js?v=18"></script>
+<script src="card.js?v=18"></script>
+<script src="extras.js?v=18"></script>
+<script src="export.js?v=18"></script>
+<script src="investors.js?v=5"></script>
 
 </body>
 </html>

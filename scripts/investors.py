@@ -32,13 +32,13 @@ def get(url, data=None, timeout=120, tries=3):
             time.sleep(3 * (i + 1))
 
 
-EU = {"AUSTRIA": "Австрія", "BELGIUM": "Бельгія", "BULGARIA": "Болгарія", "CROATIA": "Хорватія", "CYPRUS": "Кіпр",
-      "CZECH REPUBLIC": "Чехія", "CZECHIA": "Чехія", "DENMARK": "Данія", "ESTONIA": "Естонія", "FINLAND": "Фінляндія",
-      "FRANCE": "Франція", "GERMANY": "Німеччина", "GREECE": "Греція", "HUNGARY": "Угорщина", "IRELAND": "Ірландія",
-      "ITALY": "Італія", "LATVIA": "Латвія", "LITHUANIA": "Литва", "LUXEMBOURG": "Люксембург", "MALTA": "Мальта",
-      "NETHERLANDS": "Нідерланди", "POLAND": "Польща", "PORTUGAL": "Португалія", "ROMANIA": "Румунія", "SLOVAKIA": "Словаччина",
-      "SLOVENIA": "Словенія", "SPAIN": "Іспанія", "SWEDEN": "Швеція", "LIECHTENSTEIN": "Ліхтенштейн", "NORWAY": "Норвегія",
-      "ICELAND": "Ісландія"}
+EU = {"AUSTRIA": "Austria", "BELGIUM": "Belgium", "BULGARIA": "Bulgaria", "CROATIA": "Croatia", "CYPRUS": "Cyprus",
+      "CZECH REPUBLIC": "Czechia", "CZECHIA": "Czechia", "DENMARK": "Denmark", "ESTONIA": "Estonia", "FINLAND": "Finland",
+      "FRANCE": "France", "GERMANY": "Germany", "GREECE": "Greece", "HUNGARY": "Hungary", "IRELAND": "Ireland",
+      "ITALY": "Italy", "LATVIA": "Latvia", "LITHUANIA": "Lithuania", "LUXEMBOURG": "Luxembourg", "MALTA": "Malta",
+      "NETHERLANDS": "Netherlands", "POLAND": "Poland", "PORTUGAL": "Portugal", "ROMANIA": "Romania", "SLOVAKIA": "Slovakia",
+      "SLOVENIA": "Slovenia", "SPAIN": "Spain", "SWEDEN": "Sweden", "LIECHTENSTEIN": "Liechtenstein", "NORWAY": "Norway",
+      "ICELAND": "Iceland"}
 
 
 # ------------------------------------------------------------------ SEC Form ADV
@@ -108,11 +108,11 @@ def sec_adv():
             g = lambda k: r.get(c[k] or "", "")
             if kind == "era":
                 vc = g("vc").upper().startswith("Y")
-                typ = "VC-фонд (SEC, exempt venture capital adviser)" if vc else "Менеджер приватних фондів (SEC, exempt)"
+                typ = "VC fund (SEC, exempt venture capital adviser)" if vc else "Private fund manager (SEC, exempt)"
             else:
                 if c["pfund"] and not g("pfund").upper().startswith("Y"):
                     continue  # registered adviser without private funds: wealth/retail, not an investor in companies
-                typ = "Менеджер приватних фондів PE/VC/growth/hedge (SEC, registered)"
+                typ = "Private fund manager PE/VC/growth/hedge (SEC, registered)"
             try:
                 aum = round(float(re.sub(r"[^\d.]", "", g("aum")) or 0) / 1e6, 1)
             except ValueError:
@@ -123,7 +123,7 @@ def sec_adv():
             social = re.compile(r"linkedin|twitter|x\.com|facebook|youtube|instagram|vimeo|medium\.com|github|crunchbase|bloomberg", re.I)
             site = next((u for u in re.split(r"[\s,;|]+", g("site")) if u and "." in u and not social.search(u)), "")
             crd = g("crd")
-            out.append({"name": title(name), "type": typ, "region": "США", "country": "США",
+            out.append({"name": title(name), "type": typ, "region": "US", "country": "US",
                         "city": ", ".join(x for x in (title(g("city")), g("state")) if x), "site": site.lower(),
                         "aum_usd_m": aum or "", "src": "SEC Form ADV",
                         "url": f"https://adviserinfo.sec.gov/firm/summary/{crd}" if crd else "https://adviserinfo.sec.gov/"})
@@ -141,7 +141,7 @@ def title(s):
 # ------------------------------------------------------------------ ESMA register (EU)
 def esma():
     out = []
-    for code, typ in (("evc", "VC-фонд (EuVECA, реєстр ESMA)"), ("aif", "Менеджер альтернативних фондів PE/VC (AIFM, реєстр ESMA)")):
+    for code, typ in (("evc", "VC fund (EuVECA, ESMA register)"), ("aif", "Alternative fund manager PE/VC (AIFM, ESMA register)")):
         start = 0
         while True:
             q = urllib.parse.urlencode({"q": f"entity_type:ae AND ae_entityTypeCode:{code}", "wt": "json", "rows": 1000, "start": start})
@@ -153,7 +153,7 @@ def esma():
                 if x.get("ae_officeType") and x["ae_officeType"] != "Head office":
                     continue
                 st = (x.get("ae_homeMemberState") or "").upper()
-                out.append({"name": x.get("ae_entityName", ""), "type": typ, "region": "ЄС",
+                out.append({"name": x.get("ae_entityName", ""), "type": typ, "region": "EU",
                             "country": EU.get(st, st.title()), "city": address_city(x.get("ae_headOfficeAddress") or ""),
                             "address": x.get("ae_headOfficeAddress") or "", "site": (x.get("ae_website") or "").lower(),
                             "lei": x.get("ae_lei") or "", "regulator": x.get("ae_competentAuthority") or "",
@@ -170,13 +170,13 @@ def address_city(a):
 
 
 # ------------------------------------------------------------------ Wikidata VC / PE firms
-WD_COUNTRIES = {"Q30": ("США", "США"), "Q183": ("Німеччина", "ЄС"), "Q142": ("Франція", "ЄС"), "Q29": ("Іспанія", "ЄС"),
-                "Q38": ("Італія", "ЄС"), "Q55": ("Нідерланди", "ЄС"), "Q34": ("Швеція", "ЄС"), "Q35": ("Данія", "ЄС"),
-                "Q33": ("Фінляндія", "ЄС"), "Q27": ("Ірландія", "ЄС"), "Q31": ("Бельгія", "ЄС"), "Q40": ("Австрія", "ЄС"),
-                "Q36": ("Польща", "ЄС"), "Q32": ("Люксембург", "ЄС"), "Q45": ("Португалія", "ЄС"), "Q213": ("Чехія", "ЄС"),
-                "Q191": ("Естонія", "ЄС"), "Q211": ("Латвія", "ЄС"), "Q37": ("Литва", "ЄС"), "Q218": ("Румунія", "ЄС"),
-                "Q28": ("Угорщина", "ЄС"), "Q41": ("Греція", "ЄС"), "Q20": ("Норвегія", "ЄС"), "Q39": ("Швейцарія", "ЄС"),
-                "Q145": ("Велика Британія", "ЄС")}
+WD_COUNTRIES = {"Q30": ("US", "US"), "Q183": ("Germany", "EU"), "Q142": ("France", "EU"), "Q29": ("Spain", "EU"),
+                "Q38": ("Italy", "EU"), "Q55": ("Netherlands", "EU"), "Q34": ("Sweden", "EU"), "Q35": ("Denmark", "EU"),
+                "Q33": ("Finland", "EU"), "Q27": ("Ireland", "EU"), "Q31": ("Belgium", "EU"), "Q40": ("Austria", "EU"),
+                "Q36": ("Poland", "EU"), "Q32": ("Luxembourg", "EU"), "Q45": ("Portugal", "EU"), "Q213": ("Czechia", "EU"),
+                "Q191": ("Estonia", "EU"), "Q211": ("Latvia", "EU"), "Q37": ("Lithuania", "EU"), "Q218": ("Romania", "EU"),
+                "Q28": ("Hungary", "EU"), "Q41": ("Greece", "EU"), "Q20": ("Norway", "EU"), "Q39": ("Switzerland", "EU"),
+                "Q145": ("United Kingdom", "EU")}
 
 
 def wikidata():
@@ -196,7 +196,7 @@ def wikidata():
             if re.match(r"^Q\d+$", name):
                 continue
             ctry, reg = WD_COUNTRIES[b["c"]["value"].split("/")[-1]]
-            out.append({"name": name, "type": "VC-фонд" if kind == "VC" else "Private equity", "region": "США" if reg == "США" else "ЄС",
+            out.append({"name": name, "type": "VC fund" if kind == "VC" else "Private equity", "region": "US" if reg == "US" else "EU",
                         "country": ctry, "city": b.get("hqLabel", {}).get("value", ""), "site": b.get("site", {}).get("value", ""),
                         "founded": b.get("founded", {}).get("value", "")[:4], "src": "Wikidata", "url": b["x"]["value"]})
         time.sleep(2)
@@ -236,11 +236,11 @@ def it_focus(r):
     services = sorted(tech & {"it services", "outsourc", "engineering services", "digital transformation", "software development"})
     is_vc = r["type"].startswith("VC")  # venture funds back technology by default
     if r.get("deals") or (len(tech) >= 3 and len(non) <= 1) or (is_vc and not non and (tech or not w)):
-        r["focus"] = "IT і технології"
+        r["focus"] = "IT & technology"
     elif tech and len(tech) > len(non):
-        r["focus"] = "Частково технології"
+        r["focus"] = "Partly technology"
     else:
-        r["focus"] = "Інше або невідомо"
+        r["focus"] = "Other or unknown"
     if services:
         r["services_focus"] = services  # backs IT services / engineering firms: closest to CHI
     r["evidence"] = sorted(tech)[:8]
@@ -297,7 +297,7 @@ def main(path):
             if old.get("web") and not old["web"].get("error"):
                 r["web"] = old["web"]
     done, todo = E.crawl(list(by.values()), {}, budget_s=int(os.environ.get("CRAWL_SECONDS", "3600")))
-    counts["Сайти перевірено"] = done
+    counts["Websites checked"] = done
     LOG.append(f"crawl: {done} of {todo} sites")
     idx = {k: v["name"] for k, v in by.items() if len(k) >= 5}
     got = E.deals(idx, norm)
@@ -310,7 +310,7 @@ def main(path):
                 have.add((d["company"].lower(), d["date"]))
                 r.setdefault("deals", []).append(d)
                 nd += 1
-    counts["Нові угоди з новин"] = nd
+    counts["New deals from news"] = nd
     for r in by.values():
         it_focus(r)
     items = sorted(by.values(), key=lambda r: (-(r.get("aum_usd_m") or 0) if isinstance(r.get("aum_usd_m"), (int, float)) else 0, r["name"]))

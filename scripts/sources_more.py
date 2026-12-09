@@ -47,11 +47,11 @@ def nvd(ctx, days=30):
     start = end - dt.timedelta(days=days)
     fmt = "%Y-%m-%dT%H:%M:%S.000"
     for kw, seg, icp, ang, base in [
-        ("firmware", "industrial", "IND-1", "Вразливість у прошивці: Embedded & CRA review, secure boot, OTA, vulnerability handling", 82),
-        ("PLC", "industrial", "IND-1", "Вразливість у ПЛК / контролері: embedded-аудит, патч-процес, CRA", 84),
-        ("SCADA", "industrial", "IND-1", "Вразливість SCADA/HMI: аудит, оновлення, Qt-інтерфейси", 82),
-        ("medical", "healthtech", "HLT-1", "Вразливість медичного продукту: Cyber & Software Gap Review, SBOM, патч-процес для FDA", 88),
-        ("infusion", "healthtech", "HLT-1", "Вразливість інфузійної системи: кібераудит, SBOM, патч-процес", 90),
+        ("firmware", "industrial", "IND-1", "Firmware vulnerability: Embedded & CRA review, secure boot, OTA, vulnerability handling", 82),
+        ("PLC", "industrial", "IND-1", "PLC / controller vulnerability: embedded audit, patch process, CRA", 84),
+        ("SCADA", "industrial", "IND-1", "SCADA/HMI vulnerability: audit, updates, Qt interfaces", 82),
+        ("medical", "healthtech", "HLT-1", "Medical product vulnerability: Cyber & Software Gap Review, SBOM, patch process for FDA", 88),
+        ("infusion", "healthtech", "HLT-1", "Infusion system vulnerability: cyber audit, SBOM, patch process", 90),
     ]:
         url = ("https://services.nvd.nist.gov/rest/json/cves/2.0?" +
                urllib.parse.urlencode({"keywordSearch": kw, "pubStartDate": start.strftime(fmt),
@@ -88,11 +88,11 @@ def nvd(ctx, days=30):
 # ------------------------------------------------------------------ USAspending: federal contract awards
 NAICS = [
     (["541511", "541512"], "partners", "PRT", "tender_win",
-     "Компанія виграла держконтракт США на розробку ПЗ: запропонувати аутстаф / субпідряд під строки", 74),
+     "The company won a US government software contract: offer outstaffing or subcontracting to meet deadlines", 74),
     (["334510", "339112", "334516", "334517"], "healthtech", "HLT-1", "award",
-     "Виробник медобладнання отримав федеральний контракт: масштаб, embedded, companion app", 76),
+     "Medical equipment maker won a federal contract: scale, embedded, companion app", 76),
     (["334513", "335314", "333249", "334519"], "industrial", "IND-1", "award",
-     "Виробник обладнання отримав контракт: embedded, телеметрія, HMI, інтеграції", 74),
+     "Equipment maker won a contract: embedded, telemetry, HMI, integrations", 74),
 ]
 
 
@@ -133,7 +133,7 @@ def usaspending(ctx, days=30, pages=3):
                     continue
                 d = min(d, end.isoformat())
                 out.append(ctx["lead"]("usaspending", seg, icp, name, sig, d,
-                                       f"Контракт ${amt:,.0f} від {title(r.get('Awarding Agency') or '')}: {desc}",
+                                       f"Contract ${amt:,.0f} from {title(r.get('Awarding Agency') or '')}: {desc}",
                                        f"https://www.usaspending.gov/award/{urllib.parse.quote(gid)}" if gid else "https://www.usaspending.gov/search",
                                        ang, base))
             if not data.get("page_metadata", {}).get("hasNext"):
@@ -163,7 +163,7 @@ def openfda_pma(ctx, days=180):
         out.append(ctx["lead"]("pma", "healthtech", "HLT-1", title(firm), "fda_pma", r.get("decision_date"),
                                f"PMA {num} ({r.get('trade_name','')}): {stmt}",
                                f"https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id={num}",
-                               "Оновлення ПЗ у пристрої класу III: розробка, верифікація, кібердокументація для FDA", 80))
+                               "Software update in a class III device: development, verification, FDA cyber documentation", 80))
     return out
 
 
@@ -193,14 +193,14 @@ def wd_profile(ctx, name):
         return None
     cl = ent.get("claims", {})
     val = lambda p: [c.get("mainsnak", {}).get("datavalue", {}).get("value") for c in cl.get(p, []) if c.get("mainsnak", {}).get("datavalue")]
-    PEOPLE = [("P169", "CEO"), ("P1037", "Керівник"), ("P488", "Голова ради"), ("P112", "Засновник")]
+    PEOPLE = [("P169", "CEO"), ("P1037", "Director"), ("P488", "Board chair"), ("P112", "Founder")]
     ids = list(dict.fromkeys(v.get("id") for p in ("P159", "P17", "P452") + tuple(x[0] for x in PEOPLE) for v in val(p) if isinstance(v, dict) and v.get("id")))[:50]
     labels = {}
     if ids:
         l = ctx["jget"](api + urllib.parse.urlencode({"action": "wbgetentities", "ids": "|".join(ids), "props": "labels", "languages": "en|uk"}))
         for k, v in l.get("entities", {}).items():
             lb = v.get("labels", {})
-            labels[k] = (lb.get("uk") or lb.get("en") or {}).get("value", "")
+            labels[k] = (lb.get("en") or lb.get("uk") or {}).get("value", "")
             labels["en:" + k] = (lb.get("en") or lb.get("uk") or {}).get("value", "")
     emp = [float(v.get("amount", 0)) for v in val("P1128") if isinstance(v, dict)]
     lab = lambda p: ", ".join(filter(None, (labels.get(v.get("id")) for v in val(p) if isinstance(v, dict))))
@@ -208,7 +208,7 @@ def wd_profile(ctx, name):
     return {"name": name, "site": next((v for v in val("P856") if isinstance(v, str)), ""),
             "employees": int(max(emp)) if emp else "", "hq": lab("P159"), "country": lab("P17"),
             "founded": (next((v.get("time", "") for v in val("P571") if isinstance(v, dict)), "") or "")[1:5],
-            "industry": lab("P452"), "about": (d.get("uk") or d.get("en") or {}).get("value", ""),
+            "industry": lab("P452"), "about": (d.get("en") or d.get("uk") or {}).get("value", ""), "lang": "en",
             "wikidata": "https://www.wikidata.org/wiki/" + ent.get("id", ""),
             "people": [{"name": labels["en:" + v["id"]], "role": role, "src": "Wikidata", "url": "https://www.wikidata.org/wiki/" + v["id"]}
                        for p, role in PEOPLE for v in val(p) if isinstance(v, dict) and labels.get("en:" + str(v.get("id")))]}
@@ -273,13 +273,13 @@ def profiles(ctx, names, path, per_run=150, retry_days=30, sites=None):
             continue
         seen.add(k)
         cur = store.get(k)
-        if cur is None or cur.get("web_v", 0) < 2 or (not cur.get("found") and cur.get("checked", "") < cutoff):
+        if cur is None or cur.get("web_v", 0) < 2 or (cur.get("found") and cur.get("lang") != "en") or (not cur.get("found") and cur.get("checked", "") < cutoff):
             todo.append((k, nm))
     done = 0
     for k, nm in todo[:per_run]:
         cur = store.get(k) or {}
         try:
-            p = wd_profile(ctx, nm) if not cur.get("found") or "people" not in cur else {x: v for x, v in cur.items() if x not in ("found", "checked", "site_error", "linkedin", "site_desc", "domain", "domain_src", "web_v")}
+            p = wd_profile(ctx, nm) if not cur.get("found") or "people" not in cur or cur.get("lang") != "en" else {x: v for x, v in cur.items() if x not in ("found", "checked", "lang", "site_error", "linkedin", "site_desc", "domain", "domain_src", "web_v")}
         except Exception as e:
             ctx["log"].append(f"profiles {nm}: {e}")
             p = None
@@ -302,9 +302,9 @@ def profiles(ctx, names, path, per_run=150, retry_days=30, sites=None):
 
 # ------------------------------------------------------------------ banking (FIN-2): FDIC + Wikidata universe, account news
 FIN2_ANG = {
-    "loan_growth": "Кредитний портфель росте швидше, ніж його бачив спад: Risk & Opportunity Radar (прогноз шоків і ризику по власному портфелю, 12-тижневий пілот)",
-    "credit_risk": "Проблемні кредити ростуть: Risk & Opportunity Radar — попередження за 3–6 місяців до дефолту, пілот на власних даних банку",
-    "ma": "Злиття банків: системи й дані двох банків треба звести — Talk to Your Data (єдиний AI-шар даних, Proof of Value за 8 тижнів)",
+    "loan_growth": "The loan book is growing faster than any downturn has tested it: Risk & Opportunity Radar (shock and risk forecasts on the bank's own portfolio, 12-week pilot)",
+    "credit_risk": "Bad loans are rising: Risk & Opportunity Radar — warnings 3–6 months before default, a pilot on the bank's own data",
+    "ma": "Bank merger: two banks' systems and data must be brought together — Talk to Your Data (one AI data layer, 8-week Proof of Value)",
 }
 
 
@@ -323,7 +323,7 @@ def fdic_banks(ctx, lo=1_000_000, hi=50_000_000):
     for d in inst:
         b = d["data"]
         banks[b["CERT"]] = b
-        uni.append({"name": b["NAME"], "seg": "fintech", "icp": "FIN-2", "country": "США", "site": (b.get("WEBADDR") or "").strip(),
+        uni.append({"name": b["NAME"], "seg": "fintech", "icp": "FIN-2", "country": "US", "site": (b.get("WEBADDR") or "").strip(),
                     "hq": f"{(b.get('CITY') or '').title()}, {b.get('STALP', '')}", "assets_usd_m": round((b.get("ASSET") or 0) / 1000),
                     "src": "FDIC BankFind", "url": f"https://banks.data.fdic.gov/bankfind-suite/bankfind/details/{b['CERT']}"})
     if not banks:
@@ -346,12 +346,12 @@ def fdic_banks(ctx, lo=1_000_000, hi=50_000_000):
         url = f"https://banks.data.fdic.gov/bankfind-suite/bankfind/details/{cert}"
         if g >= 0.25:
             out.append(ctx["lead"]("fdic", "fintech", "FIN-2", b["NAME"], "loan_growth", date,
-                                   f"Кредити +{g:.0%} за рік (до ${a['LNLSNET'] / 1e6:,.2f} млрд), активи ${a['ASSET'] / 1e6:,.1f} млрд — звіт FDIC за {date}",
+                                   f"Loans +{g:.0%} in a year (to ${a['LNLSNET'] / 1e6:,.2f}bn), assets ${a['ASSET'] / 1e6:,.1f}bn — FDIC call report {date}",
                                    url, FIN2_ANG["loan_growth"], 78))
         nc, ncp = a.get("NCLNLSR") or 0, p.get("NCLNLSR") or 0
         if nc >= 1.5 and nc - ncp >= 0.75:
             out.append(ctx["lead"]("fdic", "fintech", "FIN-2", b["NAME"], "credit_risk", date,
-                                   f"Проблемні кредити {nc:.2f}% від портфеля (рік тому {ncp:.2f}%) — звіт FDIC за {date}",
+                                   f"Noncurrent loans {nc:.2f}% of the book (a year ago {ncp:.2f}%) — FDIC call report {date}",
                                    url, FIN2_ANG["credit_risk"], 82))
     since = (ctx["TODAY"] - dt.timedelta(days=120)).isoformat()
     hist = _fdic(ctx, "history", filters=f"PROCDATE:[{since} TO *]",
@@ -368,14 +368,14 @@ def fdic_banks(ctx, lo=1_000_000, hi=50_000_000):
             continue
         seen.add((acq, tgt))
         out.append(ctx["lead"]("fdic", "fintech", "FIN-2", acq, "ma", (h.get("EFFDATE") or "")[:10],
-                               f"{desc}: {tgt or 'інша установа'} (FDIC)",
+                               f"{desc}: {tgt or 'another institution'} (FDIC)",
                                f"https://banks.data.fdic.gov/bankfind-suite/bankfind/details/{h.get('ACQ_CERT') or h.get('CERT')}",
                                FIN2_ANG["ma"], 80))
     return out, uni
 
 
-HUBS = {"Q228": "Андорра", "Q235": "Монако", "Q32": "Люксембург", "Q347": "Ліхтенштейн", "Q39": "Швейцарія",
-        "Q334": "Сінгапур", "Q424": "Камбоджа"}
+HUBS = {"Q228": "Andorra", "Q235": "Monaco", "Q32": "Luxembourg", "Q347": "Liechtenstein", "Q39": "Switzerland",
+        "Q334": "Singapore", "Q424": "Cambodia"}
 
 
 def wiki_banks(ctx):
@@ -412,13 +412,13 @@ def account_news(ctx, universe, gnews, per_run=10):
     out = []
     if not universe:
         return out
-    pool = sorted(universe, key=lambda u: (u.get("icp") != "FIN-2" or u.get("country") == "США", u["name"]))
+    pool = sorted(universe, key=lambda u: (u.get("icp") != "FIN-2" or u.get("country") == "US", u["name"]))
     n = len(pool)
     start = ((ctx["TODAY"].toordinal() * 6 + dt.datetime.utcnow().hour // 4) * per_run) % n
     fails = 0
     for u in (pool[(start + i) % n] for i in range(min(per_run, n))):
         if fails >= 2:
-            ctx["log"].append("account news: Google News обмежив запити")
+            ctx["log"].append("account news: Google News rate-limited")
             break
         base = re.sub(r"\s+(AG|SA|S\.A\.|Ltd|Limited|plc|Inc\.?|N\.A\.|Bank AG)$", "", u["name"]).strip()
         try:
@@ -436,14 +436,14 @@ def account_news(ctx, universe, gnews, per_run=10):
             kind = next((k for rx, k in NEWS_KIND if re.search(rx, t, re.I)), None)
             if not kind:
                 continue
-            ang = {"FIN-2": {"leadership": "Новий керівник у банку: перші 100 днів — Talk to Your Data або Risk & Opportunity Radar як швидкий результат",
-                             "ma": FIN2_ANG["ma"], "platform": "Зміна платформи в банку: інтеграція даних і звітність — Talk to Your Data",
-                             "warning": "Санкції чи штраф регулятора: Risk & Opportunity Radar — комплаєнс-огляд до того, як подія вдарить",
-                             "product": "Новий продукт банку: клієнтський портал і RM-кокпіт — Lucid Wealth",
-                             "expansion": "Новий ринок чи booking centre: консолідована звітність і дані — Talk to Your Data / Lucid Wealth",
-                             "breach": "Інцидент безпеки: аудит і модернізація", "funding": "Нові гроші: модернізація платформи й даних"}}
+            ang = {"FIN-2": {"leadership": "New leader at the bank: first 100 days — Talk to Your Data or Risk & Opportunity Radar as a quick win",
+                             "ma": FIN2_ANG["ma"], "platform": "Bank platform change: data integration and reporting — Talk to Your Data",
+                             "warning": "Sanctions or a regulator fine: Risk & Opportunity Radar — a compliance review before the event hits",
+                             "product": "New bank product: client portal and RM cockpit — Lucid Wealth",
+                             "expansion": "New market or booking centre: consolidated reporting and data — Talk to Your Data / Lucid Wealth",
+                             "breach": "Security incident: audit and modernisation", "funding": "New money: platform and data modernisation"}}
             out.append(ctx["lead"]("news_co", u["seg"], u["icp"], u["name"], kind, a["date"], t, a["url"],
-                                   ang.get(u["icp"], {}).get(kind, "Подія в компанії: перевірити й написати під неї"), 70))
+                                   ang.get(u["icp"], {}).get(kind, "Company event: verify it and write about it"), 70))
             out[-1]["country"] = u.get("country", "")
         time.sleep(2)
     return out
@@ -471,6 +471,6 @@ def cpsc(ctx, days=60):
             continue
         hz = "; ".join(h.get("Name", "") for h in (r.get("Hazards") or []))[:120]
         out.append(ctx["lead"]("cpsc", "industrial", "IND-1", name, "recall", r.get("RecallDate", "")[:10],
-                               f"Відкликання CPSC: {title[:180]}" + (f" (ризик: {hz})" if hz else ""), r.get("URL") or "https://www.cpsc.gov/Recalls",
-                               "Відкликання електронного продукту: розбір прошивки, живлення й тестів — Embedded & CRA review або 1–2 embedded-спеціалісти", 78))
+                               f"CPSC recall: {title[:180]}" + (f" (hazard: {hz})" if hz else ""), r.get("URL") or "https://www.cpsc.gov/Recalls",
+                               "Electronic product recall: firmware, power and test review — Embedded & CRA review or 1–2 embedded specialists", 78))
     return out

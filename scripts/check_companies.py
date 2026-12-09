@@ -10,9 +10,9 @@ import collect as C
 import sources_extra as X
 
 ROOT = C.ROOT
-LABEL = {"funding": "Раунд", "ma": "M&A", "leadership": "Зміна керівництва", "fda_recall": "Відкликання", "cyber": "Інцидент / вразливість",
-         "regulation": "Регуляторика", "product": "Запуск продукту", "partner": "Партнерство", "platform": "Зміна платформи",
-         "expansion": "Розширення", "hiring": "Найм", "layoffs": "Скорочення", "warning": "Попередження регулятора", "breach": "Витік / злам", "outage": "Збій сервісу", "ipo": "IPO", "sunset": "Закриття платформи", "market_entry": "Вихід на новий ринок", "fda_510k": "Новий 510(k)", "trial": "Нове клін. дослідження"}
+LABEL = {"funding": "Round", "ma": "M&A", "leadership": "Leadership change", "fda_recall": "Recall", "cyber": "Incident / vulnerability",
+         "regulation": "Regulation", "product": "Product launch", "partner": "Partnership", "platform": "Platform change",
+         "expansion": "Expansion", "hiring": "Hiring", "layoffs": "Layoffs", "warning": "Regulator warning", "breach": "Breach", "outage": "Service outage", "ipo": "IPO", "sunset": "Platform sunset", "market_entry": "New market entry", "fda_510k": "New 510(k)", "trial": "New clinical study"}
 
 
 def norm(s):
@@ -24,7 +24,7 @@ def names_from(body):
     out = []
     for line in (body or "").splitlines():
         line = re.sub(r"^\s*[-*•\d.)]+\s*", "", line).strip()
-        if not line or len(line) > 80 or line.lower().startswith(("сделай", "период", "зроби", "період", "перевір", "check", "проверь", "please")):
+        if not line or len(line) > 80 or line.lower().startswith(("do ", "period", "check ", "find ", "сделай", "период", "зроби", "період", "перевір", "check", "проверь", "please")):
             continue
         out.extend([p.strip() for p in line.split(";") if p.strip()])
     return list(dict.fromkeys(out))[:150]
@@ -38,7 +38,7 @@ def known(name):
                 m = norm(it.get("company"))
                 if m and n and (m == n or n in m or (len(n) > 4 and m in n)) and not it.get("news"):
                     out.append({"type": it.get("signal"), "label": LABEL.get(it.get("signal"), it.get("signal")), "date": it.get("date"),
-                                "text": it.get("detail"), "url": it.get("url"), "src": "База радара"})
+                                "text": it.get("detail"), "url": it.get("url"), "src": "Radar base"})
         except Exception:
             pass
     return out
@@ -59,17 +59,17 @@ def check(name, days):
             seen.add(k)
             sig.append({"type": t, "label": LABEL.get(t, t), "date": n["date"], "text": n["title"], "url": n["url"], "src": n["source"] or "Google News"})
     except Exception as e:
-        errs.append(f"Новини: {e}")
+        errs.append(f"News: {e}")
     for kind, field, fld in (("recall", "recalling_firm", "event_date_initiated"), ("510k", "applicant", "decision_date")):
         try:
             url = f"https://api.fda.gov/device/{kind}.json?search={field}:{q}+AND+{fld}:[{a:%Y%m%d}+TO+{C.TODAY:%Y%m%d}]&limit=50"
             for r in C.jget(url).get("results", []):
                 if kind == "recall":
-                    sig.append({"type": "fda_recall", "label": "Відкликання FDA", "date": C.iso(r.get("event_date_initiated")),
+                    sig.append({"type": "fda_recall", "label": "FDA recall", "date": C.iso(r.get("event_date_initiated")),
                                 "text": f"{r.get('product_res_number','')}: {(r.get('reason_for_recall') or '')[:200]}",
                                 "url": f"https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id={r.get('cfres_id','')}", "src": "openFDA"})
                 else:
-                    sig.append({"type": "fda_510k", "label": "Новий 510(k)", "date": C.iso(r.get("decision_date")),
+                    sig.append({"type": "fda_510k", "label": "New 510(k)", "date": C.iso(r.get("decision_date")),
                                 "text": f"{r.get('k_number')}: {r.get('device_name')}",
                                 "url": f"https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID={r.get('k_number')}", "src": "openFDA"})
         except Exception as e:
@@ -80,24 +80,24 @@ def check(name, days):
         for s in C.jget("https://clinicaltrials.gov/api/v2/studies?" + urllib.parse.urlencode(params)).get("studies", []):
             p = s.get("protocolSection", {})
             nct = p.get("identificationModule", {}).get("nctId", "")
-            sig.append({"type": "trial", "label": "Нове клін. дослідження", "date": p.get("statusModule", {}).get("studyFirstPostDateStruct", {}).get("date", ""),
+            sig.append({"type": "trial", "label": "New clinical study", "date": p.get("statusModule", {}).get("studyFirstPostDateStruct", {}).get("date", ""),
                         "text": f"{nct}: {p.get('identificationModule', {}).get('briefTitle', '')}", "url": f"https://clinicaltrials.gov/study/{nct}", "src": "ClinicalTrials.gov"})
     except Exception as e:
         errs.append(f"ClinicalTrials.gov: {e}")
     try:
         j = X.ats_jobs(name)
         if j:
-            sig.append({"type": "hiring", "label": "Найм", "date": C.TODAY.isoformat(), "text": X.hiring_text(j), "url": j["url"], "src": f"Кар'єрна сторінка ({j['ats']})"})
+            sig.append({"type": "hiring", "label": "Hiring", "date": C.TODAY.isoformat(), "text": X.hiring_text(j), "url": j["url"], "src": f"Careers page ({j['ats']})"})
     except Exception as e:
-        errs.append(f"Вакансії: {e}")
+        errs.append(f"Job openings: {e}")
     try:
         nws = X.site_news(name)
         if nws:
             for h in nws["headlines"][:4]:
                 t = C.classify(h)
-                sig.append({"type": t if t != "news" else "news", "label": LABEL.get(t, "Новина на сайті компанії"), "date": C.TODAY.isoformat(), "text": h, "url": nws["page"], "src": "Сайт компанії"})
+                sig.append({"type": t if t != "news" else "news", "label": LABEL.get(t, "News on company website"), "date": C.TODAY.isoformat(), "text": h, "url": nws["page"], "src": "Company website"})
     except Exception as e:
-        errs.append(f"Сайт компанії: {e}")
+        errs.append(f"Company website: {e}")
     uniq, seen = [], set()
     for s in sorted(sig, key=lambda x: str(x.get("date")), reverse=True):
         k = (s["type"], str(s["text"])[:50].lower())
@@ -111,7 +111,7 @@ def main():
     num = os.environ.get("ISSUE_NUMBER", "0")
     body = os.environ.get("ISSUE_BODY", "")
     title = os.environ.get("ISSUE_TITLE", "")
-    m = re.search(r"(?:последние|останні) (\d+)", body)
+    m = re.search(r"(?:последние|останні|last) (\d+)", body)
     days = int(m.group(1)) if m else 90
     names = names_from(body)
     if not names and ":" in title:
@@ -133,16 +133,16 @@ def main():
                              "companies": [r["name"] for r in res], "withSignals": sum(1 for r in res if r["signals"])})
     idx["checks"] = idx["checks"][:60]
     json.dump(idx, open(idx_p, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
-    lines = [f"**Signal Radar: перевірено {len(res)} компаній за останні {days} днів.** Результати також на сайті: https://marusyyyyaaaa.github.io/signal-radar/#tool", ""]
+    lines = [f"**Signal Radar: checked {len(res)} companies over the last {days} days.** Results are also on the site: https://marusyyyyaaaa.github.io/signal-radar/#tool", ""]
     for r in res:
         if not r["signals"]:
-            lines.append(f"- **{r['name']}**: нових сигналів немає")
+            lines.append(f"- **{r['name']}**: no new signals")
             continue
-        lines.append(f"- **{r['name']}**: {len(r['signals'])} сигналів")
+        lines.append(f"- **{r['name']}**: {len(r['signals'])} signals")
         for s in r["signals"][:6]:
             lines.append(f"  - {s['label']} · {s['date']} · [{str(s['text'])[:110]}]({s['url']})")
         if r["errors"]:
-            lines.append(f"  - _недоступно: {'; '.join(r['errors'])}_")
+            lines.append(f"  - _unavailable: {'; '.join(r['errors'])}_")
     open(os.path.join(ROOT, "check-summary.md"), "w", encoding="utf-8").write("\n".join(lines)[:60000])
 
 

@@ -15,9 +15,9 @@ const sameCo = (a, b) => { const x = norm(a), y = norm(b); if (!x || !y) return 
   const [s, l] = x.length < y.length ? [x, y] : [y, x], st = s.split(" "), lt = l.split(" ");
   return s.length >= 4 && st.some(w => w.length >= 4) && st.every((w, i) => lt[i] === w) ? "partial" : ""; };
 const ls = k => { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch (e) { return {}; } };
-const ST = {new: "Новий", qualified: "Кваліфіковано", contacted: "Написали", meeting: "Зустріч", skip: "Не наш"};
-const SRC = {openfda: "openFDA", cisa: "CISA", ctgov: "ClinicalTrials.gov", nih: "NIH RePORTER", sec: "SEC EDGAR", ted: "TED (ЄС)",
-  news: "Google News", gdelt: "GDELT", careers: "Кар’єрна сторінка", clutch: "Clutch", research: "Дослідження Claude", nvd: "NVD (CVE)",
+const ST = {new: "New", qualified: "Qualified", contacted: "Contacted", meeting: "Meeting", skip: "Not a fit"};
+const SRC = {openfda: "openFDA", cisa: "CISA", ctgov: "ClinicalTrials.gov", nih: "NIH RePORTER", sec: "SEC EDGAR", ted: "TED (EU)",
+  news: "Google News", gdelt: "GDELT", careers: "Careers page", clutch: "Clutch", research: "Claude research", nvd: "NVD (CVE)",
   usaspending: "USAspending.gov", pma: "openFDA PMA"};
 const SITE = location.origin + location.pathname;
 
@@ -35,7 +35,7 @@ function fromCheck() {
   for (const r of rows) { if (!r.res) continue;
     const known = window.SR.leads.find(l => norm(l.company) === norm(r.name)) || {};
     if (!r.res.signals.length) out.push({company: r.name, seg: known.seg || "", icp: known.icp || "", country: known.country || "", size: known.size || "",
-      type: "none", label: "Нових сигналів немає", date: "", detail: "", why: "", score: "", src: "", url: "", status: "", prof: known});
+      type: "none", label: "No new signals", date: "", detail: "", why: "", score: "", src: "", url: "", status: "", prof: known});
     for (const s of r.res.signals) out.push({company: r.name, seg: s.seg || known.seg || "", icp: s.icp || known.icp || "", country: s.country || known.country || "",
       size: s.size || known.size || "", type: s.type || "news", label: s.label, date: s.date || "", detail: s.text || "", why: s.why || "", score: s.score ?? "",
       src: s.src || "", url: s.url || "", status: "", prof: known}); }
@@ -63,16 +63,16 @@ async function enrich(names, prog) {
   const worker = async () => { while (i < todo.length && !stopFlag) { const n = todo[i++];
     const top = window.SR.leads.find(l => !l.news && norm(l.company) === norm(n)) || {};
     try { const p = await f(n, "", top); cache[norm(n)] = {t: Date.now(), cl: clutchOn(), f: p.fields, d: p.desc, p: p.people || []}; } catch (e) {}
-    done++; if (done % 10 === 0) saveCache(); prog(`Збираю профілі, як у картці компанії: ${done} з ${todo.length}`); } };
+    done++; if (done % 10 === 0) saveCache(); prog(`Building profiles as in the company card: ${done} of ${todo.length}`); } };
   await Promise.all(Array.from({length: 6}, worker));
   saveCache();
 }
 const PCOLS = [
-  ["Сайт", ["Сайт"], true], ["Працівників / штат", ["Штат", "Працівників"]], ["Офіс / штаб-квартира", ["Офіс", "Штаб-квартира", "Юридична адреса / HQ"]],
-  ["Країна", ["Країна"]], ["Заснована", ["Заснована"]], ["Галузь / індустрії", ["Індустрії", "Галузь"]], ["Основна послуга", ["Основна послуга"]],
-  ["Активи (банк)", ["Активи"]], ["Ставка", ["Ставка"]], ["Мін. проєкт", ["Мін. проєкт"]], ["Клієнти", ["Клієнти"]], ["Офісів", ["Офісів"]],
-  ["Юридична назва", ["Юридична назва"]], ["Юридична адреса", ["Юридична адреса / HQ"]], ["Статус юрособи", ["Статус юрособи"]],
-  ["Адреса реєстрації FDA", ["Адреса реєстрації FDA"]], ["Профіль Clutch", ["Профіль Clutch"], true], ["Wikipedia", ["Wikipedia"], true], ["Wikidata", ["Картка Wikidata"], true], ["LinkedIn компанії", ["LinkedIn"], true]];
+  ["Website", ["Website"], true], ["Employees / headcount", ["Headcount", "Employees"]], ["Office / headquarters", ["Office", "Headquarters", "Legal address / HQ"]],
+  ["Country", ["Country"]], ["Founded", ["Founded"]], ["Industry", ["Industries", "Industry"]], ["Main service", ["Main service"]],
+  ["Assets (bank)", ["Assets"]], ["Rate", ["Rate"]], ["Min. project", ["Min. project"]], ["Clients", ["Clients"]], ["Offices", ["Offices"]],
+  ["Legal name", ["Legal name"]], ["Legal address", ["Legal address / HQ"]], ["Entity status", ["Entity status"]],
+  ["FDA registration address", ["FDA registration address"]], ["Clutch profile", ["Clutch profile"], true], ["Wikipedia", ["Wikipedia"], true], ["Wikidata", ["Wikidata record"], true], ["Company LinkedIn", ["LinkedIn"], true]];
 function profile(name) {
   const c = cached(name) || cache[norm(name)] || {f: [], d: null}, out = {}, srcs = new Set();
   for (const [col, labels, link] of PCOLS) {
@@ -80,7 +80,7 @@ function profile(name) {
     if (!fld) { out[col] = ""; continue; }
     out[col] = link ? (fld.href || fld.value) : fld.value; srcs.add(fld.src);
   }
-  if (out["Сайт"] && !/^https?:/.test(out["Сайт"])) out["Сайт"] = "https://" + out["Сайт"];
+  if (out["Website"] && !/^https?:/.test(out["Website"])) out["Website"] = "https://" + out["Website"];
   out.about = c.d ? c.d.text.replace(/\n/g, " ") : ""; if (c.d) srcs.add(c.d.src);
   out.srcs = [...srcs].join(", ");
   return out;
@@ -95,16 +95,16 @@ function selection() {
 }
 function counts() {
   const rows = selection(), comp = new Set(rows.map(r => norm(r.company)));
-  $("#ex-count").textContent = `${rows.filter(r => r.type !== "none").length} сигналів · ${comp.size} компаній`;
+  $("#ex-count").textContent = `${rows.filter(r => r.type !== "none").length} signals · ${comp.size} companies`;
   $("#ex-xlsx").disabled = $("#ex-csv").disabled = !rows.length;
 }
 
 /* ---------- table ---------- */
-const PHEAD = ["Компанія", "Сегмент", "ICP", "Розмір (оцінка)", ...PCOLS.map(c => c[0]), "Про компанію", "Джерела профілю", "Кому писати (роль)", "Чому ця роль", "Відомі люди (з джерел)"];
+const PHEAD = ["Company", "Segment", "ICP", "Size (estimate)", ...PCOLS.map(c => c[0]), "About", "Profile sources", "Who to contact (role)", "Why this role", "Known people (from sources)"];
 const HEAD_SIG = [...PHEAD,
-  "Тригер", "Дата сигналу", "Що сталося", "Чому зараз / кут заходу", "Оцінка", "Джерело сигналу", "Посилання на джерело", "Сигналів у компанії", "Статус", "Нотатка", "LinkedIn: люди компанії", "Sales Navigator: люди", "Картка в радарі"];
+  "Trigger", "Signal date", "What happened", "Why now / approach angle", "Score", "Signal source", "Source link", "Signals at company", "Status", "Note", "LinkedIn: company people", "Sales Navigator: people", "Radar card"];
 const HEAD_CO = [...PHEAD,
-  "Тригери", "Сигналів", "Найвища оцінка", "Останній сигнал", "Найсильніший сигнал", "Чому зараз / кут заходу", "Усі сигнали", "Посилання на джерела", "Статус", "Нотатка", "LinkedIn: люди компанії", "Sales Navigator: люди", "Картка в радарі"];
+  "Triggers", "Signals", "Top score", "Latest signal", "Strongest signal", "Why now / approach angle", "All signals", "Source links", "Status", "Note", "LinkedIn: company people", "Sales Navigator: people", "Radar card"];
 function table(rows, perCompany) {
   const notes = ls("sr-notes"), SEGS = window.SR.SEGS, groups = new Map();
   for (const r of base) { const k = norm(r.company); if (!groups.has(k)) groups.set(k, []); groups.get(k).push(r); }
@@ -112,7 +112,7 @@ function table(rows, perCompany) {
   for (const l of window.SR.leads) if (!l.news) { const k = norm(l.company); if (!all.has(k)) all.set(k, []); all.get(k).push(l); }
   const coal = (r, f) => r[f] || ((groups.get(norm(r.company)) || []).find(x => x[f]) || {})[f] || ((all.get(norm(r.company)) || []).find(x => x[f]) || {})[f] || "";
   const head = r => { const p = profile(r.company);
-    if (!p["Країна"]) p["Країна"] = coal(r, "country");
+    if (!p["Country"]) p["Country"] = coal(r, "country");
     const sg = (groups.get(norm(r.company)) || [r]).map(x => ({signal: x.type, score: x.score, label: x.label}));
     const w = window.SRX && window.SRX.whoFor ? window.SRX.whoFor(sg) : {roles: [], why: "", re: /$^/};
     const ppl = ((cache[norm(r.company)] || {}).p || []).map(x => `${x.name} — ${x.role} (${x.src}: ${x.url})`).join("\n");
@@ -127,25 +127,25 @@ function table(rows, perCompany) {
   for (const g of sel.values()) {
     const s = g.filter(x => x.type !== "none").sort((a, b) => (+b.score || 0) - (+a.score || 0)), top = s[0] || g[0];
     const byDate = [...s].sort((a, b) => String(b.date).localeCompare(String(a.date)));
-    out.push([...head(top), [...new Set(s.map(x => x.label))].join("; ") || "Нових сигналів немає", s.length, top.score === "" ? "" : +top.score, byDate[0]?.date || "",
+    out.push([...head(top), [...new Set(s.map(x => x.label))].join("; ") || "No new signals", s.length, top.score === "" ? "" : +top.score, byDate[0]?.date || "",
       s.length ? `${top.label}: ${top.detail}` : "", top.why, byDate.map(x => `${x.date} · ${x.label}: ${x.detail}`).join("\n"),
       [...new Set(byDate.map(x => x.url).filter(Boolean))].join("\n"), top.status, ...tail(top)]);
   }
-  const si = HEAD_CO.indexOf("Найвища оцінка"); out.sort((a, b) => (+b[si] || 0) - (+a[si] || 0));
+  const si = HEAD_CO.indexOf("Top score"); out.sort((a, b) => (+b[si] || 0) - (+a[si] || 0));
   return [HEAD_CO, ...out];
 }
 function fname(ext) { return `signal-radar-${mode === "leads" ? "leads" : "check"}-${new Date().toISOString().slice(0, 10)}.${ext}`; }
 function save(blob, name) { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000); }
 async function loadXLSX() {
   if (window.XLSX && window.XLSX.writeFile) return;
-  await new Promise((ok, no) => { const s = document.createElement("script"); s.src = "https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"; s.onload = ok; s.onerror = () => no(new Error("Не вдалося завантажити модуль Excel")); document.head.appendChild(s); });
+  await new Promise((ok, no) => { const s = document.createElement("script"); s.src = "https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"; s.onload = ok; s.onerror = () => no(new Error("Could not load the Excel module")); document.head.appendChild(s); });
 }
 async function run(fmt) {
   const msg = $("#ex-msg"), rows = selection(), per = $("#ex-group").value === "co";
   if (!rows.length) return;
   try {
     if ($("#ex-wd").checked) { $("#ex-stop").hidden = false; await enrich(rows.sort((a, b) => (+b.score || 0) - (+a.score || 0)).map(r => r.company), t => msg.textContent = t); $("#ex-stop").hidden = true; }
-    msg.textContent = "Формую файл…";
+    msg.textContent = "Building the file…";
     const t = table(rows, per);
     if (fmt === "csv") {
       const q = v => { v = String(v ?? ""); return /[",\n;]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v; };
@@ -153,25 +153,25 @@ async function run(fmt) {
     } else {
       await loadXLSX();
       const X = window.XLSX, ws = X.utils.aoa_to_sheet(t), H = t[0];
-      ws["!cols"] = H.map(h => ({wch: /Про компанію|Що сталося|Чому|Усі сигнали|Найсильніший|Відомі люди/.test(h) ? 60 : /Посилання|LinkedIn|Sales Navigator|Картка|Clutch|Wikipedia|Wikidata/.test(h) ? 40 : /Компанія|Тригер|Сайт|Штаб/.test(h) ? 24 : 14}));
+      ws["!cols"] = H.map(h => ({wch: /About|What happened|Why|All signals|Strongest|Known people/.test(h) ? 60 : /link|LinkedIn|Sales Navigator|Radar card|Clutch|Wikipedia|Wikidata/i.test(h) ? 40 : /Company|Trigger|Website|Headquarters/.test(h) ? 24 : 14}));
       ws["!autofilter"] = {ref: X.utils.encode_range({s: {r: 0, c: 0}, e: {r: t.length - 1, c: H.length - 1}})};
       ws["!freeze"] = {xSplit: 1, ySplit: 1};
-      H.forEach((h, c) => { if (!/Посилання|LinkedIn|Sales Navigator|Картка|Сайт|Профіль Clutch|Wikipedia|Wikidata/.test(h)) return;
+      H.forEach((h, c) => { if (!/link|LinkedIn|Sales Navigator|Radar card|Website|Clutch profile|Wikipedia|Wikidata/i.test(h)) return;
         for (let r = 1; r < t.length; r++) { const ref = X.utils.encode_cell({r, c}), v = String(t[r][c] || "").split("\n")[0];
           if (!v) continue; const u = /^https?:/.test(v) ? v : ""; if (u && ws[ref]) ws[ref].l = {Target: u}; } });
-      const about = [["Signal Radar · CHI Software"], ["Вивантажено", new Date().toLocaleString("uk-UA")], ["Режим", mode === "leads" ? "Ліди радара" : "Результати перевірки списку"],
-        ["Рядки", per ? "Одна компанія — один рядок" : "Один сигнал — один рядок"], ["Тригери", picked("t").map(k => window.SR.SIG[k] || k).join("; ")],
-        ...(mode === "leads" ? [["Сегменти", picked("s").map(k => window.SR.SEGS[k]?.n || k).join("; ")]] : []),
-        ["Період", $("#ex-days").selectedOptions[0].textContent], ["Мінімальна оцінка", $("#ex-min").value || "0"], [],
-        ["Оцінка", "80+ гарячий: писати зараз; 60–79 теплий; до 60 стежити"],
-        ["Джерела профілю", "Ті самі, що в картці компанії: Дослідження Claude, Clutch (якщо база відкрита), Wikidata, GLEIF (реєстр LEI), openFDA. Порожня клітинка — у відкритих джерелах даних немає"],
-        ["Перед контактом", "Перевірте сигнал за посиланням на джерело: дати й суми беруться з першоджерела"]];
-      const wb = X.utils.book_new(); X.utils.book_append_sheet(wb, ws, per ? "Компанії" : "Сигнали");
-      const ws2 = X.utils.aoa_to_sheet(about); ws2["!cols"] = [{wch: 22}, {wch: 90}]; X.utils.book_append_sheet(wb, ws2, "Про вивантаження");
+      const about = [["Signal Radar · CHI Software"], ["Exported", new Date().toLocaleString("en-GB")], ["Mode", mode === "leads" ? "Radar leads" : "List check results"],
+        ["Rows", per ? "One row per company" : "One row per signal"], ["Triggers", picked("t").map(k => window.SR.SIG[k] || k).join("; ")],
+        ...(mode === "leads" ? [["Segments", picked("s").map(k => window.SR.SEGS[k]?.n || k).join("; ")]] : []),
+        ["Period", $("#ex-days").selectedOptions[0].textContent], ["Minimum score", $("#ex-min").value || "0"], [],
+        ["Score", "80+ hot: reach out now; 60–79 warm; below 60 watch"],
+        ["Profile sources", "The same as in the company card: Claude research, Clutch (when the base is open), Wikidata, GLEIF (LEI register), openFDA. An empty cell means no open data"],
+        ["Before reaching out", "Verify the signal at its source link: dates and amounts come from the primary source"]];
+      const wb = X.utils.book_new(); X.utils.book_append_sheet(wb, ws, per ? "Companies" : "Signals");
+      const ws2 = X.utils.aoa_to_sheet(about); ws2["!cols"] = [{wch: 22}, {wch: 90}]; X.utils.book_append_sheet(wb, ws2, "About this export");
       X.writeFile(wb, fname("xlsx"), {compression: true});
     }
-    msg.textContent = `Готово: ${t.length - 1} рядків.`;
-  } catch (e) { msg.textContent = "Помилка: " + e.message; }
+    msg.textContent = `Done: ${t.length - 1} rows.`;
+  } catch (e) { msg.textContent = "Error: " + e.message; }
 }
 
 /* ---------- dialog ---------- */
@@ -181,25 +181,25 @@ function open(m) {
   for (const r of base) { cnt[r.type] = (cnt[r.type] || 0) + 1; segc[r.seg] = (segc[r.seg] || 0) + 1; }
   const curSig = m === "leads" ? $("#sig").value : "", curSeg = m === "leads" ? (document.querySelector('#tabs .tab[aria-pressed="true"]')?.dataset.seg || "") : "";
   const types = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a]);
-  $("#ex-body").innerHTML = `<h3>Вивантажити ${m === "leads" ? "ліди" : "результати перевірки"}</h3>
-    <p class="m">Оберіть тригери й фільтри. У файлі для кожної компанії: сегмент, країна, розмір, сайт, штат, офіс, опис і звідки ці дані, плюс сигнал з датою, поясненням і посиланням на джерело.</p>
-    <h4>Тригери <button class="lnk sm" data-all="t">усі</button> · <button class="lnk sm" data-none="t">жодного</button></h4>
-    <div class="chips">${types.map(k => `<label class="chip"><input type="checkbox" name="t" value="${esc(k)}" ${!curSig || curSig === k ? "checked" : ""}><span>${esc(k === "none" ? "Нових сигналів немає" : (R.SIG[k] || k))}</span><i>${cnt[k]}</i></label>`).join("")}</div>
-    ${m === "leads" ? `<h4>Сегменти</h4><div class="chips">${Object.entries(R.SEGS).map(([k, s]) => `<label class="chip" style="--c:${s.c}"><input type="checkbox" name="s" value="${k}" ${!curSeg || curSeg === k ? "checked" : ""}><span>${esc(s.n)}</span><i>${segc[k] || 0}</i></label>`).join("")}</div>` : ""}
-    <h4>Параметри</h4>
+  $("#ex-body").innerHTML = `<h3>Export ${m === "leads" ? "leads" : "check results"}</h3>
+    <p class="m">Choose triggers and filters. For each company the file has segment, country, size, website, headcount, office, description and where each came from, plus the signal with date, explanation and source link.</p>
+    <h4>Triggers <button class="lnk sm" data-all="t">all</button> · <button class="lnk sm" data-none="t">none</button></h4>
+    <div class="chips">${types.map(k => `<label class="chip"><input type="checkbox" name="t" value="${esc(k)}" ${!curSig || curSig === k ? "checked" : ""}><span>${esc(k === "none" ? "No new signals" : (R.SIG[k] || k))}</span><i>${cnt[k]}</i></label>`).join("")}</div>
+    ${m === "leads" ? `<h4>Segments</h4><div class="chips">${Object.entries(R.SEGS).map(([k, s]) => `<label class="chip" style="--c:${s.c}"><input type="checkbox" name="s" value="${k}" ${!curSeg || curSeg === k ? "checked" : ""}><span>${esc(s.n)}</span><i>${segc[k] || 0}</i></label>`).join("")}</div>` : ""}
+    <h4>Options</h4>
     <div class="exgrid">
-      <label>Період<select id="ex-days"><option value="0">Увесь час</option><option value="7">Останні 7 днів</option><option value="30">Останні 30 днів</option><option value="90">Останні 90 днів</option></select></label>
-      <label>Мінімальна оцінка<input id="ex-min" type="number" min="0" max="99" step="5" value="0"></label>
-      <label>Рядки у файлі<select id="ex-group"><option value="sig">Сигнал на рядок</option><option value="co">Компанія на рядок</option></select></label>
+      <label>Period<select id="ex-days"><option value="0">All time</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option></select></label>
+      <label>Minimum score<input id="ex-min" type="number" min="0" max="99" step="5" value="0"></label>
+      <label>Rows in file<select id="ex-group"><option value="sig">One row per signal</option><option value="co">One row per company</option></select></label>
     </div>
-    <label class="chk"><input type="checkbox" id="ex-wd" checked> Повний профіль компанії, як у картці: сайт, штат, офіс, ставка й послуги (Clutch${clutchOn() ? "" : " — відкрийте базу Clutch у вкладці «Партнери», щоб додати"}), юрназва й адреса (GLEIF), рік і галузь (Wikidata), адреса FDA. Перший раз займає близько 1 хв на 100 компаній, потім береться з кешу.</label>
-    <div class="exbar"><span class="m" id="ex-count"></span><button class="btn" id="ex-stop" hidden>Зупинити й вивантажити</button><button class="btn" id="ex-csv">CSV</button><button class="btn p" id="ex-xlsx">Завантажити Excel</button></div>
+    <label class="chk"><input type="checkbox" id="ex-wd" checked> Full company profile as in the card: website, headcount, office, rate and services (Clutch${clutchOn() ? "" : " — open the Clutch base in the Partners tab to add it"}), legal name and address (GLEIF), founding year and industry (Wikidata), FDA address. The first run takes about 1 min per 100 companies; after that it comes from the cache.</label>
+    <div class="exbar"><span class="m" id="ex-count"></span><button class="btn" id="ex-stop" hidden>Stop and export</button><button class="btn" id="ex-csv">CSV</button><button class="btn p" id="ex-xlsx">Download Excel</button></div>
     <p class="m" id="ex-msg" aria-live="polite"></p>`;
   $("#ex").hidden = false; document.body.style.overflow = "hidden"; counts();
 }
 function close() { $("#ex").hidden = true; document.body.style.overflow = ""; }
 
-document.body.insertAdjacentHTML("beforeend", `<div id="ex" hidden role="dialog" aria-modal="true" aria-label="Вивантаження"><div class="cbox exbox"><button class="xbtn" id="ex-close" aria-label="Закрити">×</button><div id="ex-body"></div></div></div>`);
+document.body.insertAdjacentHTML("beforeend", `<div id="ex" hidden role="dialog" aria-modal="true" aria-label="Export"><div class="cbox exbox"><button class="xbtn" id="ex-close" aria-label="Close">×</button><div id="ex-body"></div></div></div>`);
 document.addEventListener("click", e => {
   const t = e.target;
   if (t.closest("#csv")) { e.preventDefault(); e.stopImmediatePropagation(); open("leads"); return; }

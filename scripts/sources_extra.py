@@ -70,16 +70,16 @@ def summarize(ats, board, jobs):
 
 
 def hiring_text(j):
-    parts = [f"інженерних: {j['eng']}"]
+    parts = [f"engineering: {j['eng']}"]
     if j["embedded"]:
         parts.append(f"embedded/firmware: {j['embedded']}")
     if j["data"]:
         parts.append(f"data/AI: {j['data']}")
     if j["legacy"]:
-        parts.append(f".NET/Java/міграції: {j['legacy']}")
+        parts.append(f".NET/Java/migration: {j['legacy']}")
     if j.get("interns"):
-        parts.append(f"стажувань (не враховано): {j['interns']}")
-    return f"Відкрито {j['total']} вакансій ({', '.join(parts)}) на {j['ats']}. Напр.: {'; '.join(j['sample'][:3])}"
+        parts.append(f"internships (not counted): {j['interns']}")
+    return f"{j['total']} open roles ({', '.join(parts)}) on {j['ats']}. E.g.: {'; '.join(j['sample'][:3])}"
 
 
 def website(name):

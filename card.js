@@ -47,7 +47,7 @@ Clutch.unlock = async function (pass, remember = true) {
     }
     if (remember) try { localStorage.setItem(LS, pass); } catch (e) {}
     Clutch.state = "ready";
-  } catch (e) { Clutch.state = "locked"; Clutch.key = null; uiClutch(e.message === "bad" || /operation/i.test(e.message) ? "Невірний пароль" : "Не вдалося завантажити базу: " + e.message); return false; }
+  } catch (e) { Clutch.state = "locked"; Clutch.key = null; uiClutch(e.message === "bad" || /operation/i.test(e.message) ? "Wrong password" : "Could not load the base: " + e.message); return false; }
   uiClutch(); return true;
 };
 Clutch.lock = () => { try { localStorage.removeItem(LS); } catch (e) {} location.reload(); };
@@ -74,14 +74,14 @@ let clutchHits = [], picked = new Set(), clShown = 300;
 function uiClutch(msg) {
   const lock = $("#cl-lock"), ui = $("#cl-ui"); if (!lock) return;
   lock.hidden = Clutch.state === "ready"; ui.hidden = Clutch.state !== "ready";
-  $("#cl-msg").textContent = msg || (Clutch.state === "loading" ? "Розшифровую базу… (кілька секунд)" : "");
+  $("#cl-msg").textContent = msg || (Clutch.state === "loading" ? "Decrypting the base… (a few seconds)" : "");
   if (Clutch.state === "ready" && !$("#cl-reg").options.length) {
     const c = Clutch.cols, uniq = i => [...new Set(Clutch.index.map(r => r[i]).filter(Boolean))].sort();
-    $("#cl-reg").innerHTML = `<option value="">Будь-який регіон</option>` + uniq(c.region).map(v => `<option>${esc(v)}</option>`).join("");
-    $("#cl-grp").innerHTML = `<option value="">Будь-які послуги</option>` + uniq(c.group).map(v => `<option>${esc(v)}</option>`).join("");
+    $("#cl-reg").innerHTML = `<option value="">Any region</option>` + uniq(c.region).map(v => `<option>${esc(v)}</option>`).join("");
+    $("#cl-grp").innerHTML = `<option value="">Any services</option>` + uniq(c.group).map(v => `<option>${esc(v)}</option>`).join("");
     const sizes = ["2 - 9", "10 - 49", "50 - 249", "250 - 999", "1,000 - 9,999", "10,000+"];
-    $("#cl-size").innerHTML = `<option value="">Будь-який розмір</option>` + sizes.map(v => `<option>${esc(v)}</option>`).join("");
-    $("#cl-count").textContent = `${Clutch.index.length.toLocaleString("ru")} IT-компаній, з них пріоритет A: ${Clutch.meta.priorityA.toLocaleString("ru")}`;
+    $("#cl-size").innerHTML = `<option value="">Any size</option>` + sizes.map(v => `<option>${esc(v)}</option>`).join("");
+    $("#cl-count").textContent = `${Clutch.index.length.toLocaleString("ru")} IT companies, priority A among them: ${Clutch.meta.priorityA.toLocaleString("ru")}`;
   }
 }
 function clutchSearch() {
@@ -95,9 +95,9 @@ function clutchSearch() {
 }
 function renderClutch() {
   const c = Clutch.cols;
-  $("#cl-prog").textContent = `Знайдено ${clutchHits.length.toLocaleString("ru")}, показано ${Math.min(clShown, clutchHits.length).toLocaleString("ru")}. Вибрано: ${picked.size}`;
-  $("#cl-out").innerHTML = clutchHits.length ? `<div class="scroll"><table class="cltab"><thead><tr><th></th><th>Пр.</th><th>Компанія</th><th>Країна</th><th>Штат</th><th>Основна послуга</th><th>Індустрія</th><th>Ставка</th></tr></thead><tbody>${clutchHits.slice(0, clShown).map((r, i) =>
-    `<tr><td><input type="checkbox" data-pick="${i}" ${picked.has(i) ? "checked" : ""} aria-label="Вибрати"></td><td><b>${esc(r[c.priority] || "—")}</b></td><td><button class="lnk" data-card-clutch="${i}">${esc(r[c.name])}</button><div class="m">${esc(r[c.site])}</div></td><td>${esc(r[c.country])}</td><td class="nw">${esc(r[c.employees])}</td><td>${esc(r[c.mainService])}</td><td>${esc(r[c.topIndustry])}</td><td class="nw">${esc(r[c.rate])}</td></tr>`).join("")}</tbody></table></div>${clutchHits.length > clShown ? `<button class="btn" id="cl-more">Показати ще ${Math.min(300, clutchHits.length - clShown)}</button>` : ""}` : `<div class="empty">Нічого не знайдено.</div>`;
+  $("#cl-prog").textContent = `Found ${clutchHits.length.toLocaleString("ru")}, showing ${Math.min(clShown, clutchHits.length).toLocaleString("ru")}. Selected: ${picked.size}`;
+  $("#cl-out").innerHTML = clutchHits.length ? `<div class="scroll"><table class="cltab"><thead><tr><th></th><th>Pr.</th><th>Company</th><th>Country</th><th>Headcount</th><th>Main service</th><th>Industry</th><th>Rate</th></tr></thead><tbody>${clutchHits.slice(0, clShown).map((r, i) =>
+    `<tr><td><input type="checkbox" data-pick="${i}" ${picked.has(i) ? "checked" : ""} aria-label="Select"></td><td><b>${esc(r[c.priority] || "—")}</b></td><td><button class="lnk" data-card-clutch="${i}">${esc(r[c.name])}</button><div class="m">${esc(r[c.site])}</div></td><td>${esc(r[c.country])}</td><td class="nw">${esc(r[c.employees])}</td><td>${esc(r[c.mainService])}</td><td>${esc(r[c.topIndustry])}</td><td class="nw">${esc(r[c.rate])}</td></tr>`).join("")}</tbody></table></div>${clutchHits.length > clShown ? `<button class="btn" id="cl-more">Show more ${Math.min(300, clutchHits.length - clShown)}</button>` : ""}` : `<div class="empty">Nothing found.</div>`;
 }
 
 /* ---------------- Wikidata (free, CORS-enabled) ---------------- */
@@ -113,14 +113,14 @@ async function wikidata(name) {
   const ent = cands.map(c => e.entities[c.id]).find(isOrg);
   if (!ent) return null;
   const val = p => ent.claims?.[p]?.map(c => c.mainsnak?.datavalue?.value).filter(Boolean) || [];
-  const PEOPLE = [["P169", "CEO"], ["P1037", "Керівник"], ["P488", "Голова ради"], ["P112", "Засновник"]];
+  const PEOPLE = [["P169", "CEO"], ["P1037", "Director"], ["P488", "Board chair"], ["P112", "Founder"]];
   const pids = PEOPLE.flatMap(([p]) => val(p).map(v => v.id)).filter(Boolean);
   const ids2 = [...val("P159"), ...val("P17"), ...val("P452"), ...pids].map(v => v.id || v).filter(Boolean);
   let labels = {}, labelsEn = {};
-  if (ids2.length) { const l = await (await fetch(api + new URLSearchParams({action: "wbgetentities", ids: [...new Set(ids2)].slice(0, 40).join("|"), props: "labels", languages: "uk|ru|en"}))).json();
-    for (const [k, v] of Object.entries(l.entities || {})) { labels[k] = v.labels?.uk?.value || v.labels?.ru?.value || v.labels?.en?.value || k; labelsEn[k] = v.labels?.en?.value || labels[k]; } }
+  if (ids2.length) { const l = await (await fetch(api + new URLSearchParams({action: "wbgetentities", ids: [...new Set(ids2)].slice(0, 40).join("|"), props: "labels", languages: "en|uk"}))).json();
+    for (const [k, v] of Object.entries(l.entities || {})) { labels[k] = v.labels?.en?.value || v.labels?.uk?.value || k; labelsEn[k] = v.labels?.en?.value || labels[k]; } }
   const emp = val("P1128").map(v => +v.amount).filter(Boolean);
-  return {id: ent.id, label: ent.labels?.en?.value, desc: ent.descriptions?.ru?.value || ent.descriptions?.en?.value || "",
+  return {id: ent.id, label: ent.labels?.en?.value, desc: ent.descriptions?.en?.value || "",
     site: (val("P856")[0] || ""), employees: emp.length ? Math.max(...emp) : "", hq: val("P159").map(v => labels[v.id]).filter(Boolean).join(", "),
     country: val("P17").map(v => labels[v.id]).filter(Boolean).join(", "), founded: (val("P571")[0]?.time || "").slice(1, 5),
     industry: val("P452").map(v => labels[v.id]).filter(Boolean).slice(0, 4).join(", "),
@@ -167,20 +167,20 @@ const US = /США|Сполучені Штати|United States|USA|Соедин�
 const signalsFor = name => {
   const out = [], C = window.SRcheck || {};
   const push = (x, matched, l) => { const m = sameCo(name, matched); if (!m) return;
-    out.push(Object.assign(x, {review: m === "partial" ? `Назва збігається лише частково: «${matched}»` : "", _src: l && l.source})); };
-  for (const l of window.SR.leads) if (!l.news) push({label: window.SR.SIG[l.signal] || l.signal, signal: l.signal, date: l.date, seen: l.firstSeen || l.date, text: l.detail, why: l.angle, url: l.url, src: l.source === "research" ? "Дослідження Claude" : sourceName(l.source), score: l.score, seg: l.seg, icp: l.icp, country: l.country, size: l.size, people: l.people}, l.company, l);
-  for (const l of (C.research || [])) push({label: window.SR.SIG[l.signal] || l.signal, signal: l.signal, date: l.date, seen: l.date, text: l.detail, why: l.angle, url: l.url, src: "Дослідження Claude", country: l.country, size: l.size}, l.company, l);
-  for (const c of (C.serverChecks || [])) for (const r of c.companies || []) for (const x of r.signals || []) push(Object.assign({}, x, {signal: x.type, seen: (c.created || "").slice(0, 10), src: (x.src || "") + " · серверна перевірка #" + c.issue}), r.name, null);
+    out.push(Object.assign(x, {review: m === "partial" ? `Name matches only partly: “${matched}»` : "", _src: l && l.source})); };
+  for (const l of window.SR.leads) if (!l.news) push({label: window.SR.SIG[l.signal] || l.signal, signal: l.signal, date: l.date, seen: l.firstSeen || l.date, text: l.detail, why: l.angle, url: l.url, src: l.source === "research" ? "Claude research" : sourceName(l.source), score: l.score, seg: l.seg, icp: l.icp, country: l.country, size: l.size, people: l.people}, l.company, l);
+  for (const l of (C.research || [])) push({label: window.SR.SIG[l.signal] || l.signal, signal: l.signal, date: l.date, seen: l.date, text: l.detail, why: l.angle, url: l.url, src: "Claude research", country: l.country, size: l.size}, l.company, l);
+  for (const c of (C.serverChecks || [])) for (const r of c.companies || []) for (const x of r.signals || []) push(Object.assign({}, x, {signal: x.type, seen: (c.created || "").slice(0, 10), src: (x.src || "") + " · server check #" + c.issue}), r.name, null);
   const home = (out.find(x => !x.review && x.country) || {}).country || "";
   for (const x of out) if (!x.review) {
-    if (x._src === "usaspending" && home && !US.test(home)) x.review = `Отримувач контракту зареєстрований у США, а компанія — у ${home}. Перевірте, чи є в неї американська юрособа`;
-    else if (x.country && home && x.country !== home) x.review = `Країна в сигналі: ${x.country}, у компанії: ${home}`;
+    if (x._src === "usaspending" && home && !US.test(home)) x.review = `The contract recipient is registered in the US, but the company is in ${home}. Check whether it has a US legal entity`;
+    else if (x.country && home && x.country !== home) x.review = `Country in the signal: ${x.country}, at the company: ${home}`;
   }
   const seen = new Set();
   return out.filter(x => { const k = String(x.text).toLowerCase().slice(0, 60); if (seen.has(k)) return false; seen.add(k); return true; })
     .sort((a, b) => (a.review ? 1 : 0) - (b.review ? 1 : 0) || String(b.date).localeCompare(String(a.date)));
 };
-const sourceName = s => ({fdic: "FDIC (звіт банку)", news_co: "Новини компанії", cpsc: "CPSC", openfda: "openFDA", cisa: "CISA", ctgov: "ClinicalTrials.gov", nih: "NIH RePORTER", sec: "SEC EDGAR", ted: "TED (ЄС)", news: "Google News", research: "Дослідження Claude", careers: "Кар’єрна сторінка", nvd: "NVD (CVE)", usaspending: "USAspending.gov", pma: "openFDA PMA", clutch: "Google News (партнер Clutch)"}[s] || s || "");
+const sourceName = s => ({fdic: "FDIC (bank call report)", news_co: "Company news", cpsc: "CPSC", openfda: "openFDA", cisa: "CISA", ctgov: "ClinicalTrials.gov", nih: "NIH RePORTER", sec: "SEC EDGAR", ted: "TED (EU)", news: "Google News", research: "Claude research", careers: "Careers page", nvd: "NVD (CVE)", usaspending: "USAspending.gov", pma: "openFDA PMA", clutch: "Google News (Clutch partner)"}[s] || s || "");
 const field = (label, value, src, href) => value ? `<div class="fld${String(value).length > 60 ? " wide" : ""}"><div class="m">${esc(label)}</div><div>${href && safe(href) ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(value)}</a>` : esc(value)}</div><span class="srcl">${esc(src)}</span></div>` : "";
 let cardName = "";
 /* Everything the card knows about a company, with the source of each fact. Used by the card and by the export. */
@@ -191,55 +191,55 @@ async function gatherProfile(name, dom, top) {
   const sigs = signalsFor(name);
   const C2 = window.SRcheck || {}, nn = norm(name);
   const prof0 = [...window.SR.leads, ...(C2.research || [])].find(l => norm(l.company) === nn && (l.site || l.employees || l.hq || l.about));
-  if (prof0) { add("Сайт", prof0.site, "Дослідження Claude", prof0.site && !/^https?:/.test(prof0.site) ? "https://" + prof0.site : prof0.site); add("Працівників", prof0.employees, "Дослідження Claude");
-    add("Штаб-квартира", prof0.hq, "Дослідження Claude"); add("Заснована", prof0.founded, "Дослідження Claude"); }
-  if (top.country) add("Країна", top.country, "База радара");
-  if (top.size) add("Розмір (оцінка)", top.size, "База радара");
-  let desc = prof0 && prof0.about ? {text: prof0.about, src: "Дослідження Claude"} : null;
+  if (prof0) { add("Website", prof0.site, "Claude research", prof0.site && !/^https?:/.test(prof0.site) ? "https://" + prof0.site : prof0.site); add("Employees", prof0.employees, "Claude research");
+    add("Headquarters", prof0.hq, "Claude research"); add("Founded", prof0.founded, "Claude research"); }
+  if (top.country) add("Country", top.country, "Radar base");
+  if (top.size) add("Size (estimate)", top.size, "Radar base");
+  let desc = prof0 && prof0.about ? {text: prof0.about, src: "Claude research"} : null;
   const un = window.SRuni[norm(name)];
-  if (un) { if (un.site) add("Сайт", bare(un.site), un.src, /^https?:/.test(un.site) ? un.site : "https://" + bare(un.site));
-    add("Штаб-квартира", un.hq, un.src); add("Країна", un.country, un.src);
-    if (un.assets_usd_m) add("Активи", `$${(un.assets_usd_m / 1000).toFixed(1)} млрд`, un.src, un.url); }
+  if (un) { if (un.site) add("Website", bare(un.site), un.src, /^https?:/.test(un.site) ? un.site : "https://" + bare(un.site));
+    add("Headquarters", un.hq, un.src); add("Country", un.country, un.src);
+    if (un.assets_usd_m) add("Assets", `$${(un.assets_usd_m / 1000).toFixed(1)} bn`, un.src, un.url); }
   const spw = (window.SRprof || {})[norm(name)] || {};
-  if (spw.domain) add("Сайт", spw.domain, spw.domain_src === "Clearbit" ? "Clearbit (точний збіг назви)" : spw.domain_src === "Wikidata" ? "Wikidata" : "База радара", "https://" + spw.domain);
-  if (spw.linkedin) add("LinkedIn", spw.linkedin.replace(/^https:\/\/(www\.)?/, ""), "сайт компанії", spw.linkedin);
-  if (!desc && spw.site_desc) desc = {text: spw.site_desc, src: "сайт компанії"};
-  const known = fields.find(f => f.label === "Сайт");
+  if (spw.domain) add("Website", spw.domain, spw.domain_src === "Clearbit" ? "Clearbit (exact name match)" : spw.domain_src === "Wikidata" ? "Wikidata" : "Radar base", "https://" + spw.domain);
+  if (spw.linkedin) add("LinkedIn", spw.linkedin.replace(/^https:\/\/(www\.)?/, ""), "company website", spw.linkedin);
+  if (!desc && spw.site_desc) desc = {text: spw.site_desc, src: "company website"};
+  const known = fields.find(f => f.label === "Website");
   const cb = dom || known ? null : await clearbit(name);
   const site = bare(dom || (known && (known.href || known.value)) || (cb && cb.domain));
-  if (cb) add("Сайт", cb.domain, "Clearbit (точний збіг назви)", "https://" + cb.domain);
+  if (cb) add("Website", cb.domain, "Clearbit (exact name match)", "https://" + cb.domain);
   let cl = Clutch.find(name, site), clNote = "Clutch";
   if (cl) { const cs = bare(cl[Clutch.cols.site]);
     if (site && cs && cs !== site) cl = null;          // a different company with the same name
-    else if (!site || !cs) clNote = "Clutch (збіг лише за назвою — перевірте)"; }
+    else if (!site || !cs) clNote = "Clutch (name match only — verify)"; }
   if (cl) {
     try { const d = await Clutch.detail(cl); if (d) {
-      add("Сайт", d.site, clNote, "https://" + d.site); add("Штат", d.employees, clNote); add("Офіс", [d.city, d.country].filter(Boolean).join(", "), clNote);
-      add("Офісів", d.offices, clNote); add("Ставка", d.rate, clNote); add("Мін. проєкт", d.minProject, clNote); add("Основна послуга", d.mainService, clNote);
-      add("Індустрії", d.industries, clNote); add("Клієнти", [d.small && `small ${d.small}%`, d.mid && `mid ${d.mid}%`, d.enterprise && `enterprise ${d.enterprise}%`].filter(Boolean).join(" · "), clNote);
-      add("Пріоритет ICP_CEE", d.priority, "Розбір Clutch"); add("Профіль Clutch", "clutch.co/profile/" + d.clutch, clNote, "https://clutch.co/profile/" + d.clutch);
+      add("Website", d.site, clNote, "https://" + d.site); add("Headcount", d.employees, clNote); add("Office", [d.city, d.country].filter(Boolean).join(", "), clNote);
+      add("Offices", d.offices, clNote); add("Rate", d.rate, clNote); add("Min. project", d.minProject, clNote); add("Main service", d.mainService, clNote);
+      add("Industries", d.industries, clNote); add("Clients", [d.small && `small ${d.small}%`, d.mid && `mid ${d.mid}%`, d.enterprise && `enterprise ${d.enterprise}%`].filter(Boolean).join(" · "), clNote);
+      add("ICP_CEE priority", d.priority, "Clutch research"); add("Clutch profile", "clutch.co/profile/" + d.clutch, clNote, "https://clutch.co/profile/" + d.clutch);
       desc = (d.tagline || d.description) ? {text: [d.tagline, d.description].filter(Boolean).join("\n"), src: clNote} : desc;
     } } catch (e) {}
   }
   const sp = (window.SRprof || {})[nn];
   let [wd, fda, lei] = await Promise.all([sp && sp.found && sp.people ? Promise.resolve({site: sp.site, employees: sp.employees, hq: sp.hq, country: sp.country, founded: sp.founded, industry: sp.industry, desc: sp.about, id: (sp.wikidata || "").split("/").pop(), url: sp.wikidata, wiki: "", people: sp.people || []}) : wikidata(name).catch(() => null), (top.seg === "healthtech" || sigs.some(s => /FDA|510/.test(s.label))) ? fdaFirm(name) : null, gleif(name)]);
   if (wd) {  // a namesake in another country or with another website is a different company
-    const knownSite = bare((fields.find(f => f.label === "Сайт") || {}).href || (fields.find(f => f.label === "Сайт") || {}).value || "");
-    const knownCountry = (fields.find(f => f.label === "Країна") || {}).value || top.country || "";
+    const knownSite = bare((fields.find(f => f.label === "Website") || {}).href || (fields.find(f => f.label === "Website") || {}).value || "");
+    const knownCountry = (fields.find(f => f.label === "Country") || {}).value || top.country || "";
     const sameCountry = (a, b) => { const x = String(a).toLowerCase(), y = String(b).toLowerCase(); return !x || !y || x.includes(y) || y.includes(x) || (US.test(a) && US.test(b)); };
     const root = d => d.split(".").slice(-2).join(".");
     if ((knownSite && wd.site && root(bare(wd.site)) !== root(knownSite)) || (knownCountry && wd.country && !sameCountry(knownCountry, wd.country))) wd = null;
   }
   if (wd) {
-    if (wd.site) add("Сайт", wd.site.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""), "Wikidata", wd.site);
-    add("Працівників", wd.employees ? Number(wd.employees).toLocaleString("ru") : "", "Wikidata"); add("Штаб-квартира", wd.hq, "Wikidata");
-    add("Країна", top.country ? "" : wd.country, "Wikidata"); add("Заснована", wd.founded, "Wikidata"); add("Галузь", wd.industry, "Wikidata");
-    add("Wikipedia", wd.wiki ? "стаття" : "", "Wikipedia", wd.wiki); add("Картка Wikidata", wd.id, "Wikidata", wd.url);
+    if (wd.site) add("Website", wd.site.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""), "Wikidata", wd.site);
+    add("Employees", wd.employees ? Number(wd.employees).toLocaleString("ru") : "", "Wikidata"); add("Headquarters", wd.hq, "Wikidata");
+    add("Country", top.country ? "" : wd.country, "Wikidata"); add("Founded", wd.founded, "Wikidata"); add("Industry", wd.industry, "Wikidata");
+    add("Wikipedia", wd.wiki ? "article" : "", "Wikipedia", wd.wiki); add("Wikidata record", wd.id, "Wikidata", wd.url);
     if (!desc && wd.desc) desc = {text: wd.desc, src: "Wikidata"};
     if (wd.site) logo = wd.site.replace(/^https?:\/\/(www\.)?/, "").split("/")[0];
   }
-  if (fda) { add("Адреса реєстрації FDA", fda.address, "openFDA"); add("FDA registration", fda.reg, "openFDA"); }
-  if (lei) { add("Юридична назва", lei.legal, "GLEIF (реєстр LEI)", lei.url); add("Юридична адреса / HQ", lei.address, "GLEIF (реєстр LEI)"); add("Статус юрособи", lei.status === "ACTIVE" ? "активна" : lei.status, "GLEIF (реєстр LEI)"); }
+  if (fda) { add("FDA registration address", fda.address, "openFDA"); add("FDA registration", fda.reg, "openFDA"); }
+  if (lei) { add("Legal name", lei.legal, "GLEIF (LEI register)", lei.url); add("Legal address / HQ", lei.address, "GLEIF (LEI register)"); add("Entity status", lei.status === "ACTIVE" ? "active" : lei.status, "GLEIF (LEI register)"); }
   const people = [], seenP = new Set();
   for (const l of [...window.SR.leads, ...((window.SRcheck || {}).research || [])]) if (sameCo(l.company, name) === "exact") for (const p of (l.people || [])) people.push(p);
   if (wd && wd.people) people.push(...wd.people);
@@ -256,14 +256,14 @@ const LI = {
 const plainCo = n => String(n || "").replace(/[,.]?\s+(inc|incorporated|llc|l\.l\.c|ltd|limited|corp|corporation|co|gmbh|ag|sa|s\.a|sas|srl|spa|bv|b\.v|nv|plc|oy|ab|as|a\/s|kft|lp|l\.p|llp|n\.a)\.?$/i, "").trim();
 window.SRli = LI; window.SRplainCo = plainCo;
 function companyLinks(name, P) {
-  const n = plainCo(name), site = (P.fields.find(f => f.label === "Сайт") || {});
+  const n = plainCo(name), site = (P.fields.find(f => f.label === "Website") || {});
   const href = site.href || (site.value ? "https://" + bare(site.value) : "");
   const a = (u, t, cls) => `<a class="cl${cls ? " " + cls : ""}" href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
-  return [href ? a(href, "Сайт ↗") : a("https://www.google.com/search?q=" + encodeURIComponent(`"${n}" official site`), "Знайти сайт ↗", "ghost"),
-    P.linkedin ? a(P.linkedin, "LinkedIn компанії ↗") : a(LI.company(n), "LinkedIn: знайти компанію ↗", "ghost"),
-    a(LI.people(n), "Люди компанії в LinkedIn ↗"),
-    a(LI.snCompany(n), "Sales Navigator: акаунт ↗"),
-    a(LI.snPeople(n), "Sales Navigator: люди ↗")].join("");
+  return [href ? a(href, "Website ↗") : a("https://www.google.com/search?q=" + encodeURIComponent(`"${n}" official site`), "Find website ↗", "ghost"),
+    P.linkedin ? a(P.linkedin, "Company LinkedIn ↗") : a(LI.company(n), "LinkedIn: find company ↗", "ghost"),
+    a(LI.people(n), "Company people on LinkedIn ↗"),
+    a(LI.snCompany(n), "Sales Navigator: account ↗"),
+    a(LI.snPeople(n), "Sales Navigator: people ↗")].join("");
 }
 async function openCard(name, site) {
   cardName = name;
@@ -273,12 +273,12 @@ async function openCard(name, site) {
   $("#card-body").innerHTML = `<div class="ch"><div class="logo">${dom ? `<img alt="" src="https://icons.duckduckgo.com/ip3/${esc(dom)}.ico" onerror="this.remove()">` : ""}<span>${esc((name || "?").slice(0, 1))}</span></div>
     <div><h3>${esc(name)}</h3><div class="m" id="card-sub">${top.seg ? esc(window.SR.SEGS[top.seg]?.n || "") + " · " + esc(top.icp || "") : ""}</div></div></div>
     <div class="clinks" id="card-links"></div>
-    <h4>Профіль компанії</h4><div class="fgrid" id="card-prof"><div class="m">Збираю дані: база радара, Clutch, Wikidata, openFDA…</div></div>
+    <h4>Company profile</h4><div class="fgrid" id="card-prof"><div class="m">Gathering data: radar base, Clutch, Wikidata, openFDA…</div></div>
     <div id="card-desc"></div>
-    <h4>Сигнали <span class="m">(${ok.length}${sigs.length > ok.length ? ` + ${sigs.length - ok.length} на перевірку` : ""})</span></h4><div id="card-sigs">${sigList(sigs)}</div>
+    <h4>Signals <span class="m">(${ok.length}${sigs.length > ok.length ? ` + ${sigs.length - ok.length} to verify` : ""})</span></h4><div id="card-sigs">${sigList(sigs)}</div>
 
-    ${top.why ? `<h4>Кут заходу</h4><p class="why">${esc(top.why)}</p>` : ""}
-    <div class="frm" style="margin-top:16px"><button class="btn p" id="card-check">Перевірити сигнали зараз</button><button class="btn" id="card-srv">Новини на сервері</button><button class="btn" id="card-deep">Глибокий розбір від Claude</button></div>`;
+    ${top.why ? `<h4>Approach angle</h4><p class="why">${esc(top.why)}</p>` : ""}
+    <div class="frm" style="margin-top:16px"><button class="btn p" id="card-check">Check signals now</button><button class="btn" id="card-srv">News on server</button><button class="btn" id="card-deep">Deep research by Claude</button></div>`;
   if (window.SRX) try { window.SRX.enhance(name, sigs, top); } catch (e) {}
   const P = await gatherProfile(name, dom, top);
   if (P.logo && !dom) $(".logo").insertAdjacentHTML("afterbegin", `<img alt="" src="https://icons.duckduckgo.com/ip3/${esc(P.logo)}.ico" onerror="this.remove()">`);
@@ -287,10 +287,10 @@ async function openCard(name, site) {
   const prof = P.fields.map(f => field(f.label, f.value, f.src, f.href));
   const desc = P.desc ? `<p class="desc">${esc(P.desc.text).replace(/\n/g, "<br>")} <span class="srcl">${esc(P.desc.src)}</span></p>` : "";
   if (cardName !== name) return;
-  $("#card-prof").innerHTML = prof.join("") || `<div class="m">Відкритих даних про компанію не знайшлося. Натисніть «Глибокий розбір від Claude», щоб зібрати профіль вручну.</div>`;
+  $("#card-prof").innerHTML = prof.join("") || `<div class="m">No open data about this company. Use “Deep research by Claude” to build the profile by hand.</div>`;
   $("#card-desc").innerHTML = desc;
 }
-const sigList = s => s.length ? `<ul class="sl">${s.map(x => `<li${x.review ? ` class="rev"` : ""}>${x.review ? `<div class="revn">Не враховано в оцінці: ${esc(x.review)}</div>` : ""}<b>${esc(x.label)}</b> <span class="m">· ${esc(x.date)} · джерело: ${esc(x.src)}</span><br>${esc(x.text)}${x.why ? `<div class="why">${esc(x.why)}</div>` : ""}${safe(x.url) ? ` <a class="m" href="${esc(x.url)}" target="_blank" rel="noopener">відкрити ↗</a>` : ""}</li>`).join("")}</ul>` : `<p class="none">Сигналів поки немає. Натисніть «Перевірити сигнали зараз».</p>`;
+const sigList = s => s.length ? `<ul class="sl">${s.map(x => `<li${x.review ? ` class="rev"` : ""}>${x.review ? `<div class="revn">Not counted in the score: ${esc(x.review)}</div>` : ""}<b>${esc(x.label)}</b> <span class="m">· ${esc(x.date)} · source: ${esc(x.src)}</span><br>${esc(x.text)}${x.why ? `<div class="why">${esc(x.why)}</div>` : ""}${safe(x.url) ? ` <a class="m" href="${esc(x.url)}" target="_blank" rel="noopener">open ↗</a>` : ""}</li>`).join("")}</ul>` : `<p class="none">No signals yet. Press “Check signals now”.</p>`;
 function closeCard() { $("#card").hidden = true; document.body.style.overflow = ""; cardName = ""; }
 
 /* ---------------- events ---------------- */
@@ -300,12 +300,12 @@ document.addEventListener("click", async e => {
   if (!t) { if (e.target.id === "card") closeCard(); return; }
   if (t.dataset.card !== undefined) { e.preventDefault(); openCard(t.dataset.card, t.dataset.site || ""); }
   else if (t.dataset.cardClutch !== undefined) { const r = clutchHits[+t.dataset.cardClutch]; openCard(r[Clutch.cols.name], r[Clutch.cols.site]); }
-  else if (t.dataset.pick !== undefined) { const i = +t.dataset.pick; t.checked ? picked.add(i) : picked.delete(i); $("#cl-prog").textContent = $("#cl-prog").textContent.replace(/Вибрано: \d+/, "Вибрано: " + picked.size); }
+  else if (t.dataset.pick !== undefined) { const i = +t.dataset.pick; t.checked ? picked.add(i) : picked.delete(i); $("#cl-prog").textContent = $("#cl-prog").textContent.replace(/Selected: \d+/, "Selected: " + picked.size); }
   else if (t.id === "card-close") closeCard();
-  else if (t.id === "card-check") { t.disabled = true; t.textContent = "Шукаю…"; const r = await window.SRcheck.checkOne(cardName, 180, {fda: true, ct: true, news: true});
+  else if (t.id === "card-check") { t.disabled = true; t.textContent = "Searching…"; const r = await window.SRcheck.checkOne(cardName, 180, {fda: true, ct: true, news: true});
     const merged = signalsFor(cardName).concat(r.signals.map(x => Object.assign({}, x, {label: x.label, src: x.src}))); const seen = new Set();
     const uniq = merged.filter(x => { const k = String(x.text).toLowerCase().slice(0, 60); if (seen.has(k)) return false; seen.add(k); return true; }).sort((a, b) => String(b.date).localeCompare(String(a.date)));
-    $("#card-sigs").innerHTML = sigList(uniq) + (r.errs.length ? `<p class="m bad">Недоступно: ${esc(r.errs.join("; "))}</p>` : ""); t.textContent = "Готово"; }
+    $("#card-sigs").innerHTML = sigList(uniq) + (r.errs.length ? `<p class="m bad">Unavailable: ${esc(r.errs.join("; "))}</p>` : ""); t.textContent = "Done"; }
   else if (t.id === "card-srv") window.open(window.SRcheck.serverLink([cardName]), "_blank", "noopener");
   else if (t.id === "card-deep") window.open(window.SRcheck.deepLink([cardName]), "_blank", "noopener");
   else if (t.id === "cl-unlock") Clutch.unlock($("#cl-pass").value.trim());
