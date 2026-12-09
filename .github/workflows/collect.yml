@@ -2,8 +2,11 @@ name: Collect signals and deploy
 
 on:
   schedule:
-    - cron: "17 */8 * * *"
+    - cron: "17 */4 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ["data/auto.json", "data/profiles.json", "data/universe.json"]
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true

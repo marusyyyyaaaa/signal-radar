@@ -4,7 +4,7 @@ on:
     inputs:
       crawl_seconds: { description: "Seconds for the website crawl", default: "4200" }
   schedule:
-    - cron: "23 3 1 * *"
+    - cron: "23 3 * * 1"
 permissions:
   contents: write
   actions: write
