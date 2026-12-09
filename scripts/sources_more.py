@@ -397,7 +397,7 @@ def wiki_banks(ctx):
 
 NEWS_KIND = [
     (r"\b(appoints?|names?|hires?|new (ceo|cto|cio|chief))\b", "leadership"),
-    (r"\b(acquir|merger|merge|takeover|to buy|buys)\w*", "ma"),
+    (r"\b(acquir|merger|merge|takeover|to buy)\w*", "ma"),
     (r"\b(core banking|platform|migrat|selects|goes live|moderni[sz])\w*", "platform"),
     (r"\b(fined?|penalt|sanction|enforcement|regulator)\w*", "warning"),
     (r"\b(launch|unveil|introduc)\w*", "product"),

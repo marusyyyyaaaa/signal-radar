@@ -401,7 +401,7 @@ GDELT_QUERIES = [
      "Свіжий раунд: платформа, дані, прискорення роадмапу"),
     ("healthtech", "HLT-1", "funding", '("medical device" OR medtech OR "digital health") ("Series A" OR "Series B") raises',
      "Свіжий раунд медтеху: embedded, companion app, FDA-кіберпакет"),
-    ("healthtech", "HLT-1", "regulation", '("FDA clearance" OR "CE mark" OR "De Novo") software device',
+    ("healthtech", "HLT-1", "regulation", '("software recall" OR "cybersecurity" OR "warning letter") "medical device"',
      "Новий допуск: масштаб, інтеграції, валідація"),
     ("healthtech", "HLT-3", "funding", '(biotech OR "drug discovery" OR "multi-omics") ("Series A" OR "Series B" OR seed) raises',
      "Раунд у life sciences: data platform, пайплайни, workflow automation"),
@@ -702,7 +702,8 @@ def main():
     except Exception as e:
         print("WARN universe:", e, file=sys.stderr)
     cutoff = (TODAY - dt.timedelta(days=KEEP_DAYS)).isoformat()
-    kept = [i for i in items.values() if i.get("date", "") >= cutoff]
+    import relevance
+    kept = [t for t in (relevance.tune(i) for i in items.values() if i.get("date", "") >= cutoff) if t]
     kept.sort(key=lambda i: (-i.get("score", 0), i.get("date", "")))
     store = {"updated": dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), "sources": status,
              "errors": log[-30:], "items": kept[:8000]}
