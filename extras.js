@@ -106,7 +106,7 @@ function peopleHtml(name, people, w) {
   if (!people || !people.length) return `<p class="m">No named people in these roles in open sources (SEC, Wikidata, Claude research). The searches below look for these roles at this company.</p>`;
   const kind = p => INTRO.test(p.role) && !/executive|officer|ceo|cto|president/i.test(p.role) ? "intro" : w.re.test(p.role) ? "fit" : "";
   const rank = {fit: 2, "": 1, intro: 0}, sorted = [...people].sort((a, b) => rank[kind(b)] - rank[kind(a)]);
-  return `<div class="ppl">${sorted.slice(0, 8).map(p => `<div class="pp ${kind(p)}"><b>${esc(p.name)}</b><span>${esc(p.role)}${kind(p) === "fit" ? " · the right contact for this signal" : kind(p) === "intro" ? " · board member: can introduce, not the main contact" : ""}</span>
+  return `<div class="ppl">${sorted.slice(0, 8).map(p => `<div class="pp ${kind(p)}"><b>${esc(p.name)}</b><span>${esc(p.role)}${p.why ? " · " + esc(p.why) : ""}${kind(p) === "fit" ? " · the right contact for this signal" : kind(p) === "intro" ? " · board member: can introduce, not the main contact" : ""}</span>
     <span class="m"><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.src)} ↗</a> · <a href="${window.SRli.people(p.name + " " + plainName(name))}" target="_blank" rel="noopener">LinkedIn ↗</a> · <a href="${window.SRli.snPeople(p.name + " " + plainName(name))}" target="_blank" rel="noopener">Sales Navigator ↗</a> · <a href="${gsearch(`site:linkedin.com/in "${p.name}" ${coVariants(name)}`)}" target="_blank" rel="noopener">Google ↗</a></span></div>`).join("")}</div>`;
 }
 function people(name, ppl) {

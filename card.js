@@ -241,7 +241,7 @@ async function gatherProfile(name, dom, top) {
   if (fda) { add("FDA registration address", fda.address, "openFDA"); add("FDA registration", fda.reg, "openFDA"); }
   if (lei) { add("Legal name", lei.legal, "GLEIF (LEI register)", lei.url); add("Legal address / HQ", lei.address, "GLEIF (LEI register)"); add("Entity status", lei.status === "ACTIVE" ? "active" : lei.status, "GLEIF (LEI register)"); }
   const people = [], seenP = new Set();
-  for (const l of [...window.SR.leads, ...((window.SRcheck || {}).research || [])]) if (sameCo(l.company, name) === "exact") for (const p of (l.people || [])) people.push(p);
+  for (const l of [...window.SR.leads, ...((window.SRcheck || {}).research || [])]) if (sameCo(l.company, name) === "exact") for (const p of (l.people || [])) if (p && p.name) people.push(Object.assign({}, p, {role: p.role || p.title || "", src: p.src || (l.source === "research" ? "Claude research" : "source"), why: p.why || ""}));
   if (wd && wd.people) people.push(...wd.people);
   const uniq = people.filter(p => { const k = norm(p.name); if (!k || seenP.has(k)) return false; seenP.add(k); return true; });
   return {fields, desc, logo, people: uniq, linkedin: spw.linkedin || ""};
