@@ -6,8 +6,8 @@
 <title>Signal Radar · CHI</title>
 <meta name="description" content="Buying-signal radar across FinTech & banking, HealthTech, Industrial and outstaffing partners. Updates automatically.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=18">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css?v=25">
 </head>
 <body id="top">
 <nav class="nav" aria-label="Sections"><div class="in"><a class="brand" href="#top"><i></i><span>Signal Radar</span></a><div class="links">
@@ -16,7 +16,7 @@
 <header class="band"><div class="wrap hero">
   <div>
     <div class="kick">Market signals</div>
-    <h1>Signal Radar</h1>
+    <h1>Signal <span>Radar</span></h1>
     <p class="lead lede">Companies with a buying window open right now: a software recall, a vulnerability, a funding round, a merger, a platform change, a won tender. The closer to the centre, the hotter.</p>
     <div class="cta"><a class="btn p" href="#tool">Check a company</a><a class="btn" href="#leads">Hot leads</a></div>
     <div class="kpis" id="kpis">
@@ -27,7 +27,7 @@
   </div>
   <div class="scene"><div class="radar" id="radar" aria-label="Signal radar by segment"><svg id="rsvg" viewBox="-310 -310 620 620" role="img"></svg><div class="tip" id="tip"></div></div></div>
 </div></header>
-<section class="band" style="padding-top:0"><div class="wrap">
+<section class="band"><div class="wrap">
   <div class="howto">
     <div class="step"><b>1</b><h3>See hot leads</h3><p>Every day the radar collects companies with a reason to talk. A score of 80+ means “reach out now”.</p></div>
     <div class="step"><b>2</b><h3>Check your companies</h3><p>Type a name or upload a CSV / Excel file to see every fresh signal, or “no new signals”.</p></div>
@@ -97,7 +97,7 @@
   </div>
 </div></section>
 
-<section class="band" id="leads" style="padding-top:0"><div class="wrap">
+<section class="band" id="leads"><div class="wrap">
   <h2>Leads by segment</h2><p class="sub">All companies with signals, by segment. Pick a segment, signal type or status; click a name to open the company card.</p>
   <div class="seg-tabs" id="tabs" role="group" aria-label="Segments"></div>
   <div class="ctl">
@@ -109,8 +109,8 @@
   </div>
 </div></section>
 
-<section class="band" style="padding-top:0"><div class="wrap">
-  <div class="legend"><span style="--d:#ff3b30">80+ hot: reach out now</span><span style="--d:#ff9f0a">60–79 warm: plan for this week</span><span style="--d:#c7c7cc">below 60: watch</span></div>
+<section class="band"><div class="wrap">
+  <div class="legend"><span style="--d:#e2566c">80+ hot: reach out now</span><span style="--d:#f0954a">60–79 warm: plan for this week</span><span style="--d:#cfc4c1">below 60: watch</span></div>
   <div class="m" id="cnt" aria-live="polite"></div>
   <div class="ledger" id="ledger"><div class="empty">Loading…</div></div>
   <button class="btn more" id="more" hidden>Show more</button>
@@ -157,10 +157,10 @@
 <script>
 {
 const SEGS={
- fintech:{n:"FinTech & banking",c:"var(--fin)",hex:"#007aff",a:0},
- healthtech:{n:"HealthTech",c:"var(--hlt)",hex:"#ff2d55",a:90},
- industrial:{n:"Industrial",c:"var(--ind)",hex:"#ff9500",a:180},
- partners:{n:"Partners / outstaffing",c:"var(--prt)",hex:"#af52de",a:270}};
+ fintech:{n:"FinTech & banking",c:"var(--fin)",hex:"#6c8fd9",a:0},
+ healthtech:{n:"HealthTech",c:"var(--hlt)",hex:"#e2789a",a:90},
+ industrial:{n:"Industrial",c:"var(--ind)",hex:"#ef9150",a:180},
+ partners:{n:"Partners / outstaffing",c:"var(--prt)",hex:"#a389d4",a:270}};
 const SIG={fda_recall:"FDA software recall",loan_growth:"Rapid loan growth",credit_risk:"Rising bad loans",recall:"Electronics recall (CPSC)",fda_pma:"Software change in a PMA device",cyber:"Cyber vulnerability",fda_510k:"New 510(k)",trial:"New clinical study",grant:"NIH SBIR grant",funding:"Round / new fund",platform:"Platform change",regulation:"Regulatory deadline",product:"Product launch",expansion:"Production expansion",tender_win:"Tender won",partner:"Partner growth",hiring:"Hiring",leadership:"Leadership change",ma:"M&A",none:"No new signals",layoffs:"Layoffs",market_entry:"New market entry",ipo:"IPO / listing",warning:"Regulator warning",breach:"Breach",outage:"Service outage",award:"Large contract",office:"New office / hub",ai_launch:"AI initiative launch",sunset:"Vendor platform sunset"};
 const ST={new:"New",qualified:"Qualified",contacted:"Contacted",meeting:"Meeting",skip:"Not a fit"};
 const ICP={
@@ -190,15 +190,15 @@ function hash(s){let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))|0;ret
 
 function radar(){
   const svg=$("#rsvg"),R=290;
-  let g=`<defs><radialGradient id="rg" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f2f2f5"/></radialGradient><linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#007aff" stop-opacity="0"/><stop offset="1" stop-color="#007aff" stop-opacity=".16"/></linearGradient><radialGradient id="pearl" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#f2f2f5"/><stop offset="1" stop-color="#c7c7cc"/></radialGradient><radialGradient id="sun" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#ff8a80"/><stop offset="1" stop-color="#ff3b30"/></radialGradient><filter id="glow" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="3"/></filter></defs>`;
-  g+=`<circle r="${R}" fill="url(#rg)" stroke="#d2d2d7" stroke-width="1"/>`;
+  let g=`<defs><radialGradient id="rg" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f7ecea"/></radialGradient><linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e98fa2" stop-opacity="0"/><stop offset="1" stop-color="#e98fa2" stop-opacity=".22"/></linearGradient><radialGradient id="pearl" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#f2f2f5"/><stop offset="1" stop-color="#e6d3cf"/></radialGradient><radialGradient id="sun" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#f7b28a"/><stop offset="1" stop-color="#e2566c"/></radialGradient><filter id="glow" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="3"/></filter></defs>`;
+  g+=`<circle r="${R}" fill="url(#rg)" stroke="rgba(255,255,255,.9)" stroke-width="1"/>`;
   for(const r of[72,145,218])g+=`<circle r="${r}" fill="none" stroke="rgba(120,80,60,.16)" stroke-dasharray="2 6"/>`;
   for(const[k,s]of Object.entries(SEGS)){
     const a=(s.a-90)*Math.PI/180,a2=s.a*Math.PI/180;
     g+=`<path d="M0 0 L${R*Math.cos(a)} ${R*Math.sin(a)} A${R} ${R} 0 0 1 ${R*Math.cos(a2)} ${R*Math.sin(a2)} Z" fill="${s.hex}" fill-opacity="${fSeg===k?.10:.035}"/>`;
     g+=`<line x1="0" y1="0" x2="${R*Math.cos(a)}" y2="${R*Math.sin(a)}" stroke="rgba(120,80,60,.14)"/>`;
     const m=(s.a-45)*Math.PI/180;
-    g+=`<text x="${(R+4)*Math.cos(m)}" y="${(R+4)*Math.sin(m)}" fill="${s.hex}" font-size="14" font-weight="600" font-family="-apple-system,Inter,sans-serif" text-anchor="${Math.cos(m)>0?"start":"end"}" dominant-baseline="middle">${esc(s.n.split(" ")[0])}</text>`;
+    g+=`<text x="${(R+4)*Math.cos(m)}" y="${(R+4)*Math.sin(m)}" fill="${s.hex}" font-size="14" font-weight="500" font-family="Poppins,-apple-system,sans-serif" text-anchor="${Math.cos(m)>0?"start":"end"}" dominant-baseline="middle">${esc(s.n.split(" ")[0])}</text>`;
   }
   g+=`<g class="sweep"><path d="M0 0 L${R} 0 A${R} ${R} 0 0 0 ${R*Math.cos(-.5)} ${R*Math.sin(-.5)} Z" fill="url(#sw)"/></g>`;
   const top=leads.filter(l=>!l.news).sort((a,b)=>b.score-a.score).slice(0,140);
@@ -207,7 +207,7 @@ function radar(){
     const h=hash(l.id),ang=(s.a-90+6+(h%78))*Math.PI/180,rad=Math.max(14,Math.min(R-12,18+(100-l.score)/100*(R-30)+((h>>7)%41-20)));
     const hot=l.score>=80;
     const cx=(rad*Math.cos(ang)).toFixed(1),cy=(rad*Math.sin(ang)).toFixed(1),dim=fSeg&&fSeg!==l.seg?.18:.95;
-    if(hot)g+=`<circle cx="${cx}" cy="${cy}" r="9" fill="#ff3b30" opacity="${dim*.35}" filter="url(#glow)"/>`;
+    if(hot)g+=`<circle cx="${cx}" cy="${cy}" r="9" fill="#e2566c" opacity="${dim*.35}" filter="url(#glow)"/>`;
     g+=`<circle class="blip" data-id="${esc(l.id)}" cx="${cx}" cy="${cy}" r="${hot?6:4.2}" fill="${hot?"url(#sun)":s.hex}" fill-opacity="${dim}" stroke="rgba(255,255,255,.85)" stroke-width="${hot?1.2:.8}"/>`;
   }
   g+=`<circle r="16" fill="url(#pearl)" stroke="#fff"/>`;
@@ -315,7 +315,7 @@ all();
 <script src="card.js?v=18"></script>
 <script src="extras.js?v=18"></script>
 <script src="export.js?v=19"></script>
-<script src="investors.js?v=5"></script>
+<script src="investors.js?v=7"></script>
 
 </body>
 </html>

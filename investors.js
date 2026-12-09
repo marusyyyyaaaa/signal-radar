@@ -53,11 +53,20 @@ async function open(pass, remember) {
   }
 }
 function locked(err) {
-  root.innerHTML = `<form id="inv-form" class="frm" autocomplete="off">
-      <input type="password" id="inv-pass" placeholder="Section password" aria-label="Section password" style="max-width:320px">
-      <button class="btn p" type="submit">Open</button>
-      <label class="chk" style="margin:0"><input type="checkbox" id="inv-rem" checked> Remember in this browser</label></form>
-    <p class="m" id="inv-msg">${esc(err || `In the base ${meta.total ? meta.total.toLocaleString("en-GB") + " investors" : "investors"}; updated ${esc(meta.built || "")}.`)}</p>`;
+  const n = meta.total ? meta.total.toLocaleString("en-GB") : "—";
+  root.innerHTML = `<div class="lockwrap">
+    <form id="inv-form" class="lockcard" autocomplete="off">
+      <div class="lt"><span>Signal Radar_</span><b>Investors</b></div>
+      <h3>Unlock</h3>
+      <div class="lockrow" style="margin-top:0"><label class="fieldp" style="flex:1"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#1d1b1b" stroke-width="1.6" stroke-linecap="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l8-8M16 7l2 2M14 9l2 2"/></svg></i><input type="password" id="inv-pass" placeholder="password" aria-label="Section password"></label><button class="go" type="submit" aria-label="Open">›</button></div>
+      <div class="lockrow"><label class="chk"><input type="checkbox" id="inv-rem" checked> Remember in this browser</label></div>
+      <p class="msg${err ? " err" : ""}" id="inv-msg">${esc(err || "Private section. Ask the team for the password.")}</p>
+    </form>
+    <div class="lockside" aria-hidden="true"><div class="strip"></div><div class="orb"></div>
+      <div class="big">${n}<span>funds</span></div>
+      <div class="tag">VC · PE · fund managers<br>US and EU</div>
+      <div class="meta">Updated ${esc(meta.built || "")}<br>SEC · ESMA · Wikidata</div></div>
+  </div>`;
 }
 function filtered() {
   const q = st.q.trim().toLowerCase();
