@@ -7,7 +7,7 @@
 <meta name="description" content="Buying-signal radar across FinTech & banking, HealthTech, Industrial and outstaffing partners. Updates automatically.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=25">
+<link rel="stylesheet" href="app.css?v=26">
 </head>
 <body id="top">
 <nav class="nav" aria-label="Sections"><div class="in"><a class="brand" href="#top"><i></i><span>Signal Radar</span></a><div class="links">
@@ -17,7 +17,7 @@
   <div>
     <div class="kick">Market signals</div>
     <h1>Signal <span>Radar</span></h1>
-    <p class="lead lede">Companies with a buying window open right now: a software recall, a vulnerability, a funding round, a merger, a platform change, a won tender. The closer to the centre, the hotter.</p>
+    <p class="lead lede">Companies with a buying window open right now: a software recall, a vulnerability, a funding round, a merger, a platform change, a won tender. Each lead shows why now and who to contact.</p>
     <div class="cta"><a class="btn p" href="#tool">Check a company</a><a class="btn" href="#leads">Hot leads</a></div>
     <div class="kpis" id="kpis">
       <div class="kpi"><b>—</b><span>signals in base</span></div><div class="kpi"><b>—</b><span>new in 7 days</span></div>
@@ -25,7 +25,16 @@
     </div>
     <div class="upd" id="upd">Loading data…</div>
   </div>
-  <div class="scene"><div class="radar" id="radar" aria-label="Signal radar by segment"><svg id="rsvg" viewBox="-310 -310 620 620" role="img"></svg><div class="tip" id="tip"></div></div></div>
+  <div class="scene"><div class="spot" id="spot" aria-label="Hot leads right now">
+    <div class="strip">
+      <div class="big"><span id="sp-n">—</span><span class="g">hot leads</span></div>
+      <div class="tick" aria-live="polite"><span class="m">Now on the radar</span><div id="sp-tick"></div></div>
+      <div class="segs" id="sp-segs"></div>
+    </div>
+    <div class="glow"></div><div class="orb"></div>
+    <div class="tag">Buying signals<br><span id="sp-upd">updated today</span></div>
+    <a class="spgo" href="#leads">Open leads<i>›</i></a>
+  </div></div>
 </div></header>
 <section class="band"><div class="wrap">
   <div class="howto">
@@ -188,30 +197,16 @@ $("#lib").innerHTML=Object.entries(LIB).map(([k,v])=>`<div class="col" style="--
 const daysAgo=d=>{const t=Date.parse(String(d).slice(0,10));return isNaN(t)?999:(Date.now()-t)/864e5};
 function hash(s){let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))|0;return Math.abs(h)}
 
+let tickT=null,tickI=0;
 function radar(){
-  const svg=$("#rsvg"),R=290;
-  let g=`<defs><radialGradient id="rg" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f7ecea"/></radialGradient><linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e98fa2" stop-opacity="0"/><stop offset="1" stop-color="#e98fa2" stop-opacity=".22"/></linearGradient><radialGradient id="pearl" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#f2f2f5"/><stop offset="1" stop-color="#e6d3cf"/></radialGradient><radialGradient id="sun" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#f7b28a"/><stop offset="1" stop-color="#e2566c"/></radialGradient><filter id="glow" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="3"/></filter></defs>`;
-  g+=`<circle r="${R}" fill="url(#rg)" stroke="rgba(255,255,255,.9)" stroke-width="1"/>`;
-  for(const r of[72,145,218])g+=`<circle r="${r}" fill="none" stroke="rgba(120,80,60,.16)" stroke-dasharray="2 6"/>`;
-  for(const[k,s]of Object.entries(SEGS)){
-    const a=(s.a-90)*Math.PI/180,a2=s.a*Math.PI/180;
-    g+=`<path d="M0 0 L${R*Math.cos(a)} ${R*Math.sin(a)} A${R} ${R} 0 0 1 ${R*Math.cos(a2)} ${R*Math.sin(a2)} Z" fill="${s.hex}" fill-opacity="${fSeg===k?.10:.035}"/>`;
-    g+=`<line x1="0" y1="0" x2="${R*Math.cos(a)}" y2="${R*Math.sin(a)}" stroke="rgba(120,80,60,.14)"/>`;
-    const m=(s.a-45)*Math.PI/180;
-    g+=`<text x="${(R+4)*Math.cos(m)}" y="${(R+4)*Math.sin(m)}" fill="${s.hex}" font-size="14" font-weight="500" font-family="Poppins,-apple-system,sans-serif" text-anchor="${Math.cos(m)>0?"start":"end"}" dominant-baseline="middle">${esc(s.n.split(" ")[0])}</text>`;
-  }
-  g+=`<g class="sweep"><path d="M0 0 L${R} 0 A${R} ${R} 0 0 0 ${R*Math.cos(-.5)} ${R*Math.sin(-.5)} Z" fill="url(#sw)"/></g>`;
-  const top=leads.filter(l=>!l.news).sort((a,b)=>b.score-a.score).slice(0,140);
-  for(const l of top){
-    const s=SEGS[l.seg];if(!s)continue;
-    const h=hash(l.id),ang=(s.a-90+6+(h%78))*Math.PI/180,rad=Math.max(14,Math.min(R-12,18+(100-l.score)/100*(R-30)+((h>>7)%41-20)));
-    const hot=l.score>=80;
-    const cx=(rad*Math.cos(ang)).toFixed(1),cy=(rad*Math.sin(ang)).toFixed(1),dim=fSeg&&fSeg!==l.seg?.18:.95;
-    if(hot)g+=`<circle cx="${cx}" cy="${cy}" r="9" fill="#e2566c" opacity="${dim*.35}" filter="url(#glow)"/>`;
-    g+=`<circle class="blip" data-id="${esc(l.id)}" cx="${cx}" cy="${cy}" r="${hot?6:4.2}" fill="${hot?"url(#sun)":s.hex}" fill-opacity="${dim}" stroke="rgba(255,255,255,.85)" stroke-width="${hot?1.2:.8}"/>`;
-  }
-  g+=`<circle r="16" fill="url(#pearl)" stroke="#fff"/>`;
-  svg.innerHTML=g;
+  const L=leads.filter(l=>!l.news),hot=L.filter(l=>l.score>=80).sort((a,b)=>b.score-a.score);
+  $("#sp-n").textContent=hot.length;
+  $("#sp-segs").innerHTML=Object.entries(SEGS).map(([k,v])=>{const n=L.filter(l=>l.seg===k).length,h=L.filter(l=>l.seg===k&&l.score>=80).length;
+    return `<button class="sg" data-seg="${k}" data-jump="1" aria-pressed="${fSeg===k}" style="--c:${v.c}"><i></i><span>${esc(v.n)}</span><b>${n}</b><em>${h} hot</em></button>`}).join("");
+  const pool=hot.slice(0,10);if(!pool.length){$("#sp-tick").textContent="No hot leads yet";return}
+  const show=()=>{const l=pool[tickI++%pool.length],el=$("#sp-tick");
+    el.innerHTML=`<div class="ti"><button class="lnk" data-card="${esc(l.company)}">${esc(l.company)}</button><span>${esc([SIG[l.signal]||l.signal,l.country].filter(Boolean).join(" · "))}</span><b style="--c:${(SEGS[l.seg]||{}).c||"var(--hot)"}">${l.score}</b></div>`};
+  show();clearInterval(tickT);tickT=setInterval(show,4200);
 }
 function kpis(){
   const L=leads.filter(l=>!l.news);
@@ -264,14 +259,14 @@ function sources(auto,cur){
   rows.push(`<tr><td>Claude research</td><td>Manual qualification, approach angles, news without an API</td><td class="num">${(cur.items||[]).length}</td><td class="num">—</td><td class="ok">${esc(cur.updated||"")}</td></tr>`);
   $("#srcs").innerHTML=rows.join("");
   window.__srcOk=Object.keys(s).length?`${ok}/${Object.keys(DESC).length}`:"—";
-  $("#upd").textContent=`Auto-collection: ${auto.updated||"not run yet"} · research: ${cur.updated||"—"}`;
+  $("#upd").textContent=`Auto-collection: ${auto.updated||"not run yet"} · research: ${cur.updated||"—"}`;{const u=$("#sp-upd");if(u)u.textContent="updated "+String(auto.updated||"").slice(0,10);}
 }
 function all(){radar();kpis();tabs();ledger();newsGrid()}
 window.SR={get leads(){return leads},SIG,SEGS,ICP,rerender:()=>ledger()};
 
 document.addEventListener("click",e=>{
   const t=e.target.closest("button,.blip");if(!t)return;
-  if(t.dataset.seg!==undefined){fSeg=t.dataset.seg;shown=60;all()}
+  if(t.dataset.seg!==undefined){fSeg=t.dataset.seg;shown=60;all();if(t.dataset.jump)document.getElementById("leads").scrollIntoView()}
   else if(t.dataset.mail){openMail=openMail===t.dataset.mail?"":t.dataset.mail;ledger()}
   else if(t.dataset.copy){const l=leads.find(x=>x.id===t.dataset.copy);navigator.clipboard.writeText(mail(l)).then(()=>t.textContent="Copied",()=>t.textContent="Failed")}
   else if(t.id==="more"){shown+=60;ledger()}
@@ -290,15 +285,7 @@ document.addEventListener("change",e=>{
   if(s){status[s.dataset.st]=s.value;saveSt()}else if(["sig","st","sort"].includes(e.target.id)){shown=60;ledger()}
 });
 $("#q").addEventListener("input",()=>{shown=60;ledger()});
-const tip=$("#tip");
-$("#rsvg").addEventListener("mousemove",e=>{
-  const b=e.target.closest(".blip");if(!b){tip.style.opacity=0;return}
-  const l=leads.find(x=>x.id===b.dataset.id);if(!l)return;
-  const r=$("#radar").getBoundingClientRect();
-  tip.textContent=`${l.company} · ${l.score} · ${SIG[l.signal]||l.signal}`;
-  tip.style.left=Math.min(e.clientX-r.left+12,r.width-200)+"px";tip.style.top=(e.clientY-r.top+12)+"px";tip.style.opacity=1;
-});
-$("#rsvg").addEventListener("mouseleave",()=>tip.style.opacity=0);
+
 
 Promise.all(["data/curated.json","data/auto.json"].map(u=>fetch(u+"?v="+Date.now()).then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]}))))
 .then(([cur,auto])=>{
