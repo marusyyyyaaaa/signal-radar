@@ -574,3 +574,14 @@ html[data-theme=dark]{background:linear-gradient(165deg,#1b1618 0%,#211a1c 45%,#
 
 [data-theme=dark] .thm{background:#f4ede9;color:#171314}
 html{transition:background-color .3s}
+
+/* access gate */
+html.gated body>*:not(#gate){filter:blur(14px);pointer-events:none;user-select:none}
+#gate{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:20px;background:rgba(240,225,220,.55)}
+[data-theme=dark] #gate{background:rgba(20,16,17,.6)}
+.gcard{width:min(440px,100%);border-radius:var(--r);padding:30px;background:linear-gradient(170deg,rgba(255,255,255,.85),rgba(240,222,218,.85));border:1px solid #fff;box-shadow:0 30px 80px rgba(110,60,50,.18)}
+[data-theme=dark] .gcard{background:linear-gradient(170deg,#2a2225,#211b1d);border-color:rgba(255,255,255,.08)}
+.gcard .lt{display:flex;justify-content:space-between;color:var(--mute);font-size:14px}.gcard .lt b{color:var(--ink);font-weight:500}
+.gcard h3{font-size:32px;font-weight:500;letter-spacing:-.04em;margin:60px 0 6px}
+.gcard .m{margin:0 0 18px}
+.gcard .msg{font-size:12px;color:var(--mute);margin:14px 0 0}.gcard .msg.err{color:var(--hot)}

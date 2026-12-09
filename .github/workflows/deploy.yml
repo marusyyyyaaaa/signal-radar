@@ -1,37 +1,54 @@
 name: Deploy site
 
+# Builds the site with all data encrypted (SITE_KEY) and publishes it to the
+# public showcase repository (vars.SITE_REPO, default <owner>/signal-radar-app),
+# whose GitHub Pages serves it. The data repository itself stays private.
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ["data/auto.json", "data/profiles.json", "data/universe.json", ".github/**", "scripts/**"]
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
-
-env:
-  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 
 concurrency:
-  group: pages-deploy
+  group: site-deploy
   cancel-in-progress: false
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy_try.outputs.page_url || steps.deploy.outputs.page_url }}
+    env:
+      SITE_REPO: ${{ vars.SITE_REPO || format('{0}/signal-radar-app', github.repository_owner) }}
     steps:
       - uses: actions/checkout@v5
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/setup-python@v6
         with:
-          path: .
-      - id: deploy_try
-        uses: actions/deploy-pages@v4
-        continue-on-error: true
-      - if: steps.deploy_try.outcome == 'failure'
-        run: sleep 90
-      - id: deploy
-        if: steps.deploy_try.outcome == 'failure'
-        uses: actions/deploy-pages@v4
+          python-version: "3.12"
+      - name: Check secrets
+        env:
+          HAS_KEY: ${{ secrets.SITE_KEY != '' }}
+          HAS_TOKEN: ${{ secrets.SITE_PUSH_TOKEN != '' }}
+        run: |
+          if [ "$HAS_KEY" != "true" ] || [ "$HAS_TOKEN" != "true" ]; then
+            echo "::error::Add repository secrets SITE_KEY and SITE_PUSH_TOKEN first"; exit 1
+          fi
+      - name: Build encrypted site
+        env:
+          SITE_KEY: ${{ secrets.SITE_KEY }}
+        run: |
+          pip install -q cryptography
+          python scripts/build_site.py _site
+      - name: Publish to showcase repository
+        env:
+          TOKEN: ${{ secrets.SITE_PUSH_TOKEN }}
+        run: |
+          cd _site
+          git init -q -b main
+          git config user.name "signal-radar-bot"
+          git config user.email "signal-radar-bot@users.noreply.github.com"
+          git add -A
+          git commit -qm "site $(date -u +'%Y-%m-%d %H:%M')"
+          git push -q --force "https://x-access-token:${TOKEN}@github.com/${SITE_REPO}.git" main
+          echo "Published to https://github.com/${SITE_REPO}"
