@@ -43,7 +43,7 @@ function fromCheck() {
 }
 
 /* ---------- company profile: the same data as the company card ---------- */
-const CACHE_KEY = "sr-prof-cache6";
+const CACHE_KEY = "sr-prof-cache7";
 let cache = {};
 try { cache = JSON.parse(localStorage.getItem(CACHE_KEY)) || {}; } catch (e) { cache = {}; }
 const saveCache = () => { try { localStorage.setItem(CACHE_KEY, JSON.stringify(cache)); } catch (e) { cache = {}; } };
