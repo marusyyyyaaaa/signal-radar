@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 06:58 Madrid",
+ "updated": "2026-12-10 06:57 Madrid",
  "items": [
   {
    "id": "cur:beta-bionics",
@@ -1064,7 +1064,24 @@
    "angle": "A Microsoft partner with new growth capital: demand is outpacing hiring. Outstaffed .NET/Azure/Power Platform engineers or white-label delivery",
    "score": 84,
    "url": "https://dealroom.co/news/177044-core-technology-systems-lands-12-3m-from-bgf/",
-   "source": "research"
+   "source": "research",
+   "hq": "London, United Kingdom",
+   "employees": "60+ (employees who benefited from the transaction, per BusinessCloud)",
+   "about": "Microsoft-focused managed and professional services provider covering Microsoft 365, Azure, security, licensing, automation, data and AI, combining advisory with blended delivery teams.",
+   "people": [
+    {
+     "name": "Conor Callanan",
+     "title": "CEO",
+     "url": "https://businesscloud.co.uk/news/bgf-invests-12-3m-in-microsoft-solutions-provider-core/",
+     "why": "Owns the growth plan funded by BGF, including new services and delivery capacity."
+    },
+    {
+     "name": "Ben Marnham",
+     "title": "Non-Executive Chairman",
+     "url": "https://pulse2.com/core-secures-12-3-million-bgf-investment-to-expand-microsoft-services/",
+     "why": "Newly appointed with BGF backing; shapes the buy-and-build and scaling strategy."
+    }
+   ]
   },
   {
    "id": "cur:aries-global",
@@ -1708,6 +1725,791 @@
    "url": "https://businesscloud.co.uk/news/razorblue-snaps-up-netprotocol-to-take-revenues-past-30m/",
    "source": "research",
    "about": "UK managed IT services provider"
+  },
+  {
+   "id": "cur:equity-bancshares",
+   "company": "Equity Bancshares (Equity Bank)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-01",
+   "detail": "Completed merger with Lincoln Bancorp (Lincoln Savings Bank, Reinbeck, Iowa) on December 1, 2026, adding 16 Iowa locations; approximately $9.1 billion in pro forma consolidated assets; Lincoln's core and digital banking systems are scheduled to convert in April 2027.",
+   "angle": "Core and digital-banking conversion of an acquired bank is scheduled for April 2027 and Equity is a serial acquirer (15 whole-bank acquisitions since its 2015 IPO): Core & Integration Modernisation Assessment now, to de-risk the conversion and build a repeatable integration playbook.",
+   "score": 88,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001227500/000119312526482888/d180805dex991.htm",
+   "source": "research",
+   "site": "https://www.equitybank.com",
+   "hq": "Wichita, Kansas, United States",
+   "employees": "",
+   "founded": "2002",
+   "about": "Wichita-based holding company of Equity Bank, a community bank operating in Arkansas, Iowa, Kansas, Missouri, Nebraska and Oklahoma.",
+   "people": [
+    {
+     "name": "David Pass",
+     "title": "EVP, Chief Information Officer",
+     "url": "https://www.equitybank.com/?p=885",
+     "why": "Owns the core and digital banking systems conversion scheduled for April 2027."
+    },
+    {
+     "name": "Brad Daniel",
+     "title": "SVP, Director of Merger Transitions",
+     "url": "https://www.equitybank.com/?p=885",
+     "why": "Runs merger transitions; directly responsible for the Lincoln Savings Bank integration."
+    },
+    {
+     "name": "Julie Huber",
+     "title": "EVP, Chief Operating Officer",
+     "url": "https://www.equitybank.com/?p=885",
+     "why": "Operations lead for the combined bank during integration."
+    },
+    {
+     "name": "Rick Sems",
+     "title": "President and CEO, Equity Bank",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001227500/000119312526482888/d180805dex991.htm",
+     "why": "Bank CEO named in the merger completion release; sponsor for integration spend."
+    }
+   ]
+  },
+  {
+   "id": "cur:colony-bankcorp",
+   "company": "Colony Bankcorp (Colony Bank)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-11-01",
+   "detail": "Completed merger with First Reliance Bancshares (First Reliance Bank) effective November 1, 2026, adding nine banking locations in South Carolina and creating a franchise with approximately $5 billion in assets; a systems conversion is planned for mid-2027.",
+   "angle": "Integration work continues ahead of a planned mid-2027 systems conversion across Georgia, South Carolina and Florida: Core & Integration Modernisation Assessment to plan data mapping, conversion testing and digital-channel alignment.",
+   "score": 84,
+   "url": "https://www.sec.gov/Archives/edgar/data/0000711669/000110465926120966/tm2628498d1_ex99-1.htm",
+   "source": "research",
+   "site": "https://colony.bank",
+   "hq": "Fitzgerald, Georgia, United States",
+   "employees": "",
+   "founded": "1975",
+   "about": "Southeast US community bank founded in Fitzgerald, Georgia, with locations across Georgia, North Florida and, after the First Reliance merger, South Carolina.",
+   "people": [
+    {
+     "name": "T. Heath Fountain",
+     "title": "Chief Executive Officer, Colony Bankcorp",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000711669/000110465926120966/tm2628498d1_ex99-1.htm",
+     "why": "CEO quoted on the merger; executive sponsor of the mid-2027 systems conversion."
+    },
+    {
+     "name": "Derek Shelnutt",
+     "title": "EVP & Chief Financial Officer",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000711669/000110465926120966/tm2628498d1_ex99-1.htm",
+     "why": "Named contact on the merger release; controls integration and conversion budget."
+    }
+   ]
+  },
+  {
+   "id": "cur:peoples-bancorp",
+   "company": "Peoples Bancorp (Peoples Bank)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-10-30",
+   "detail": "Completed merger with Citizens National Corporation (Citizens Bank of Kentucky, about $646 million in assets, 12 branches) on October 30, 2026; Peoples had $9.7 billion in total assets as of September 30, 2026 and will convert the Citizens branches after the close of business on April 19, 2027.",
+   "angle": "Branch conversion of Citizens Bank of Kentucky is set for April 19, 2027: Core & Integration Modernisation Assessment to check customer data migration, digital-banking onboarding and conversion readiness.",
+   "score": 80,
+   "url": "https://www.sec.gov/Archives/edgar/data/0000318300/000031830026000244/pressreleaseannouncementof.htm",
+   "source": "research",
+   "site": "https://www.peoplesbancorp.com",
+   "hq": "Marietta, Ohio, United States",
+   "employees": "",
+   "founded": "1902",
+   "about": "Community bank holding company headquartered in Marietta, Ohio since 1902, with 127 full-service branches in Ohio, West Virginia, Kentucky, Virginia, Washington D.C. and Maryland.",
+   "people": [
+    {
+     "name": "Tyler J. Wilcox",
+     "title": "President and Chief Executive Officer, Peoples Bancorp Inc.",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000318300/000031830026000244/pressreleaseannouncementof.htm",
+     "why": "CEO named in the merger completion release; sponsor of the April 2027 conversion."
+    }
+   ]
+  },
+  {
+   "id": "cur:alrayan-bank",
+   "company": "AlRayan Bank",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "country": "United Kingdom",
+   "size": "mid",
+   "signal": "platform",
+   "date": "2026-11-09",
+   "detail": "UK Islamic bank AlRayan Bank signed with Monument Technology to move from its legacy core to a cloud-hosted Banking-Platform-as-a-Service covering savings, current accounts, property finance and digital channels, to be introduced in phases; CEO called it the bank's most significant technology investment ever.",
+   "angle": "Phased migration off a legacy core is in detailed planning with no timeline disclosed: Core & Integration Modernisation Assessment (data migration, integrations, regulatory reporting) plus Compliance & Data Readiness Sprint for reporting integration.",
+   "score": 82,
+   "url": "https://ffnews.com/news/alrayan-bank-teams-up-with-monument-46f61576",
+   "source": "research",
+   "site": "https://www.alrayanbank.co.uk",
+   "hq": "",
+   "employees": "",
+   "founded": "",
+   "about": "The UK's longest-established and largest Islamic bank, serving retail and commercial customers with Sharia-compliant savings, current accounts and property finance; total assets topped £3 billion in November 2025 (FinTech Futures).",
+   "people": [
+    {
+     "name": "Giles Cunningham",
+     "title": "CEO, AlRayan Bank",
+     "url": "https://ffnews.com/news/alrayan-bank-teams-up-with-monument-46f61576",
+     "why": "Quoted sponsor of the core platform migration."
+    }
+   ]
+  },
+  {
+   "id": "cur:quirin-privatbank",
+   "company": "Quirin Privatbank",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "country": "Germany",
+   "size": "mid",
+   "signal": "platform",
+   "date": "2026-10-23",
+   "detail": "Selected Tuum's cloud-native core banking platform (Accounts, Deposits, Payments and Loans modules), with the migration timed to the launch of the state-subsidised Altersvorsorgedepot on January 1, 2027; the bank has €11.1 billion assets under management and 118,000 clients.",
+   "angle": "Core migration and integration with other platforms is running against a fixed January 1, 2027 product launch: Core & Integration Modernisation Assessment for integration and migration risk, or extra engineering capacity for the wider technology rebuild.",
+   "score": 78,
+   "url": "https://ffnews.com/news/quirin-privatbank-selects-tuum-to-build-germany-s-most-modern-private-bank-9a14e76d",
+   "source": "research",
+   "site": "https://www.quirinprivatbank.de",
+   "hq": "Berlin, Germany",
+   "employees": "297",
+   "founded": "1998",
+   "about": "Berlin-based private bank (fee-based advice and wealth management) aiming to become Germany's most modern private bank.",
+   "people": [
+    {
+     "name": "Sebastian Böttner",
+     "title": "CIO, Quirin Privatbank",
+     "url": "https://ffnews.com/news/quirin-privatbank-selects-tuum-to-build-germany-s-most-modern-private-bank-9a14e76d",
+     "why": "CIO quoted on the Tuum core migration; owns integration with the bank's other platforms."
+    },
+    {
+     "name": "Karl Schmidt",
+     "title": "Chief Executive Officer",
+     "url": "https://stockanalysis.com/quote/fra/QB7/company",
+     "why": "CEO and budget owner for the technology rebuild."
+    }
+   ]
+  },
+  {
+   "id": "cur:sme-bank",
+   "company": "SME Bank",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "country": "Lithuania",
+   "size": "startup",
+   "signal": "platform",
+   "date": "2026-11-19",
+   "detail": "Lithuanian SME-focused bank went live on SaaScada's cloud-native core with current accounts, payments, debit cards and savings, supporting expansion beyond the Baltics with the Netherlands as first target; in 2025 its loan portfolio nearly doubled to €148m and deposits rose from €170m to €428m.",
+   "angle": "New core plus fast loan growth and a Netherlands market entry: Lending & Credit Workflow Review for SME credit processes at scale, or Compliance & Data Readiness Sprint for multi-territory data and reporting.",
+   "score": 68,
+   "url": "https://ffnews.com/news/lithuanian-sme-bank-modernises-its-core-ahead-of-european-expansion-36855f69",
+   "source": "research",
+   "site": "",
+   "hq": "Vilnius, Lithuania",
+   "employees": "",
+   "founded": "",
+   "about": "Vilnius-based business-focused challenger bank serving small and medium-sized enterprises.",
+   "people": [
+    {
+     "name": "Lukas Baškys",
+     "title": "CEO, SME Bank",
+     "url": "https://ffnews.com/news/lithuanian-sme-bank-modernises-its-core-ahead-of-european-expansion-36855f69",
+     "why": "CEO quoted on the core migration and European growth strategy."
+    }
+   ]
+  },
+  {
+   "id": "cur:isabella-bank",
+   "company": "Isabella Bank Corporation",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-11-02",
+   "detail": "Completed merger with Grand River Commerce (Grand River Bank) on November 2, 2026, extending into Kent County and the Grand Rapids market; combined company has approximately $2.7 billion in total assets and $2.0 billion in loans.",
+   "angle": "Integration of Grand River's operations into Isabella is ahead (no conversion date disclosed): Core & Integration Modernisation Assessment for the systems integration, or Lending & Credit Workflow Review for a combined $2.0 billion loan book.",
+   "score": 66,
+   "url": "https://finviz.com/news/413569/isabella-bank-corporation-announces-completion-of-merger-with-grand-river-commerce-inc-and-the-results-of-merger-consideration-elections",
+   "source": "research",
+   "site": "https://www.isabellabank.com",
+   "hq": "Mt Pleasant, Michigan, United States",
+   "employees": "",
+   "founded": "",
+   "about": "Michigan state-chartered community bank headquartered in Mt Pleasant, with 33 locations across nine Michigan counties before the merger.",
+   "people": [
+    {
+     "name": "Jerome E. Schwind",
+     "title": "President and Chief Executive Officer, Isabella Bank Corporation",
+     "url": "https://finviz.com/news/413569/isabella-bank-corporation-announces-completion-of-merger-with-grand-river-commerce-inc-and-the-results-of-merger-consideration-elections",
+     "why": "CEO of a small bank; decision-maker for integration spend."
+    },
+    {
+     "name": "Jerry Ritzert",
+     "title": "Chief Financial Officer, Isabella Bank Corporation",
+     "url": "https://finviz.com/news/413569/isabella-bank-corporation-announces-completion-of-merger-with-grand-river-commerce-inc-and-the-results-of-merger-consideration-elections",
+     "why": "Named in the completion release; owns integration budget."
+    }
+   ]
+  },
+  {
+   "id": "cur:model-ml",
+   "company": "Model ML",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "country": "United Kingdom",
+   "size": "mid",
+   "signal": "funding",
+   "date": "2026-11-18",
+   "detail": "London-based Model ML raised a $250 million Series B at a $1.5 billion valuation, co-led by General Atlantic and QED Investors, bringing total funding to $350 million.",
+   "angle": "Funds are earmarked to expand research and engineering in London and New York and support larger customer deployments at banks and asset managers; offer dedicated engineering capacity (data platform, integrations, .NET/Java) to speed up enterprise rollouts.",
+   "score": 78,
+   "url": "https://citybiz.co/article/935286/model-ml-raises-250m-to-automate-banking-work-with-ai-agents",
+   "source": "research",
+   "site": "",
+   "hq": "London, United Kingdom",
+   "employees": "260+ (LinkedIn, per FinTech Futures)",
+   "founded": "",
+   "about": "AI agents that automate financial research, document analysis and report and presentation preparation for banks, asset managers and investment firms.",
+   "profileSources": [
+    "https://www.fintechfutures.com/venture-capital-funding/model-ml-250m-series-b-funding-round-1-5bn-valuation"
+   ],
+   "people": [
+    {
+     "name": "Chaz Englander",
+     "title": "CEO and co-founder",
+     "url": "https://citybiz.co/article/935286/model-ml-raises-250m-to-automate-banking-work-with-ai-agents",
+     "why": "Owns the post-round hiring and engineering expansion plan."
+    },
+    {
+     "name": "Arnie Englander",
+     "title": "Co-founder",
+     "url": "https://citybiz.co/article/935286/model-ml-raises-250m-to-automate-banking-work-with-ai-agents",
+     "why": "Co-founder involved in scaling the product and deployments."
+    }
+   ]
+  },
+  {
+   "id": "cur:shackleton-advisers",
+   "company": "Shackleton Advisers",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "country": "United Kingdom",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-01",
+   "detail": "Shackleton completed the acquisition of Aberdein Considine Wealth (AC Wealth) after FCA approval, adding £800m in assets and taking its Scottish business above £1.3bn.",
+   "angle": "AC Wealth will be rebranded to Shackleton and its clients moved onto Shackleton's in-house investment capability and platform over time; a Wealth Platform Health Check can de-risk the client and data migration in this and the next acquisitions.",
+   "score": 74,
+   "url": "https://www.scottishfinancialnews.com/articles/shackleton-completes-acquisition-of-ac-wealth",
+   "source": "research",
+   "site": "",
+   "hq": "United Kingdom",
+   "employees": "",
+   "founded": "",
+   "about": "UK financial planning and wealth management group growing by acquisition, with Scottish offices in Aberdeen, Perth, Stirling, Glasgow and Edinburgh.",
+   "profileSources": [
+    "https://www.scottishfinancialnews.com/articles/shackleton-completes-acquisition-of-ac-wealth",
+    "https://www.wealthbriefing.com/html/article.php/deals-of-the-day%3A-the-latest-in-wealth-management-m%26a--waystone%2C-shackleton%2C-liontrust"
+   ],
+   "people": [
+    {
+     "name": "Paul Feeney",
+     "title": "Chief Executive, Shackleton",
+     "url": "https://www.scottishfinancialnews.com/articles/shackleton-completes-acquisition-of-ac-wealth",
+     "why": "Sponsors the acquisition programme and the platform integration of acquired firms."
+    },
+    {
+     "name": "Jennifer Paice",
+     "title": "Chief Executive, AC Wealth",
+     "url": "https://www.scottishfinancialnews.com/articles/shackleton-completes-acquisition-of-ac-wealth",
+     "why": "Leads the acquired business through rebranding and migration onto Shackleton's platform."
+    }
+   ]
+  },
+  {
+   "id": "cur:stirlingshire-investments",
+   "company": "Stirlingshire Investments",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "leadership",
+   "date": "2026-11-25",
+   "detail": "New York wealth firm Stirlingshire Investments appointed Daniel Gicklhorn, former chief platform officer at Apex Fintech Solutions, as Chief Technology Officer.",
+   "angle": "The new CTO will lead architecture and engineering for the AI-native Stirling ONE advisor platform (onboarding, portfolio management, trading, compliance, reporting); a new tech leader's first 90 days suit a Wealth Platform Health Check plus extra engineering capacity.",
+   "score": 72,
+   "url": "https://www.citybiz.co/?p=938797",
+   "source": "research",
+   "site": "",
+   "hq": "New York, United States",
+   "employees": "",
+   "founded": "",
+   "about": "Wealth management firm serving independent financial advisors with technology, infrastructure and operations under a 100% payout, zero platform expense model; runs the Stirling ONE platform.",
+   "profileSources": [
+    "https://www.citybiz.co/?p=938797"
+   ],
+   "people": [
+    {
+     "name": "Daniel Gicklhorn",
+     "title": "Chief Technology Officer",
+     "url": "https://www.citybiz.co/?p=938797",
+     "why": "Newly appointed to lead technology strategy, architecture and engineering for Stirling ONE."
+    }
+   ]
+  },
+  {
+   "id": "cur:allocare",
+   "company": "Allocare",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "country": "Switzerland",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-11-03",
+   "detail": "Shareholders of Allocare Holding AG sold 100% of the Swiss wealthtech to Volaris Group (Constellation Software); deal closed 1 October 2026 and was announced 3 November 2026.",
+   "angle": "A new owner typically reviews the product roadmap and cost base; Allocare's portfolio management, compliance and reporting software (Allocare AMS, Allocare WEB, cloud) is a fit for a platform modernisation review or a dedicated .NET/web engineering team.",
+   "score": 62,
+   "url": "https://www.pwc.ch/en/services/deals/deal-alert/sale-of-allocare-to-volaris-group.html",
+   "source": "research",
+   "site": "",
+   "hq": "Altishofen (Lucerne), Switzerland; office in Zurich",
+   "employees": "",
+   "founded": "2001",
+   "about": "Swiss provider of portfolio management, compliance and client and regulatory reporting software, plus data services, for banks, wealth and asset managers, family offices and pension funds in more than 10 countries.",
+   "profileSources": [
+    "https://www.pwc.ch/en/services/deals/deal-alert/sale-of-allocare-to-volaris-group.html",
+    "https://dealroom.co/news/172200-canadas-volaris-buys-swiss-wealthtech-firm-allocare/"
+   ],
+   "people": [
+    {
+     "name": "David Popp",
+     "title": "Chief Executive Officer",
+     "url": "https://dealroom.co/news/172200-canadas-volaris-buys-swiss-wealthtech-firm-allocare/",
+     "why": "Leads the company through the ownership change and roadmap decisions."
+    }
+   ]
+  },
+  {
+   "id": "cur:schroders-wealth-management",
+   "company": "Schroders Wealth Management",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "country": "United Kingdom",
+   "size": "enterprise",
+   "signal": "platform",
+   "date": "2026-11-17",
+   "detail": "Schroders Wealth Management appointed Backbase in a multi-year deal to put advisers and clients of its international wealth business and Cazenove Capital on one platform; new client app and adviser workspace planned to go live in 2027.",
+   "angle": "A 2027 go-live on Backbase running on SWM's own infrastructure means heavy integration with portfolio, custody and CRM systems; offer a Wealth Platform Health Check of the integration and data layer or a delivery team alongside the vendor.",
+   "score": 55,
+   "url": "https://www.backbase.com/press/backbase-appointed-by-schroders-wealth-management-to-unify-advisers-and-clients-on-one-platform",
+   "source": "research",
+   "site": "https://www.schroders.com",
+   "hq": "United Kingdom",
+   "employees": "",
+   "founded": "",
+   "about": "Wealth management arm of Schroders, including Cazenove Capital, operating in the UK and Channel Islands and internationally.",
+   "profileSources": [
+    "https://www.backbase.com/press/backbase-appointed-by-schroders-wealth-management-to-unify-advisers-and-clients-on-one-platform"
+   ],
+   "people": [
+    {
+     "name": "Andreas Piepke",
+     "title": "Global Chief Operating Officer, Schroders Wealth Management",
+     "url": "https://www.backbase.com/press/backbase-appointed-by-schroders-wealth-management-to-unify-advisers-and-clients-on-one-platform",
+     "why": "Named executive sponsor of the Backbase client and adviser platform programme."
+    }
+   ]
+  },
+  {
+   "id": "cur:adder-technology",
+   "company": "Adder Technology",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "country": "United Kingdom",
+   "size": "mid",
+   "signal": "leadership",
+   "date": "2026-11-24",
+   "detail": "Adder Technology appointed Nick Singh as Chief Technology Officer (24 November 2026), following Neil Hillier becoming CEO on 1 July 2026 under the new employee-owned structure.",
+   "angle": "A new CTO and a new CEO within five months at an IP KVM and connectivity hardware maker. The new CTO says his first priority is learning Adder's people, technology and customers, so now is a good time to offer an Embedded & Cyber Resilience Act review (2-3 weeks) of the KVM firmware and IP products, or 1-2 embedded specialists to speed up the roadmap.",
+   "score": 74,
+   "url": "https://www.mynewsdesk.com/uk/adder-technology/pressreleases/adder-appoints-nick-singh-as-new-chief-technology-officer-3481366",
+   "source": "research",
+   "site": "",
+   "hq": "Bar Hill, Cambridge, United Kingdom",
+   "employees": "250 (2021, Wikipedia)",
+   "founded": "1984",
+   "about": "Maker of KVM switches, extenders, IP KVM and matrix switching, and out-of-band management products, sold in more than 60 countries. Majority-owned by an Employee Ownership Trust. Offices in the US, UK, Germany, the Netherlands and Singapore.",
+   "profileSources": [
+    "https://en.wikipedia.org/wiki/Adder_Technology",
+    "https://www.mynewsdesk.com/uk/adder-technology/pressreleases/neil-hillier-appointed-ceo-to-lead-next-chapter-at-adder-3456604"
+   ],
+   "people": [
+    {
+     "name": "Nick Singh",
+     "title": "Chief Technology Officer",
+     "url": "https://www.mynewsdesk.com/uk/adder-technology/pressreleases/adder-appoints-nick-singh-as-new-chief-technology-officer-3481366",
+     "why": "New CTO who owns product development across hardware and software and is setting his priorities now."
+    },
+    {
+     "name": "Neil Hillier",
+     "title": "Chief Executive Officer",
+     "url": "https://www.mynewsdesk.com/uk/adder-technology/pressreleases/neil-hillier-appointed-ceo-to-lead-next-chapter-at-adder-3456604",
+     "why": "CEO since 1 July 2026 with an engineering background; signs off on outside engineering capacity."
+    }
+   ]
+  },
+  {
+   "id": "cur:brightai",
+   "company": "BrightAI",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "country": "United States",
+   "size": "startup",
+   "signal": "funding",
+   "date": "2026-11-18",
+   "detail": "BrightAI raised $97 million led by Smith Point Capital, with GE Vernova investing, bringing total funding to $184 million (18 November 2026).",
+   "angle": "Fresh capital to scale edge AI sensors that attach to poles, pipelines, compressors and tanks, plus inspection robots and drones, with new offices in Europe and Asia. Fits 1-2 embedded specialists (sensor firmware, OTA, secure boot) and an Embedded & Cyber Resilience Act review ahead of selling devices in the EU.",
+   "score": 78,
+   "url": "https://www.01net.it/brightai-announces-97-million-investment-to-scale-physical-ai-across-the-worlds-essential-services/",
+   "source": "research",
+   "site": "",
+   "hq": "Palo Alto, California, United States",
+   "employees": "",
+   "founded": "",
+   "about": "Physical AI platform (Stateful) combining edge AI sensors for infrastructure assets, autonomous inspection robots and drones, and wearable copilots for field technicians. Deployed at more than 50,000 sites; customers include GE Vernova, Diamondback Energy and Kodiak Gas Services.",
+   "profileSources": [
+    "https://thenextweb.com/news/brightai-97m-physical-ai-infrastructure-ge-vernova",
+    "https://www.01net.it/brightai-announces-97-million-investment-to-scale-physical-ai-across-the-worlds-essential-services/"
+   ],
+   "people": [
+    {
+     "name": "Alex Hawkinson",
+     "title": "Founder and CEO",
+     "url": "https://www.01net.it/brightai-announces-97-million-investment-to-scale-physical-ai-across-the-worlds-essential-services/",
+     "why": "Founder-CEO driving the post-round scale-up and international expansion."
+    }
+   ]
+  },
+  {
+   "id": "cur:engineered-arts",
+   "company": "Engineered Arts",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "country": "United Kingdom",
+   "size": "startup",
+   "signal": "funding",
+   "date": "2026-11-20",
+   "detail": "SEC Form D filings filed on 20 November 2026 show Engineered Arts Holding Company sold $12,000,000 of a $15,000,000 debt offering (first sale 9 November 2026), after a $14.5M debt offering earlier in 2026, totalling $26.5M.",
+   "angle": "New debt capital at the maker of the Ameca humanoid robot, which is also hiring for quality and NPI manufacturing roles. Fits 1-2 embedded specialists for robot control firmware and its Tritium software stack, or an Embedded & Cyber Resilience Act review for connected robots sold in the EU.",
+   "score": 66,
+   "url": "https://dealroom.co/news/174885-ameca-maker-engineered-arts-raised-26-5m-in-debt-filings-show/",
+   "source": "research",
+   "site": "https://engineeredarts.co.uk",
+   "hq": "Falmouth, Cornwall, United Kingdom",
+   "employees": "",
+   "founded": "2004",
+   "about": "Designs and builds humanoid entertainment and social robots (Ameca, RoboThespian, Mesmer) and the Tritium robot operating system.",
+   "profileSources": [
+    "https://en.wikipedia.org/wiki/Engineered_Arts",
+    "https://vcbeast.com/deals/engineered-arts-holding-form-d-2026-11-09"
+   ],
+   "people": [
+    {
+     "name": "Will Jackson",
+     "title": "Founder",
+     "url": "https://en.wikipedia.org/wiki/Engineered_Arts",
+     "why": "Founder of the company; the right entry point for a startup-stage engineering capacity conversation."
+    }
+   ]
+  },
+  {
+   "id": "cur:posital",
+   "company": "POSITAL (FRABA Group)",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "country": "Germany",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-11-19",
+   "detail": "POSITAL acquired RESATRON GmbH, a German maker of heavy-duty rotary encoders for steel production; full integration into POSITAL B.V. is expected to be completed in 2027.",
+   "angle": "A sensor portfolio integration running through 2027: encoder product lines and their firmware and interfaces need aligning. Fits 1-2 embedded specialists for encoder firmware and fieldbus interfaces, or an Embedded & Cyber Resilience Act review of the combined connected sensor range.",
+   "score": 62,
+   "url": "https://www.computer-automation.de/sensor-technology/heavy-duty-encoder-posital-acquires-resatron.htm",
+   "source": "research",
+   "site": "",
+   "hq": "",
+   "employees": "",
+   "founded": "",
+   "about": "Maker of industrial position and motion sensors (rotary encoders, inclinometers, linear sensors); a member of the FRABA Group.",
+   "profileSources": [
+    "https://dealroom.co/news/177779-posital-buys-heavy-duty-encoder-maker-resatron-to-widen-sensor-range/",
+    "https://www.computer-automation.de/sensor-technology/heavy-duty-encoder-posital-acquires-resatron.htm"
+   ],
+   "people": []
+  },
+  {
+   "id": "cur:wago",
+   "company": "WAGO",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "country": "Germany",
+   "size": "enterprise",
+   "signal": "cyber",
+   "date": "2026-12-01",
+   "detail": "CISA advisory ICSA-26-335-01 (1 December 2026) covers two high-severity flaws (CVE-2026-80466 command injection, CVE-2026-88850 missing authorization for PROFIBUS configuration) in WAGO OS Linux below 4.10.0 (FW32) on CC100, Edge Controller, PFC100 G2, PFC200 G2, TP600 and WP400. The fix is firmware 4.10.0 or higher.",
+   "angle": "A public vulnerability in embedded Linux controller firmware, coordinated via CERT@VDE, while EU Cyber Resilience Act reporting obligations apply. Fits an Embedded & Cyber Resilience Act review (2-3 weeks) of the controller firmware, web-based management and update process, or embedded Linux specialists for patching.",
+   "score": 48,
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+   "source": "research",
+   "site": "",
+   "hq": "Germany",
+   "employees": "",
+   "founded": "",
+   "about": "German maker of electrical interconnection and automation technology, including PLC controllers (PFC100/PFC200, CC100), edge controllers and HMI panels running WAGO OS Linux.",
+   "profileSources": [
+    "https://www.defconlevel.com/alert/2026-12-01-cisa-wago-os-linux-icsa-26-335-01",
+    "https://securityboulevard.com/2026/12/daily-ot-security-news-december-07-2026/"
+   ],
+   "people": []
+  },
+  {
+   "id": "cur:symbotic",
+   "company": "Symbotic",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "country": "United States",
+   "size": "enterprise",
+   "signal": "leadership",
+   "date": "2026-12-03",
+   "detail": "Symbotic named Teddy Ort, formerly SVP of Robotics Software & A.I., as Chief Technology Officer; former CTO James Kuffner becomes a Symbotic Fellow (3 December 2026).",
+   "angle": "A new CTO who built the unified Bot and System software organization for the autonomous robot fleet. Fits 1-2 embedded or robotics software specialists to add capacity while he sets the technology agenda; a large enterprise, so treat this as a longer-cycle account.",
+   "score": 40,
+   "url": "https://finviz.com/news/429974/symbotic-names-teddy-ort-as-chief-technology-officer",
+   "source": "research",
+   "site": "https://www.symbotic.com",
+   "hq": "Wilmington, Massachusetts, United States",
+   "employees": "",
+   "founded": "",
+   "about": "AI-powered robotics and warehouse automation systems using autonomous robot fleets (Nasdaq: SYM).",
+   "profileSources": [
+    "https://finviz.com/news/429974/symbotic-names-teddy-ort-as-chief-technology-officer"
+   ],
+   "people": [
+    {
+     "name": "Teddy Ort",
+     "title": "Chief Technology Officer",
+     "url": "https://finviz.com/news/429974/symbotic-names-teddy-ort-as-chief-technology-officer",
+     "why": "New CTO who leads robotics, perception and embedded AI software for the robot fleet."
+    }
+   ]
+  },
+  {
+   "id": "cur:navisalma",
+   "company": "Navisalma",
+   "seg": "partners",
+   "icp": "PRT",
+   "country": "Sweden",
+   "size": "startup",
+   "signal": "funding",
+   "date": "2026-12-04",
+   "detail": "Stockholm VC firm Navisalma, launched by Einride's founders, raised over €25m for its first fund (initial target €40m) to back European deep tech startups and opened the House of Navisalma founders' house.",
+   "angle": "A newly funded deep tech investor with a founders' house will be placing seed bets in hardware and robotics startups that often lack in-house engineering; offer CHI as an embedded, software and AI delivery partner for the portfolio (dedicated teams on demand).",
+   "score": 66,
+   "url": "https://tech.eu/2026/12/04/einride-founders-launch-stockholm-founders-house-raise-over-eur25m-for-new-fund/",
+   "source": "research",
+   "site": "https://www.navisalma.com",
+   "hq": "Stockholm, Sweden",
+   "employees": "",
+   "founded": "2026",
+   "about": "Swedish venture firm launched in August 2026 by Einride co-founders to back European deep tech startups; runs the House of Navisalma founders' house in central Stockholm.",
+   "profileSources": [
+    "https://tech.eu/2026/12/04/einride-founders-launch-stockholm-founders-house-raise-over-eur25m-for-new-fund/",
+    "https://dealroom.co/news/179514-einride-founders-open-stockholm-house-of-geeks-raise-25m-for-navisalma/"
+   ],
+   "people": [
+    {
+     "name": "Robert Falck",
+     "title": "CEO, Navisalma (Einride co-founder)",
+     "url": "https://tech.eu/2026/12/04/einride-founders-launch-stockholm-founders-house-raise-over-eur25m-for-new-fund/",
+     "why": "Leads the fund and the founders' house; decides on portfolio support partners."
+    },
+    {
+     "name": "Linnéa Kornehed Falck",
+     "title": "Co-founder, Navisalma (Einride co-founder)",
+     "url": "https://tech.eu/2026/12/04/einride-founders-launch-stockholm-founders-house-raise-over-eur25m-for-new-fund/",
+     "why": "Co-founder shaping the founder network and the services offered to portfolio companies."
+    }
+   ]
+  },
+  {
+   "id": "cur:iridium-container-solutions",
+   "company": "Iridium / Container Solutions",
+   "seg": "partners",
+   "icp": "PRT",
+   "country": "United Kingdom",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-11-03",
+   "detail": "Leeds-based Iridium combined with London-based Container Solutions, backed by Growth Capital Partners, creating a technology consultancy of more than 100 people focused on financial services migrations and cloud-native platforms.",
+   "angle": "A newly merged, PE-backed 100-person consultancy selling high-risk banking, cards and payments migrations plus platform engineering will need flexible engineering and QA capacity to deliver while it integrates; pitch CHI outstaff engineers or a white-label team for cloud, data and testing work.",
+   "score": 74,
+   "url": "https://www.squirepattonboggs.com/news/firm-advises-on-combination-of-iridium-and-container-solutions/",
+   "source": "research",
+   "site": "",
+   "hq": "Leeds and London, United Kingdom (Iridium also in Budapest)",
+   "employees": "100+ combined (Iridium 80+)",
+   "founded": "2018 (Iridium)",
+   "about": "Iridium specialises in complex technology migrations for financial services (cards, payments, core banking platforms), software engineering, cloud and data, QA and cyber; Container Solutions is a cloud-native platform engineering consultancy.",
+   "profileSources": [
+    "https://www.squirepattonboggs.com/news/firm-advises-on-combination-of-iridium-and-container-solutions/",
+    "https://www.thebusinessdesk.com/yorkshire/news/2162792-technology-and-professional-services-firms-join-forces/"
+   ],
+   "people": [
+    {
+     "name": "James O'Donovan",
+     "title": "CEO, Container Solutions; will lead the combined business",
+     "url": "https://www.squirepattonboggs.com/news/firm-advises-on-combination-of-iridium-and-container-solutions/",
+     "why": "Leads the merged firm and owns delivery capacity during integration."
+    },
+    {
+     "name": "Sinclair Elliott",
+     "title": "Chief Commercial Officer (Iridium co-founder)",
+     "url": "https://www.squirepattonboggs.com/news/firm-advises-on-combination-of-iridium-and-container-solutions/",
+     "why": "Commercial lead who can bring in white-label or partner capacity for client programmes."
+    }
+   ]
+  },
+  {
+   "id": "cur:mygo-consulting",
+   "company": "Mygo Consulting",
+   "seg": "partners",
+   "icp": "PRT",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-11-09",
+   "detail": "SAP consulting firm Mygo Consulting acquired Milwaukee-based SAP managed services and cloud hosting provider Approyo, effective November 1, 2026, to expand its enterprise cloud and S/4HANA migration capabilities.",
+   "angle": "After adding Approyo's managed services and hosting, Mygo is scaling cloud and S/4HANA migration work; CHI can supply outstaff developers or a dedicated team for integrations, data and custom extensions around those migrations.",
+   "score": 64,
+   "url": "https://www.citybiz.co/?p=931282",
+   "source": "research",
+   "site": "https://www.mygoconsulting.com/",
+   "hq": "Greater Chicago area, United States",
+   "employees": "500+",
+   "founded": "",
+   "about": "Global SAP consulting and technology firm with delivery operations in India, Canada, Mexico, Germany and the Middle East.",
+   "profileSources": [
+    "https://www.citybiz.co/?p=931282",
+    "https://dealroom.co/news/170890-mygo-buys-sap-hosting-specialist-approyo-to-add-recurring-revenue/"
+   ],
+   "people": [
+    {
+     "name": "Seshu Maramreddy",
+     "title": "Founder and CEO, Mygo Consulting",
+     "url": "https://www.citybiz.co/?p=931282",
+     "why": "Drove the Approyo acquisition and decides how to staff the expanded migration pipeline."
+    },
+    {
+     "name": "Chris Carter",
+     "title": "Founder and CEO, Approyo",
+     "url": "https://www.citybiz.co/?p=931282",
+     "why": "Runs the acquired managed services and hosting unit that needs integration capacity."
+    }
+   ]
+  },
+  {
+   "id": "cur:saepio",
+   "company": "Saepio",
+   "seg": "partners",
+   "icp": "PRT",
+   "country": "United Kingdom",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-11-10",
+   "detail": "High Wycombe-based cybersecurity firm Saepio acquired Borehamwood-based Remitech, a cloud-native technology and security consultancy with FinTech clients, its second acquisition after Ruptura.",
+   "angle": "Saepio is growing by acquisition and its CEO says its vision 'goes beyond organic growth'; offer CHI engineers as white-label delivery capacity for cloud, identity and secure-workplace projects inherited with Remitech's FinTech clients.",
+   "score": 58,
+   "url": "https://businesscloud.co.uk/news/cyber-firm-saepio-makes-second-swoop-with-deal-for-remitech/",
+   "source": "research",
+   "site": "",
+   "hq": "High Wycombe, United Kingdom",
+   "employees": "",
+   "founded": "",
+   "about": "UK cybersecurity partner offering advisory, managed services, penetration testing and software resale to mid-market, lower-enterprise and scaleup clients.",
+   "profileSources": [
+    "https://businesscloud.co.uk/news/cyber-firm-saepio-makes-second-swoop-with-deal-for-remitech/",
+    "https://thepaypers.com/mergers-aquisitions-and-investments/news/saepio-acquires-cloud-security-consultancy-remitech"
+   ],
+   "people": [
+    {
+     "name": "Amir Nooriala",
+     "title": "CEO, Saepio",
+     "url": "https://businesscloud.co.uk/news/cyber-firm-saepio-makes-second-swoop-with-deal-for-remitech/",
+     "why": "Leads the buy-and-build strategy and decides on delivery capacity across acquired businesses."
+    },
+    {
+     "name": "David Remington",
+     "title": "CEO, Remitech",
+     "url": "https://businesscloud.co.uk/news/cyber-firm-saepio-makes-second-swoop-with-deal-for-remitech/",
+     "why": "Runs the acquired cloud and identity consultancy whose FinTech client projects need engineers."
+    }
+   ]
+  },
+  {
+   "id": "cur:mountain",
+   "company": "MountAIn",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "country": "France",
+   "size": "startup",
+   "signal": "funding",
+   "date": "2026-11-17",
+   "detail": "€7.3M seed (360 Capital, Supernova Invest, Crédit Agricole Alpes Développement, Bpifrance support) for MountainCore, which runs computer vision on microcontrollers under $10",
+   "angle": "Fresh seed to commercialise MountainCore and hire engineers in Grenoble, selling to semiconductor, smart-camera and industrial-equipment makers: 1-2 embedded specialists (MCU firmware, edge AI) to speed up customer integrations",
+   "score": 72,
+   "url": "https://dealroom.co/news/173519-mountain-raises-7-3m-seed-to-run-ai-on-sub--10-chips/",
+   "source": "research",
+   "site": "",
+   "hq": "Grenoble",
+   "employees": "",
+   "founded": "",
+   "about": "Embedded AI software that adapts computer-vision applications to low-cost microcontrollers; also built the IBEX autonomous vision sensor",
+   "people": [
+    {
+     "name": "Vincent Huard",
+     "title": "CEO and co-founder",
+     "url": "https://startuprise.co.uk/mountain-secures-e7-3mn/",
+     "why": "CEO of a seed-stage startup decides on external engineering capacity"
+    }
+   ]
+  },
+  {
+   "id": "cur:fideltronik",
+   "company": "Fideltronik",
+   "seg": "partners",
+   "icp": "PRT",
+   "country": "Poland",
+   "size": "mid",
+   "signal": "expansion",
+   "date": "2026-11-06",
+   "detail": "Started building a 7,500 m² production hall with room for six more SMT lines (handover mid-2028); Q3 2026 revenue +12% y/y; Norautron agreed to acquire it",
+   "angle": "EMS provider adding capacity for more complex projects while being acquired by Norautron: partner for embedded firmware, test software and white-label engineering for its customers",
+   "score": 62,
+   "url": "https://evertiq.com/news/2026-11-06-fideltronik-starts-construction-of-new-production-hall",
+   "source": "research",
+   "site": "",
+   "hq": "Sucha Beskidzka",
+   "employees": "",
+   "founded": "",
+   "about": "Polish electronics manufacturing services (EMS) provider, ranked 17th among Europe's largest EMS/ODM companies (in4ma/EMSNow)",
+   "people": []
   }
  ]
 }
