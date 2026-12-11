@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 06:57 Madrid",
+ "updated": "2026-12-11 06:58 Madrid",
  "items": [
   {
    "id": "cur:beta-bionics",
@@ -2510,6 +2510,780 @@
    "founded": "",
    "about": "Polish electronics manufacturing services (EMS) provider, ranked 17th among Europe's largest EMS/ODM companies (in4ma/EMSNow)",
    "people": []
+  },
+  {
+   "id": "cur:pioneer-bancorp",
+   "company": "Pioneer Bancorp (Pioneer Bank)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-10",
+   "detail": "Albany, NY-based Pioneer Bancorp agreed on Dec 9, 2026 to acquire Champlain Bank Corporation (Champlain National Bank, ~$503 million assets, 10 branches) for about $63 million in cash; the combined bank will have about $3.1 billion in assets and 32 branches, closing expected mid-2027.",
+   "angle": "The merger agreement is signed and closing is expected in mid-2027. The release's risk factors flag disruption during the conversion of Champlain's systems. Pitch the Core & Integration Modernisation Assessment so the conversion and data mapping are planned before regulators approve the deal.",
+   "score": 84,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001769663/000110465926136118/pbfs-ex99d2.htm",
+   "source": "research",
+   "hq": "Albany, United States",
+   "about": "Upstate New York bank holding company (NASDAQ: PBFS), parent of Pioneer Bank, N.A.",
+   "people": [
+    {
+     "name": "Tom Amell",
+     "title": "President and CEO, Pioneer Bancorp",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001769663/000110465926136118/pbfs-ex99d2.htm",
+     "why": "Leads the acquisition and integration"
+    },
+    {
+     "name": "Patrick J. Hughes",
+     "title": "EVP and CFO, Pioneer Bancorp",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001769663/000110465926136118/pbfs-ex99d2.htm",
+     "why": "Owns deal economics and integration budget"
+    },
+    {
+     "name": "Steven Cacchio",
+     "title": "President and CEO, Champlain Bank Corporation",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001769663/000110465926136118/pbfs-ex99d2.htm",
+     "why": "Target-side leader for the systems conversion"
+    }
+   ]
+  },
+  {
+   "id": "cur:paragon-banking-group",
+   "company": "Paragon Banking Group",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "country": "United Kingdom",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-01",
+   "detail": "Paragon Bank PLC acquired Independent Growth Finance (IGF), a UK asset-based lender with a loan book over £250 million, for £77.9 million, entering asset-based lending; the planned H1 2027 buy-back was cancelled.",
+   "angle": "Paragon is now integrating a technology-enabled asset-based lender into its group and funding. IGF's facilities typically range from £2 million to £25 million. Pitch the Lending & Credit Workflow Review to cover the ABL origination and borrowing-base workflows, and the Core & Integration Assessment for data and funding integration.",
+   "score": 78,
+   "url": "https://www.investormeetcompany.com/companies/paragon-banking-group-plc/rns/5003746/view",
+   "source": "research",
+   "about": "UK specialist banking group (LSE: PAG), operating as Paragon Bank PLC; it has now entered asset-based lending for SMEs and mid-market corporates.",
+   "people": [
+    {
+     "name": "Nigel Terrington",
+     "title": "Chief Executive, Paragon Banking Group PLC",
+     "url": "https://www.investormeetcompany.com/companies/paragon-banking-group-plc/rns/5003746/view",
+     "why": "Sponsor of the IGF acquisition"
+    },
+    {
+     "name": "Steve Chait",
+     "title": "Chief Executive, Independent Growth Finance Limited",
+     "url": "https://www.investormeetcompany.com/companies/paragon-banking-group-plc/rns/5003746/view",
+     "why": "Runs the acquired ABL platform being scaled inside the group"
+    }
+   ]
+  },
+  {
+   "id": "cur:oaknorth",
+   "company": "OakNorth",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "country": "United Kingdom",
+   "size": "mid",
+   "signal": "market_entry",
+   "date": "2026-11-20",
+   "detail": "The Federal Reserve and the OCC approved UK-based OakNorth's acquisition of Michigan-based Community Unity Bank, giving it a US national bank charter. Banking Dive calls it the first foreign digital bank to get one.",
+   "angle": "The charter lets OakNorth take US deposits directly and launch checking, savings, payments and accounting integrations. It plans to hire 'tens' of US staff, and the US is about 40% of its new lending. Pitch the Core & Integration Modernisation Assessment to fold Community Unity Bank's systems into OakNorth's platform, plus a dedicated team for the US deposit and payments build.",
+   "score": 82,
+   "url": "https://www.bankingdive.com/news/oaknorth-fed-occ-approve-charter-application-michigan-bank-acquisition-digital-uk/875357/",
+   "source": "research",
+   "about": "UK digital bank lending to lower mid-market businesses ($5m-$100m revenue); it entered the US in 2023 and has lent about $3.5 billion there.",
+   "people": [
+    {
+     "name": "Rishi Khosla",
+     "title": "CEO and Co-founder, OakNorth",
+     "url": "https://ffnews.com/news/oaknorth-secures-us-national-banking-charter-to-deepen-support-for-us-businesses-3fed6585",
+     "why": "Driving the US charter and the deposit and payments product rollout"
+    }
+   ]
+  },
+  {
+   "id": "cur:third-coast-bancshares",
+   "company": "Third Coast Bancshares (Third Coast Bank)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "country": "United States",
+   "size": "mid",
+   "signal": "leadership",
+   "date": "2026-11-24",
+   "detail": "Third Coast Bank named Liz Eber EVP and Chief Legal and Operating Officer (effective Nov 19, 2026), overseeing loan, deposit and treasury management operations. It also named Laura Rau Chief Risk Officer (Nov 9) and Jay Baldwin to lead asset-based lending (Dec 2).",
+   "angle": "There are three leadership moves in four weeks: a new COO owning loan and deposit operations, a new CRO with a BSA/AML background, and an expansion of asset-based lending. Pitch the Lending & Credit Workflow Review for the ABL expansion and loan operations, and the Compliance & Data Readiness Sprint for the new CRO.",
+   "score": 76,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001781730/000119312526475870/tcbx-ex99_1.htm",
+   "source": "research",
+   "hq": "Houston, United States",
+   "founded": "2008",
+   "about": "Commercially focused Texas bank holding company (NYSE: TCBX) with 20 branches in Austin, Dallas-Fort Worth, Greater Houston and San Antonio.",
+   "people": [
+    {
+     "name": "Liz Eber",
+     "title": "EVP, Chief Legal and Operating Officer",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001781730/000119312526475870/tcbx-ex99_1.htm",
+     "why": "New COO over loan, deposit and treasury operations"
+    },
+    {
+     "name": "Laura Rau",
+     "title": "EVP, Chief Risk Officer",
+     "url": "https://finviz.com/news/419530/third-coast-bank-appoints-laura-rau-as-chief-risk-officer",
+     "why": "New CRO, formerly head of a global BSA/AML program office"
+    },
+    {
+     "name": "Bart Caraway",
+     "title": "Founder, Chairman, President and CEO",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001781730/000119312526475870/tcbx-ex99_1.htm",
+     "why": "Final decision-maker"
+    },
+    {
+     "name": "Jay Baldwin",
+     "title": "EVP and Managing Director, Asset Based Lending",
+     "url": "https://finviz.com/news/429387/third-coast-bank-names-jay-baldwin-to-lead-asset-based-lending",
+     "why": "Expanding the ABL platform across Texas, Oklahoma and beyond"
+    }
+   ]
+  },
+  {
+   "id": "cur:bcb-bancorp",
+   "company": "BCB Bancorp (BCB Community Bank)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "country": "United States",
+   "size": "mid",
+   "signal": "credit_risk",
+   "date": "2026-12-01",
+   "detail": "BCB Community Bank signed an agreement to sell about $70 million of cannabis-related commercial loans and transfer about $77 million of related deposits to an unnamed federally chartered institution, exiting cannabis banking; closing expected in H1 2027.",
+   "angle": "A CEO about six months into the job is reshaping the balance sheet. The bank is exiting cannabis banking and in June agreed to sell $205 million of problem loans (per Banking Dive). Pitch the Lending & Credit Workflow Review to tighten credit monitoring on the remaining book, and the Compliance & Data Readiness Sprint for the deposit transfer and account migration.",
+   "score": 72,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001228454/000119312526483009/d79585dex991.htm",
+   "source": "research",
+   "hq": "Bayonne, United States",
+   "founded": "2000",
+   "about": "New Jersey community bank (NASDAQ: BCBP) with 22 branches in New Jersey and four in Hicksville and Staten Island, New York.",
+   "people": [
+    {
+     "name": "Thomas M. O'Brien",
+     "title": "President and CEO, BCB Bancorp and BCB Community Bank",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001228454/000119312526483009/d79585dex991.htm",
+     "why": "New CEO driving the portfolio clean-up"
+    },
+    {
+     "name": "Jawad Chaudhry",
+     "title": "EVP, CFO",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001228454/000119312526483009/d79585dex991.htm",
+     "why": "Owns the loan sale and the balance-sheet restructuring"
+    }
+   ]
+  },
+  {
+   "id": "cur:charity-bank",
+   "company": "Charity Bank",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "country": "United Kingdom",
+   "size": "startup",
+   "signal": "platform",
+   "date": "2026-11-18",
+   "detail": "UK social-purpose lender Charity Bank selected Temenos Core and Payments, delivered as SaaS on Microsoft Azure, to replace Apak Group's Aurius core platform, which it has used since 2019.",
+   "angle": "The bank has started a core banking and payments replacement and has not published a migration timeline. Pitch the Core & Integration Modernisation Assessment to cover data migration off Aurius, integration with the savings app it launched in July (powered by Sandstone Technology), and payments cut-over planning.",
+   "score": 70,
+   "url": "https://www.fintechfutures.com/core-banking-technology/charity-bank-migrates-to-temenos-saas-from-apak-group-s-aurius",
+   "source": "research",
+   "about": "UK social-purpose bank owned by social-purpose organisations.",
+   "people": [
+    {
+     "name": "Ed Siegel",
+     "title": "Chief Executive, Charity Bank",
+     "url": "https://ffnews.com/news/charity-bank-selects-temenos-saas-for-core-banking-and-payments-8408c77f",
+     "why": "Sponsor of the Temenos core and payments modernisation"
+    }
+   ]
+  },
+  {
+   "id": "cur:atomos",
+   "company": "atomos",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "country": "United Kingdom",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-08",
+   "detail": "WTW agreed to buy the remaining shares in Oaktree-backed UK advice-led wealth manager atomos (about £9.5 billion AUM), taking full ownership subject to FCA approval.",
+   "angle": "Full ownership by WTW means linking atomos' advice and client app with WTW workplace savings and pensions, a platform and data integration programme. Offer the Wealth Platform Health Check (3 weeks, fixed price) to map integration, data-platform and modernisation priorities before the post-approval programme starts.",
+   "score": 80,
+   "url": "https://www.wtwco.com/en-gb/news/2026/12/wtw-to-acquire-atomos",
+   "source": "research",
+   "about": "UK advice-led wealth manager, formerly Sanlam Wealth, backed by funds managed by Oaktree; WTW has powered its multi-asset solutions since 2022 and took a minority stake in 2024.",
+   "people": [
+    {
+     "name": "Jonathan Polin",
+     "title": "Chief Executive Officer, atomos",
+     "url": "https://www.wtwco.com/en-gb/news/2026/12/wtw-to-acquire-atomos",
+     "why": "Leads atomos through the WTW integration"
+    }
+   ]
+  },
+  {
+   "id": "cur:waverly-advisors",
+   "company": "Waverly Advisors",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "market_entry",
+   "date": "2026-12-08",
+   "detail": "Waverly Advisors (about $39.7 billion AUM) acquired Woodbury, New York-based Fusion Family Wealth (about $1.6 billion AUM), closing on December 4, 2026 and entering the New York market.",
+   "angle": "Serial RIA acquirer adding another firm and a new state; each deal brings client data and accounts to onboard onto its wealth stack. Offer the Wealth Platform Health Check to tighten acquisition onboarding, data consolidation and reporting.",
+   "score": 78,
+   "url": "https://www.morningstar.com/news/business-wire/20261208312496/waverly-advisors-acquires-fusion-family-wealth",
+   "source": "research",
+   "site": "https://www.waverly-advisors.com",
+   "employees": "500+",
+   "founded": "1999",
+   "about": "US registered investment adviser founded in Birmingham, Alabama, with over 50 offices and over 500 professionals; backed by Wealth Partners Capital Group and HGGC.",
+   "people": [
+    {
+     "name": "Justin Russell",
+     "title": "President and CEO",
+     "url": "https://www.morningstar.com/news/business-wire/20261208312496/waverly-advisors-acquires-fusion-family-wealth",
+     "why": "Leads the acquisition and expansion strategy"
+    }
+   ]
+  },
+  {
+   "id": "cur:gcg-advisory-partners",
+   "company": "GCG Advisory Partners",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "funding",
+   "date": "2026-12-07",
+   "detail": "GCG, which has passed $5 billion in assets under advisement after tripling in size over the past year, secured a senior secured credit facility from Ares Credit funds to fund acquisitions and advisor partnerships.",
+   "angle": "Fresh acquisition capital plus a roll-out of one client interface across its three affiliation channels (shared CRM and planning tool) means more firms to onboard onto one stack. Offer the Wealth Platform Health Check to plan integration of acquired books and the unified client interface.",
+   "score": 76,
+   "url": "https://investmentnews.com/ria-news/osaic-affiliated-gcg-taps-ares-credit-to-buy-ria-broker-dealer-books/269351",
+   "source": "research",
+   "site": "https://www.gcgap.com",
+   "hq": "Charlotte, United States",
+   "about": "Charlotte-based wealth management platform (parent of GCG Wealth Management) acquiring RIAs and broker-dealer books; Osaic Wealth is its broker-dealer and corporate RIA.",
+   "people": [
+    {
+     "name": "Joel Burris",
+     "title": "CEO and Managing Partner",
+     "url": "https://investmentnews.com/ria-news/osaic-affiliated-gcg-taps-ares-credit-to-buy-ria-broker-dealer-books/269351",
+     "why": "Leads growth and acquisition strategy funded by the facility"
+    }
+   ]
+  },
+  {
+   "id": "cur:wealthai",
+   "company": "WealthAi",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "country": "United Kingdom",
+   "size": "startup",
+   "signal": "partner",
+   "date": "2026-12-10",
+   "detail": "International wealth manager GSB Private has deployed WealthAi's AI operating system across its London, Geneva and Dubai offices, covering front, middle and back-office functions.",
+   "angle": "A small London startup now rolling out across three international offices and integrating client data, compliance and back-office workflows. Offer a dedicated engineering team for integrations and data plumbing, or the Wealth Platform Health Check for its wealth-manager clients.",
+   "score": 70,
+   "url": "https://ffnews.com/news/london-fintech-wealthai-picked-for-global-ai-roll-out-by-intl-wealth-firm-gsb-7a3dd682",
+   "source": "research",
+   "site": "https://wealthai.tech",
+   "employees": "2-10",
+   "hq": "London, United Kingdom",
+   "founded": "2023",
+   "about": "AI-native operating system for wealth management; raised an $800k pre-seed led by Fuel Ventures and Founders Factory in January 2026.",
+   "people": [
+    {
+     "name": "Jason Nabi",
+     "title": "Founder and CEO",
+     "url": "https://ffnews.com/news/london-fintech-wealthai-picked-for-global-ai-roll-out-by-intl-wealth-firm-gsb-7a3dd682",
+     "why": "Owns delivery of the GSB Private roll-out"
+    }
+   ]
+  },
+  {
+   "id": "cur:light-frame",
+   "company": "Light Frame",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "country": "Switzerland",
+   "size": "startup",
+   "signal": "funding",
+   "date": "2026-11-10",
+   "detail": "Light Frame raised an oversubscribed USD 5.1 million seed round led by Fortino Ventures for its cloud-native, API-first core banking and portfolio management platform for wealth managers.",
+   "angle": "Funds go to platform development and expanding implementation and client delivery capacity across EMEA, a direct need for extra engineers. Offer a dedicated team (Java/.NET, integrations, data migration) to scale client implementations.",
+   "score": 68,
+   "url": "https://thepaypers.com/fintech/news/light-frame-raises-usd-51-mln-to-modernise-private-banking-technology",
+   "source": "research",
+   "hq": "Lausanne, Switzerland",
+   "founded": "2024",
+   "about": "Swiss-engineered, AI-native modular core banking and portfolio management platform for private banks and wealth managers, with offices in Lausanne and Newport, Rhode Island.",
+   "people": [
+    {
+     "name": "Schuyler Weiss",
+     "title": "Co-founder and CEO",
+     "url": "https://thepaypers.com/fintech/news/light-frame-raises-usd-51-mln-to-modernise-private-banking-technology",
+     "why": "Owns the scale-up of delivery capacity"
+    },
+    {
+     "name": "Mathieu Clément",
+     "title": "Co-founder (former COO and CIO of Alpian)",
+     "url": "https://thepaypers.com/fintech/news/light-frame-raises-usd-51-mln-to-modernise-private-banking-technology",
+     "why": "Operations and technology co-founder"
+    }
+   ]
+  },
+  {
+   "id": "cur:mimic-robotics",
+   "company": "mimic robotics",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "country": "Switzerland",
+   "size": "startup",
+   "signal": "ma",
+   "date": "2026-12-10",
+   "detail": "Black Forest Labs acquired Zurich-based mimic robotics (dexterous robotic hands, FLUX-mimic models tested at Audi); its 60+ staff form the new Black Forest Labs Robotics division.",
+   "angle": "Post-acquisition integration: the new division plans to deploy end-to-end robotic systems for manufacturers, which means hardening robot-hand firmware, edge inference and OTA updates for factory deployments. Offer 1-2 embedded specialists or an Embedded & Cyber Resilience Act review (the EU CRA sets reporting obligations from Sept 2026) as the product line scales.",
+   "score": 80,
+   "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+   "source": "research",
+   "employees": "60+ (joining Black Forest Labs)",
+   "hq": "Zurich, Switzerland",
+   "about": "ETH Zurich spinout building dexterous robotic hands, wearable data-collection devices and video-action models for industrial robots; now Black Forest Labs Robotics.",
+   "people": [
+    {
+     "name": "Elvis Nava",
+     "title": "Co-Founder and CEO, mimic robotics",
+     "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+     "why": "Leads the robotics business through integration and factory rollouts"
+    },
+    {
+     "name": "Robin Rombach",
+     "title": "Co-founder and CEO, Black Forest Labs",
+     "url": "https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/",
+     "why": "Acquirer CEO driving the full-stack robotics strategy"
+    }
+   ]
+  },
+  {
+   "id": "cur:rivan-industries",
+   "company": "Rivan Industries",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "country": "United Kingdom",
+   "size": "startup",
+   "signal": "funding",
+   "date": "2026-12-09",
+   "detail": "Raised a $100m Series B led by Ribbit Capital (total $147m) to expand in-house manufacturing of solar-powered synthetic natural gas plants; plans 100+ hires in 12 months.",
+   "angle": "Moving from first plants to mass-scale deployment and a 1GW/year manufacturing target needs plant control software, condition monitoring and SCADA-to-data-platform pipelines for a fleet of distributed units. Offer 1-2 embedded/controls specialists or an Embedded & Cyber Resilience Act review while the 100+ hiring plan ramps.",
+   "score": 82,
+   "url": "https://www.uktech.news/climate-tech/rivan-industries-raises-100m-series-b-to-scale-synthetic-gas-production-20261209",
+   "source": "research",
+   "site": "https://rivan.com",
+   "employees": "60+",
+   "hq": "London, United Kingdom",
+   "founded": "2024",
+   "about": "Builds solar-powered plants that turn water and captured CO2 into synthetic natural gas compatible with existing pipelines; first factory is Production Base 1 in London.",
+   "people": [
+    {
+     "name": "Harvey Hodd",
+     "title": "Founder and CEO",
+     "url": "https://www.uktech.news/climate-tech/rivan-industries-raises-100m-series-b-to-scale-synthetic-gas-production-20261209",
+     "why": "Startup CEO owning the scale-up and hiring plan"
+    }
+   ]
+  },
+  {
+   "id": "cur:reflection-robotics",
+   "company": "Reflection Robotics",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "country": "United States",
+   "size": "startup",
+   "signal": "funding",
+   "date": "2026-12-09",
+   "detail": "Announced a $12m seed round co-led by Cota Capital and Fusion Fund and unveiled RM-1, a robot foundation model for precision electronics manufacturing.",
+   "angle": "Launching RM-1 on existing factory arms with an attached camera system means integration with many robot controllers, edge compute and secure field updates while several manufacturers test it. Offer 1-2 embedded specialists for controller integration and edge deployment.",
+   "score": 74,
+   "url": "https://www.webwire.com/ViewPressRel.asp?aId=365298",
+   "source": "research",
+   "site": "https://reflectionrobotics.co",
+   "hq": "Seattle, United States",
+   "founded": "2025",
+   "about": "Seattle startup founded by former NVIDIA, Google Brain and Meta researchers building foundation models that let existing factory robot arms learn precision assembly tasks.",
+   "people": [
+    {
+     "name": "Arsalan Mousavian",
+     "title": "CEO and Co-Founder",
+     "url": "https://www.webwire.com/ViewPressRel.asp?aId=365298",
+     "why": "Startup CEO after the funding and launch"
+    },
+    {
+     "name": "Clemens Eppner",
+     "title": "CTO",
+     "url": "https://www.webwire.com/ViewPressRel.asp?aId=365298",
+     "why": "Owns robot integration and engineering"
+    }
+   ]
+  },
+  {
+   "id": "cur:alpitronic",
+   "company": "Alpitronic",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "country": "Italy",
+   "size": "mid",
+   "signal": "expansion",
+   "date": "2026-11-19",
+   "detail": "Alpitronic Americas will invest $33.94 million in a Fort Mill, South Carolina plant to build Hypercharger DC fast chargers (HYC400, HYC1000), creating 70 jobs; operations expected February 2027.",
+   "angle": "A first US production site with a testing lab and repair operations needs charger firmware variants (CCS, NACS, MCS), end-of-line test software and secure OTA for a growing installed base. Offer an Embedded & Cyber Resilience Act review (EU CRA obligations apply to its European products) or 1-2 embedded specialists for the US ramp.",
+   "score": 72,
+   "url": "https://electrive.com/2026/11/19/alpitronic-builds-dc-fast-charger-factory-in-south-carolina-usa",
+   "source": "research",
+   "hq": "Bolzano, Italy",
+   "about": "Maker of Hypercharger DC fast EV chargers; US subsidiary Alpitronic Americas is headquartered in North Carolina.",
+   "people": [
+    {
+     "name": "Patrik Herrnegger",
+     "title": "CEO, Alpitronic Americas",
+     "url": "https://electrive.com/2026/11/19/alpitronic-builds-dc-fast-charger-factory-in-south-carolina-usa",
+     "why": "Leads the US plant and production ramp"
+    },
+    {
+     "name": "Christopher Balcom",
+     "title": "Chief Commercial Officer, Americas",
+     "url": "https://electrive.com/2026/11/19/alpitronic-builds-dc-fast-charger-factory-in-south-carolina-usa",
+     "why": "Commercial lead for the Americas"
+    }
+   ]
+  },
+  {
+   "id": "cur:vetaion",
+   "company": "Vetaion",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "country": "Germany",
+   "size": "startup",
+   "signal": "funding",
+   "date": "2026-11-19",
+   "detail": "Raised a €5.7 million pre-seed round led by Visionaries Tomorrow and UVC Partners to automate custom electrical control cabinet manufacturing with its Vetaion OS software and robotics.",
+   "angle": "Funds go to expanding production capacity, automating more work steps and hiring, so robot cell control software and Vetaion OS integration need engineering capacity fast. Offer 1-2 embedded/automation specialists.",
+   "score": 68,
+   "url": "https://www.munich-startup.de/en/news/vetaion-automates-control-cabinet-manufacturing-with-e5-7-million",
+   "source": "research",
+   "site": "https://vetaion.com",
+   "hq": "Munich, Germany",
+   "about": "Munich deeptech startup with production in Garching that automates custom electrical control cabinet manufacturing using its own software (Vetaion OS) and robotics.",
+   "people": [
+    {
+     "name": "Nikolaus von Bary",
+     "title": "Founder",
+     "url": "https://www.munich-startup.de/en/news/vetaion-automates-control-cabinet-manufacturing-with-e5-7-million",
+     "why": "Startup founder deciding on engineering capacity"
+    }
+   ]
+  },
+  {
+   "id": "cur:nomadic-drones",
+   "company": "Nomadic",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "country": "Germany",
+   "size": "startup",
+   "signal": "funding",
+   "date": "2026-11-17",
+   "detail": "Raised a $6 million seed round led by Foundamental for NOMADs, drones that land on live high-voltage lines and recharge from them, plus Nomadic OS grid analytics software.",
+   "angle": "Taking remote relocation into production with customers in 2027 and expanding the fleet with European and US grid operators means flight firmware, power-harvesting electronics, secure OTA and sensor data pipelines. Offer 1-2 embedded specialists or an Embedded & Cyber Resilience Act review ahead of utility deployments.",
+   "score": 70,
+   "url": "https://www.utilitydive.com/press-release/20261116-drones-that-charge-on-live-power-lines-and-find-the-grids-weakest-points-1/",
+   "source": "research",
+   "site": "https://nomadicdrone.com",
+   "hq": "Munich, Germany",
+   "founded": "2024",
+   "about": "Founded at UC Berkeley, builds autonomous drones that perch on and charge from live power lines to monitor grid weak points.",
+   "people": [
+    {
+     "name": "Andreas Moldskred",
+     "title": "CEO and co-founder",
+     "url": "https://www.utilitydive.com/press-release/20261116-drones-that-charge-on-live-power-lines-and-find-the-grids-weakest-points-1/",
+     "why": "Startup CEO after the seed round"
+    },
+    {
+     "name": "Lauritz Weil",
+     "title": "CTO and co-founder",
+     "url": "https://www.utilitydive.com/press-release/20261116-drones-that-charge-on-live-power-lines-and-find-the-grids-weakest-points-1/",
+     "why": "Owns drone hardware and firmware"
+    }
+   ]
+  },
+  {
+   "id": "cur:port",
+   "company": "PORT",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "country": "United Kingdom",
+   "size": "startup",
+   "signal": "funding",
+   "date": "2026-11-10",
+   "detail": "Raised €14.5M (equity and debt) led by the EBRD and Balnord to develop its AI Driver and autonomous delivery vehicles; preparing a robotic delivery system with Royal Mail.",
+   "angle": "Moving from e-bike courier fleets to autonomous delivery vehicles, with R&D hiring accelerating, needs vehicle embedded software, sensor integration and secure fleet updates. Offer 1-2 embedded specialists to speed up the vehicle programme.",
+   "score": 62,
+   "url": "https://tech.eu/2026/11/10/port-raises-eur145m-to-take-urban-logistics-from-e-bikes-to-autonomous-robots/",
+   "source": "research",
+   "site": "https://port.city/",
+   "founded": "2020",
+   "about": "Urban logistics company running 24 microhubs in London, Manchester and Birmingham with about 3,500 e-bikes, now building autonomous delivery vehicles.",
+   "people": [
+    {
+     "name": "Kamil Suda",
+     "title": "Founder and CEO",
+     "url": "https://tech.eu/2026/11/10/port-raises-eur145m-to-take-urban-logistics-from-e-bikes-to-autonomous-robots/",
+     "why": "Startup CEO driving the autonomy programme"
+    }
+   ]
+  },
+  {
+   "id": "cur:crimson",
+   "company": "Crimson",
+   "seg": "partners",
+   "icp": "PRT",
+   "country": "United Kingdom",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-10",
+   "detail": "BearingPoint acquired Birmingham-based Microsoft consultancy Crimson (around 90 Microsoft specialists, four Microsoft Solutions Partner designations, G-Cloud supplier) from Nash Squared; terms not disclosed.",
+   "angle": "A newly acquired Microsoft shop being folded into BearingPoint's Microsoft unit will be asked to grow delivery fast in public-sector, housing and higher-education accounts. Offer a dedicated .NET, Power Platform and Azure team, or white-label capacity, so it can take on more work without slow UK hiring.",
+   "score": 78,
+   "url": "https://finance.yahoo.com/technology/articles/bearingpoint-strengthens-microsoft-capabilities-acquisition-090000204.html",
+   "source": "research",
+   "employees": "around 90 Microsoft specialists",
+   "hq": "Birmingham, United Kingdom",
+   "about": "UK Microsoft partner with low-code and managed services capabilities, serving higher education, housing associations, local and regional government and homebuilders; now part of BearingPoint.",
+   "people": [
+    {
+     "name": "Rob Mallaband",
+     "title": "Managing Director, Crimson",
+     "url": "https://finance.yahoo.com/technology/articles/bearingpoint-strengthens-microsoft-capabilities-acquisition-090000204.html",
+     "why": "Runs the acquired business and its delivery capacity"
+    },
+    {
+     "name": "Moritz Kauder",
+     "title": "Partner and global Microsoft leader, BearingPoint",
+     "url": "https://finance.yahoo.com/technology/articles/bearingpoint-strengthens-microsoft-capabilities-acquisition-090000204.html",
+     "why": "Owns the Microsoft unit Crimson joins and its scaling plan"
+    },
+    {
+     "name": "Matthias Loebich",
+     "title": "Managing Partner, BearingPoint",
+     "url": "https://finance.yahoo.com/technology/articles/bearingpoint-strengthens-microsoft-capabilities-acquisition-090000204.html",
+     "why": "Executive sponsor of the deal"
+    }
+   ]
+  },
+  {
+   "id": "cur:datmos",
+   "company": "Datmos",
+   "seg": "partners",
+   "icp": "PRT",
+   "country": "Canada",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-07",
+   "detail": "Montreal-based data, AI and commerce consultancy Datmos acquired U.S.-based TrueHorizon AI (team of 20 engineers); the combined firm has about 130 employees and 150 clients across the U.S. and Canada and targets $100 million in annual revenue within five years.",
+   "angle": "A 130-person consultancy that plans to reach $100M in revenue in five years and is buying AI engineering capacity will need more engineers than it can hire. Offer a dedicated or white-label team for commerce integrations (ERP, PIM, order management) and agentic AI builds for its U.S. clients.",
+   "score": 80,
+   "url": "https://www.newswire.ca/news-releases/a-canadian-tech-company-continues-its-north-american-expansion-898128034.html",
+   "source": "research",
+   "site": "https://datmos.com/",
+   "employees": "about 130 (combined with TrueHorizon AI)",
+   "hq": "Montreal, Canada",
+   "about": "North American consulting and technology firm focused on data and AI, commerce and digital experiences for B2B, B2C and DTC enterprises.",
+   "people": [
+    {
+     "name": "Charles Guimont",
+     "title": "CEO and Founder, Datmos",
+     "url": "https://www.newswire.ca/news-releases/a-canadian-tech-company-continues-its-north-american-expansion-898128034.html",
+     "why": "Owns the growth target and acquisition strategy"
+    },
+    {
+     "name": "Milan Tahliani",
+     "title": "Co-Founder, TrueHorizon AI (joining Datmos leadership)",
+     "url": "https://www.newswire.ca/news-releases/a-canadian-tech-company-continues-its-north-american-expansion-898128034.html",
+     "why": "Will jointly lead AI development and delivery"
+    },
+    {
+     "name": "Tyler Baughcome",
+     "title": "Co-Founder, TrueHorizon AI (joining Datmos leadership)",
+     "url": "https://www.startupsacquired.com/deals/datmos-acquires-truehorizon-ai",
+     "why": "Leads the TrueHorizon engineering team"
+    }
+   ]
+  },
+  {
+   "id": "cur:browder-capital",
+   "company": "Browder Capital",
+   "seg": "partners",
+   "icp": "PRT",
+   "country": "United States",
+   "size": "startup",
+   "signal": "funding",
+   "date": "2026-12-03",
+   "detail": "Solo GP Joshua Browder closed Browder Capital Fund V at $100 million, split into a $50 million pre-pre-seed fund and a $50 million pro rata vehicle; first checks typically $300,000-$500,000 into first-time founders. A Form D filed November 6, 2026 lists $100M sold.",
+   "angle": "A pre-pre-seed fund backing first-time, often non-technical founders gives its portfolio money before they have engineering teams. Offer a portfolio-wide partnership with a fixed-price MVP or dedicated-team package that the GP can recommend to new investments.",
+   "score": 62,
+   "url": "https://dealroom.co/news/179053-joshua-browder-raises-100m-fund-to-back-first-time-founders/",
+   "source": "research",
+   "hq": "Lynnwood, United States",
+   "about": "Early-stage fund run by DoNotPay founder Joshua Browder, backing first-time founders 'outside of central casting'.",
+   "people": [
+    {
+     "name": "Joshua Browder",
+     "title": "Solo General Partner, Browder Capital; Founder and CEO, DoNotPay",
+     "url": "https://dealroom.co/news/179053-joshua-browder-raises-100m-fund-to-back-first-time-founders/",
+     "why": "Sole decision-maker on the fund and its portfolio support"
+    }
+   ]
+  },
+  {
+   "id": "cur:ttec-digital",
+   "company": "TTEC Digital",
+   "seg": "partners",
+   "icp": "PRT",
+   "country": "United States",
+   "size": "enterprise",
+   "signal": "partner",
+   "date": "2026-12-01",
+   "detail": "TTEC Digital reached ServiceNow Elite Partner status in consulting and implementation, building on its Validated Practice status in Customer Service Management and Field Service Management.",
+   "angle": "A higher ServiceNow tier brings larger CSM and FSM implementations that need certified capacity quickly. Offer ServiceNow and integration engineers as a dedicated or white-label team under its practice.",
+   "score": 55,
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412835/0/en/ttec-digital-achieves-servicenow-elite-partner-status.html",
+   "source": "research",
+   "about": "CX technology partner and the digital arm of TTEC; release datelined Austin, Texas.",
+   "people": [
+    {
+     "name": "Rob Couldrey",
+     "title": "Global ServiceNow practice leader, TTEC Digital",
+     "url": "https://www.globenewswire.com/news-release/2026/12/01/3412835/0/en/ttec-digital-achieves-servicenow-elite-partner-status.html",
+     "why": "Owns the ServiceNow practice and its delivery capacity"
+    },
+    {
+     "name": "Chris Brown",
+     "title": "President, TTEC Digital",
+     "url": "https://www.globenewswire.com/news-release/2026/12/01/3412835/0/en/ttec-digital-achieves-servicenow-elite-partner-status.html",
+     "why": "Business-unit head"
+    }
+   ]
+  },
+  {
+   "id": "cur:quorum-cyber",
+   "company": "Quorum Cyber",
+   "seg": "partners",
+   "icp": "PRT",
+   "country": "United Kingdom",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-11-17",
+   "detail": "Edinburgh-founded, Microsoft-centric cybersecurity services firm Quorum Cyber completed its acquisition of AI-powered managed security operations provider Ontinue; Eterna Growth Partners is majority investor and a unified portfolio is planned for early 2027.",
+   "angle": "Merging two security platforms into one portfolio by early 2027 creates integration, tooling and automation engineering work. Offer a dedicated engineering team for Microsoft Sentinel/Defender integrations and platform unification.",
+   "score": 58,
+   "url": "https://www.prnewswire.com/news-releases/quorum-cyber-completes-acquisition-of-ontinue-advancing-its-vision-for-microsoft-first-autonomous-cyber-defense-302940933.html",
+   "source": "research",
+   "founded": "2016",
+   "about": "Microsoft-centric cybersecurity services firm, founded in Edinburgh in 2016.",
+   "people": [
+    {
+     "name": "Kevin Hanes",
+     "title": "CEO, Quorum Cyber",
+     "url": "https://www.prnewswire.com/news-releases/quorum-cyber-completes-acquisition-of-ontinue-advancing-its-vision-for-microsoft-first-autonomous-cyber-defense-302940933.html",
+     "why": "Leads the combined company and integration"
+    },
+    {
+     "name": "Moritz Mann",
+     "title": "CEO, Ontinue",
+     "url": "https://www.prnewswire.com/news-releases/quorum-cyber-completes-acquisition-of-ontinue-advancing-its-vision-for-microsoft-first-autonomous-cyber-defense-302940933.html",
+     "why": "Leads the acquired platform business"
+    }
+   ]
+  },
+  {
+   "id": "cur:carvolix",
+   "company": "Carvolix",
+   "seg": "healthtech",
+   "icp": "HLT-1",
+   "country": "France",
+   "size": "mid",
+   "signal": "funding",
+   "date": "2026-12-03",
+   "detail": "Listed French medtech Carvolix raised about EUR 20 million in a private placement at EUR 3.80 per share (EUR 6 million committed by Edwards Lifesciences and Truffle Capital funds); 40-45% goes to U.S. and European rollout of TAVIPILOT, whose software already has FDA 510(k) clearance; a 510(k) for the TAVIPILOT robot is among milestones expected by end-2026/early 2027.",
+   "angle": "New funding for the U.S. rollout of an AI-guided TAVR platform while the robot's 510(k) is still ahead. Pitch the 2-week FDA Cyber & Software Gap Review for the robot and software, then embedded and AI engineering capacity for the rollout.",
+   "score": 82,
+   "url": "https://www.ideal-investisseur.fr/en/stock-news/carvolix-launches-a-eur20-million-fundraising-to-finance-its-operations-until-early-2028/30839.html",
+   "source": "research",
+   "about": "French medtech developing AI-guided mini-robots and implants for structural heart procedures: TAVIPILOT (software and robot), Artedrone, Kalios mitral ring, Artus.",
+   "people": [
+    {
+     "name": "Sébastien Ladet",
+     "title": "Chief Executive Officer",
+     "url": "https://dealroom.co/news/178129-carvolix-launches-20m-placement-to-fund-tavipilot-us-rollout/",
+     "why": "Owns the TAVIPILOT U.S. rollout and the FDA timeline"
+    }
+   ]
+  },
+  {
+   "id": "cur:cathvision",
+   "company": "CathVision",
+   "seg": "healthtech",
+   "icp": "HLT-1",
+   "country": "Denmark",
+   "size": "startup",
+   "signal": "funding",
+   "date": "2026-12-07",
+   "detail": "Copenhagen-based CathVision raised EUR 14 million in equity, co-led by HealthCap and Segulah Medical, to expand U.S. and European sales, increase production of its FDA 510(k)-cleared ECGenius EP recording system and develop the Cardialytics software suite.",
+   "angle": "Funding goes to scaling an FDA-cleared hardware system and building out signal-analysis software, including the investigational PFAnalyzer module. Pitch the FDA Cyber & Software Gap Review before the next software submissions, plus embedded and signal-processing engineers.",
+   "score": 78,
+   "url": "https://pulse2.com/cathvision-raises-e14-million-to-scale-its-ecgenius-cardiac-recording-system/",
+   "source": "research",
+   "hq": "Copenhagen, Denmark",
+   "about": "Maker of the ECGenius electrophysiology recording system and the Cardialytics signal-analysis software for cardiac ablation.",
+   "people": [
+    {
+     "name": "Mads Matthiesen",
+     "title": "Co-Founder and CEO",
+     "url": "https://pulse2.com/cathvision-raises-e14-million-to-scale-its-ecgenius-cardiac-recording-system/",
+     "why": "Leads the scale-up and the software roadmap"
+    }
+   ]
+  },
+  {
+   "id": "cur:customed",
+   "company": "CustoMED",
+   "seg": "healthtech",
+   "icp": "HLT-1",
+   "country": "Israel",
+   "size": "startup",
+   "signal": "fda_510k",
+   "date": "2026-12-09",
+   "detail": "CustoMED announced FDA 510(k) clearance for its AI-driven 3D surgical planning software, which turns standard CT scans into patient-specific orthopaedic plans and 3D-printable guide designs. FDA database entry K260116 'CustoMED Viewer' shows a decision date of 06/03/2026. The company has set up a U.S. base in Boston.",
+   "angle": "Newly cleared software entering U.S. commercialisation, with two more large-joint products and a U.S. hospital lab planned. Pitch the FDA Cyber & Software Gap Review for the next submissions and a dedicated team for imaging, PACS integration and cloud scaling.",
+   "score": 74,
+   "url": "https://www.auntminnie.com/imaging-informatics/advanced-visualization/news/16580868/customed-secures-fda-clearance-for-orthopedic-surgical-planning-software",
+   "source": "research",
+   "hq": "Ramat Gan, Israel",
+   "about": "Personalised-surgery company spun out of ARC at Sheba Medical Center's 3D Printing & Innovation Lab; AI-driven 3D surgical planning for orthopaedics.",
+   "people": [
+    {
+     "name": "Or Benifla",
+     "title": "CEO and Co-Founder",
+     "url": "https://www.tctmagazine.com/customed-3d-surgical-visualisation-software-receives-fda-510-k-clearance/",
+     "why": "Owns U.S. commercialisation and the product pipeline"
+    }
+   ]
   }
  ]
 }
