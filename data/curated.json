@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 06:53 Madrid",
+ "updated": "2026-12-14 14:52 Madrid",
  "items": [
   {
    "id": "cur:beta-bionics",
@@ -3996,6 +3996,677 @@
      "title": "CEO and co-founder",
      "url": "https://www.unite.ai/synaptiq-ai-tumor-organ-contouring-radiotherapy-planning/",
      "why": "Startup CEO"
+    }
+   ]
+  },
+  {
+   "id": "cur:rent-the-runway",
+   "company": "Rent the Runway",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "signal": "leadership",
+   "date": "2026-12-10",
+   "detail": "Rent the Runway named former Thorne CIO Chris Teufel as chief technology officer, effective December 14, 2026 - its first official CTO since October 2023; Q3 revenue rose 7.4% to $94.1 million.",
+   "angle": "A new CTO arriving while the company leans into AI-powered discovery (outfit avatars, virtual try-on pilot with Google) is a natural moment to review the roadmap; CHI's data & AI practice can add engineering capacity for recommendation, personalisation and discovery features.",
+   "score": 84,
+   "url": "https://fashionunited.uk/news/people/rent-the-runway-appoints-chris-teufel-as-chief-technology-officer/2026121091807",
+   "source": "research",
+   "site": "https://www.renttherunway.com",
+   "hq": "Brooklyn, New York, United States",
+   "founded": "2009",
+   "about": "Clothing rental and subscription service; resale revenue growing.",
+   "people": [
+    {
+     "name": "Chris Teufel",
+     "title": "Chief Technology Officer (from Dec 14, 2026)",
+     "url": "https://retaildive.com/news/rent-the-runway-adds-another-nordstrom-alum-c-suite-chief-technology-officer/877060",
+     "why": "New CTO; previously CIO at Thorne, ~15 years in e-commerce tech at Nordstrom, Duluth Trading"
+    },
+    {
+     "name": "Paige Thomas",
+     "title": "CEO and President",
+     "url": "https://fashionunited.uk/news/people/rent-the-runway-appoints-chris-teufel-as-chief-technology-officer/2026121091807",
+     "why": "CEO since September 2026, rebuilding the leadership team"
+    }
+   ]
+  },
+  {
+   "id": "cur:allsaints",
+   "company": "AllSaints",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "practice": "product",
+   "country": "United Kingdom",
+   "size": "mid",
+   "signal": "leadership",
+   "date": "2026-11-03",
+   "detail": "AllSaints appointed Emine Kaptanoglu (ex-head of e-commerce and customer at Reiss) as global digital director, effective November 2, 2026, leading digital commercial strategy and online CX for AllSaints and John Varvatos.",
+   "angle": "A new global digital director who led an end-to-end platform transformation at Reiss, now covering two brands across 27 countries, typically sets a fresh digital roadmap; CHI's product development practice can provide e-commerce engineering capacity for storefront and CX initiatives.",
+   "score": 78,
+   "url": "https://fashionunited.uk/news/people/allsaints-names-emine-kaptanoglu-global-digital-director/2026110391173",
+   "source": "research",
+   "site": "https://www.allsaints.com",
+   "hq": "London, United Kingdom",
+   "about": "British contemporary fashion group; about 220 directly operated stores, concessions and outlets in 27 countries; owns John Varvatos.",
+   "people": [
+    {
+     "name": "Emine Kaptanoglu",
+     "title": "Global Digital Director",
+     "url": "https://fashionunited.uk/news/people/allsaints-names-emine-kaptanoglu-global-digital-director/2026110391173",
+     "why": "New digital leader; led platform transformation at Reiss"
+    },
+    {
+     "name": "Peter Wood",
+     "title": "Group Chief Executive",
+     "url": "https://www.retailgazette.co.uk/blog/2026/11/allsaints-appoints-reiss-ecommerce-boss-as-global-digital-director/",
+     "why": "She reports directly to him"
+    }
+   ]
+  },
+  {
+   "id": "cur:superior-grocers",
+   "company": "Superior Grocers",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "signal": "leadership",
+   "date": "2026-11-27",
+   "detail": "Independent Southern California grocer Superior Grocers (74 stores in California and Nevada) named Gary Zorko chief information officer, reporting to CEO Richard Wardwell.",
+   "angle": "The new CIO's stated remit is to strengthen technology infrastructure and manage customer-facing and internal systems; a first-90-days architecture and integration review from CHI's modernisation practice fits that agenda.",
+   "score": 74,
+   "url": "https://www.grocerydive.com/news/superior-grocers-cio-gary-zorko/875982/",
+   "source": "research",
+   "hq": "Santa Fe Springs, California, United States",
+   "founded": "1981",
+   "about": "Independently owned regional grocer with 73-74 supermarkets in California's Central Valley, Southern California and Las Vegas.",
+   "people": [
+    {
+     "name": "Gary Zorko",
+     "title": "Chief Information Officer",
+     "url": "https://theshelbyreport.com/2026/11/30/superior-grocers-names-gary-zorko-cio/",
+     "why": "New CIO leading the IT team"
+    },
+    {
+     "name": "Richard Wardwell",
+     "title": "President and CEO",
+     "url": "https://theshelbyreport.com/2026/11/30/superior-grocers-names-gary-zorko-cio/",
+     "why": "CIO reports to him"
+    }
+   ]
+  },
+  {
+   "id": "cur:destination-xl-group",
+   "company": "Destination XL Group (DXL)",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ai_launch",
+   "date": "2026-11-23",
+   "detail": "DXL made its big and tall catalog, pricing and availability accessible through Meta's AI shopping agent Muse, built on commercetools; initially for product discovery in the US.",
+   "angle": "Opening the catalog to AI shopping agents is an early step in agentic commerce, and more channels usually follow; CHI's data & AI practice can help with product-data enrichment and agent-channel integrations on a composable stack.",
+   "score": 70,
+   "url": "https://commercetools.com/press-releases/dxl-expands-customer-reach-through-metas-ai-agent-muse-with-commercetools",
+   "source": "research",
+   "site": "https://www.dxl.com",
+   "about": "Largest US specialty retailer of big and tall men's apparel; nearly 300 stores; $435 million annual sales (per release).",
+   "people": [
+    {
+     "name": "Dave Potter",
+     "title": "SVP of Technology",
+     "url": "https://commercetools.com/press-releases/dxl-expands-customer-reach-through-metas-ai-agent-muse-with-commercetools",
+     "why": "Technology lead quoted on the AI-agent integration"
+    }
+   ]
+  },
+  {
+   "id": "cur:matas-group",
+   "company": "Matas Group",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "practice": "data_ai",
+   "country": "Denmark",
+   "size": "mid",
+   "signal": "platform",
+   "date": "2026-12-08",
+   "detail": "Matas Group moved Matas and KICKS retail media onto Kevel's Ad Server and Console across Denmark, Sweden, Norway and Finland, replacing its previous ad-serving provider; sponsored listings first, then onsite display.",
+   "angle": "Consolidating two banners and four markets onto one retail media platform creates demand for data pipelines, audience/measurement and custom ad-format work; CHI's data & AI practice can add engineers for that build-out.",
+   "score": 66,
+   "url": "https://www.exchangewire.com/blog/2026/12/08/matas-group-scales-retail-media-across-scandinavia-with-kevel/",
+   "source": "research",
+   "about": "Nordic health and beauty retailer operating Matas and KICKS.",
+   "people": [
+    {
+     "name": "Sarah Nipper",
+     "title": "Senior Director, Group Retail Media",
+     "url": "https://www.exchangewire.com/blog/2026/12/08/matas-group-scales-retail-media-across-scandinavia-with-kevel/",
+     "why": "Owner of the retail media platform consolidation"
+    }
+   ]
+  },
+  {
+   "id": "cur:etam-group",
+   "company": "Etam Group",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "practice": "modern",
+   "country": "France",
+   "size": "mid",
+   "signal": "platform",
+   "date": "2026-10-27",
+   "detail": "Etam Group is replacing its legacy commerce platform with commercetools Sphere for Etam, Maison 123 and Undiz, after an 8-week MVP by its Digital Factory showed a 70-80% increase in development velocity.",
+   "angle": "Etam's own team leads the composable replatforming across three brands and must integrate it with existing IT systems; CHI's modernisation practice can supply experienced commercetools/integration engineers to extend that in-house team.",
+   "score": 62,
+   "url": "https://commercetools.com/press-releases/etam-partners-with-commercetools",
+   "source": "research",
+   "about": "French fashion and lingerie retailer (Etam, Maison 123, Undiz).",
+   "people": [
+    {
+     "name": "Sébastien Ribeil",
+     "title": "Head of Digital Factory",
+     "url": "https://commercetools.com/press-releases/etam-partners-with-commercetools",
+     "why": "Leads the in-house team running the replatforming"
+    }
+   ]
+  },
+  {
+   "id": "cur:homeservices-of-america",
+   "company": "HomeServices of America",
+   "seg": "proptech",
+   "icp": "PRP-1",
+   "practice": "product",
+   "country": "United States",
+   "size": "enterprise",
+   "signal": "leadership",
+   "date": "2026-11-18",
+   "detail": "HomeServices of America named Maria Latushkin (ex-Group VP Technology & Engineering, Albertsons) as its first-ever CTO, with enterprise-wide responsibility across brokerage, HSF Affiliates, Prosperity Home Mortgage, insurance and title.",
+   "angle": "A first CTO tasked with 'faster delivery of new capabilities' and improving the Maestro AI platform and OnePoint tools is a natural point to add delivery capacity; CHI's product development practice can provide dedicated engineering teams.",
+   "score": 72,
+   "url": "https://www.rismedia.com/2026/11/18/homeservices-america-names-maria-latushkin-cto/",
+   "source": "research",
+   "site": "https://www.homeservices.com",
+   "about": "Berkshire Hathaway-affiliated residential real estate brokerage group with mortgage, insurance and title businesses.",
+   "people": [
+    {
+     "name": "Maria Latushkin",
+     "title": "Chief Technology Officer",
+     "url": "https://www.rismedia.com/2026/11/18/homeservices-america-names-maria-latushkin-cto/",
+     "why": "New, first-ever CTO; previously CTO at Omada Health, Narvar, One Kings Lane"
+    },
+    {
+     "name": "Chris Kelly",
+     "title": "President and CEO",
+     "url": "https://www.rismedia.com/2026/11/18/homeservices-america-names-maria-latushkin-cto/",
+     "why": "CTO reports to him"
+    }
+   ]
+  },
+  {
+   "id": "cur:brown-harris-stevens",
+   "company": "Brown Harris Stevens",
+   "seg": "proptech",
+   "icp": "PRP-1",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "signal": "leadership",
+   "date": "2026-12-01",
+   "detail": "New York brokerage Brown Harris Stevens appointed Tom Flanagan, former Chief Digital Information Officer at RE/MAX, as Chief Technology Officer to oversee IT, data systems, AI infrastructure and technology strategy.",
+   "angle": "The new CTO is explicitly tasked with redesigning the tech stack to work with newly launched agent marketing and database tools and making agents discoverable in AI search; CHI's modernisation practice fits integration and architecture work.",
+   "score": 80,
+   "url": "https://www.rismedia.com/2026/12/01/brown-harris-stevens-names-former-re-max-executive-as-chief-technology-officer/",
+   "source": "research",
+   "site": "https://www.bhsusa.com",
+   "hq": "New York, United States",
+   "about": "New York-based residential real estate brokerage; recently redesigned its listings website.",
+   "people": [
+    {
+     "name": "Tom Flanagan",
+     "title": "Chief Technology Officer",
+     "url": "https://www.rismedia.com/2026/12/01/brown-harris-stevens-names-former-re-max-executive-as-chief-technology-officer/",
+     "why": "New CTO; to redesign the tech stack and AI infrastructure"
+    },
+    {
+     "name": "Bess Freedman",
+     "title": "CEO",
+     "url": "https://www.rismedia.com/2026/12/01/brown-harris-stevens-names-former-re-max-executive-as-chief-technology-officer/",
+     "why": "CEO sponsoring the appointment"
+    },
+    {
+     "name": "Matthew Leone",
+     "title": "Chief Marketing Officer",
+     "url": "https://www.rismedia.com/2026/12/01/brown-harris-stevens-names-former-re-max-executive-as-chief-technology-officer/",
+     "why": "Works with CTO on agent tools and AI-search visibility"
+    }
+   ]
+  },
+  {
+   "id": "cur:bruntwood",
+   "company": "Bruntwood",
+   "seg": "proptech",
+   "icp": "PRP-1",
+   "practice": "data_ai",
+   "country": "United Kingdom",
+   "size": "mid",
+   "signal": "leadership",
+   "date": "2026-11-05",
+   "detail": "Manchester-based property company Bruntwood (6.85m sq ft across eight UK regions) appointed Nuno Miller, former COO at N Brown Group, as its first Chief Technology Officer.",
+   "angle": "The first CTO's remit is to use data, AI and automation to improve service, reduce manual processes and grow the tech and digital team; CHI's data & AI practice can extend that new team while it scales.",
+   "score": 76,
+   "url": "https://proptechconnect.com/bruntwood-appoints-first-chief-technology-officer/",
+   "source": "research",
+   "site": "https://bruntwood.co.uk",
+   "hq": "Manchester, United Kingdom",
+   "about": "Family-owned UK property developer and landlord (offices, labs, retail), 50 years in business; spaces occupied by 2,000+ brands.",
+   "people": [
+    {
+     "name": "Nuno Miller",
+     "title": "Chief Technology Officer",
+     "url": "https://proptechconnect.com/bruntwood-appoints-first-chief-technology-officer/",
+     "why": "First CTO; led technology, data & AI at N Brown"
+    },
+    {
+     "name": "Chris Oglesby",
+     "title": "CEO",
+     "url": "https://proptechconnect.com/bruntwood-appoints-first-chief-technology-officer/",
+     "why": "CTO reports directly to him"
+    }
+   ]
+  },
+  {
+   "id": "cur:mcmakler",
+   "company": "McMakler",
+   "seg": "proptech",
+   "icp": "PRP-1",
+   "practice": "modern",
+   "country": "Germany",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-09",
+   "detail": "McMakler agreed to acquire digital broker Homeday from AVIV Group (Dec 9, subject to Federal Cartel Office clearance) and AI mortgage broker Justhome (Dec 11); both brands are to run on McMakler's technology platform.",
+   "angle": "Two acquisitions in three days, with Homeday moving onto McMakler's platform and Justhome's tools being built in, mean near-term integration and migration work; CHI's modernisation practice can add integration engineers.",
+   "score": 78,
+   "url": "https://www.gtlaw.com/de/news/2026/12/press-releases/greenberg-traurig-advises-mcmakler-on-acquisition-of-homeday",
+   "source": "research",
+   "site": "https://www.mcmakler.de",
+   "hq": "Berlin, Germany",
+   "founded": "2015",
+   "about": "German hybrid real estate brokerage combining its own valuation/marketing technology with salaried brokers.",
+   "people": [
+    {
+     "name": "Steve Simmons",
+     "title": "CEO",
+     "url": "https://www.gtlaw.com/de/news/2026/12/press-releases/greenberg-traurig-advises-mcmakler-on-acquisition-of-homeday",
+     "why": "CEO driving acquisitions and platform consolidation"
+    }
+   ]
+  },
+  {
+   "id": "cur:orisha",
+   "company": "Orisha",
+   "seg": "proptech",
+   "icp": "PRP-1",
+   "practice": "cloud",
+   "country": "France",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-09",
+   "detail": "Orisha acquired Grupo Shebel (Prinex), a Spanish real estate ERP/CRM provider with 800+ active clients and 110 employees - its first real estate acquisition in Southern Europe.",
+   "angle": "Orisha says priorities are accelerating Prinex's product roadmap for cloud, mobility and AI; CHI can supply cloud and product engineering capacity for that roadmap or a white-label team.",
+   "score": 64,
+   "url": "https://proptechconnect.com/orisha-acquires-spanish-real-estate-software-provider-prinex/",
+   "source": "research",
+   "site": "https://www.orisha.com",
+   "about": "European vertical software group (retail, real estate, healthcare, construction, agrifood) backed by Francisco Partners and TA Associates.",
+   "people": [
+    {
+     "name": "Alexandre Fretti",
+     "title": "CEO, Orisha",
+     "url": "https://proptechconnect.com/orisha-acquires-spanish-real-estate-software-provider-prinex/",
+     "why": "Leads the buy-and-build strategy"
+    },
+    {
+     "name": "Alberto Fernández-Aller de Roda",
+     "title": "CEO, Prinex",
+     "url": "https://proptechconnect.com/orisha-acquires-spanish-real-estate-software-provider-prinex/",
+     "why": "Owns the Prinex product roadmap"
+    }
+   ]
+  },
+  {
+   "id": "cur:citizens-inc",
+   "company": "Citizens, Inc.",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "leadership",
+   "date": "2026-12-10",
+   "detail": "Citizens, Inc. (NYSE: CIA) promoted COO Bryon Matthew Lewis to Chief Operations Officer and Chief Technology Officer, effective immediately. He now oversees Customer Operations and Technology/IT Execution (Policyholder Services, Claims, Vendor Management, key IT functions). Two days earlier, on Dec 8, it named Kathryn Fordney Chief Transformation Officer.",
+   "angle": "The CEO said 'as we invest in our modern technology ecosystem, aligning technology execution with operational performance is essential', and the company now has both a new CTO and a new Chief Transformation Officer. A new tech owner often maps the claims and policyholder-service systems early, so the timing suits CHI's modernisation practice (integration and stack upgrades around claims and servicing) or a short architecture review.",
+   "score": 82,
+   "url": "https://www.stocktitan.net/news/CIA/citizens-inc-chief-operating-officer-bryon-matthew-lewis-appointed-bwdpt1kwndyv.html",
+   "source": "research",
+   "practice": "modern",
+   "site": "https://www.citizensinc.com/",
+   "hq": "Austin, Texas",
+   "about": "Life, living benefits and final expense insurer serving the U.S., Latin America and Asia; International and Domestic Insurance segments.",
+   "people": [
+    {
+     "name": "Bryon Matthew Lewis",
+     "title": "Chief Operations Officer and Chief Technology Officer",
+     "url": "https://www.stocktitan.net/news/CIA/citizens-inc-chief-operating-officer-bryon-matthew-lewis-appointed-bwdpt1kwndyv.html",
+     "why": "Newly appointed CTO; owns Technology/IT Execution and claims operations"
+    },
+    {
+     "name": "Kathryn Fordney",
+     "title": "Chief Transformation Officer",
+     "url": "https://finviz.com/news/431244/citizens-inc-chief-of-staff-kathryn-fordney-appointed-chief-transformation-officer",
+     "why": "Appointed Dec 8, 2026; leads the PMO, enterprise prioritization, new business and underwriting"
+    },
+    {
+     "name": "Jon Stenberg",
+     "title": "President and CEO",
+     "url": "https://www.stocktitan.net/news/CIA/citizens-inc-chief-operating-officer-bryon-matthew-lewis-appointed-bwdpt1kwndyv.html",
+     "why": "Sponsor of the technology ecosystem investment"
+    }
+   ]
+  },
+  {
+   "id": "cur:guideone-insurance",
+   "company": "GuideOne Insurance",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "platform",
+   "date": "2026-11-11",
+   "detail": "GuideOne Insurance, a member of The Mutual Group, completed the move of its commercial lines core insurance operations to Guidewire Cloud in 10 months, with EY leading the project. On Dec 14, 2026, general counsel Travis Sheets took over as president and CEO, succeeding Ken Cadematori.",
+   "angle": "A finished core cloud migration plus a new CEO starting is a natural point to look at what comes next on the new platform: integrations, data and the work around continuous Guidewire updates. CHI's cloud/DevOps and modernisation practices can add engineering capacity around the platform. The angle is extra capacity, not fixing anything.",
+   "score": 78,
+   "url": "https://www.guidewire.com/about/press-center/press-releases/20261111/guideone-insurance-a-member-company-of-the-mutual-group-completes-guidewire-cloud-migration-to-speed",
+   "source": "research",
+   "practice": "cloud",
+   "site": "https://www.guideone.com/",
+   "hq": "West Des Moines, Iowa",
+   "founded": "1947",
+   "about": "Specialty mutual P&C insurer for religious, nonprofit and human services organizations; founding member of The Mutual Group (backed by Bain Capital).",
+   "people": [
+    {
+     "name": "Travis Sheets",
+     "title": "President and CEO",
+     "url": "https://www.businessinsurance.com/guideone-names-general-counsel-as-ceo/",
+     "why": "New CEO from Dec 14, 2026"
+    },
+    {
+     "name": "Tom Troy",
+     "title": "CEO, The Mutual Group",
+     "url": "https://www.guidewire.com/about/press-center/press-releases/20261111/guideone-insurance-a-member-company-of-the-mutual-group-completes-guidewire-cloud-migration-to-speed",
+     "why": "Quoted executive sponsor of the Guidewire Cloud migration"
+    }
+   ]
+  },
+  {
+   "id": "cur:symetra",
+   "company": "Symetra Life Insurance Company",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "leadership",
+   "date": "2026-11-30",
+   "detail": "Symetra named Dimitri Robert senior vice president and chief technology officer, reporting to EVP and COO Chantel Balkovetz. Robert was previously CTO at MGA Integrated Specialty Coverages and held senior tech roles at Conduent and Experian.",
+   "angle": "The COO said Symetra is 'investing in modern technology ecosystems, expanding digital capabilities' while keeping its environment secure and resilient. A new CTO in the first 90 days is the natural moment to add delivery capacity, so this fits CHI's modernisation practice (platform and integration work across benefits, annuities and life) or a dedicated engineering team.",
+   "score": 74,
+   "url": "https://insurancenewsnet.com/press-releases/symetra-names-dimitri-robert-as-svp-chief-technology-officer",
+   "source": "research",
+   "practice": "modern",
+   "site": "https://www.symetra.com/",
+   "hq": "Bellevue, Washington",
+   "founded": "1957",
+   "about": "Employee benefits, annuities and life insurance; subsidiary of Symetra Financial Corporation.",
+   "people": [
+    {
+     "name": "Dimitri Robert",
+     "title": "SVP, Chief Technology Officer",
+     "url": "https://insurancenewsnet.com/press-releases/symetra-names-dimitri-robert-as-svp-chief-technology-officer",
+     "why": "New CTO"
+    },
+    {
+     "name": "Chantel Balkovetz",
+     "title": "EVP, Chief Operations Officer",
+     "url": "https://insurancenewsnet.com/press-releases/symetra-names-dimitri-robert-as-svp-chief-technology-officer",
+     "why": "CTO reports to her; sponsor of tech investment"
+    }
+   ]
+  },
+  {
+   "id": "cur:conduit-re",
+   "company": "Conduit Re (Conduit Holdings Limited)",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "country": "Bermuda",
+   "size": "mid",
+   "signal": "leadership",
+   "date": "2026-12-01",
+   "detail": "Conduit Holdings, parent of Bermuda-based multi-line reinsurer Conduit Re, appointed Nicole Mitchell to the newly created role of Chief Technology and AI Officer. She came from SiriusPoint, where she was chief architect and head of delivery, and will oversee technology, data and AI strategy alongside Head of IT Greg Titterton.",
+   "angle": "A newly created technology-and-AI role usually means a fresh roadmap for data and AI in underwriting and operations. CHI's data and AI practice (data platforms, LLM and agentic pilots) can support the new office with capacity from the start.",
+   "score": 72,
+   "url": "https://www.reinsurancene.ws/conduit-re-appoints-nicole-mitchell-as-chief-technology-and-ai-officer/",
+   "source": "research",
+   "practice": "data_ai",
+   "site": "https://conduitreinsurance.com/",
+   "people": [
+    {
+     "name": "Nicole Mitchell",
+     "title": "Chief Technology and AI Officer",
+     "url": "https://www.reinsurancene.ws/conduit-re-appoints-nicole-mitchell-as-chief-technology-and-ai-officer/",
+     "why": "New, newly created tech/AI role"
+    },
+    {
+     "name": "Greg Titterton",
+     "title": "Head of IT",
+     "url": "https://www.reinsurancene.ws/conduit-re-appoints-nicole-mitchell-as-chief-technology-and-ai-officer/",
+     "why": "Partners with her on technology, data and AI strategy"
+    }
+   ]
+  },
+  {
+   "id": "cur:radian-group",
+   "company": "Radian Group Inc.",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "leadership",
+   "date": "2026-10-28",
+   "detail": "Radian (NYSE: RDN), a multi-line specialty insurer and parent of Radian Guaranty and Lloyd's specialty insurer Inigo, named Courtney Smith Goodrich Chief Information Officer, reporting to CEO Mike Weinbach. She will lead technology strategy, including system modernization and data and analytics. She was previously Chief Strategy & Transformation Officer at Fannie Mae.",
+   "angle": "The release says the new CIO's remit covers system modernization and data and analytics, as Radian combines mortgage and specialty insurance. CHI's data and AI practice (data platforms and analytics) and modernisation practice can add capacity on that agenda.",
+   "score": 70,
+   "url": "https://www.financialcontent.com/article/bizwire-2026-10-28-radian-announces-executive-leadership-appointments-to-advance-growth-strategy",
+   "source": "research",
+   "practice": "data_ai",
+   "site": "https://radian.com/",
+   "people": [
+    {
+     "name": "Courtney Smith Goodrich",
+     "title": "Chief Information Officer",
+     "url": "https://www.financialcontent.com/article/bizwire-2026-10-28-radian-announces-executive-leadership-appointments-to-advance-growth-strategy",
+     "why": "New CIO; owns system modernization and data/analytics"
+    },
+    {
+     "name": "Mike Weinbach",
+     "title": "CEO",
+     "url": "https://www.financialcontent.com/article/bizwire-2026-10-28-radian-announces-executive-leadership-appointments-to-advance-growth-strategy",
+     "why": "CIO reports to him"
+    }
+   ]
+  },
+  {
+   "id": "cur:mutual-benefit-group",
+   "company": "Mutual Benefit Group",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "platform",
+   "date": "2026-10-27",
+   "detail": "Mutual Benefit Group selected Duck Creek Policy, Billing, Producer Portal and Clarity Data Foundation for a greenfield platform to launch new commercial lines in Delaware (Businessowners, Commercial Umbrella, Workers' Compensation), extending its existing Duck Creek Claims and OnDemand use.",
+   "angle": "A greenfield commercial-lines platform with a new data foundation creates integration, data-migration and reporting work while the build is under way. CHI's modernisation practice (system integration around Duck Creek, data pipelines into Clarity) can support the implementation as extra capacity.",
+   "score": 62,
+   "url": "https://www.duckcreek.com/resource/press-releases/mutual-benefit-group-selects-duck-creek-to-power-greenfield-platform/",
+   "source": "research",
+   "practice": "modern",
+   "founded": "1908",
+   "about": "Home, auto and commercial insurer since 1908.",
+   "people": [
+    {
+     "name": "Gary Williams",
+     "title": "President and CEO",
+     "url": "https://www.duckcreek.com/resource/press-releases/mutual-benefit-group-selects-duck-creek-to-power-greenfield-platform/",
+     "why": "Quoted sponsor of the greenfield platform"
+    }
+   ]
+  },
+  {
+   "id": "cur:legacy-supply-chain",
+   "company": "Legacy Supply Chain",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "leadership",
+   "date": "2026-10-29",
+   "detail": "3PL Legacy Supply Chain named Jonathan Lewis Vice President of Technology on its Executive Leadership Team. He leads enterprise technology strategy and digital transformation: roadmap, business-critical applications, infrastructure, cybersecurity, data strategy and emerging technologies.",
+   "angle": "His stated priorities are a more unified technology operating model and practical uses of data and AI to improve efficiency and customer value. That points to CHI's data and AI practice (warehouse and operations data, AI pilots) or WMS/TMS integration capacity while the new roadmap takes shape.",
+   "score": 76,
+   "url": "https://legacyscs.com/jonathan-lewis-vice-president-technology/",
+   "source": "research",
+   "practice": "data_ai",
+   "site": "https://legacyscs.com/",
+   "hq": "Indianapolis, Indiana",
+   "about": "3PL with 25+ locations across the U.S. and Canada, in business since 1983.",
+   "people": [
+    {
+     "name": "Jonathan Lewis",
+     "title": "Vice President of Technology",
+     "url": "https://legacyscs.com/jonathan-lewis-vice-president-technology/",
+     "why": "New technology leader owning roadmap, data and AI"
+    }
+   ]
+  },
+  {
+   "id": "cur:afs-logistics",
+   "company": "AFS Logistics",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ai_launch",
+   "date": "2026-12-08",
+   "detail": "AFS Logistics launched AFS One Smart Suite, a modular, cloud-native logistics platform covering TMS, freight audit and payment, integration, analytics and AI (SmartConnect, SmartTMS, SmartAudit, SmartAnalytics, SmartIQ).",
+   "angle": "A newly launched five-module, cloud-native platform with AI and integration layers usually has a long build-out backlog after launch. CHI's product engineering practice can add a dedicated team for modules, integrations or AI features.",
+   "score": 72,
+   "url": "https://globenewswire.com/news-release/2026/12/08/3417359/0/en/afs-logistics-launches-afs-one-a-unified-ai-enabled-logistics-platform.html",
+   "source": "research",
+   "practice": "product",
+   "employees": "more than 380 teammates across the U.S. and Canada",
+   "about": "Logistics and freight audit provider serving 1,800+ companies in 35 countries.",
+   "people": [
+    {
+     "name": "Deepak Dodani",
+     "title": "Chief Information Officer",
+     "url": "https://globenewswire.com/news-release/2026/12/08/3417359/0/en/afs-logistics-launches-afs-one-a-unified-ai-enabled-logistics-platform.html",
+     "why": "Tech leader quoted on the AFS One launch"
+    }
+   ]
+  },
+  {
+   "id": "cur:bluegrace-logistics",
+   "company": "BlueGrace Logistics",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "funding",
+   "date": "2026-11-20",
+   "detail": "Tampa-based 3PL BlueGrace Logistics agreed to take Littlejohn & Co. as its new growth partner, replacing Warburg Pincus. The deal includes more investment in its BlueShip platform (AI, data analysis, freight optimization, advanced reporting) and hiring across account management and IT. Closing is expected by end of 2026.",
+   "angle": "New PE capital tied to BlueShip AI, analytics and possible tech acquisitions, plus planned IT hiring, suggests a growing engineering agenda. CHI's product practice can provide a dedicated team on BlueShip features and data alongside in-house hires.",
+   "score": 68,
+   "url": "https://www.freightwaves.com/news/bluegrace-logistics-secures-littlejohn-as-new-private-equity-partner",
+   "source": "research",
+   "practice": "product",
+   "hq": "Tampa, Florida",
+   "about": "Non-asset 3PL with offices in the U.S. and Mexico, serving 10,000+ customers via its BlueShip platform.",
+   "people": [
+    {
+     "name": "Bobby Harris",
+     "title": "Founder and CEO",
+     "url": "https://www.freightwaves.com/news/bluegrace-logistics-secures-littlejohn-as-new-private-equity-partner",
+     "why": "Continues to lead the company through the new investment"
+    }
+   ]
+  },
+  {
+   "id": "cur:ait-worldwide-logistics",
+   "company": "AIT Worldwide Logistics",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "country": "United States",
+   "size": "enterprise",
+   "signal": "ma",
+   "date": "2026-11-01",
+   "detail": "Chicago-area forwarder AIT Worldwide Logistics agreed to acquire Sydney-based forwarder Connor Anderson International, entering Oceania and serving data-center and AI hardware shippers. AIT created a Chief Digital and Technology Officer role in July 2026 (Justin Kosslyn) to evolve its global TMS.",
+   "angle": "An acquisition is being integrated while a new CDTO evolves the global TMS and enterprise AI adoption. That creates systems-integration and data work, where CHI's modernisation practice (TMS integration, onboarding acquired entities) can add capacity.",
+   "score": 60,
+   "url": "https://www.freightwaves.com/news/ait-worldwide-snaps-up-australian-forwarder-involved-in-big-tech-buildout",
+   "source": "research",
+   "practice": "modern",
+   "site": "https://www.aitworldwide.com/",
+   "about": "Freight forwarder with 158 offices worldwide; projected ~$4.5bn 2026 gross revenue.",
+   "people": [
+    {
+     "name": "Justin Kosslyn",
+     "title": "Chief Digital and Technology Officer",
+     "url": "https://www.aitworldwide.com/newsroom/justin-kosslyn-named-chief-digital-and-technology-officer/",
+     "why": "Owns global TMS evolution, digital transformation and AI adoption"
+    },
+    {
+     "name": "Ray Fennelly",
+     "title": "Chief Development Officer",
+     "url": "https://www.ajot.com/news/ait-worldwide-logistics-expands-global-footprint-to-oceania-with-acquisition-of-australia-based-forwarder-connor-anderson-international",
+     "why": "Leads the acquisition"
+    }
+   ]
+  },
+  {
+   "id": "cur:turners-soham",
+   "company": "Turners (Soham) Ltd",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "country": "United Kingdom",
+   "size": "enterprise",
+   "signal": "ma",
+   "date": "2026-11-26",
+   "detail": "Turners (Soham) acquired 100% of Lincolnshire haulier FreshLinc (revenue above £135m; refrigerated, general haulage, powder tankers, tippers), creating a group with more than £800m revenue, about 3,200 trucks and about 5,500 employees. FreshLinc continues as a separate company under its existing management.",
+   "angle": "Combining two large fleets that keep separate management usually raises questions about shared data, reporting and system integration across the group. CHI's enterprise practice (integration and process automation) fits if they look at group-level visibility.",
+   "score": 55,
+   "url": "https://trans.info/en/turners-soham-acquires-freshlinc-3200-trucks-517492",
+   "source": "research",
+   "practice": "enterprise",
+   "employees": "about 5,500 (combined group)",
+   "people": [
+    {
+     "name": "Paul Day",
+     "title": "Managing Director, Turners (Soham)",
+     "url": "https://trans.info/en/turners-soham-acquires-freshlinc-3200-trucks-517492",
+     "why": "Leads the acquiring company"
     }
    ]
   }
