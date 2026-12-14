@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 14:52 Madrid",
+ "updated": "2026-12-14 15:29 Madrid",
  "items": [
   {
    "id": "cur:beta-bionics",
@@ -4669,6 +4669,866 @@
      "why": "Leads the acquiring company"
     }
    ]
+  },
+  {
+   "id": "cur:runnings",
+   "company": "Runnings",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "vendor_select",
+   "date": "2026-10-23",
+   "detail": "Farm, home and outdoor retailer Runnings (90 stores in 12 states) is deploying RELEX Solutions' AI planning platform across stores and distribution centers, starting with forecasting and replenishment; pricing, promotion, assortment and space planning to follow over several years, with Retsci as integrator.",
+   "angle": "A staged multi-year planning rollout means new data flows between RELEX, store systems and five DCs; a natural moment to offer CHI's data engineering and integration capacity (data_ai) alongside the integrator as later modules come online.",
+   "score": 78,
+   "url": "https://chainstoreage.com/runnings-supports-growth-ai-enabled-forecasting-and-replenishment",
+   "source": "research",
+   "practice": "data_ai",
+   "hq": "Marshall, United States",
+   "people": [
+    {
+     "name": "Brian Odegaard",
+     "title": "President",
+     "url": "https://chainstoreage.com/runnings-supports-growth-ai-enabled-forecasting-and-replenishment",
+     "why": "Executive sponsor of the RELEX planning program"
+    },
+    {
+     "name": "Terry Kriz",
+     "title": "Director of Information Technology",
+     "url": "https://supplychaindive.com/news/runnings-unites-forecasting-replenishment-with-ai/872823",
+     "why": "IT lead for the phased rollout and integrations"
+    }
+   ]
+  },
+  {
+   "id": "cur:secret-sales-group",
+   "company": "Secret Sales Group",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "country": "United Kingdom",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-02",
+   "detail": "UK discount fashion marketplace Secret Sales Group acquired Berlin-based streetwear e-tailer DefShop.com; DefShop will move from a stock-based retail model onto Secret Sales' asset-light marketplace platform.",
+   "angle": "Migrating an acquired German e-shop onto the group marketplace platform (after Dress-for-Less, Dreivip, Afound, V&D) is repeatable integration work; CHI can offer platform integration and migration capacity (modern) to keep the acquisition cadence moving.",
+   "score": 80,
+   "url": "https://uk.fashionnetwork.com/news/-secret-sales-makes-another-acquisition-as-it-takes-on-german-streetwear-site-defshop,1890010.html",
+   "source": "research",
+   "practice": "modern",
+   "people": [
+    {
+     "name": "Chris Griffin",
+     "title": "Chief Executive Officer",
+     "url": "https://uk.fashionnetwork.com/news/-secret-sales-makes-another-acquisition-as-it-takes-on-german-streetwear-site-defshop,1890010.html",
+     "why": "Leads the buy-and-integrate strategy"
+    }
+   ]
+  },
+  {
+   "id": "cur:subdued",
+   "company": "Subdued",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "country": "Italy",
+   "size": "mid",
+   "signal": "expansion",
+   "date": "2026-12-03",
+   "detail": "Italian fashion retailer Subdued completed the XY Retail platform rollout across 105 stores in 13 European countries (shared real-time inventory, customer records and processes); deployments in the United States and China are planned for H1 2027.",
+   "angle": "With US and China store launches planned for H1 2027 on a unified retail platform, integrations with e-commerce, ERP and local payment/fulfilment will be needed; CHI can offer integration and engineering capacity (modern).",
+   "score": 76,
+   "url": "https://retailtimes.co.uk/subdued-completes-european-rollout-with-xy-retail-across-105-stores-in-13-countries/",
+   "source": "research",
+   "practice": "modern",
+   "people": [
+    {
+     "name": "Alessandro Orsini",
+     "title": "Co-Founder and Operations Manager",
+     "url": "https://retailtimes.co.uk/subdued-completes-european-rollout-with-xy-retail-across-105-stores-in-13-countries/",
+     "why": "Owns operations and the platform rollout"
+    }
+   ]
+  },
+  {
+   "id": "cur:bestsecret",
+   "company": "BESTSECRET",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "country": "Germany",
+   "size": "mid",
+   "signal": "ai_launch",
+   "date": "2026-11-30",
+   "detail": "BESTSECRET, Sereact and MS Direct began live AI-robot processing of BESTSECRET's real fashion returns at MS Direct's St. Gallen facility, the first stage of a planned 25-station rollout integrated with the warehouse management system.",
+   "angle": "Scaling AI returns handling from the first stations to 25 creates data and integration needs across returns, WMS and resale; CHI's data and AI engineering (data_ai) fits a members-only e-tailer with ~2,200 staff and PE ownership.",
+   "score": 70,
+   "url": "https://roboticsandautomationnews.com/2026/11/30/sereact-ms-direct-and-bestsecret-begin-live-operations-of-dual-arm-robots-for-fashion-returns/107844/",
+   "source": "research",
+   "practice": "data_ai",
+   "employees": "about 2,200"
+  },
+  {
+   "id": "cur:batteries-plus",
+   "company": "Batteries Plus",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ai_launch",
+   "date": "2026-11-03",
+   "detail": "Batteries Plus uses Profitmind's new Awase AI matching: about 11,000 of its products are now matched to roughly 75,000 competitor listings (up from about 2,000 matches) to guide price changes.",
+   "angle": "The retailer is actively using AI competitive data in pricing decisions; CHI can offer data engineering to connect such signals with its own pricing, catalog and store systems (data_ai).",
+   "score": 64,
+   "url": "https://www.webull.com/news/15861369732817920",
+   "source": "research",
+   "practice": "data_ai",
+   "people": [
+    {
+     "name": "Peter Evans",
+     "title": "Chief Financial Officer",
+     "url": "https://www.webull.com/news/15861369732817920",
+     "why": "Quoted sponsor of AI pricing data use"
+    }
+   ]
+  },
+  {
+   "id": "cur:71-wellness",
+   "company": "71 Wellness (ex-Nestle Holistic Health)",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "country": "United States",
+   "size": "enterprise",
+   "signal": "carveout",
+   "date": "2026-12-02",
+   "detail": "Nestle completed the $1bn sale of its mainstream VMS business (Nature's Bounty, Osteo Bi-Flex, Ester-C, Nuun, Puritan's Pride, Sisu and US private label, plus dedicated manufacturing, warehousing and distribution) to Yellow Wood Partners; it now operates as 71 Wellness.",
+   "angle": "A carve-out from a global group into a PE-owned standalone company, including the Puritan's Pride direct-to-consumer channel, typically means building its own systems and e-commerce stack; CHI can offer separation and integration engineering (modern).",
+   "score": 70,
+   "url": "https://www.foodnavigator.com/Article/2026/12/02/nestle-completes-1bn-mainstream-vitamins-minerals-and-supplements-sale/",
+   "source": "research",
+   "practice": "modern"
+  },
+  {
+   "id": "cur:tapstitch",
+   "company": "Tapstitch",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "country": "United States",
+   "size": "startup",
+   "signal": "funding",
+   "date": "2026-12-09",
+   "detail": "Los Angeles fashion-on-demand platform Tapstitch raised $42M Series A after passing $150M in annualized revenue; funds go to AI capabilities, global production infrastructure and enterprise partnerships. It integrates with Shopify, Etsy, TikTok Shop and others.",
+   "angle": "Fast growth plus new capital for AI, software and enterprise partnerships suggests engineering capacity will be a constraint; CHI can offer a dedicated product team (product).",
+   "score": 58,
+   "url": "https://fashionunited.com/news/business/tapstitch-secures-42-million-dollars-in-series-a-funding-for-on-demand-fashion-tech/2026121076243",
+   "source": "research",
+   "practice": "product",
+   "hq": "Los Angeles, United States",
+   "people": [
+    {
+     "name": "Joe Zhou",
+     "title": "Co-founder and CEO",
+     "url": "https://fashionunited.com/news/business/tapstitch-secures-42-million-dollars-in-series-a-funding-for-on-demand-fashion-tech/2026121076243",
+     "why": "Founder/CEO of a funded startup"
+    }
+   ]
+  },
+  {
+   "id": "cur:unbound-merino",
+   "company": "Unbound Merino",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "country": "Canada",
+   "size": "startup",
+   "signal": "vendor_select",
+   "date": "2026-11-05",
+   "detail": "Toronto-founded DTC apparel brand Unbound Merino selected Centric PLM to connect product data, teams and suppliers as it scales (about 40 new and 200 repeat styles a year, sold mainly in the US and Canada).",
+   "angle": "A PLM rollout at a growing DTC brand raises integration needs with e-commerce, ERP and supplier data; CHI can offer integration support (enterprise).",
+   "score": 52,
+   "url": "https://www.prnewswire.com/news-releases/unbound-merino-selects-centric-plm-to-scale-growth-without-compromising-quality-302930772.html",
+   "source": "research",
+   "practice": "enterprise",
+   "people": [
+    {
+     "name": "Andrew Cariboni",
+     "title": "COO",
+     "url": "https://www.prnewswire.com/news-releases/unbound-merino-selects-centric-plm-to-scale-growth-without-compromising-quality-302930772.html",
+     "why": "Operations lead on the PLM rollout"
+    },
+    {
+     "name": "Halla Koudsi",
+     "title": "VP of Product",
+     "url": "https://www.prnewswire.com/news-releases/unbound-merino-selects-centric-plm-to-scale-growth-without-compromising-quality-302930772.html",
+     "why": "Product development owner"
+    }
+   ]
+  },
+  {
+   "id": "cur:oakline-properties",
+   "company": "Oakline Properties",
+   "seg": "proptech",
+   "icp": "PRP-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "pe_buyout",
+   "date": "2026-12-02",
+   "detail": "Alpine Investors-backed Oakline Properties acquired Royal Property Management Group, a San Diego affordable housing manager with more than 5,000 units across 50+ properties; Royal keeps its name and leadership and will share resources with Oakline company Cirrus Asset Management.",
+   "angle": "A PE-backed platform adding management firms faces repeated integration of property, accounting and reporting systems; CHI can offer integration and automation capacity (enterprise).",
+   "score": 74,
+   "url": "https://www.businesswire.com/news/home/20261202008517/en/Oakline-Properties-Announces-Acquisition-of-Royal-Property-Management-Group",
+   "source": "research",
+   "practice": "enterprise",
+   "people": [
+    {
+     "name": "Mark Mason",
+     "title": "President, Oakline",
+     "url": "https://www.businesswire.com/news/home/20261202008517/en/Oakline-Properties-Announces-Acquisition-of-Royal-Property-Management-Group",
+     "why": "Leads the add-on acquisition program"
+    }
+   ]
+  },
+  {
+   "id": "cur:lrg",
+   "company": "LRG (Leaders Romans Group)",
+   "seg": "proptech",
+   "icp": "PRP-1",
+   "country": "United Kingdom",
+   "size": "enterprise",
+   "signal": "carveout",
+   "date": "2026-11-25",
+   "detail": "LRG agreed to acquire JLL's UK High Street Estate Agency business (lettings, property management, resales; nine London offices, 144 colleagues), a carve-out with completion due 1 February 2027; the business keeps the JLL brand for a transitional period.",
+   "angle": "A carve-out with a transitional period means moving lettings, property management and client data off JLL systems onto LRG's; CHI can help with migration and integration engineering (modern).",
+   "score": 72,
+   "url": "https://thenegotiator.co.uk/?p=209256",
+   "source": "research",
+   "practice": "modern",
+   "people": [
+    {
+     "name": "Michael Cook",
+     "title": "Chief Executive Officer",
+     "url": "https://thenegotiator.co.uk/?p=209256",
+     "why": "Sponsor of the acquisition"
+    },
+    {
+     "name": "Matthew Light",
+     "title": "Group Mergers & Acquisitions Director",
+     "url": "https://thenegotiator.co.uk/?p=209256",
+     "why": "Owns deal integration"
+    }
+   ]
+  },
+  {
+   "id": "cur:techem",
+   "company": "Techem",
+   "seg": "proptech",
+   "icp": "PRP-1",
+   "country": "Germany",
+   "size": "enterprise",
+   "signal": "vendor_select",
+   "date": "2026-12-09",
+   "detail": "Techem selected SAP as strategic technology partner for AI-powered building energy services, using SAP S/4HANA Cloud Public Edition, SAP Business AI Platform and SAP Business Data Cloud on data from about 70 million connected devices.",
+   "angle": "Turning device data from ~70 million meters into AI energy recommendations requires data pipelines and IoT data engineering around the new platform; CHI can offer data and AI engineering capacity (data_ai).",
+   "score": 68,
+   "url": "https://sapinsider.org/articles/techem-selects-sap-ai-building-energy-services/",
+   "source": "research",
+   "practice": "data_ai",
+   "people": [
+    {
+     "name": "Michael Nilles",
+     "title": "Co-CEO of Techem Group and CEO Digital & New Business",
+     "url": "https://proptechconnect.com/techem-leverages-sap-to-build-ai-powered-building-energy-intelligence-solutions/",
+     "why": "Owns digital and new business"
+    }
+   ]
+  },
+  {
+   "id": "cur:happyco",
+   "company": "HappyCo",
+   "seg": "proptech",
+   "icp": "PRP-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-10-29",
+   "detail": "Property operations platform HappyCo acquired Banner Technologies (CapEx management software for institutional owners), following a strategic investment from Lone View Capital; it plans to integrate its AI products into Banner for predictive capital planning and procurement automation.",
+   "angle": "Integrating an acquired product and adding AI across both platforms is a classic product-engineering surge; CHI can offer a dedicated engineering team (product).",
+   "score": 74,
+   "url": "https://www.multifamilydive.com/news/apartment-maintenance-technology-budgeting-software/873264/",
+   "source": "research",
+   "practice": "product",
+   "people": [
+    {
+     "name": "Jindou Lee",
+     "title": "Founder and CEO",
+     "url": "https://www.multifamilyexecutive.com/technology/happyco-acquires-banner-technologies-expand-proptech-platform",
+     "why": "Leads acquisition and product integration"
+    }
+   ]
+  },
+  {
+   "id": "cur:my-property-box",
+   "company": "My Property Box",
+   "seg": "proptech",
+   "icp": "PRP-1",
+   "country": "United Kingdom",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-09",
+   "detail": "BGF-backed letting agency group My Property Box acquired Letting Centre Carlisle (350 homes) and Ingleby Homes' lettings arm (250 homes), its 20th deal in seven years; follow-on investment from BGF was announced in November 2026.",
+   "angle": "Each acquisition brings another lettings book and office to absorb into one operating model; CHI can offer process automation and CRM/ops integration (enterprise).",
+   "score": 62,
+   "url": "https://propertyindustryeye.com/estate-agency-group-completes-double-deal-as-acquisition-tally-hits-20/",
+   "source": "research",
+   "practice": "enterprise",
+   "people": [
+    {
+     "name": "Ben Quaintrell",
+     "title": "Founder and CEO",
+     "url": "https://propertyindustryeye.com/estate-agency-group-completes-double-deal-as-acquisition-tally-hits-20/",
+     "why": "Leads buy-and-build"
+    }
+   ]
+  },
+  {
+   "id": "cur:nava",
+   "company": "Nava",
+   "seg": "proptech",
+   "icp": "PRP-1",
+   "country": "Poland",
+   "size": "startup",
+   "signal": "funding",
+   "date": "2026-12-10",
+   "detail": "Warsaw-based Nava secured over EUR 35M (over EUR 14M equity from EBRD VC, 6 Degrees Capital, Inovo VC and others plus bank debt) to invest in local residential property management firms and equip them with AI tools; first investment is Weston, with several more firms planned next year.",
+   "angle": "A buy-and-build model built on AI tooling for acquired managers needs product engineering capacity as firms are added; CHI can offer a dedicated product team (product).",
+   "score": 58,
+   "url": "https://www.therecursive.com/warsaw-based-nava-to-invest-over-eur35m-in-residential-property-management-firms-in-poland-and-cee/",
+   "source": "research",
+   "practice": "product",
+   "hq": "Warsaw, Poland",
+   "people": [
+    {
+     "name": "Jakub Łabuń",
+     "title": "Co-founder",
+     "url": "https://www.therecursive.com/warsaw-based-nava-to-invest-over-eur35m-in-residential-property-management-firms-in-poland-and-cee/",
+     "why": "Founder of funded startup"
+    },
+    {
+     "name": "Fryderyk Kühn",
+     "title": "Co-founder",
+     "url": "https://www.therecursive.com/warsaw-based-nava-to-invest-over-eur35m-in-residential-property-management-firms-in-poland-and-cee/",
+     "why": "Founder; leads CEE expansion thinking"
+    }
+   ]
+  },
+  {
+   "id": "cur:von-poll-immobilien",
+   "company": "VON POLL IMMOBILIEN",
+   "seg": "proptech",
+   "icp": "PRP-1",
+   "country": "Germany",
+   "size": "mid",
+   "signal": "product",
+   "date": "2026-11-03",
+   "detail": "VON POLL IMMOBILIEN added a free digital property management tool (VON POLL HAUSVERWALTUNG) to its customer portal for private landlords: automated monthly rent claims, proposed utility statements, rental overview, rent price check and index/staggered-rent assistants.",
+   "angle": "A new self-service product on the customer portal will need iteration and integrations as usage grows; CHI can offer product engineering capacity (product) to the CDO's team.",
+   "score": 64,
+   "url": "https://www.presseportal.de/pm/114813/6383070",
+   "source": "research",
+   "practice": "product",
+   "hq": "Frankfurt am Main, Germany",
+   "employees": "over 1,500 real estate professionals in 400+ independent shops",
+   "people": [
+    {
+     "name": "Wolfram Gast",
+     "title": "Chief Digital Officer",
+     "url": "https://www.presseportal.de/pm/114813/6383070",
+     "why": "Owns the digital portal"
+    },
+    {
+     "name": "Daniel Ritter",
+     "title": "Managing Partner",
+     "url": "https://www.presseportal.de/pm/114813/6383070",
+     "why": "Executive sponsor"
+    }
+   ]
+  },
+  {
+   "id": "cur:lansforsakringar",
+   "company": "Länsförsäkringar",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "country": "Sweden",
+   "size": "enterprise",
+   "signal": "vendor_select",
+   "date": "2026-11-10",
+   "detail": "Länsförsäkringar selected Guidewire Cloud to move its policy, claims and billing operations from on-premises infrastructure to a cloud service.",
+   "angle": "A move of policy, claims and billing from on-prem to Guidewire Cloud usually comes with integration, data migration and AI/automation work around the core; CHI's cloud and modernisation practice can support surrounding integrations and data pipelines alongside the Guidewire programme.",
+   "score": 62,
+   "url": "https://www.guidewire.com/about/press-center/press-releases/20261110/lansforsakringar-selects-guidewire-cloud-to-advance-ai-innovation-and-business-agility",
+   "practice": "cloud",
+   "about": "Swedish insurance group; alliance of 23 local, customer-owned regional insurance companies with jointly owned Länsförsäkringar AB.",
+   "people": [
+    {
+     "name": "Niclas Ward",
+     "title": "Head of Non-Life, Länsförsäkringar AB",
+     "url": "https://www.guidewire.com/about/press-center/press-releases/20261110/lansforsakringar-selects-guidewire-cloud-to-advance-ai-innovation-and-business-agility",
+     "why": "Quoted sponsor of the Guidewire Cloud transition"
+    }
+   ],
+   "source": "research"
+  },
+  {
+   "id": "cur:gore-mutual-insurance",
+   "company": "Gore Mutual Insurance",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "country": "Canada",
+   "size": "mid",
+   "signal": "vendor_select",
+   "date": "2026-11-02",
+   "detail": "Gore Mutual embedded Guidewire ProNavigator AI assistant across its Claims and Personal Lines underwriting operations; Gore is part of Beneva and plans to combine with Unica Insurance.",
+   "angle": "An embedded AI assistant rollout plus a planned combination with Unica Insurance makes this a natural moment for data and AI work around policy and claims systems; CHI's data & AI practice can help with knowledge pipelines and integration as the two insurers come together.",
+   "score": 64,
+   "url": "https://ir.guidewire.com/news-releases/news-release-details/gore-mutual-insurance-embeds-guidewire-pronavigator-speed",
+   "practice": "data_ai",
+   "hq": "Cambridge, Canada",
+   "about": "One of Canada's oldest P&C mutual insurers (180+ years), part of Beneva since January 2026.",
+   "people": [
+    {
+     "name": "Shane Mannion",
+     "title": "Chief Information Officer",
+     "url": "https://ir.guidewire.com/news-releases/news-release-details/gore-mutual-insurance-embeds-guidewire-pronavigator-speed",
+     "why": "CIO quoted on simplifying and connecting the organisation"
+    },
+    {
+     "name": "Suzanne Courtlander",
+     "title": "Chief Claims Officer",
+     "url": "https://ir.guidewire.com/news-releases/news-release-details/gore-mutual-insurance-embeds-guidewire-pronavigator-speed",
+     "why": "Business owner of the claims AI rollout"
+    }
+   ],
+   "source": "research"
+  },
+  {
+   "id": "cur:xs-global",
+   "company": "XS Global",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "vendor_select",
+   "date": "2026-12-03",
+   "detail": "Specialty MGU XS Global (about $700M GWP, 14 lines, 8 offices) selected Duck Creek Policy, Billing (multi-currency reinsurance billing) and Clarity to unify core operations and data.",
+   "angle": "Unifying policy, billing and data across eight international offices on Duck Creek typically requires integrations, data migration and reporting work; CHI's modernisation and data practices can add engineering capacity around the core rollout.",
+   "score": 72,
+   "url": "https://www.duckcreek.com/resource/press-releases/xs-global-selects-duck-creek-to-unify-core-operations-and-data-across-its-international-specialty-business-as-part-of-its-digital-transformation-journey/",
+   "practice": "modern",
+   "hq": "Miami, United States",
+   "about": "Privately owned global specialty insurance and reinsurance MGU with offices in Miami, Mexico City, São Paulo, London, Madrid, Paris, Dubai and Hong Kong.",
+   "people": [
+    {
+     "name": "Gabriel Holschneider",
+     "title": "Founder & CEO",
+     "url": "https://www.duckcreek.com/resource/press-releases/xs-global-selects-duck-creek-to-unify-core-operations-and-data-across-its-international-specialty-business-as-part-of-its-digital-transformation-journey/",
+     "why": "CEO sponsoring the core platform selection"
+    }
+   ],
+   "source": "research"
+  },
+  {
+   "id": "cur:apex-insurance-services",
+   "company": "Apex Insurance Services",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "pe_buyout",
+   "date": "2026-10-29",
+   "detail": "Private equity firm Rainier Partners acquired Apex Insurance Services, a Texas non-standard auto MGA platform managing five MGA brands with 1,000+ independent agent contracts.",
+   "angle": "A new PE owner planning new states, add-on M&A and adjacent products often means consolidating five brands onto shared systems and data; CHI's enterprise and product practices can add delivery capacity for the 100-day plan.",
+   "score": 70,
+   "url": "https://insurancenewsnet.com/oarticle/rainier-partners-acquires-apex-insurance-services-a-leading-automotive-insurance-mga-platform",
+   "practice": "enterprise",
+   "hq": "Richardson, United States",
+   "founded": "2014",
+   "about": "Multi-brand MGA platform (Apollo MGA, Apollo Specialty, Newstar General Agency, Excellent Insurance Services, Ignition Insurance Services) focused on Texas non-standard auto.",
+   "people": [
+    {
+     "name": "Bryan Ward",
+     "title": "CEO",
+     "url": "https://insurancenewsnet.com/oarticle/rainier-partners-acquires-apex-insurance-services-a-leading-automotive-insurance-mga-platform",
+     "why": "CEO leading post-deal growth"
+    }
+   ],
+   "source": "research"
+  },
+  {
+   "id": "cur:core-specialty-insurance",
+   "company": "Core Specialty Insurance Holdings",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "country": "United States",
+   "size": "enterprise",
+   "signal": "ipo",
+   "date": "2026-11-16",
+   "detail": "Core Specialty filed an S-1 for an NYSE IPO under ticker CORE (est. $250M raise; J.P. Morgan, Goldman Sachs, BMO); its filing describes a company-wide cloud-based underwriting and claims platform.",
+   "angle": "A pre-IPO insurer scaling a cloud-based underwriting and claims platform (13 divisions added since 2020) faces public-company reporting and data demands; CHI's data and cloud practices can add capacity for platform and reporting work.",
+   "score": 55,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001834261/000162828026074231/corespecialtyinsurancehold.htm",
+   "practice": "data_ai",
+   "hq": "Cincinnati, United States",
+   "founded": "2020",
+   "about": "Specialty P&C insurer; $3.4bn revenue in 2025 per Renaissance Capital.",
+   "source": "research"
+  },
+  {
+   "id": "cur:eis",
+   "company": "EIS",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-11-03",
+   "detail": "Amdocs acquired insurance core platform provider EIS for about $340 million in cash plus potential earn-outs, planning to extend its agentic aOS into insurance.",
+   "angle": "Post-acquisition, EIS will be combining its platform with Amdocs' aOS and scaling delivery for carriers such as CSAA and Desjardins; CHI can offer dedicated engineering teams for integration and partner delivery capacity.",
+   "score": 60,
+   "url": "https://www.eisgroup.com/2026/11/03/amdocs-enters-the-insurance-industry-through-the-acquisition-of-eis-opening-a-strategic-growth-opportunity/",
+   "practice": "product",
+   "hq": "San Francisco, United States",
+   "about": "Cloud-native insurance core platform provider (EIS OneSuite) serving carriers including Aflac, CSAA, Desjardins and BNP Paribas Cardif.",
+   "people": [
+    {
+     "name": "Alec Miloslavsky",
+     "title": "Founder",
+     "url": "https://www.eisgroup.com/2026/11/03/amdocs-enters-the-insurance-industry-through-the-acquisition-of-eis-opening-a-strategic-growth-opportunity/",
+     "why": "Founder quoted on the combination"
+    }
+   ],
+   "source": "research"
+  },
+  {
+   "id": "cur:falvey-insurance-group",
+   "company": "Falvey Insurance Group",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "license",
+   "date": "2026-10-23",
+   "detail": "Falvey Insurance Group agreed to acquire Providence Washington Insurance Co., an admitted Rhode Island-domiciled shell carrier, from Everspan; closing expected Q1 2027 subject to regulatory approval.",
+   "angle": "An MGA adding its own admitted carrier typically needs new policy, billing, regulatory reporting and data capabilities; CHI's enterprise and modernisation practices can support the carrier set-up alongside existing cargo and logistics programmes.",
+   "score": 66,
+   "url": "https://insurancenewsnet.com/oarticle/everspan-announces-sale-of-admitted-shell-company-to-falvey-insurance-group",
+   "practice": "enterprise",
+   "hq": "North Kingstown, United States",
+   "founded": "1995",
+   "about": "Specialty insurance provider and MGA covering cargo, marine, supply chain, transportation and logistics risks.",
+   "source": "research"
+  },
+  {
+   "id": "cur:everpeak-insurance",
+   "company": "EverPeak Insurance",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-08",
+   "detail": "Pinnacol-backed EverPeak combined Method Insurance and Attune Insurance under one EverPeak brand, joining Attune's digital quote-and-bind technology with Method's workers' comp underwriting.",
+   "angle": "Folding two MGAs and a digital quote-and-bind platform into one brand, with expanded broker access promised in coming months, is a natural point for platform integration work; CHI's modernisation practice can add capacity.",
+   "score": 74,
+   "url": "https://coloradobiz.com/method-attune-insurance-unite-everpeak-denver/",
+   "practice": "modern",
+   "hq": "Denver, United States",
+   "about": "Pinnacol Assurance-backed insurer offering workers' comp, BOP, cyber, GL, professional liability and flood via brokers.",
+   "people": [
+    {
+     "name": "Kathy Kranz",
+     "title": "President",
+     "url": "https://www.pinnacol.com/leadership/kathy-kranz",
+     "why": "Leads the combined EverPeak business"
+    }
+   ],
+   "source": "research"
+  },
+  {
+   "id": "cur:church-mutual-insurance",
+   "company": "Church Mutual Insurance Company",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "leadership",
+   "date": "2026-11-30",
+   "detail": "Church Mutual named Amr Dundarawy, formerly SVP architecture and platforms at Generali Global Assistance, as chief information officer, based in Milwaukee.",
+   "angle": "A new CIO with an architecture-and-platforms background usually reviews the technology roadmap in the first months; CHI's modernisation practice can offer an architecture review or engineering capacity.",
+   "score": 76,
+   "url": "https://www.churchmutual.com/news/church-mutual-r-names-amr-dundarawy-chief-information-officer",
+   "practice": "modern",
+   "hq": "Merrill, United States",
+   "about": "Insurer for religious organisations, nonprofits and human services; stock insurer under a mutual holding company formed 1/1/20.",
+   "people": [
+    {
+     "name": "Amr Dundarawy",
+     "title": "Chief Information Officer",
+     "url": "https://www.churchmutual.com/news/church-mutual-r-names-amr-dundarawy-chief-information-officer",
+     "why": "New CIO"
+    },
+    {
+     "name": "Pam Rushing",
+     "title": "Chief Operating Officer",
+     "url": "https://www.churchmutual.com/news/church-mutual-r-names-amr-dundarawy-chief-information-officer",
+     "why": "Executive who announced the appointment"
+    }
+   ],
+   "source": "research"
+  },
+  {
+   "id": "cur:rensa",
+   "company": "Rensa",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "country": "Netherlands",
+   "size": "mid",
+   "signal": "vendor_select",
+   "date": "2026-12-14",
+   "detail": "Dutch technical wholesaler Rensa selected Manhattan Active Platform, Transportation and Warehouse to unify execution across its automated Didam warehouse and new Wehl facility.",
+   "angle": "Rolling out WMS, TMS and yard management across two highly automated sites requires ERP, automation and carrier integrations; CHI's enterprise and modernisation practices can support the integration layer.",
+   "score": 78,
+   "url": "https://ir.manh.com/news-releases/news-release-details/warehouse-wheels-rensa-selects-manhattan-unify-supply-chain",
+   "practice": "enterprise",
+   "founded": "1953",
+   "about": "Technical wholesaler for the installation sector; part of family-owned Rensa Family (16 businesses in NL, DE, RO).",
+   "people": [
+    {
+     "name": "Marcel Walvoort",
+     "title": "Chief Operating Officer",
+     "url": "https://ir.manh.com/news-releases/news-release-details/warehouse-wheels-rensa-selects-manhattan-unify-supply-chain",
+     "why": "COO sponsoring the Manhattan programme"
+    }
+   ],
+   "source": "research"
+  },
+  {
+   "id": "cur:wel-companies",
+   "company": "WEL Companies",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "vendor_select",
+   "date": "2026-10-22",
+   "detail": "WEL Companies deployed Descartes' broker TMS integrated with CARRIER1 Vault for load assignments, status updates, documents and carrier verification.",
+   "angle": "With a new broker TMS connected to carrier vetting, the natural next steps are connecting ERP, warehouse and customer systems; CHI's enterprise practice can support integrations.",
+   "score": 58,
+   "url": "https://www.descartes.com/resources/news/wel-companies-streamlines-freight-brokerage-and-carrier-workflows-integrated-descartes-and-carrier1-solutions",
+   "practice": "enterprise",
+   "hq": "De Pere, United States",
+   "founded": "1975",
+   "about": "Family-owned refrigerated truckload/LTL transportation, integrated logistics and warehousing company.",
+   "people": [
+    {
+     "name": "Eric Lenze",
+     "title": "EVP",
+     "url": "https://www.descartes.com/resources/news/wel-companies-streamlines-freight-brokerage-and-carrier-workflows-integrated-descartes-and-carrier1-solutions",
+     "why": "Executive quoted on the TMS deployment"
+    }
+   ],
+   "source": "research"
+  },
+  {
+   "id": "cur:lit-gruppe",
+   "company": "L.I.T. Group",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "country": "Germany",
+   "size": "enterprise",
+   "signal": "ma",
+   "date": "2026-10-30",
+   "detail": "L.I.T. (about 5,400 employees, 130+ locations) signed to acquire restructuring automotive logistics firm Duvenbeck (about 5,000 employees, 50+ European sites) from Waterland, pending antitrust approval.",
+   "angle": "Combining two logistics groups of similar size while Duvenbeck's restructuring continues usually means harmonising TMS, contract-logistics and finance systems; CHI's enterprise and modernisation practices can support post-merger integration.",
+   "score": 63,
+   "url": "https://www.verkehrsrundschau.de/nachrichten/transport-logistik/lit-gruppe-uebernimmt-duvenbeck-3929311",
+   "practice": "enterprise",
+   "employees": "about 5,400",
+   "hq": "Brake, Germany",
+   "about": "International logistics provider for transport, contract logistics and 4PL consulting in 22 countries.",
+   "people": [
+    {
+     "name": "Fokke Fels",
+     "title": "Owner and CEO (Vorstandsvorsitzender)",
+     "url": "https://www.verkehrsrundschau.de/nachrichten/transport-logistik/lit-gruppe-uebernimmt-duvenbeck-3929311",
+     "why": "Deal sponsor"
+    },
+    {
+     "name": "Simeon Breuer",
+     "title": "Board member, L.I.T. AG",
+     "url": "https://logistik-heute.de/en/news/acquisitions-l-i-t-acquires-duvenbeck-group-291531.html",
+     "why": "Board member speaking on synergies"
+    }
+   ],
+   "source": "research"
+  },
+  {
+   "id": "cur:geis-group",
+   "company": "Geis Group",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "country": "Germany",
+   "size": "enterprise",
+   "signal": "ma",
+   "date": "2026-11-10",
+   "detail": "Geis is taking 100% of Austria's Quehenberger Logistics from 1 January 2027 and moving IT and other central functions to group level; Thomas Pentza becomes first group CIO the same day.",
+   "angle": "Full ownership plus group-level IT and a new group CIO focused on common standards, IT security and AI is a natural window for system harmonisation; CHI's modernisation and data & AI practices can add capacity.",
+   "score": 75,
+   "url": "https://www.eurotransport.de/logistik/spedition-und-logistik/geis-uebernimmt-quehenberger-logistics-zum-1-januar-2027-vollstaendig/",
+   "practice": "modern",
+   "hq": "Bad Neustadt an der Saale, Germany",
+   "about": "Family-owned logistics group (road, contract logistics, air + sea) with majority-held Quehenberger Logistics since 2023.",
+   "people": [
+    {
+     "name": "Thomas Pentza",
+     "title": "Group CIO (from 1 January 2027)",
+     "url": "https://www.eurotransport.de/logistik/spedition-und-logistik/logistik-gruppe-geis-buendelt-it-und-setzt-auf-ki/",
+     "why": "New group-level CIO for harmonising IT and AI"
+    },
+    {
+     "name": "Erik Lassen",
+     "title": "Head of Contract Logistics (group)",
+     "url": "https://www.eurotransport.de/logistik/spedition-und-logistik/geis-uebernimmt-quehenberger-logistics-zum-1-januar-2027-vollstaendig/",
+     "why": "Leads group contract logistics after integration"
+    }
+   ],
+   "source": "research"
+  },
+  {
+   "id": "cur:stord",
+   "company": "Stord",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-10-21",
+   "detail": "Stord acquired AMS Fulfillment (10 warehouses, ~1.3M sq ft, 10M+ orders/year) in its largest deal to date, a nine-figure transaction.",
+   "angle": "Bringing AMS customers onto Stord's network, parcel programme and technology is a systems-onboarding effort; CHI's product practice can add engineering capacity for integrations and platform scaling.",
+   "score": 68,
+   "url": "https://freightwaves.com/news/stord-acquires-e-commerce-competitor-ams-fulfillment-in-large-deal",
+   "practice": "product",
+   "hq": "Atlanta, United States",
+   "about": "Commerce enablement/fulfilment provider processing $15bn+ GMV for 1,000+ brands across US, Canada and UK sites.",
+   "people": [
+    {
+     "name": "Sean Henry",
+     "title": "CEO and co-founder",
+     "url": "https://freightwaves.com/news/stord-acquires-e-commerce-competitor-ams-fulfillment-in-large-deal",
+     "why": "CEO leading the integration"
+    }
+   ],
+   "source": "research"
+  },
+  {
+   "id": "cur:port-jersey-logistics-network",
+   "company": "Port Jersey Logistics Network",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "pe_buyout",
+   "date": "2026-10-22",
+   "detail": "Maxwell Street Capital-backed PJLN acquired Fond du Lac, a temperature-controlled and customs-bonded warehousing and final-mile provider with seven NJ warehouses (~500,000 sq ft).",
+   "angle": "A PE-backed add-on bringing seven bonded, temperature-controlled warehouses into the network usually needs WMS and customer-portal consolidation; CHI's enterprise practice can support the integration.",
+   "score": 62,
+   "url": "https://www.morningstar.com/news/business-wire/20261022674325",
+   "practice": "enterprise",
+   "about": "Logistics network with operations in New Jersey, Savannah and Houston; portfolio company of Maxwell Street Capital Partners.",
+   "people": [
+    {
+     "name": "Jeff Ramella",
+     "title": "CEO",
+     "url": "https://www.morningstar.com/news/business-wire/20261022674325",
+     "why": "CEO leading the add-on"
+    }
+   ],
+   "source": "research"
+  },
+  {
+   "id": "cur:lgt-transport",
+   "company": "LGT Transport",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "pe_buyout",
+   "date": "2026-12-08",
+   "detail": "Tallvine Partners acquired Nebraska-based industrial gas carrier LGT Transport as its fourth platform, planning fleet investment, geographic expansion and further acquisitions.",
+   "angle": "A new owner planning fleet growth and add-on acquisitions in specialised gas hauling makes it a good time for fleet data, telematics and dispatch integration; CHI's data & AI and embedded practices can support.",
+   "score": 66,
+   "url": "https://www.gasworld.com/story/investor-targets-north-american-industrial-gas-expansion-with-lgt-acquisition/2266136.article/",
+   "practice": "data_ai",
+   "hq": "Omaha, United States",
+   "founded": "2012",
+   "about": "Carrier of cryogenic and compressed industrial gases (oxygen, nitrogen, helium, hydrogen) across the US.",
+   "people": [
+    {
+     "name": "Pamela Spaccarotella",
+     "title": "Founder and CEO",
+     "url": "https://www.gasworld.com/story/investor-targets-north-american-industrial-gas-expansion-with-lgt-acquisition/2266136.article/",
+     "why": "CEO continuing to lead under new owner"
+    }
+   ],
+   "source": "research"
+  },
+  {
+   "id": "cur:neovia-logistics",
+   "company": "Neovia Logistics",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "country": "United States",
+   "size": "enterprise",
+   "signal": "ma",
+   "date": "2026-11-16",
+   "detail": "KKR-backed LOGISTEED agreed to acquire Neovia Logistics (6,500+ employees, 100+ operations in 19 countries) from Oaktree, Ares and Vector; closing expected Q1 2027.",
+   "angle": "Linking Neovia's North American and European contract logistics with LOGISTEED's Asia network for single-provider automotive service implies cross-network systems integration; CHI's enterprise practice can support.",
+   "score": 48,
+   "url": "https://www.automotiveworld.com/?p=509280",
+   "practice": "enterprise",
+   "employees": "over 6,500",
+   "hq": "Dallas, United States",
+   "about": "Contract logistics provider for automotive, aerospace & defence, industrial and technology customers.",
+   "people": [
+    {
+     "name": "Mike Fahy",
+     "title": "Chief Executive",
+     "url": "https://www.automotiveworld.com/?p=509280",
+     "why": "CEO; leadership team stays post-deal"
+    }
+   ],
+   "source": "research"
+  },
+  {
+   "id": "cur:cargosprint",
+   "company": "CargoSprint",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "country": "United States",
+   "size": "startup",
+   "signal": "ma",
+   "date": "2026-12-01",
+   "detail": "Lone View Capital-backed CargoSprint acquired airport cartage TMS MyCartage, its third acquisition since 2024, planning to combine it with SprintPass and SprintPay.",
+   "angle": "A PE-backed platform stitching a third acquired product (after Advent eModal and Dray Dog) into one workflow is a natural fit for CHI's product practice as a dedicated engineering team.",
+   "score": 60,
+   "url": "https://dealroom.co/news/177593-cargosprint-buys-mycartage-to-close-air-cargo-s-last-mile-gap/",
+   "practice": "product",
+   "about": "Cargo technology company (scheduling and payments for air cargo) backed by Lone View Capital since 2024.",
+   "people": [
+    {
+     "name": "Kevin Griley",
+     "title": "MyCartage co-founder and CTO, leading CargoSprint's cartage platform",
+     "url": "https://dealroom.co/news/177593-cargosprint-buys-mycartage-to-close-air-cargo-s-last-mile-gap/",
+     "why": "Technology lead for the integration"
+    }
+   ],
+   "source": "research"
   }
  ]
 }

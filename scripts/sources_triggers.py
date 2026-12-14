@@ -100,8 +100,10 @@ def _items(ctx, hits, need_item, signal, detail_fn, angle_fn, score):
 
 
 def sec_leaders(ctx, days=10):
-    q = '"Chief Technology Officer" OR "Chief Information Officer" OR "Chief Digital Officer" OR "Chief Data Officer" OR "Chief Information Security Officer"'
-    hits = search(ctx, q, "8-K", days, pages=3)
+    hits = []  # one phrase per request: OR-queries make the full-text search answer 500
+    for q in ('"Chief Technology Officer"', '"Chief Information Officer"', '"Chief Digital Officer"', '"Chief Data Officer"', '"Chief Information Security Officer"'):
+        hits += search(ctx, q, "8-K", days, pages=2)
+        time.sleep(0.5)
     return _items(ctx, hits, "5.02", "leadership",
                   lambda s, loc: f"8-K Item 5.02 filed {s.get('file_date', '')}: officer change naming a technology, data or information leader (see filing)",
                   lambda seg: "New technology leader (SEC 8-K): congratulate first, then ask about priorities for the first 100 days",
