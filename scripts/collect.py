@@ -393,6 +393,23 @@ def ted_awards():
 
 
 GDELT_QUERIES = [
+    # New tech leaders: the strongest outbound trigger (LeadGen deck, Dec 2026)
+    ("retail", "RTL-1", "leadership", '(retailer OR "e-commerce" OR "consumer brand") (appoints OR names) ("chief technology officer" OR CTO OR CIO OR "chief digital officer")',
+     "New tech leader in retail: congratulate, then talk priorities (data & AI, replatforming, cloud)"),
+    ("insurance", "INS-1", "leadership", '(insurer OR insurance OR insurtech OR MGA) (appoints OR names) ("chief technology officer" OR CTO OR CIO OR "chief data officer")',
+     "New tech leader at an insurer: congratulate, then talk priorities (core modernisation, data, AI claims)"),
+    ("logistics", "LOG-1", "leadership", '(logistics OR "supply chain" OR freight OR 3PL) (appoints OR names) ("chief technology officer" OR CTO OR CIO OR "chief digital officer")',
+     "New tech leader in logistics: congratulate, then talk priorities (TMS/WMS integration, IoT, data)"),
+    ("proptech", "PRP-1", "leadership", '(proptech OR "real estate" OR "property management") (appoints OR names) ("chief technology officer" OR CTO OR CPO OR "chief digital officer")',
+     "New tech leader in real estate: congratulate, then talk priorities (platform, integrations, data)"),
+    ("fintech", "FIN-1", "leadership", '(fintech OR "asset manager" OR bank) (appoints OR names) ("chief data officer" OR "head of AI" OR "VP of engineering" OR "chief product officer")',
+     "New data, AI or product leader: congratulate, then talk priorities"),
+    ("retail", "RTL-1", "platform", '(retailer OR "e-commerce") (replatform OR "commerce platform" OR "order management") (selects OR migration OR "goes live")',
+     "Commerce replatforming: modernisation and integration capacity"),
+    ("insurance", "INS-1", "platform", '(insurer OR insurance) ("policy administration" OR "claims system" OR "core system") (selects OR replaces OR migration)',
+     "Core insurance system change: integration, data migration, modernisation"),
+    ("logistics", "LOG-1", "platform", '(logistics OR 3PL OR carrier) (TMS OR WMS OR telematics) (selects OR deploys OR replaces)',
+     "Logistics platform change: integrations, device data, cloud"),
     ("fintech", "FIN-1", "platform", '("core banking" OR "wealth platform" OR custodian) (migration OR "selects" OR replaces)',
      "Platform change: Wealth Platform Health Check and a zero-downtime migration"),
     ("fintech", "FIN-1", "regulation", '("T+1" OR DORA OR MiCA OR "PSD3") (bank OR "asset manager" OR broker) deadline',
