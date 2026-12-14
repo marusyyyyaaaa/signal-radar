@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 06:58 Madrid",
+ "updated": "2026-12-14 06:53 Madrid",
  "items": [
   {
    "id": "cur:beta-bionics",
@@ -3282,6 +3282,720 @@
      "title": "CEO and Co-Founder",
      "url": "https://www.tctmagazine.com/customed-3d-surgical-visualisation-software-receives-fda-510-k-clearance/",
      "why": "Owns U.S. commercialisation and the product pipeline"
+    }
+   ]
+  },
+  {
+   "id": "cur:optus-bank",
+   "company": "Optus Bank (Optus Financial Corporation)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-02",
+   "detail": "Optus Financial Corporation completed its merger with M&F Bancorp, creating a combined bank of about $1.2 billion in assets with ten locations across North and South Carolina; M&F Bank operates as a division of Optus Bank.",
+   "angle": "The merger has just closed, and the two legacy banks are expected to consolidate into one operating environment in 2027 while running independently until then. This fits a Core & Integration Modernisation Assessment to plan the merger systems conversion before the 2027 cutover.",
+   "score": 84,
+   "url": "https://menafn.com/1112055507/Optus-Financial-Corporation-Announces-Successful-Closing-Of-Merger-With-MF-Bancorp-Inc",
+   "source": "research",
+   "hq": "Columbia, South Carolina",
+   "about": "Black-owned MDI/CDFI bank; after the merger, the largest African American-owned bank in the US by its own description, with M&F Bank (Durham, NC) as a division.",
+   "people": [
+    {
+     "name": "James H. Sills III",
+     "title": "CEO, Optus Financial Corporation and Optus Bank",
+     "url": "https://menafn.com/1112055507/Optus-Financial-Corporation-Announces-Successful-Closing-Of-Merger-With-MF-Bancorp-Inc",
+     "why": "New CEO of the combined bank; owns the 2027 integration"
+    },
+    {
+     "name": "Paul Mitchell",
+     "title": "Chairman, Optus Financial Corporation and Optus Bank",
+     "url": "https://menafn.com/1112055507/Optus-Financial-Corporation-Announces-Successful-Closing-Of-Merger-With-MF-Bancorp-Inc",
+     "why": "Board sponsor of the merger"
+    }
+   ]
+  },
+  {
+   "id": "cur:national-bank-of-commerce",
+   "company": "National Bank of Commerce (NATCOM Bancshares)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-11-30",
+   "detail": "NATCOM Bancshares (National Bank of Commerce, ~$2.3bn assets) agreed to acquire CNB Financial Corporation (Center National Bank, Litchfield MN, ~$243m) in an all-cash deal, creating a ~$2.6bn bank with 23 locations.",
+   "angle": "Center Bank accounts move onto NBC's systems at closing, expected late Q1 2027, with account and signage conversion in the first half of 2027. This fits a Core & Integration Modernisation Assessment for the systems conversion, plus a Lending & Credit Workflow Review as the loan books combine.",
+   "score": 82,
+   "url": "https://www.nbcbanking.com/center-national-bank-acquisition/",
+   "source": "research",
+   "site": "https://www.nbcbanking.com",
+   "hq": "Superior, Wisconsin",
+   "employees": "300+ (combined)",
+   "people": [
+    {
+     "name": "Brad Roden",
+     "title": "CEO, National Bank of Commerce",
+     "url": "https://www.businessnorth.com/press_releases/national-bank-of-commerce-to-acquire-center-national-bank/article_3ab55e3f-cf8c-4548-a037-f76482e5c266.html",
+     "why": "Leads the acquisition and integration"
+    }
+   ]
+  },
+  {
+   "id": "cur:john-marshall-bancorp",
+   "company": "John Marshall Bancorp (John Marshall Bank)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-01",
+   "detail": "John Marshall Bancorp and Eagle Financial Services (Bank of Clarke) received the remaining regulatory approval for their merger, which will create a bank of about $4.3 billion in assets; closing is expected in Q1 2027.",
+   "angle": "With all approvals in hand and a Q1 2027 close, Bank of Clarke ($1.9bn) folds into John Marshall Bank ($2.4bn). This fits a Core & Integration Modernisation Assessment for the merger systems conversion and data migration.",
+   "score": 80,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001710482/000110465926133355/jmsb-ex99d1.htm",
+   "source": "research",
+   "hq": "Reston, Virginia",
+   "people": [
+    {
+     "name": "Christopher W. Bergstrom",
+     "title": "President and CEO, John Marshall Bancorp",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001710482/000110465926133355/jmsb-ex99d1.htm",
+     "why": "Acquirer CEO; owns integration"
+    },
+    {
+     "name": "Brandon C. Lorey",
+     "title": "President and CEO, Eagle Financial Services",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001710482/000110465926133355/jmsb-ex99d1.htm",
+     "why": "Target CEO; Bank of Clarke conversion counterpart"
+    }
+   ]
+  },
+  {
+   "id": "cur:first-bancorp",
+   "company": "First Bancorp (First Bank)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-04",
+   "detail": "The Federal Reserve approved First Bancorp's (Southern Pines, NC) acquisition of First Carolina Bancshares and the merger of First Bank with Carolina Bank & Trust (Lamar, SC), including opening branches at its locations.",
+   "angle": "Fed approval clears the $166m deal announced in July (First Bancorp $12.9bn assets; Carolina Bank & Trust $831m), with closing expected in Q1 2027. This fits a Core & Integration Modernisation Assessment for the systems conversion of the acquired South Carolina bank.",
+   "score": 72,
+   "url": "https://federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+   "source": "research",
+   "hq": "Southern Pines, North Carolina",
+   "people": [
+    {
+     "name": "Adam Currie",
+     "title": "CEO, First Bank",
+     "url": "https://bankingdive.com/news/nc-sc-166-million-acquisition-first-bank-carolina/825315/",
+     "why": "Acquirer CEO"
+    },
+    {
+     "name": "Rick Beasley",
+     "title": "CEO, Carolina Bank & Trust",
+     "url": "https://bankingdive.com/news/nc-sc-166-million-acquisition-first-bank-carolina/825315/",
+     "why": "Target CEO; conversion counterpart"
+    }
+   ]
+  },
+  {
+   "id": "cur:first-tech-federal-credit-union",
+   "company": "First Tech Federal Credit Union",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "country": "United States",
+   "size": "enterprise",
+   "signal": "platform",
+   "date": "2026-12-11",
+   "detail": "First Tech, which merged with DCU in January 2026 (about 1.9m members, ~$27.9bn assets at 30 June 2026), selected Temenos Loan Origination as SaaS on Microsoft Azure to modernise lending.",
+   "angle": "A new loan-origination platform after the DCU merger means lending workflows, integrations and data must be reworked across the combined credit union. This fits a Lending & Credit Workflow Review and integration support around the Temenos rollout.",
+   "score": 70,
+   "url": "https://ibsintelligence.com/ibsi-news/first-tech-selects-temenos-to-modernise-lending-operations-after-dcu-merger/",
+   "source": "research",
+   "site": "https://www.firsttechfed.com",
+   "about": "Sixth-largest US credit union after its January 2026 merger with Digital Federal Credit Union (DCU). Total assets $27.88bn per its 30 June 2026 financial statement.",
+   "people": [
+    {
+     "name": "Lindsey Thomasian",
+     "title": "Vice President, Consumer Direct Lending",
+     "url": "https://ibsintelligence.com/ibsi-news/first-tech-selects-temenos-to-modernise-lending-operations-after-dcu-merger/",
+     "why": "Business owner of the lending platform change"
+    }
+   ]
+  },
+  {
+   "id": "cur:finom",
+   "company": "Finom",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "country": "Netherlands",
+   "size": "mid",
+   "signal": "funding",
+   "date": "2026-12-10",
+   "detail": "Finom secured a $300m (about EUR 270m) growth financing extension from General Catalyst's Customer Value Fund after passing EUR 100m ARR, with 300,000+ SME and freelancer customers.",
+   "angle": "The fresh capital funds customer acquisition and deeper penetration of Germany, France, Italy, Spain and the Netherlands, on EUR 4.1bn of monthly transaction volume. Scaling that fast typically outruns in-house engineering, so this fits platform modernisation and data-platform capacity (FIN-1 health check or a dedicated team).",
+   "score": 74,
+   "url": "https://finom.co/en-be/news/finom-growth-financing-extension-300m-general-catalyst/",
+   "source": "research",
+   "site": "https://finom.co",
+   "hq": "Amsterdam, Netherlands",
+   "people": [
+    {
+     "name": "Andrey Petrov",
+     "title": "CEO and Co-founder",
+     "url": "https://finom.co/en-be/news/finom-growth-financing-extension-300m-general-catalyst/",
+     "why": "Founder-CEO driving the expansion"
+    },
+    {
+     "name": "Kos Stiskin",
+     "title": "Co-founder and CFO",
+     "url": "https://finom.co/en-be/news/finom-growth-financing-extension-300m-general-catalyst/",
+     "why": "Owns the financing and budget"
+    }
+   ]
+  },
+  {
+   "id": "cur:setpoint",
+   "company": "Setpoint",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "country": "United States",
+   "size": "startup",
+   "signal": "funding",
+   "date": "2026-12-10",
+   "detail": "Setpoint, an AI platform for asset-backed finance serving 230+ lenders, originators, credit funds and asset managers, agreed a c.$330m growth equity investment from Hg (expected to close Q1 2027).",
+   "angle": "The funds go to European expansion, US growth and new agentic AI capabilities, which means a step-change in engineering demand. This fits a dedicated team for the European rollout and data-platform work, or a FIN-1 Platform Health Check before scaling.",
+   "score": 76,
+   "url": "https://www.abfjournal.com/setpoint-secures-330mm-strategic-investment-from-hg/",
+   "source": "research",
+   "linkedin": "https://linkedin.com/company/getsetpoint",
+   "founded": "2021",
+   "people": [
+    {
+     "name": "Stuart Wall",
+     "title": "Co-founder",
+     "url": "https://www.abfjournal.com/setpoint-secures-330mm-strategic-investment-from-hg/",
+     "why": "Founder continuing to lead the company"
+    },
+    {
+     "name": "Ben Rubenstein",
+     "title": "Co-founder",
+     "url": "https://www.abfjournal.com/setpoint-secures-330mm-strategic-investment-from-hg/",
+     "why": "Founder continuing to lead the company"
+    },
+    {
+     "name": "Michael Lam",
+     "title": "Co-founder",
+     "url": "https://www.abfjournal.com/setpoint-secures-330mm-strategic-investment-from-hg/",
+     "why": "Founder continuing to lead the company"
+    }
+   ]
+  },
+  {
+   "id": "cur:stavtar",
+   "company": "Stavtar",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "country": "United States",
+   "size": "startup",
+   "signal": "leadership",
+   "date": "2026-12-08",
+   "detail": "Stavtar, the maker of StavPay spend management for 150+ alternative asset managers, appointed former FIS Capital Markets Global CTO Randy Guy as Chief Technology Officer.",
+   "angle": "A new CTO is now in charge of engineering, AI, architecture, infrastructure, security and data, with a focus on AI, mobile and integrated payments. A new tech chief who raised a $55m Series A in 2025 is a natural buyer for an architecture review or extra engineering capacity (FIN-1 Platform Health Check).",
+   "score": 68,
+   "url": "https://www.tradersmagazine.com/xtra/stavtar-appoints-fis-veteran-randy-guy-as-cto/",
+   "source": "research",
+   "site": "https://stavtar.com",
+   "founded": "2017",
+   "people": [
+    {
+     "name": "Randy Guy",
+     "title": "Chief Technology Officer",
+     "url": "https://www.tradersmagazine.com/xtra/stavtar-appoints-fis-veteran-randy-guy-as-cto/",
+     "why": "New CTO setting the technology strategy"
+    },
+    {
+     "name": "Steven Petersen",
+     "title": "CEO and Co-founder",
+     "url": "https://www.fintechfutures.com/job-cuts-new-hires/stavtar-cto-randy-guy-appointment",
+     "why": "Founder-CEO; CTO reports to him"
+    }
+   ]
+  },
+  {
+   "id": "cur:anori-tech",
+   "company": "Anori Tech",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "country": "Germany",
+   "size": "startup",
+   "signal": "funding",
+   "date": "2026-11-26",
+   "detail": "Hamburg startup Anori Tech raised a EUR 855,000 pre-seed round (over EUR 1M with an IFB Hamburg InnoRampUp grant) for Anori Flow, a platform that builds battery management systems from pre-qualified hardware and software modules with Rust firmware; the five-person team is hiring a Senior Embedded Engineer (Rust).",
+   "angle": "Fresh pre-seed cash, a seven-figure first customer order, a beta planned for late 2026 and series production in early 2027, but only five people and an open Senior Embedded Engineer role. 1-2 embedded specialists (BMS firmware, Rust, safety-oriented development targeting IEC 61508 / ISO 26262) can add capacity now, and an Embedded & Cyber Resilience Act review fits a BMS product heading to market.",
+   "score": 86,
+   "url": "https://www.pv-magazine.de/unternehmensmeldungen/batteriemanagement-aus-bausteinen-anori-tech-erhaelt-ueber-eine-million-euro/",
+   "source": "research",
+   "site": "https://anoritech.com",
+   "hq": "Hamburg, Germany",
+   "employees": "5",
+   "about": "Modular battery management system (BMS) platform: hardware and software building blocks, Rust firmware; first line 12-48 V, 3-16 cells, up to 300 A.",
+   "people": [
+    {
+     "name": "Stefan Akatyschew",
+     "title": "CTO and Co-founder",
+     "url": "https://www.pv-magazine.de/unternehmensmeldungen/batteriemanagement-aus-bausteinen-anori-tech-erhaelt-ueber-eine-million-euro/",
+     "why": "Owns embedded and safety engineering; the embedded hire reports into his area."
+    },
+    {
+     "name": "Jan Mauch",
+     "title": "CEO",
+     "url": "https://www.pv-magazine.de/unternehmensmeldungen/batteriemanagement-aus-bausteinen-anori-tech-erhaelt-ueber-eine-million-euro/",
+     "why": "Startup CEO who decides on outside engineering capacity."
+    }
+   ]
+  },
+  {
+   "id": "cur:loombotic",
+   "company": "Loombotic",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "country": "United States",
+   "size": "startup",
+   "signal": "funding",
+   "date": "2026-12-08",
+   "detail": "Austin-based Loombotic (founded in Toronto, Y Combinator alum) raised a $5M seed (SAFE) led by Root Ventures, bringing total funding to $6.2M, to automate custom wire harness manufacturing with AI-powered software and hardware.",
+   "angle": "The seed is earmarked for engineering hires, R&D and factory capacity; the company has 25 people and open Robotics and Mechatronics Engineer roles on YC. 1-2 embedded or controls specialists for its harness-making machines, or an Embedded & CRA review of the production hardware, can speed the scale-up.",
+   "score": 82,
+   "url": "https://betakit.com/canadian-led-loombotic-nabs-5-million-usd-to-automate-wire-harness-manufacturing/",
+   "source": "research",
+   "hq": "Austin, Texas, United States",
+   "employees": "25",
+   "about": "Automated custom wire harness manufacturing: online quoting, browser-based harness editor, robotic production.",
+   "people": [
+    {
+     "name": "Lucas Crupi",
+     "title": "Co-founder and CEO",
+     "url": "https://betakit.com/canadian-led-loombotic-nabs-5-million-usd-to-automate-wire-harness-manufacturing/",
+     "why": "Startup CEO who controls how the seed is spent on engineering."
+    },
+    {
+     "name": "Ethan Breit",
+     "title": "Co-founder and CTO",
+     "url": "https://betakit.com/canadian-led-loombotic-nabs-5-million-usd-to-automate-wire-harness-manufacturing/",
+     "why": "Owns the robotics and mechatronics engineering hires."
+    }
+   ]
+  },
+  {
+   "id": "cur:polektra",
+   "company": "Polektra",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "country": "Switzerland",
+   "size": "startup",
+   "signal": "ma",
+   "date": "2026-12-08",
+   "detail": "Polektra AG, a new management-buyout company of former Designwerk staff, took over Volvo subsidiary Designwerk's mobile DC fast charger line (MDC 22/44/88-1000, OCPP 1.6J, up to 1,000 V) effective 1 November 2026, keeping 18 MDC employees and planning to enter Megawatt Charging System (MCS) for trucks, buses and ships.",
+   "angle": "A carve-out with 18 people now owns charger firmware, OCPP backend integration, service and warranty for over 1,500 units in the field, and plans an MCS product. It is without the parent group's engineering bench. 1-2 embedded specialists, or an Embedded & Cyber Resilience Act review of the charger line (OTA, secure boot, OCPP security), fit right away.",
+   "score": 80,
+   "url": "https://electrive.com/2026/12/08/polektra-takes-over-designwerks-mobile-dc-chargers",
+   "source": "research",
+   "hq": "Sennhof (Winterthur), Switzerland",
+   "employees": "18",
+   "founded": "2026",
+   "about": "Mobile and stationary DC fast chargers (22-88 kW, up to 1,000 V, OCPP 1.6J), taken over from Designwerk.",
+   "people": [
+    {
+     "name": "Frank Loacker",
+     "title": "CEO and Managing Director",
+     "url": "https://electrive.com/2026/12/08/polektra-takes-over-designwerks-mobile-dc-chargers",
+     "why": "Leads the new company and its MCS roadmap."
+    },
+    {
+     "name": "Tobias Wülser",
+     "title": "CCO",
+     "url": "https://electrive.com/2026/12/08/polektra-takes-over-designwerks-mobile-dc-chargers",
+     "why": "Management team member responsible for commercial partnerships."
+    }
+   ]
+  },
+  {
+   "id": "cur:dynon",
+   "company": "Dynon",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "cyber",
+   "date": "2026-12-10",
+   "detail": "CISA advisory ICSA-26-344-03 lists four vulnerabilities (CVSS v3.1 up to 9.3) in Dynon SkyView HDX EFIS displays (SV-HDX800/SV-HDX1100, all versions up to 16.7.2.12073), including unauthenticated network services and no interlock on the autopilot servo command path; no fix is available and Dynon did not respond to CISA coordination.",
+   "angle": "A public CISA advisory with no fix available and no vendor response creates urgent pressure on the embedded display firmware: authentication of network services, privilege separation, and a safe update path. An Embedded & Cyber Resilience Act review (2-3 weeks) plus embedded specialists to remediate fits.",
+   "score": 74,
+   "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/435d942",
+   "source": "research",
+   "site": "https://www.dynonavionics.com",
+   "about": "Avionics maker; SkyView HDX glass-cockpit EFIS displays for experimental, light-sport and certified aircraft."
+  },
+  {
+   "id": "cur:cirrus-link-solutions",
+   "company": "Cirrus Link Solutions",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "country": "United States",
+   "size": "mid",
+   "signal": "cyber",
+   "date": "2026-12-10",
+   "detail": "CISA advisory ICSA-26-344-01 covers two critical flaws (CVSS v3.1 9.8: an empty database password and a hard-coded management password) in Cirrus Link MQTT Engine, MQTT Transmission and the AWS/Azure/Google Cloud Injector modules for Inductive Automation Ignition; fixed in 4.0.37/5.0.5, with the 3.4.x line end of life.",
+   "angle": "Critical CVEs in widely deployed MQTT/Sparkplug and cloud-injector modules, plus an end-of-life branch that gets only workarounds, push for secure-by-default configuration and a hardened release process. An Embedded & CRA review of the IIoT connector line, or engineers to help with SCADA-to-cloud data pipeline work, fits.",
+   "score": 70,
+   "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/435d942",
+   "source": "research",
+   "about": "Industrial IoT software: MQTT Sparkplug modules and cloud injectors for Inductive Automation Ignition."
+  },
+  {
+   "id": "cur:systerel",
+   "company": "Systerel",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "country": "France",
+   "size": "mid",
+   "signal": "cyber",
+   "date": "2026-12-10",
+   "detail": "CISA advisory ICSA-26-344-06 reports CVE-2026-142466 (CVSS v3.1 6.5) in Systerel's open-source OPC UA stack S2OPC versions 1.0.0 to before 1.7.4: as a Discovery Server it accepts RegisterServer2 on SecurityPolicy None channels, allowing forged discovery entries; it is deployed in Critical Manufacturing, Energy and Transportation.",
+   "angle": "S2OPC is embedded into OEM devices (RTOS/PikeOS integrations), so downstream device makers must rebuild firmware with 1.7.4. A CRA-style vulnerability handling and SBOM review, or embedded engineers to support OEM integration and patch rollout, fits.",
+   "score": 62,
+   "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/435d942",
+   "source": "research",
+   "about": "French engineering company for safety-critical systems; maintains S2OPC, an open-source OPC UA stack for embedded devices."
+  },
+  {
+   "id": "cur:pai-defence",
+   "company": "Pai Defence",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "country": "Ukraine",
+   "size": "startup",
+   "signal": "funding",
+   "date": "2026-11-24",
+   "detail": "British-Ukrainian startup Pai Defence raised a $5M pre-seed led by Gardar for its passive radio-sensor network that detects and tracks drones, and is hiring RF, ML/DSP, DevOps and an Embedded & Quality Lead of Manufacturing.",
+   "angle": "Funds go to adding sensors along the front line and improving ML; open roles include an Embedded & Quality Lead of Manufacturing and an RF engineer. Embedded specialists for sensor firmware and manufacturing test, or an Embedded & CRA-style security review before civil and counter-terrorism uses, fit.",
+   "score": 64,
+   "url": "https://dou.ua/lenta/news/pai-defence-investment-in-drone-detectors/",
+   "source": "research",
+   "founded": "2025",
+   "about": "Passive RF sensor network plus ML that classifies drones, analyses flight routes and predicts operator locations.",
+   "people": [
+    {
+     "name": "Tonya Zakorchemna",
+     "title": "Co-founder and CEO",
+     "url": "https://dou.ua/lenta/news/pai-defence-investment-in-drone-detectors/",
+     "why": "Startup CEO (engineer) who leads hiring after the round."
+    }
+   ]
+  },
+  {
+   "id": "cur:re-twin-energy",
+   "company": "Re-Twin Energy",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "country": "Germany",
+   "size": "startup",
+   "signal": "funding",
+   "date": "2026-12-02",
+   "detail": "Frankfurt-based Re-Twin Energy raised EUR 4.5M led by EnBW New Ventures for AI digital twins that forecast what each battery storage asset will earn at its site; it plans to enter new European markets within six months and add a portfolio service in 2027.",
+   "angle": "A 15-person team (with staff in Pune) is expanding to new markets and building AI agents and a multi-asset portfolio service on battery operational data. Engineers for BESS data ingestion (SCADA/EMS to a data platform such as Databricks) or a 2-week data-platform review fit; this is software-first, so the fit for embedded work is lower.",
+   "score": 55,
+   "url": "https://www.ess-news.com/2026/12/02/re-twin-raises-e4-5-million-for-digital-twins-that-forecast-what-each-battery-storage-asset-will-earn-at-its-site/",
+   "source": "research",
+   "hq": "Frankfurt am Main, Germany",
+   "employees": "15",
+   "people": [
+    {
+     "name": "Mayur Andulkar",
+     "title": "Co-founder and CEO",
+     "url": "https://www.ess-news.com/2026/12/02/re-twin-raises-e4-5-million-for-digital-twins-that-forecast-what-each-battery-storage-asset-will-earn-at-its-site/",
+     "why": "Startup CEO who decides on outside engineering capacity."
+    }
+   ]
+  },
+  {
+   "id": "cur:quantum-sky",
+   "company": "Quantum Sky",
+   "seg": "partners",
+   "icp": "PRT",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-02",
+   "detail": "Arlington Capital-backed Quantum Sky (formerly Tyto Athene, Reston VA) closed its acquisition of Sprezzatura, a digital modernization contractor with AI, DevSecOps and cloud capabilities and three VA prime vehicles, to run as a wholly owned subsidiary.",
+   "angle": "Fresh integration of an AI/DevSecOps engineering services unit into a federal integrator holding VA programs (OMEGA, CCSS 2.0, VES E&E 2.0): offer a dedicated or white-label engineering team to add delivery capacity behind the new subsidiary while the integration runs.",
+   "score": 72,
+   "url": "https://www.govconwire.com/articles/quantum-sky-sprezzatura-acquisition-va-modernization",
+   "source": "research",
+   "hq": "Reston, Virginia",
+   "about": "Mission technology company serving intelligence, defense and federal civilian agencies; renamed from Tyto Athene in August 2026; portfolio company of Arlington Capital Partners.",
+   "people": [
+    {
+     "name": "Andrew Boyd",
+     "title": "CEO",
+     "url": "https://www.govconwire.com/articles/quantum-sky-sprezzatura-acquisition-va-modernization",
+     "why": "CEO since July 2026, owns the integration and growth plan"
+    },
+    {
+     "name": "Sean Thompson",
+     "title": "Chief Growth Officer",
+     "url": "https://www.govconwire.com/articles/quantum-sky-sprezzatura-acquisition-va-modernization",
+     "why": "Growth lead; capacity partners for new VA work"
+    },
+    {
+     "name": "Scott Yaroschuk",
+     "title": "Founder and CEO, Sprezzatura",
+     "url": "https://www.govconwire.com/articles/quantum-sky-sprezzatura-acquisition-va-modernization",
+     "why": "Leads the acquired delivery unit"
+    }
+   ]
+  },
+  {
+   "id": "cur:crosslake-technologies",
+   "company": "Crosslake Technologies",
+   "seg": "partners",
+   "icp": "PRT",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-01",
+   "detail": "Crosslake Technologies, a technology advisory for private equity backed by Falfurrias and Leonard Green, acquired TechTorch, an AI-native revenue operations consultancy (CRM modernization, CPQ, data integration, AI agents); its sixth strategic growth investment since 2020.",
+   "angle": "Advisory firm adding hands-on CRM, data-integration and AI-agent delivery for PE portfolio companies: pitch outstaff engineers or a white-label dedicated team to absorb implementation demand across portfolio engagements after the deal.",
+   "score": 68,
+   "url": "https://www.prnewswire.com/news-releases/crosslake-acquires-techtorch-expanding-ai-native-growth-solutions-for-private-equity-302953334.html",
+   "source": "research",
+   "about": "Data-driven technology advisory for private equity firms and their portfolio companies.",
+   "people": [
+    {
+     "name": "Barr Blanton",
+     "title": "CEO",
+     "url": "https://www.prnewswire.com/news-releases/crosslake-acquires-techtorch-expanding-ai-native-growth-solutions-for-private-equity-302953334.html",
+     "why": "CEO driving the acquisition-led growth"
+    },
+    {
+     "name": "Miguel Vasconcelos",
+     "title": "Managing Director, Head of TechTorch",
+     "url": "https://www.prnewswire.com/news-releases/crosslake-acquires-techtorch-expanding-ai-native-growth-solutions-for-private-equity-302953334.html",
+     "why": "Runs the delivery unit being integrated"
+    },
+    {
+     "name": "Jordi Moncada",
+     "title": "Managing Director, Head of Strategy",
+     "url": "https://www.prnewswire.com/news-releases/crosslake-acquires-techtorch-expanding-ai-native-growth-solutions-for-private-equity-302953334.html",
+     "why": "TechTorch co-founder setting strategy post-deal"
+    }
+   ]
+  },
+  {
+   "id": "cur:bullhound-capital",
+   "company": "Bullhound Capital",
+   "seg": "partners",
+   "icp": "PRT",
+   "country": "Luxembourg",
+   "size": "mid",
+   "signal": "funding",
+   "date": "2026-12-10",
+   "detail": "Bullhound Capital raised EUR 320M for its seventh fund, its largest ever, targeting EUR 400M, to back growth-stage startups in AI, quantum computing and robotics.",
+   "angle": "New growth fund means fresh portfolio companies scaling AI and robotics products: offer the fund a portfolio engineering partner model (dedicated teams for portfolio companies that need to ship faster than they can hire).",
+   "score": 58,
+   "url": "https://sifted.eu/articles/bullhound-capital-e320m-fund",
+   "source": "research",
+   "people": [
+    {
+     "name": "Per Roman",
+     "title": "Founding Partner",
+     "url": "https://tech.eu/2026/12/10/bullhound-capital-raises-320m-for-new-fund/",
+     "why": "Founding partner; portfolio support relationships"
+    }
+   ]
+  },
+  {
+   "id": "cur:porsche-ventures",
+   "company": "Porsche Ventures",
+   "seg": "partners",
+   "icp": "PRT",
+   "country": "Germany",
+   "size": "enterprise",
+   "signal": "funding",
+   "date": "2026-12-01",
+   "detail": "Porsche Ventures II Fund (target EUR 150M) completed an oversubscribed first close to back early-stage deep tech startups in industrial technology, energy transition and mobility in Europe, the US and select growth markets.",
+   "angle": "First close of an early-stage industrial-tech fund: portfolio startups will need embedded, firmware and data engineering before they can hire; offer dedicated embedded/software teams as a portfolio partner.",
+   "score": 50,
+   "url": "https://newsroom.porsche.com/en/2026/company/porsche-ventures-II-43859.html",
+   "source": "research",
+   "people": [
+    {
+     "name": "Patrick Huke",
+     "title": "Partner, Porsche Ventures",
+     "url": "https://newsroom.porsche.com/en/2026/company/porsche-ventures-II-43859.html",
+     "why": "Fund partner quoted on strategy"
+    }
+   ]
+  },
+  {
+   "id": "cur:scale-asia-ventures",
+   "company": "SAV (Scale Asia Ventures)",
+   "seg": "partners",
+   "icp": "PRT",
+   "country": "United States",
+   "size": "startup",
+   "signal": "funding",
+   "date": "2026-12-09",
+   "detail": "Palo Alto-based SAV announced the final close of its oversubscribed $45M Fund II for early-stage AI infrastructure and AI-native application startups, plus a separate $100M co-investment program.",
+   "angle": "Newly closed early-stage AI fund whose portfolio companies are being pushed into Japanese and Korean enterprise customers: offer dedicated engineering teams so portfolio startups can deliver enterprise integrations without slowing core roadmap.",
+   "score": 52,
+   "url": "https://finance.yahoo.com/technology/ai/articles/sav-scale-asia-ventures-closes-220000331.html",
+   "source": "research",
+   "hq": "Palo Alto, California",
+   "people": [
+    {
+     "name": "Wally Wang",
+     "title": "Founding Managing Partner",
+     "url": "https://finance.yahoo.com/technology/ai/articles/sav-scale-asia-ventures-closes-220000331.html",
+     "why": "Leads the fund and portfolio support"
+    }
+   ]
+  },
+  {
+   "id": "cur:relief-cardiovascular",
+   "company": "Relief Cardiovascular",
+   "seg": "healthtech",
+   "icp": "HLT-1",
+   "country": "United States",
+   "size": "startup",
+   "signal": "funding",
+   "date": "2026-12-02",
+   "detail": "Irvine-based Relief Cardiovascular raised an oversubscribed $62M Series B led by EQT Life Sciences for its Relief System, a valve-and-sensor implant that continuously monitors venous pressure in heart failure patients.",
+   "angle": "New capital for a global feasibility study and pivotal-study preparation of a sensor implant: offer the FDA Cyber & Software Gap Review plus embedded/firmware and device-data support ahead of pivotal work.",
+   "score": 74,
+   "url": "https://eqtgroup.com/news/eqt-life-sciences-leads-relief-cardiovasculars-oversubscribed-usd-62-million-series-b-financing-2026-12-02",
+   "source": "research",
+   "hq": "Irvine, California",
+   "people": [
+    {
+     "name": "Alex Cooper",
+     "title": "Chief Executive Officer",
+     "url": "https://eqtgroup.com/news/eqt-life-sciences-leads-relief-cardiovasculars-oversubscribed-usd-62-million-series-b-financing-2026-12-02",
+     "why": "Startup CEO, owns use of new funds"
+    }
+   ]
+  },
+  {
+   "id": "cur:spectral-ai",
+   "company": "Spectral AI",
+   "seg": "healthtech",
+   "icp": "HLT-1",
+   "country": "United States",
+   "size": "startup",
+   "signal": "product",
+   "date": "2026-12-09",
+   "detail": "Spectral AI (Nasdaq: MDAI) received its first commercial purchase order for the DeepView AI System, a multispectral imaging plus AI burn-wound device granted FDA De Novo in May 2026, from the University Medical Center of New Orleans Burn Center.",
+   "angle": "Moving from De Novo to first commercial deployments of an AI imaging device: offer the FDA Cyber & Software Gap Review and medical-AI/device-data engineering to support hospital rollouts.",
+   "score": 70,
+   "url": "https://lifestyle.kotaradio.com/story/625911/spectral-ai-announces-first-commercial-purchase-order-for-deepview-ai-system-from-university-medical-center-of-new-orleans-burn-center/",
+   "source": "research",
+   "hq": "Dallas, Texas",
+   "people": [
+    {
+     "name": "Vincent Capone",
+     "title": "Chief Executive Officer",
+     "url": "https://lifestyle.kotaradio.com/story/625911/spectral-ai-announces-first-commercial-purchase-order-for-deepview-ai-system-from-university-medical-center-of-new-orleans-burn-center/",
+     "why": "CEO driving commercial launch"
+    }
+   ]
+  },
+  {
+   "id": "cur:rematiq",
+   "company": "REMATIQ",
+   "seg": "healthtech",
+   "icp": "HLT-3",
+   "country": "Germany",
+   "size": "startup",
+   "signal": "funding",
+   "date": "2026-12-10",
+   "detail": "Berlin- and New York-based REMATIQ raised a $23M Series A co-led by Acton Capital and Karma Ventures for its GxP-validated, AI-native product compliance platform for life sciences.",
+   "angle": "Series A earmarked for growing technical teams, AI platform development and US expansion: offer a dedicated engineering team or a 2-week workflow/data-platform review to scale the knowledge-graph and AI-agent platform.",
+   "score": 72,
+   "url": "https://finance.yahoo.com/healthcare/articles/rematiq-raises-23-million-series-130000382.html",
+   "source": "research",
+   "hq": "Berlin, Germany",
+   "people": [
+    {
+     "name": "David Boutellier",
+     "title": "Co-Founder and CEO",
+     "url": "https://finance.yahoo.com/healthcare/articles/rematiq-raises-23-million-series-130000382.html",
+     "why": "Startup CEO after round"
+    },
+    {
+     "name": "Florian Scherer",
+     "title": "Co-Founder and CTO",
+     "url": "https://finance.yahoo.com/healthcare/articles/rematiq-raises-23-million-series-130000382.html",
+     "why": "Owns platform and engineering hiring"
+    }
+   ]
+  },
+  {
+   "id": "cur:intelliprove",
+   "company": "IntelliProve",
+   "seg": "healthtech",
+   "icp": "HLT-1",
+   "country": "Belgium",
+   "size": "startup",
+   "signal": "funding",
+   "date": "2026-11-19",
+   "detail": "Ghent-based IntelliProve raised a EUR 2.7M seed round led by Miles Ahead for camera-based software measuring six vital signs from a 30-second face scan, and is pursuing EU MDR Class IIa certification.",
+   "angle": "Seed funds go to MDR Class IIa certification and porting to new devices (humanoid robots, smart glasses, kiosks): offer the Cyber & Software Gap Review and embedded/companion-app engineers for device integrations.",
+   "score": 60,
+   "url": "https://tech.eu/2026/11/19/intelliprove-raises-eur27m-to-bring-health-monitoring-from-smartphones-to-humanoid-robots/",
+   "source": "research",
+   "hq": "Ghent, Belgium",
+   "founded": "2021",
+   "people": [
+    {
+     "name": "Joeri Tulkens",
+     "title": "Co-founder and co-CEO",
+     "url": "https://www.eu-startups.com/2026/11/ghent-based-intelliprove-raises-e2-7-million-to-monitor-vital-signs-with-a-30-second-face-scan-using-any-camera",
+     "why": "Startup co-CEO"
+    },
+    {
+     "name": "Tanguy Sanglet",
+     "title": "Co-founder and CTO",
+     "url": "https://www.eu-startups.com/2026/11/ghent-based-intelliprove-raises-e2-7-million-to-monitor-vital-signs-with-a-30-second-face-scan-using-any-camera",
+     "why": "Owns software and device integrations"
+    }
+   ]
+  },
+  {
+   "id": "cur:synaptiq",
+   "company": "Synaptiq",
+   "seg": "healthtech",
+   "icp": "HLT-1",
+   "country": "Romania",
+   "size": "startup",
+   "signal": "regulation",
+   "date": "2026-12-04",
+   "detail": "Cluj-Napoca-founded Synaptiq announced a Class IIa CE mark under EU MDR covering tumour contouring for its Mediq RT AI radiotherapy-planning platform (company news dated 4 Dec 2026; first reported 18 Nov 2026).",
+   "angle": "Newly CE-marked AI SaMD moving to commercial rollout and likely further markets: offer medical-AI and integration engineers, or the FDA Cyber & Software Gap Review if a US submission is planned.",
+   "score": 58,
+   "url": "https://synaptiq.io/",
+   "source": "research",
+   "founded": "2021",
+   "people": [
+    {
+     "name": "Dragoș Dușe",
+     "title": "CEO and co-founder",
+     "url": "https://www.unite.ai/synaptiq-ai-tumor-organ-contouring-radiotherapy-planning/",
+     "why": "Startup CEO"
     }
    ]
   }
