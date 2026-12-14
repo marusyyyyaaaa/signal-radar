@@ -1,113 +1,113 @@
 {
-"updated": "2026-12-14 14:09 UTC",
+"updated": "2026-12-14 14:36 UTC",
 "sources": {
 "FDIC (US banks)": {
 "found": 196,
 "new": 1,
 "ok": true,
-"checked": "2026-12-14 14:03 UTC"
+"checked": "2026-12-14 14:30 UTC"
 },
 "Banks in financial centres (Wikidata)": {
 "found": 0,
 "new": 0,
 "ok": true,
-"checked": "2026-12-14 14:03 UTC"
+"checked": "2026-12-14 14:30 UTC"
 },
 "Company news from the base": {
-"found": 5,
-"new": 1,
+"found": 4,
+"new": 0,
 "ok": true,
-"checked": "2026-12-14 14:03 UTC"
+"checked": "2026-12-14 14:30 UTC"
 },
 "CPSC electronics recalls": {
 "found": 12,
 "new": 6,
 "ok": true,
-"checked": "2026-12-14 14:03 UTC"
+"checked": "2026-12-14 14:30 UTC"
 },
 "openFDA recalls": {
 "found": 160,
 "new": 0,
 "ok": true,
-"checked": "2026-12-14 14:03 UTC"
+"checked": "2026-12-14 14:30 UTC"
 },
 "openFDA PMA (software)": {
 "found": 56,
 "new": 31,
 "ok": true,
-"checked": "2026-12-14 14:03 UTC"
+"checked": "2026-12-14 14:30 UTC"
 },
 "NVD (CVE)": {
 "found": 2,
 "new": 2,
 "ok": true,
-"checked": "2026-12-14 14:04 UTC"
+"checked": "2026-12-14 14:31 UTC"
 },
 "USAspending (US contracts)": {
 "found": 18,
 "new": 16,
 "ok": true,
-"checked": "2026-12-14 14:05 UTC"
+"checked": "2026-12-14 14:31 UTC"
 },
 "openFDA 510(k)": {
 "found": 237,
 "new": 182,
 "ok": true,
-"checked": "2026-12-14 14:05 UTC"
+"checked": "2026-12-14 14:31 UTC"
 },
 "CISA ICS": {
 "found": 60,
 "new": 2,
 "ok": true,
-"checked": "2026-12-14 14:05 UTC"
+"checked": "2026-12-14 14:31 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 294,
 "new": 218,
 "ok": true,
-"checked": "2026-12-14 14:05 UTC"
+"checked": "2026-12-14 14:31 UTC"
 },
 "NIH SBIR": {
 "found": 500,
 "new": 204,
 "ok": true,
-"checked": "2026-12-14 14:05 UTC"
+"checked": "2026-12-14 14:31 UTC"
 },
 "SEC Form D": {
 "found": 28,
 "new": 3,
 "ok": false,
-"checked": "2026-12-14 14:05 UTC"
+"checked": "2026-12-14 14:32 UTC"
 },
 "TED awards": {
 "found": 609,
 "new": 236,
 "ok": true,
-"checked": "2026-12-14 14:06 UTC"
+"checked": "2026-12-14 14:32 UTC"
 },
 "Google News": {
-"found": 246,
-"new": 38,
+"found": 247,
+"new": 3,
 "ok": true,
-"checked": "2026-12-14 14:06 UTC"
+"checked": "2026-12-14 14:33 UTC"
 },
 "Clutch partners": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-14 14:06 UTC"
+"checked": "2026-12-14 14:33 UTC"
 },
 "Company job openings": {
-"found": 4,
+"found": 2,
 "new": 0,
 "ok": true,
-"checked": "2026-12-14 14:09 UTC"
+"checked": "2026-12-14 14:36 UTC"
 },
 "SEC filings: leaders, incidents, IT control weaknesses": {
-"found": 10,
-"new": 10,
+"found": 21,
+"new": 11,
 "ok": false,
-"checked": "2026-12-14 14:09 UTC"
+"checked": "2026-12-14 14:36 UTC"
 }
 },
 "errors": [
@@ -117,7 +117,8 @@
 "sec idx 2026-12-08: HTTP Error 403: Forbidden",
 "sec idx 2026-12-07: HTTP Error 403: Forbidden",
 "Clutch partners: CLUTCH_PASS secret not set, partner monitoring skipped",
-"sec fts '\"Chief Technology Officer\" OR \"Chief Inf': HTTP Error 500: Internal Server Error"
+"sec fts '\"Chief Data Officer\"': HTTP Error 500: Internal Server Error",
+"sec fts '\"Chief Information Security Officer\"': HTTP Error 500: Internal Server Error"
 ],
 "items": [
 {
@@ -1645,6 +1646,63 @@
 "firstSeen": "2026-12-12"
 },
 {
+"id": "sec_fts:solid-power-inc:8-k-item-5-02-filed-2026-12-11",
+"company": "Solid Power, Inc.",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "leadership",
+"date": "2026-12-11",
+"detail": "8-K Item 5.02 filed 2026-12-11: officer change naming a technology, data or information leader (see filing)",
+"url": "https://www.sec.gov/Archives/edgar/data/1844862/000110465926136584/0001104659-26-136584-index.htm",
+"angle": "New technology leader (SEC 8-K): congratulate first, then ask about priorities for the first 100 days",
+"score": 67,
+"size": "",
+"source": "sec_fts",
+"auto": true,
+"practice": "embedded",
+"country": "United States",
+"hq": "Louisville, CO",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "sec_fts:best-buy-co-inc:8-k-item-5-02-filed-2026-12-11",
+"company": "BEST BUY CO INC",
+"seg": "retail",
+"icp": "RTL-1",
+"signal": "leadership",
+"date": "2026-12-11",
+"detail": "8-K Item 5.02 filed 2026-12-11: officer change naming a technology, data or information leader (see filing)",
+"url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000052/0000764478-26-000052-index.htm",
+"angle": "New technology leader (SEC 8-K): congratulate first, then ask about priorities for the first 100 days",
+"score": 67,
+"size": "",
+"source": "sec_fts",
+"auto": true,
+"practice": "data_ai",
+"country": "United States",
+"hq": "Richfield, MN",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "sec_fts:sba-communications-corp:8-k-item-5-02-filed-2026-12-10",
+"company": "SBA COMMUNICATIONS CORP",
+"seg": "proptech",
+"icp": "PRP-1",
+"signal": "leadership",
+"date": "2026-12-10",
+"detail": "8-K Item 5.02 filed 2026-12-10: officer change naming a technology, data or information leader (see filing)",
+"url": "https://www.sec.gov/Archives/edgar/data/1034054/000119312526492731/0001193125-26-492731-index.htm",
+"angle": "New technology leader (SEC 8-K): congratulate first, then ask about priorities for the first 100 days",
+"score": 66,
+"size": "",
+"source": "sec_fts",
+"auto": true,
+"practice": "enterprise",
+"country": "United States",
+"hq": "Boca Raton, FL",
+"firstSeen": "2026-12-14"
+},
+{
 "id": "news_co:crews-bank-trust:crews-bank-trust-names-new-sar",
 "company": "Crews Bank & Trust",
 "seg": "fintech",
@@ -1759,6 +1817,25 @@
 "auto": true,
 "country": "US",
 "firstSeen": "2026-12-08"
+},
+{
+"id": "sec_fts:modexus-solutions-inc:8-k-item-5-02-filed-2026-12-09",
+"company": "MODEXUS SOLUTIONS, INC.",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "leadership",
+"date": "2026-12-09",
+"detail": "8-K Item 5.02 filed 2026-12-09: officer change naming a technology, data or information leader (see filing)",
+"url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/0001104659-26-135799-index.htm",
+"angle": "New technology leader (SEC 8-K): congratulate first, then ask about priorities for the first 100 days",
+"score": 64,
+"size": "",
+"source": "sec_fts",
+"auto": true,
+"practice": "embedded",
+"country": "United States",
+"hq": "Racine, WI",
+"firstSeen": "2026-12-14"
 },
 {
 "id": "ted:fnk-it-sp-z-o-o:poland-software-package-and-in",
@@ -2833,6 +2910,101 @@
 "auto": true,
 "country": "US",
 "firstSeen": "2026-12-12"
+},
+{
+"id": "sec_fts:symbotic-inc:8-k-item-5-02-filed-2026-12-08",
+"company": "Symbotic Inc.",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "leadership",
+"date": "2026-12-08",
+"detail": "8-K Item 5.02 filed 2026-12-08: officer change naming a technology, data or information leader (see filing)",
+"url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000053/0001837240-26-000053-index.htm",
+"angle": "New technology leader (SEC 8-K): congratulate first, then ask about priorities for the first 100 days",
+"score": 63,
+"size": "",
+"source": "sec_fts",
+"auto": true,
+"practice": "embedded",
+"country": "United States",
+"hq": "Wilmington, MA",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "sec_fts:kulr-technology-group-inc:8-k-item-5-02-filed-2026-12-08",
+"company": "KULR Technology Group, Inc.",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "leadership",
+"date": "2026-12-08",
+"detail": "8-K Item 5.02 filed 2026-12-08: officer change naming a technology, data or information leader (see filing)",
+"url": "https://www.sec.gov/Archives/edgar/data/1662684/000110465926135415/0001104659-26-135415-index.htm",
+"angle": "New technology leader (SEC 8-K): congratulate first, then ask about priorities for the first 100 days",
+"score": 63,
+"size": "",
+"source": "sec_fts",
+"auto": true,
+"practice": "embedded",
+"country": "United States",
+"hq": "Webster, TX",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "sec_fts:advanced-micro-devices-inc:8-k-item-5-02-filed-2026-12-08",
+"company": "ADVANCED MICRO DEVICES INC",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "leadership",
+"date": "2026-12-08",
+"detail": "8-K Item 5.02 filed 2026-12-08: officer change naming a technology, data or information leader (see filing)",
+"url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/0000002488-26-000223-index.htm",
+"angle": "New technology leader (SEC 8-K): congratulate first, then ask about priorities for the first 100 days",
+"score": 63,
+"size": "",
+"source": "sec_fts",
+"auto": true,
+"practice": "embedded",
+"country": "United States",
+"hq": "Santa Clara, CA",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "sec_fts:veeco-instruments-inc:8-k-item-5-02-filed-2026-12-08",
+"company": "VEECO INSTRUMENTS INC",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "leadership",
+"date": "2026-12-08",
+"detail": "8-K Item 5.02 filed 2026-12-08: officer change naming a technology, data or information leader (see filing)",
+"url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926135592/0001104659-26-135592-index.htm",
+"angle": "New technology leader (SEC 8-K): congratulate first, then ask about priorities for the first 100 days",
+"score": 63,
+"size": "",
+"source": "sec_fts",
+"auto": true,
+"practice": "embedded",
+"country": "United States",
+"hq": "Plainview, NY",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "sec_fts:stratum-holdings-corp:8-k-item-5-02-filed-2026-12-08",
+"company": "Stratum Holdings Corp.",
+"seg": "proptech",
+"icp": "PRP-1",
+"signal": "leadership",
+"date": "2026-12-08",
+"detail": "8-K Item 5.02 filed 2026-12-08: officer change naming a technology, data or information leader (see filing)",
+"url": "https://www.sec.gov/Archives/edgar/data/1879403/000121390026127652/0001213900-26-127652-index.htm",
+"angle": "New technology leader (SEC 8-K): congratulate first, then ask about priorities for the first 100 days",
+"score": 63,
+"size": "",
+"source": "sec_fts",
+"auto": true,
+"practice": "product",
+"country": "United States",
+"hq": "Celebration, FL",
+"firstSeen": "2026-12-14"
 },
 {
 "id": "ted:1001:bulgaria-internet-service-prov",
@@ -4180,6 +4352,25 @@
 "auto": true,
 "country": "US",
 "firstSeen": "2026-12-09"
+},
+{
+"id": "sec_fts:cboe-global-markets-inc:8-k-item-5-02-filed-2026-12-07",
+"company": "Cboe Global Markets, Inc.",
+"seg": "fintech",
+"icp": "FIN-1",
+"signal": "leadership",
+"date": "2026-12-07",
+"detail": "8-K Item 5.02 filed 2026-12-07: officer change naming a technology, data or information leader (see filing)",
+"url": "https://www.sec.gov/Archives/edgar/data/1374310/000110465926135249/0001104659-26-135249-index.htm",
+"angle": "New technology leader (SEC 8-K): congratulate first, then ask about priorities for the first 100 days",
+"score": 61,
+"size": "",
+"source": "sec_fts",
+"auto": true,
+"practice": "modern",
+"country": "United States",
+"hq": "Chicago, IL",
+"firstSeen": "2026-12-14"
 },
 {
 "id": "sec:earthoptics-inc:sec-form-d-other-technology-3-",
@@ -9656,6 +9847,25 @@
 "firstSeen": "2026-12-11"
 },
 {
+"id": "sec_fts:real-remax-group-inc:8-k-item-5-02-filed-2026-12-04",
+"company": "Real REMAX Group Inc.",
+"seg": "proptech",
+"icp": "PRP-1",
+"signal": "leadership",
+"date": "2026-12-04",
+"detail": "8-K Item 5.02 filed 2026-12-04: officer change naming a technology, data or information leader (see filing)",
+"url": "https://www.sec.gov/Archives/edgar/data/2136387/000110465926134820/0001104659-26-134820-index.htm",
+"angle": "New technology leader (SEC 8-K): congratulate first, then ask about priorities for the first 100 days",
+"score": 57,
+"size": "",
+"source": "sec_fts",
+"auto": true,
+"practice": "product",
+"country": "United States",
+"hq": "Miami, FL",
+"firstSeen": "2026-12-14"
+},
+{
 "id": "nih:rtm-vital-signs-llc:nih-sbir-sttr-99-840-wearable-",
 "company": "Rtm Vital Signs, Llc",
 "seg": "healthtech",
@@ -11088,24 +11298,6 @@
 "firstSeen": "2026-12-12"
 },
 {
-"id": "news:eve-online-data-breach-5-things-fenris-disclosed",
-"company": "",
-"seg": "healthtech",
-"icp": "HLT-1",
-"signal": "breach",
-"date": "2026-12-13",
-"detail": "EVE Online Data Breach: 5 Things Fenris Disclosed",
-"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaUI4ck5Gcl9nX3hNQ2xSblY2czMyRG9SUDROLXdzbHdRdlBXUXd5Q3BXaVRwODFGQVY5TnFxT1V2UXJYbHR6S1JnR0RWSVU5aVNfR0h6dFVyOTZJd1JFN2kwQWp4ZTc0NUdaN0hmRTRod3VDY1BKdzBIUEdMUFRWdU90Q0pwRzRZWkRGaUZUbw?oc=5",
-"angle": "Incident: cyber audit, SBOM, patch process",
-"score": 55,
-"size": "",
-"source": "news",
-"auto": true,
-"news": true,
-"domain": "shattered.io",
-"firstSeen": "2026-12-13"
-},
-{
 "id": "news:10-vehicles-still-waiting-for-parts-after-a-safety-recall",
 "company": "",
 "seg": "industrial",
@@ -11785,6 +11977,42 @@
 "auto": true,
 "news": true,
 "domain": "매일경제",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "news:uk-blames-russia-for-state-cyberattack-on-its-energy-sector",
+"company": "",
+"seg": "healthtech",
+"icp": "HLT-1",
+"signal": "breach",
+"date": "2026-12-14",
+"detail": "UK blames Russia for state cyberattack on its energy sector",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMEZBNmdjNHFfd0s4cHZQMXFRWjd3VWg2dlY1Y01Xc1pyRjhyXzJoLUkxQTNBaXJraDlUOG1qY0ZlbU1KVkc0ZGFBTURISjBIbnZMUEhBMTJHZHBLVGl6Z0k4STBsbFNlTlpRdjY2RFlielZsdG8wVVA3Ty1zaVJ5TmR5eUFmUnZ2N1loVXl0SGFoVlFwZVM0bXU0RVlTNms3T2pjMmJoQnpTdnB0RW1Fc2d3?oc=5",
+"angle": "Incident: cyber audit, SBOM, patch process",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Euronews.com",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "news:weg-acquires-controlling-stake-in-v-j-pamensky",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "ma",
+"date": "2026-12-14",
+"detail": "WEG Acquires Controlling Stake in V.J. Pamensky",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTnBOZlpoYWdHWTZZaHVNRDdzTE05dEx4Y1dkWUU5N2tCRU9FZm9NSDVNdzlVZkwwSnZfYWJwWlhmRTU4bGlHbEpqMldaYkRWdjBnbVRYWWNpd0Z0NkI5Q2duYTAzZlJvb21UblVhekk1R1dNdGR2VENGM0tKMkowanY0RGhLYy1qZmtyNFpVR3BIZGdzTWc?oc=5",
+"angle": "M&A: product and firmware integration",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Coatings World",
 "firstSeen": "2026-12-14"
 },
 {
@@ -14772,6 +15000,24 @@
 "auto": true,
 "news": true,
 "domain": "CoastTV",
+"firstSeen": "2026-12-13"
+},
+{
+"id": "news:eve-online-data-breach-5-things-fenris-disclosed",
+"company": "",
+"seg": "healthtech",
+"icp": "HLT-1",
+"signal": "breach",
+"date": "2026-12-13",
+"detail": "EVE Online Data Breach: 5 Things Fenris Disclosed",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaUI4ck5Gcl9nX3hNQ2xSblY2czMyRG9SUDROLXdzbHdRdlBXUXd5Q3BXaVRwODFGQVY5TnFxT1V2UXJYbHR6S1JnR0RWSVU5aVNfR0h6dFVyOTZJd1JFN2kwQWp4ZTc0NUdaN0hmRTRod3VDY1BKdzBIUEdMUFRWdU90Q0pwRzRZWkRGaUZUbw?oc=5",
+"angle": "Incident: cyber audit, SBOM, patch process",
+"score": 54,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "shattered.io",
 "firstSeen": "2026-12-13"
 },
 {
@@ -30728,24 +30974,6 @@
 "firstSeen": "2026-12-09"
 },
 {
-"id": "news:wockhardt-reports-ransomware-attack-initiates-cybersecurity-",
-"company": "",
-"seg": "healthtech",
-"icp": "HLT-1",
-"signal": "breach",
-"date": "2026-12-08",
-"detail": "Wockhardt Reports Ransomware Attack, Initiates Cybersecurity Measures To Restore Affected Systems",
-"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWk1aV0xDRTNjbHZwYnhQUVR5X3NyUkJUVG5zelRja3hwNzBwc0gza01WXzVEa1A4N2RLRk01UVRYNi1odjNXSEpldjJCVGpIUzVrMFRsdmstLTRCMnZWLUJ1dElzR2NnVnhJRUlkTmdLNy1PcDh3SUVCbGlobDNvQjd3UVJpcUpQV3paaFBQSEVqWXZwY0RVOE91RWZzQ2EwMjNqRVZGYXB2ZklySVFDamJEeGIxMjBMb2VUM19oQlVkRUFia1hDaExfX25MWVBwTUxj0gHYAUFVX3lxTE1RUWFtODBXZmpLU3pWalU5b0pZVVZYRjBiWXltVnhfNi1ZZG1obkRoWmhzLVlxUWlwUDlPSXduamVDQWNhUVdreGRKT2hmTlkyVGpXbzNTZHppVFI0S0xKWVpHSHZEMkRDQjNrQlhpbDJYUFh0XzE4eEZsUnhtcW1IXzM5SnMzbWZPRWxOWVBqWW5OQVdSTU1Na1hzTFlZaTRGa2NPMnpnLXoyMTI3d0FSV0tnUHF6XzFpbGhNdDJ0OHQxZ3VwVk93Q0lWd1VqU1l0akh0STRiNg?oc=5",
-"angle": "Incident: cyber audit, SBOM, patch process",
-"score": 49,
-"size": "",
-"source": "news",
-"auto": true,
-"news": true,
-"domain": "Lokmat Times",
-"firstSeen": "2026-12-08"
-},
-{
 "id": "news:triopsy-medical-to-be-featured-on-health-uncensored-with-dr-",
 "company": "",
 "seg": "healthtech",
@@ -36541,6 +36769,24 @@
 "firstSeen": "2026-12-13"
 },
 {
+"id": "news:wockhardt-reports-ransomware-attack-initiates-cybersecurity-",
+"company": "",
+"seg": "healthtech",
+"icp": "HLT-1",
+"signal": "breach",
+"date": "2026-12-08",
+"detail": "Wockhardt Reports Ransomware Attack, Initiates Cybersecurity Measures To Restore Affected Systems",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWk1aV0xDRTNjbHZwYnhQUVR5X3NyUkJUVG5zelRja3hwNzBwc0gza01WXzVEa1A4N2RLRk01UVRYNi1odjNXSEpldjJCVGpIUzVrMFRsdmstLTRCMnZWLUJ1dElzR2NnVnhJRUlkTmdLNy1PcDh3SUVCbGlobDNvQjd3UVJpcUpQV3paaFBQSEVqWXZwY0RVOE91RWZzQ2EwMjNqRVZGYXB2ZklySVFDamJEeGIxMjBMb2VUM19oQlVkRUFia1hDaExfX25MWVBwTUxj0gHYAUFVX3lxTE1RUWFtODBXZmpLU3pWalU5b0pZVVZYRjBiWXltVnhfNi1ZZG1obkRoWmhzLVlxUWlwUDlPSXduamVDQWNhUVdreGRKT2hmTlkyVGpXbzNTZHppVFI0S0xKWVpHSHZEMkRDQjNrQlhpbDJYUFh0XzE4eEZsUnhtcW1IXzM5SnMzbWZPRWxOWVBqWW5OQVdSTU1Na1hzTFlZaTRGa2NPMnpnLXoyMTI3d0FSV0tnUHF6XzFpbGhNdDJ0OHQxZ3VwVk93Q0lWd1VqU1l0akh0STRiNg?oc=5",
+"angle": "Incident: cyber audit, SBOM, patch process",
+"score": 48,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Lokmat Times",
+"firstSeen": "2026-12-08"
+},
+{
 "id": "news:why-regulatory-strategy-needs-to-begin-earlier-in-medical-de",
 "company": "",
 "seg": "healthtech",
@@ -38554,6 +38800,24 @@
 "auto": true,
 "news": true,
 "domain": "Nasdaq",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "news:danfoss-completes-alfagomma-acquisition-creates-fluid-convey",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "ma",
+"date": "2026-12-08",
+"detail": "Danfoss Completes Alfagomma Acquisition, Creates Fluid Conveyance Business Segment",
+"url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNdU1jOXozME1NdFJ0MEtobTdtZFpHUTdRazBaeVZ0MHhTWV9LQzFFWS1KV05HNGQ2RlkzQ20zeWFFNUJIZERqcGJZUm9oeHdPUGVWNjNoYkZPaEEyMmhWcGp1MVNfbGd5OWJYN25kWHUwRzFKemdJVlZrcW5qeFFxa2tJZWt6Zkw5OG5xVDBGSG9CMWt6Rmt0aUNwNzhuUXpQT01TMjV0ZFhqRWFfQlYtWm5pWHMzYmdqM1l4Uk5nQnRwbGtrMzRValdQN1N6RFRFOVFQN2pYM1VmY3Q3clBWVmtkS2ZGcVBPcWlib0Q1bEVsVjNLZGZzZUh3MjRLZy10UHVWS3lGdlhLbEsxTE5RVmpmQWctVWhSQ0hv?oc=5",
+"angle": "M&A: product and firmware integration",
+"score": 48,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "www.powermotiontech.com",
 "firstSeen": "2026-12-14"
 },
 {
