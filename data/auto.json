@@ -1,116 +1,115 @@
 {
-"updated": "2026-12-14 13:27 UTC",
+"updated": "2026-12-14 13:59 UTC",
 "sources": {
 "FDIC (US banks)": {
 "found": 196,
 "new": 1,
 "ok": true,
-"checked": "2026-12-14 13:20 UTC"
+"checked": "2026-12-14 13:53 UTC"
 },
 "Banks in financial centres (Wikidata)": {
 "found": 0,
 "new": 0,
 "ok": true,
-"checked": "2026-12-14 13:20 UTC"
+"checked": "2026-12-14 13:53 UTC"
 },
 "Company news from the base": {
 "found": 4,
-"new": 4,
+"new": 0,
 "ok": true,
-"checked": "2026-12-14 13:20 UTC"
+"checked": "2026-12-14 13:53 UTC"
 },
 "CPSC electronics recalls": {
 "found": 12,
 "new": 6,
 "ok": true,
-"checked": "2026-12-14 13:20 UTC"
+"checked": "2026-12-14 13:53 UTC"
 },
 "openFDA recalls": {
 "found": 160,
 "new": 0,
 "ok": true,
-"checked": "2026-12-14 13:20 UTC"
+"checked": "2026-12-14 13:53 UTC"
 },
 "openFDA PMA (software)": {
 "found": 56,
 "new": 31,
 "ok": true,
-"checked": "2026-12-14 13:20 UTC"
+"checked": "2026-12-14 13:53 UTC"
 },
 "NVD (CVE)": {
 "found": 2,
 "new": 2,
-"ok": false,
-"checked": "2026-12-14 13:22 UTC"
+"ok": true,
+"checked": "2026-12-14 13:54 UTC"
 },
 "USAspending (US contracts)": {
 "found": 18,
 "new": 16,
 "ok": true,
-"checked": "2026-12-14 13:22 UTC"
+"checked": "2026-12-14 13:54 UTC"
 },
 "openFDA 510(k)": {
 "found": 237,
 "new": 182,
 "ok": true,
-"checked": "2026-12-14 13:22 UTC"
+"checked": "2026-12-14 13:54 UTC"
 },
 "CISA ICS": {
 "found": 60,
 "new": 2,
 "ok": true,
-"checked": "2026-12-14 13:22 UTC"
+"checked": "2026-12-14 13:54 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 294,
-"new": 219,
+"new": 218,
 "ok": true,
-"checked": "2026-12-14 13:22 UTC"
+"checked": "2026-12-14 13:54 UTC"
 },
 "NIH SBIR": {
 "found": 500,
 "new": 204,
 "ok": true,
-"checked": "2026-12-14 13:22 UTC"
+"checked": "2026-12-14 13:54 UTC"
 },
 "SEC Form D": {
 "found": 28,
 "new": 3,
 "ok": false,
-"checked": "2026-12-14 13:23 UTC"
+"checked": "2026-12-14 13:55 UTC"
 },
 "TED awards": {
 "found": 609,
 "new": 236,
 "ok": true,
-"checked": "2026-12-14 13:24 UTC"
+"checked": "2026-12-14 13:55 UTC"
 },
 "Google News": {
 "found": 206,
-"new": 30,
+"new": 5,
 "ok": true,
-"checked": "2026-12-14 13:24 UTC"
+"checked": "2026-12-14 13:55 UTC"
 },
 "Clutch partners": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-14 13:24 UTC"
+"checked": "2026-12-14 13:55 UTC"
 },
 "Company job openings": {
-"found": 2,
-"new": 0,
+"found": 4,
+"new": 2,
 "ok": true,
-"checked": "2026-12-14 13:27 UTC"
+"checked": "2026-12-14 13:59 UTC"
 }
 },
 "errors": [
-"nvd PLC: The read operation timed out",
 "sec idx 2026-12-11: HTTP Error 403: Forbidden",
 "sec idx 2026-12-10: HTTP Error 403: Forbidden",
 "sec idx 2026-12-09: HTTP Error 403: Forbidden",
 "sec idx 2026-12-08: HTTP Error 403: Forbidden",
-"sec idx 2026-12-07: HTTP Error 504: Gateway Time-out",
+"sec idx 2026-12-07: HTTP Error 403: Forbidden",
 "Clutch partners: CLUTCH_PASS secret not set, partner monitoring skipped"
 ],
 "items": [
@@ -584,7 +583,7 @@
 "seg": "fintech",
 "icp": "FIN-1",
 "signal": "hiring",
-"date": "2026-12-10",
+"date": "2026-12-14",
 "detail": "46 open roles (engineering: 21, data/AI: 9) on Ashby. E.g.: Backend Engineer; Forward Deployed Engineer; Sales Engineer",
 "url": "https://jobs.ashbyhq.com/rain",
 "angle": "Hiring for modernisation: offer the Wealth Platform Health Check and a .NET/Java team",
@@ -1187,6 +1186,22 @@
 "firstSeen": "2026-12-09"
 },
 {
+"id": "careers:reflection-robotics:5-open-roles-engineering-4-dat",
+"company": "Reflection Robotics",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "hiring",
+"date": "2026-12-14",
+"detail": "5 open roles (engineering: 4, data/AI: 1) on Ashby. E.g.: Founding Robotics Engineer; Founding Software Engineer (Systems); Forward Deployed Robotics Engineer",
+"url": "https://jobs.ashbyhq.com/reflectionrobotics",
+"angle": "Hiring embedded: offer 1–2 embedded specialists, CRA review",
+"score": 74,
+"size": "",
+"source": "careers",
+"auto": true,
+"firstSeen": "2026-12-14"
+},
+{
 "id": "careers:ceribell:35-3-embedded-firmware-1-data-",
 "company": "Ceribell",
 "seg": "healthtech",
@@ -1313,6 +1328,22 @@
 "source": "careers",
 "auto": true,
 "firstSeen": "2026-12-09"
+},
+{
+"id": "careers:rent-the-runway:22-open-roles-engineering-3-da",
+"company": "Rent the Runway",
+"seg": "retail",
+"icp": "RTL-1",
+"signal": "hiring",
+"date": "2026-12-14",
+"detail": "22 open roles (engineering: 3, data/AI: 1) on Greenhouse. E.g.: Senior Data Scientist; Senior Engineer, Warehouse Automation and Controls; Site Reliability Engineer III - Observability",
+"url": "https://boards.greenhouse.io/renttherunway",
+"angle": "The partner is hiring actively: offer outstaffing or a white-label team",
+"score": 73,
+"size": "",
+"source": "careers",
+"auto": true,
+"firstSeen": "2026-12-14"
 },
 {
 "id": "cisa:siemens:cisa-advisory-siemens-building",
@@ -11441,6 +11472,60 @@
 "firstSeen": "2026-12-14"
 },
 {
+"id": "news:quectel-launches-compact-low-power-ble-5-4-module-for-iot-de",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "product",
+"date": "2026-12-14",
+"detail": "Quectel Launches Compact, Low-Power BLE 5.4 Module for IoT Devices",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVzNvczVtUGV5WXVWNHdLZC11OF92RmcwMlVOR1hDcVFYMkl2dDhCbDkxZG5vZkhzc2xxcm5LZ0pJTzhPcVdtTDRncmRhdFhHcmZwUVoyRnNoMFNfdGZXNUFXRjFucXk4TEpud3R5S0M3NjJoZmlJNlg4S282cEJpdW4zcmw0U19icVU3dGExYTlQSWVVTTBBZ2twdDgtTDQzTGFfUlFGLS0?oc=5",
+"angle": "New connected product: firmware, Qt screens, OTA, fleet telemetry",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "IoT Business News",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "news:yunkai-coffee-launches-series-a-financing-leveraging-stone-f",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "product",
+"date": "2026-12-14",
+"detail": "Yunkai Coffee Launches Series A Financing: Leveraging Stone Forest Scenic Area Exclusive Traffic & Craft Coffee Brewing to Build \"Digital Smart Coffee + Craft Brewing\" Full Industrial Chain Demonstration Benchmark",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzWmlCZWJXM2RsS3dRT25xWUYxRXIyOEg3X1NvbE9zX0wySTkxZDJESzk2YWI1WVhDVzRMRkVDS3FodVJuQ3ppR1lzLUZLQi1mRnFn?oc=5",
+"angle": "New connected product: firmware, Qt screens, OTA, fleet telemetry",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "36Kr",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "news:quebecor-inc-tsx-qbr-b-unit-videotron-launches-xb9-and-xer10",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "product",
+"date": "2026-12-14",
+"detail": "Quebecor Inc. (TSX:QBR.B) Unit Videotron Launches XB9 and XER10 Wi-Fi 7 Gateways for GIGA Internet Plans",
+"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQT3J4VGJYazctcUJyVV84LWM0VXRTcjFSc3dCSTNqNDZ0VnlEcXBNMG5oNzMtSi1oa3duaDBBekRwR0p3OWpJR2c4d1B6MG5MTjNyYU5acEhiWU5MWUZsYnNfUDN5WUZrblI3TWFYSnBjWHBzakY0ZG1XWmc2NmNkVG43b3V4Z293dGtrM25VYVBNMmktQ1NyMVJvNjZaY2RmYTRiZFFFb1dCakRkSmJDUFY0aE9pMGcxRUNQVVkzVG5zdWd1WklwQldhMzhrbUU?oc=5",
+"angle": "New connected product: firmware, Qt screens, OTA, fleet telemetry",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "kalkine.ca",
+"firstSeen": "2026-12-14"
+},
+{
 "id": "fdic:first-citizens-bank-trust-company:participated-in-fdic-assisted-",
 "company": "First-Citizens Bank & Trust Company",
 "seg": "fintech",
@@ -17212,24 +17297,6 @@
 "auto": true,
 "news": true,
 "domain": "Coverager",
-"firstSeen": "2026-12-12"
-},
-{
-"id": "news:mnp-acquires-calgary-human-capital-consultancy-results",
-"company": "",
-"seg": "partners",
-"icp": "PRT",
-"signal": "partner",
-"date": "2026-12-10",
-"detail": "MNP acquires Calgary human-capital consultancy Results",
-"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVNDTkFrUWsxX2x2SjJzWmN3N0diSWNYVmdvVkZDU2pGS1huRkZUWWd0MmdYVUtYRmVaRzFBb19OY2VoZjQ1WjUybnNHOFA3Ry1Tcnk3ZEd0dEozQWhTblJ0cWJ1ZnpoNmF2TmhSQnFVOUN4X0J4Z1gtMlAzUnlKSXZSTWVZOW10V1c2OVZVQ0QyQQ?oc=5",
-"angle": "Agency growing faster than headcount: outstaffing and a white-label team",
-"score": 53,
-"size": "",
-"source": "news",
-"auto": true,
-"news": true,
-"domain": "Dealroom",
 "firstSeen": "2026-12-12"
 },
 {
@@ -26073,6 +26140,24 @@
 "firstSeen": "2026-12-13"
 },
 {
+"id": "news:mnp-acquires-calgary-human-capital-consultancy-results",
+"company": "",
+"seg": "partners",
+"icp": "PRT",
+"signal": "partner",
+"date": "2026-12-10",
+"detail": "MNP acquires Calgary human-capital consultancy Results",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVNDTkFrUWsxX2x2SjJzWmN3N0diSWNYVmdvVkZDU2pGS1huRkZUWWd0MmdYVUtYRmVaRzFBb19OY2VoZjQ1WjUybnNHOFA3Ry1Tcnk3ZEd0dEozQWhTblJ0cWJ1ZnpoNmF2TmhSQnFVOUN4X0J4Z1gtMlAzUnlKSXZSTWVZOW10V1c2OVZVQ0QyQQ?oc=5",
+"angle": "Agency growing faster than headcount: outstaffing and a white-label team",
+"score": 50,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Dealroom",
+"firstSeen": "2026-12-12"
+},
+{
 "id": "news:resonance-consultancy-adds-jll-s-global-tourism-destination-",
 "company": "",
 "seg": "partners",
@@ -28014,6 +28099,24 @@
 "auto": true,
 "news": true,
 "domain": "Consultancy.uk",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "news:revolut-backer-bullhound-capital-closes-320-million-for-new-",
+"company": "",
+"seg": "partners",
+"icp": "PRT",
+"signal": "funding",
+"date": "2026-12-10",
+"detail": "Revolut backer Bullhound Capital closes €320 million for new fund: Sifted",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zdnhldkpEZWhobTZwRVVTT1R4SnNMZ2xmNC1ld1hpR3JDYmhUVlZITE5MRExJMjA1U1hERXpQZlFCUktiSTAtdTR3MFI3djBNRHFOZzRWMDc4SFhNQkprOU9jM09hWlA3WXFZNGZDTW1qSWtMb3ltZg?oc=5",
+"angle": "New fund: partnership on teams for the portfolio",
+"score": 50,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "CryptoRank",
 "firstSeen": "2026-12-14"
 },
 {
