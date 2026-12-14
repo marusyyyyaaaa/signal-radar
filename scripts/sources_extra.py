@@ -66,7 +66,8 @@ def summarize(ats, board, jobs):
     eng = [t for t in eng_all if not intern.search(t)]   # internships do not show a capacity gap
     return {"ats": ats, "url": board, "total": len(titles), "eng": len(eng), "interns": len(eng_all) - len(eng),
             "embedded": sum(1 for t in titles if EMB.search(t)), "data": sum(1 for t in titles if DATA.search(t)),
-            "legacy": sum(1 for t in titles if LEGACY.search(t)), "sample": eng[:5] or titles[:5]}
+            "legacy": sum(1 for t in titles if LEGACY.search(t)), "sample": eng[:5] or titles[:5],
+            "all": [t for t in titles if not intern.search(t)]}
 
 
 def hiring_text(j):

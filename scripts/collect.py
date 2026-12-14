@@ -393,6 +393,43 @@ def ted_awards():
 
 
 GDELT_QUERIES = [
+    # --- Trigger library v2 (Dec 2026): vendor selections, carve-outs, PE buyouts, licences, regulation in scope, grants, hubs ---
+    ("retail", "RTL-1", "vendor_select", '(selects OR "goes live with" OR chooses) (commercetools OR "Salesforce Commerce Cloud" OR VTEX OR "Manhattan Active" OR "Blue Yonder" OR Akeneo OR Bloomreach)',
+     "Selected a commerce platform: implementation, integrations and data migration need engineers"),
+    ("insurance", "INS-1", "vendor_select", '(insurer OR MGA OR insurance) (selects OR "goes live" OR chooses) (Guidewire OR "Duck Creek" OR Sapiens OR Majesco OR Insurity OR EIS)',
+     "Selected a core insurance platform: integration, data migration and testing capacity"),
+    ("fintech", "FIN-2", "vendor_select", '(bank OR "credit union") (selects OR "goes live" OR chooses) (Temenos OR Mambu OR "Thought Machine" OR nCino OR Finastra OR "Jack Henry" OR FIS OR Fiserv)',
+     "Bank selected a core or lending platform: Core & Integration Modernisation Assessment"),
+    ("logistics", "LOG-1", "vendor_select", '(logistics OR 3PL OR carrier OR forwarder) (selects OR deploys OR "goes live") ("Manhattan" OR "Blue Yonder" OR Descartes OR "Kinaxis" OR "e2open" OR Samsara)',
+     "Selected a logistics platform: integrations, device data and cloud"),
+    ("industrial", "IND-1", "vendor_select", '(manufacturer OR OEM) (selects OR deploys) (Databricks OR Snowflake OR "Azure IoT" OR "AWS IoT" OR Odoo)',
+     "Data or IoT platform selected: SCADA-to-cloud pipelines, condition monitoring, Odoo"),
+    ("insurance", "INS-1", "carveout", '(carve-out OR divests OR "spin-off" OR "sells its") (insurance OR insurer OR broker)',
+     "Carve-out: systems separation and TSA exit on a fixed timeline"),
+    ("retail", "RTL-1", "carveout", '(carve-out OR divests OR "spin-off") (retailer OR brand OR "e-commerce")',
+     "Carve-out: separate storefront, ERP and data from the former parent"),
+    ("logistics", "LOG-1", "pe_buyout", '("private equity" OR "acquired by" OR "investment from") (logistics OR 3PL OR freight OR "supply chain")',
+     "New private-equity owner: 100-day plan, systems consolidation, add-on integrations"),
+    ("industrial", "IND-1", "pe_buyout", '("private equity" OR "acquired by") (manufacturer OR "industrial technology" OR electronics) (platform OR "add-on")',
+     "PE platform or add-on: product and firmware integration, carve-out of shared systems"),
+    ("proptech", "PRP-1", "pe_buyout", '("private equity" OR "growth investment" OR "acquired by") (proptech OR "property management software" OR "real estate software")',
+     "New owner of a property software company: roadmap acceleration, platform consolidation"),
+    ("fintech", "FIN-1", "license", '("receives licence" OR "granted a licence" OR "obtains license" OR "authorised by the FCA" OR "MiCA licence" OR "banking licence")',
+     "Fresh licence: build-out of platform, reporting and compliance under regulator scrutiny"),
+    ("insurance", "INS-1", "license", '(MGA OR insurtech OR insurer) ("receives licence" OR "authorised by" OR "launches in" OR "new carrier")',
+     "New licence or carrier: policy, claims and data platform build-out"),
+    ("retail", "RTL-1", "compliance", '"European Accessibility Act" (retailer OR "e-commerce" OR website)',
+     "EAA in force since June 2025: accessible storefronts and apps"),
+    ("industrial", "IND-1", "compliance", '"EU Data Act" (manufacturer OR "connected products" OR IoT)',
+     "EU Data Act: data access for connected products, APIs and device data"),
+    ("logistics", "LOG-1", "compliance", '(NIS2 OR eFTI OR "e-CMR") (logistics OR transport OR carrier)',
+     "NIS2 / eFTI deadline: security, digital transport documents and integrations"),
+    ("industrial", "IND-1", "grant", '("Innovate UK" OR "EIC Accelerator" OR "Horizon Europe") (awarded OR grant OR funding) (manufacturer OR robotics OR IoT OR hardware)',
+     "Grant to spend on development: engineering capacity for the funded project"),
+    ("healthtech", "HLT-1", "grant", '("Innovate UK" OR "EIC Accelerator" OR "Horizon Europe") (awarded OR grant) ("medical device" OR medtech OR "digital health")',
+     "Grant for a device or digital-health project: software, embedded, data"),
+    ("partners", "PRT", "office", '("opens" OR "new") ("technology hub" OR "engineering centre" OR "tech centre" OR "innovation hub") (UK OR Germany OR Poland OR Netherlands OR Sweden OR "United States")',
+     "New tech hub: ramp-up capacity before local hiring catches up"),
     # New tech leaders: the strongest outbound trigger (LeadGen deck, Dec 2026)
     ("retail", "RTL-1", "leadership", '(retailer OR "e-commerce" OR "consumer brand") (appoints OR names) ("chief technology officer" OR CTO OR CIO OR "chief digital officer")',
      "New tech leader in retail: congratulate, then talk priorities (data & AI, replatforming, cloud)"),
@@ -543,7 +580,7 @@ def gnews(query, days=7, limit=40):
     return out
 
 
-def news(per_run=8):
+def news(per_run=10):
     """Google News throttles shared runner IPs: rotate 10 queries per run (all 28 every ~12h), stop on 503."""
     out = []
     n = len(GDELT_QUERIES)
@@ -601,6 +638,11 @@ def clutch_partners(per_run=35):
     return out
 
 
+STACK = re.compile(r"(migration|moderni[sz]|legacy|cobol|mainframe|angularjs|\.net framework|java 8|qt ?6|qt ?5|yocto|"
+                   r"databricks|snowflake|guidewire|duck creek|temenos|mambu|commercetools|salesforce commerce|odoo|dynamics 365|"
+                   r"kubernetes migration|cloud migration|replatform)", re.I)
+
+
 def careers(per_run=40):
     """Hiring scan: open roles of companies already on the radar (curated + research), rotating."""
     import sources_extra as X
@@ -629,6 +671,11 @@ def careers(per_run=40):
         except Exception as e:
             log.append(f"careers {name}: {e}")
             continue
+        st = [t for t in j.get("all", []) if STACK.search(t)] if j else []
+        if st:
+            out.append(lead("careers", seg, icp, name, "tech_stack", TODAY.isoformat(),
+                            f"Vacancies show a stack in transition ({len(st)}): " + "; ".join(st[:3]), j["url"],
+                            "Stack change visible in hiring: modernisation or migration capacity while they recruit", 62 + min(15, 3 * len(st))))
         if j and j["eng"] >= 3:
             out.append(lead("careers", seg, icp, name, "hiring", TODAY.isoformat(), X.hiring_text(j), j["url"],
                             angle.get(icp, angle["PRT"]), 70 + min(20, j["eng"])))
@@ -637,6 +684,7 @@ def careers(per_run=40):
 
 
 import sources_more as SM
+import sources_triggers as ST
 CTX = lambda: {"lead": lead, "jget": jget, "http": http, "log": log, "TODAY": TODAY, "fda_all": fda_all}
 UNIVERSE = []
 
@@ -683,7 +731,8 @@ SOURCES = [("FDIC (US banks)", banks_fdic), ("Banks in financial centres (Wikida
            ("openFDA recalls", openfda_recalls), ("openFDA PMA (software)", lambda: SM.openfda_pma(CTX())),
            ("NVD (CVE)", lambda: SM.nvd(CTX())), ("USAspending (US contracts)", lambda: SM.usaspending(CTX())), ("openFDA 510(k)", openfda_510k), ("CISA ICS", cisa),
            ("ClinicalTrials.gov", clinicaltrials), ("NIH SBIR", nih_sbir), ("SEC Form D", sec_form_d),
-           ("TED awards", ted_awards), ("Google News", news), ("Clutch partners", clutch_partners), ("Company job openings", careers)]
+           ("TED awards", ted_awards), ("Google News", news), ("Clutch partners", clutch_partners), ("Company job openings", careers),
+           ("SEC filings: leaders, incidents, IT control weaknesses", lambda: ST.all_sec(CTX()))]
 
 
 def main():
