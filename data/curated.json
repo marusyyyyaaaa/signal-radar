@@ -1,6 +1,1038 @@
 {
- "updated": "2026-12-14 15:29 Madrid",
+ "updated": "2026-12-15 06:58 Madrid",
  "items": [
+  {
+   "source": "research",
+   "signal": "leadership",
+   "id": "cur:vaisala",
+   "company": "Vaisala",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Finland",
+   "size": "enterprise",
+   "employees": "close to 2,500",
+   "date": "2026-12-10",
+   "detail": "Vaisala named Johannes Rastas, formerly SVP and Global Head of R&D at KONE, as Chief Technology Officer and Leadership Team member, reporting to CEO Kai Öistämö, effective January 1, 2027.",
+   "angle": "A new CTO from outside usually reviews the R&D roadmap and partner mix in the first months. CHI can offer an Embedded & Cyber Resilience Act review (2-3 weeks) of Vaisala's connected measurement devices, or 1-2 embedded specialists to add capacity while he plans.",
+   "score": 90,
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3418839/0/en/vaisala-welcomes-johannes-rastas-as-chief-technology-officer.html",
+   "site": "https://www.vaisala.com",
+   "hq": "Vantaa, Finland",
+   "founded": "1936",
+   "about": "Finnish maker of weather, environmental and industrial measurement instruments and data services.",
+   "people": [
+    {
+     "name": "Johannes Rastas",
+     "title": "Chief Technology Officer (from Jan 1, 2027)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/10/3418839/0/en/vaisala-welcomes-johannes-rastas-as-chief-technology-officer.html",
+     "why": "Incoming CTO; ex-KONE R&D head, will set Vaisala's technology agenda"
+    },
+    {
+     "name": "Kai Öistämö",
+     "title": "President and CEO",
+     "url": "https://www.globenewswire.com/news-release/2026/12/10/3418839/0/en/vaisala-welcomes-johannes-rastas-as-chief-technology-officer.html",
+     "why": "CEO; new CTO reports to him"
+    }
+   ]
+  },
+  {
+   "source": "research",
+   "signal": "leadership",
+   "id": "cur:healthstream",
+   "company": "HealthStream",
+   "seg": "healthtech",
+   "icp": "HLT-3",
+   "practice": "product",
+   "country": "United States",
+   "size": "mid",
+   "employees": "1,139 full-time (Dec 31, 2025, 10-K)",
+   "date": "2026-12-10",
+   "detail": "HealthStream named Joe Christopher CTO and SVP and moved CTO Jeff Cunningham into the company's first CIO and CISO roles, both effective January 1, 2027, to strengthen security, advance AI and speed up its hStream platform.",
+   "angle": "Three technology leadership changes at once, with a stated goal of faster hStream platform development and AI work. CHI can offer a 2-week workflow/data-platform review or a dedicated product engineering team to add delivery capacity under the new CTO.",
+   "score": 90,
+   "url": "https://www.businesswire.com/news/home/20261210672501/en/HealthStream-Expands-Technology-Leadership-to-Strengthen-Security-Advance-AI-Innovation-and-Accelerate-hStream-Platform-Development",
+   "site": "https://www.healthstream.com",
+   "hq": "Nashville, United States",
+   "founded": "1990",
+   "about": "SaaS platform for healthcare workforce learning, credentialing and scheduling (hStream).",
+   "people": [
+    {
+     "name": "Joe Christopher",
+     "title": "Chief Technology Officer and SVP (from Jan 1, 2027)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001095565/000143774926039383/ex_1056862.htm",
+     "why": "New CTO; ex-Relode CTO and Rev3 Labs (AI software firm) founder"
+    },
+    {
+     "name": "Jeff Cunningham",
+     "title": "CIO, CISO and SVP (from Jan 1, 2027)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001095565/000143774926039383/ex_1056862.htm",
+     "why": "First CIO/CISO; owns security and internal IT"
+    },
+    {
+     "name": "Robert A. Frist, Jr.",
+     "title": "CEO",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001095565/000143774926039383/ex_1056862.htm",
+     "why": "CEO; quoted on the changes"
+    }
+   ]
+  },
+  {
+   "source": "research",
+   "signal": "leadership",
+   "id": "cur:solv-energy",
+   "company": "SOLV Energy",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": "about 2,300 (at IPO, Renaissance Capital)",
+   "date": "2026-12-14",
+   "detail": "SOLV Energy (Nasdaq: MWH) appointed Charlotte 'Chatty' Bialeschki, formerly VP and Group CIO at Caterpillar, as Chief Information Officer to lead cybersecurity, enterprise technology and data infrastructure.",
+   "angle": "A newly listed infrastructure services firm bringing in its first public-company CIO, who owns data infrastructure and cybersecurity. CHI can help with SCADA and field data pipelines into a modern data platform, or with enterprise system integration.",
+   "score": 86,
+   "url": "https://www.globenewswire.com/news-release/2026/12/14/3420667/0/en/solv-energy-welcomes-new-chief-information-officer-chatty-bialeschki.html",
+   "site": "https://www.solvenergy.com",
+   "hq": "San Diego, United States",
+   "founded": "2008",
+   "about": "Engineering, construction and O&M services for utility-scale solar, storage and power infrastructure, including SCADA installation.",
+   "people": [
+    {
+     "name": "Chatty Bialeschki",
+     "title": "Chief Information Officer",
+     "url": "https://www.globenewswire.com/news-release/2026/12/14/3420667/0/en/solv-energy-welcomes-new-chief-information-officer-chatty-bialeschki.html",
+     "why": "New CIO; leads cybersecurity, enterprise tech and data infrastructure"
+    },
+    {
+     "name": "George Hershman",
+     "title": "CEO",
+     "url": "https://www.globenewswire.com/news-release/2026/12/14/3420667/0/en/solv-energy-welcomes-new-chief-information-officer-chatty-bialeschki.html",
+     "why": "CEO; quoted on the hire"
+    },
+    {
+     "name": "Eric Valleton",
+     "title": "CTO",
+     "url": "https://www.globenewswire.com/news-release/2026/12/14/3420667/0/en/solv-energy-welcomes-new-chief-information-officer-chatty-bialeschki.html",
+     "why": "Existing CTO named in the release"
+    }
+   ]
+  },
+  {
+   "source": "research",
+   "signal": "leadership",
+   "id": "cur:lendingtree",
+   "company": "LendingTree",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": "870 (2023, macrotrends)",
+   "date": "2026-12-04",
+   "detail": "LendingTree (NASDAQ: TREE) promoted SVP of Technology Srinivas Madabushi to Chief Technology Officer, overseeing engineering, data functions and India operations; CEO Scott Peyree cited his role in AI adoption.",
+   "angle": "New CTO with an explicit remit over engineering and data, and a CEO focused on AI-driven shopping experiences. CHI's data_ai practice can add AI/data engineering capacity or a short platform review as he sets 2027 priorities.",
+   "score": 84,
+   "url": "https://www.globenewswire.com/news-release/2026/12/04/3415659/0/en/lendingtree-announces-promotion-of-srinivas-madabushi-to-chief-technology-officer.html",
+   "site": "https://www.lendingtree.com",
+   "hq": "Charlotte, United States",
+   "founded": "1996",
+   "about": "Online marketplace connecting consumers with about 770 lenders and insurers.",
+   "people": [
+    {
+     "name": "Srinivas Madabushi",
+     "title": "Chief Technology Officer",
+     "url": "https://www.globenewswire.com/news-release/2026/12/04/3415659/0/en/lendingtree-announces-promotion-of-srinivas-madabushi-to-chief-technology-officer.html",
+     "why": "New CTO; owns engineering, data and India operations"
+    },
+    {
+     "name": "Scott Peyree",
+     "title": "CEO",
+     "url": "https://www.globenewswire.com/news-release/2026/12/04/3415659/0/en/lendingtree-announces-promotion-of-srinivas-madabushi-to-chief-technology-officer.html",
+     "why": "CEO; driving AI adoption"
+    }
+   ]
+  },
+  {
+   "source": "research",
+   "signal": "leadership",
+   "id": "cur:solid-power",
+   "company": "Solid Power",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "date": "2026-12-11",
+   "detail": "Solid Power named Forrest Laskowski, Senior Director of Materials Informatics and Modeling, as CTO effective January 1, 2027 (succeeding Josh Buettner-Garrett), and named Lauren McCabe Chief Product Officer effective December 14, 2026.",
+   "angle": "New CTO comes from materials informatics and modeling, and a new CPO owns product delivery as the company moves toward commercialization. CHI can support data/AI tooling for R&D and manufacturing data, or embedded and software work around production lines.",
+   "score": 84,
+   "url": "https://solidpowerbattery.com/investor-relations/investor-news/news-details/2026/Solid-Power-Strengthens-Executive-Team-to-Drive-Next-Phase-of-Commercialization/default.aspx",
+   "site": "https://www.solidpowerbattery.com",
+   "hq": "Louisville, Colorado, United States",
+   "founded": "2011",
+   "about": "Developer of sulfide-based solid-state battery electrolyte and cell technology.",
+   "people": [
+    {
+     "name": "Forrest Laskowski",
+     "title": "Chief Technology Officer (from Jan 1, 2027)",
+     "url": "https://solidpowerbattery.com/investor-relations/investor-news/news-details/2026/Solid-Power-Strengthens-Executive-Team-to-Drive-Next-Phase-of-Commercialization/default.aspx",
+     "why": "New CTO; materials informatics background"
+    },
+    {
+     "name": "Lauren McCabe",
+     "title": "Chief Product Officer",
+     "url": "https://solidpowerbattery.com/investor-relations/investor-news/news-details/2026/Solid-Power-Strengthens-Executive-Team-to-Drive-Next-Phase-of-Commercialization/default.aspx",
+     "why": "New CPO; product development and delivery"
+    },
+    {
+     "name": "John Van Scoter",
+     "title": "President and CEO",
+     "url": "https://solidpowerbattery.com/investor-relations/investor-news/news-details/2026/Solid-Power-Strengthens-Executive-Team-to-Drive-Next-Phase-of-Commercialization/default.aspx",
+     "why": "CEO"
+    }
+   ]
+  },
+  {
+   "source": "research",
+   "signal": "leadership",
+   "id": "cur:multidyne",
+   "company": "MultiDyne",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "United States",
+   "size": "mid",
+   "date": "2026-12-10",
+   "detail": "MultiDyne completed its acquisition of Gdansk-based SlideKamera (camera sliders, robotic heads, PTZ motion systems) and named Robert Szabo-Rowe CTO to shape MRMC's technology direction, after buying MRMC's assets in June 2026.",
+   "angle": "Two acquisitions in six months plus a new CTO tasked with post-acquisition technology direction. CHI can provide embedded/firmware and control-software engineers to unify the robotics product lines, or a 2-3 week embedded review.",
+   "score": 84,
+   "url": "https://www.sportsvideo.org/2026/12/10/multidyne-completes-slidekamera-acquisition-names-robert-szabo-rowe-cto/",
+   "site": "https://multidyne.com",
+   "hq": "Kings Park, New York, United States",
+   "about": "Broadcast fiber-optic transport equipment maker; owns MRMC robotics and motion control.",
+   "people": [
+    {
+     "name": "Robert Szabo-Rowe",
+     "title": "Chief Technology Officer",
+     "url": "https://www.tvtechnology.com/business/people/multidyne-names-robert-szabo-rowe-cto",
+     "why": "New CTO; leads MRMC technology direction and portfolio innovation"
+    },
+    {
+     "name": "Frank Jachetta",
+     "title": "CEO",
+     "url": "https://www.tvtechnology.com/business/people/multidyne-names-robert-szabo-rowe-cto",
+     "why": "CEO; drove MRMC and SlideKamera deals"
+    }
+   ]
+  },
+  {
+   "source": "research",
+   "signal": "leadership",
+   "id": "cur:summit-7",
+   "company": "Summit 7",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "cloud",
+   "country": "United States",
+   "size": "mid",
+   "employees": "more than 350",
+   "date": "2026-12-08",
+   "detail": "Summit 7, a Microsoft partner for federal-contractor security and compliance (CMMC, GCC High), named Gina Yacone Chief Information Security Officer; headcount grew from 100 in 2023 to more than 350.",
+   "angle": "A fast-growing Microsoft partner adding a CISO as it scales. CHI can offer white-label or dedicated engineering capacity (Azure, Microsoft 365 integrations, automation) to support delivery growth.",
+   "score": 82,
+   "url": "https://www.prnewswire.com/news-releases/summit-7-names-gina-yacone-chief-information-security-officer-302960980.html",
+   "site": "https://www.summit7.us",
+   "hq": "Huntsville, Alabama, United States",
+   "about": "Managed IT, security and GRC services for US defense contractors on Microsoft cloud.",
+   "people": [
+    {
+     "name": "Gina Yacone",
+     "title": "Chief Information Security Officer",
+     "url": "https://www.prnewswire.com/news-releases/summit-7-names-gina-yacone-chief-information-security-officer-302960980.html",
+     "why": "New CISO; leads security strategy and operations"
+    },
+    {
+     "name": "Scott Edwards",
+     "title": "CEO",
+     "url": "https://www.prnewswire.com/news-releases/summit-7-names-gina-yacone-chief-information-security-officer-302960980.html",
+     "why": "CEO; partnership decisions"
+    }
+   ]
+  },
+  {
+   "source": "research",
+   "signal": "leadership",
+   "id": "cur:coface",
+   "company": "Coface",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "practice": "enterprise",
+   "country": "France",
+   "size": "enterprise",
+   "employees": "5,511 (2025)",
+   "date": "2026-11-30",
+   "detail": "Coface appointed Julio Lopez, formerly Group Deputy CTO at Société Générale, as Group Business Technology Director on the Executive Committee, reporting to CEO Xavier Durand; he succeeds retiring Keyvan Shamsa.",
+   "angle": "New group technology head taking over after a major transformation of Coface's technology environment. CHI can support data and integration work for credit-insurance platforms (Solvency/IFRS 17 data, AI in underwriting/claims) with a dedicated team.",
+   "score": 80,
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3412290/0/en/coface-appoints-julio-lopez-as-group-business-technology-director.html",
+   "site": "https://www.coface.com",
+   "hq": "Paris, France",
+   "founded": "1946",
+   "about": "Global trade credit insurer and business information provider.",
+   "people": [
+    {
+     "name": "Julio Lopez",
+     "title": "Group Business Technology Director",
+     "url": "https://www.globenewswire.com/news-release/2026/11/30/3412290/0/en/coface-appoints-julio-lopez-as-group-business-technology-director.html",
+     "why": "New group technology head; Executive Committee member"
+    },
+    {
+     "name": "Xavier Durand",
+     "title": "CEO",
+     "url": "https://www.globenewswire.com/news-release/2026/11/30/3412290/0/en/coface-appoints-julio-lopez-as-group-business-technology-director.html",
+     "why": "CEO; Lopez reports to him"
+    }
+   ]
+  },
+  {
+   "source": "research",
+   "signal": "leadership",
+   "id": "cur:insurance-systems-isi",
+   "company": "Insurance Systems Inc. (ISI)",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "practice": "modern",
+   "country": "Canada",
+   "size": "mid",
+   "date": "2026-12-01",
+   "detail": "ISI named Jennifer Armstrong, former Duck Creek Global Head of Engineering and Storable SVP Engineering, as CTO, after adding CFO Andrew Parker in fall 2026.",
+   "angle": "Core insurance platform vendor rebuilding its leadership team with a CTO from Duck Creek. CHI can offer a dedicated product engineering team or modernisation support for its policy/claims platform.",
+   "score": 80,
+   "url": "https://www.carriermanagement.com/news/2026/12/01/294363.htm",
+   "hq": "Toronto, Canada",
+   "founded": "1997",
+   "about": "Integrated policy, billing and claims software platform for insurers and MGAs.",
+   "people": [
+    {
+     "name": "Jennifer Armstrong",
+     "title": "Chief Technology Officer",
+     "url": "https://www.carriermanagement.com/news/2026/12/01/294363.htm",
+     "why": "New CTO; ex-Duck Creek engineering head"
+    },
+    {
+     "name": "Andrew Parker",
+     "title": "Chief Financial Officer",
+     "url": "https://www.carriermanagement.com/news/2026/12/01/294363.htm",
+     "why": "New CFO, fall 2026"
+    }
+   ]
+  },
+  {
+   "source": "research",
+   "signal": "leadership",
+   "id": "cur:american-healthcare-reit",
+   "company": "American Healthcare REIT",
+   "seg": "proptech",
+   "icp": "PRP-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "date": "2026-12-07",
+   "detail": "American Healthcare REIT (NYSE: AHR) named Tony Hunter Senior Vice President, Enterprise Data Platforms, reporting to CTO Jon Crosier, who joined in September 2026.",
+   "angle": "A new CTO (Sept 2026) is now building a data platform team. CHI can help with data platform engineering and ERP/property-system integration as the team forms.",
+   "score": 80,
+   "url": "https://s203.q4cdn.com/231149128/files/doc_news/American-Healthcare-REIT-Names-Tony-Hunter-Senior-Vice-President-Enterprise-Data-Platforms-2026.pdf",
+   "site": "https://americanhealthcarereit.com",
+   "hq": "Irvine, California, United States",
+   "about": "Healthcare real estate investment trust (senior housing, medical office, skilled nursing).",
+   "people": [
+    {
+     "name": "Tony Hunter",
+     "title": "SVP, Enterprise Data Platforms",
+     "url": "https://s203.q4cdn.com/231149128/files/doc_news/American-Healthcare-REIT-Names-Tony-Hunter-Senior-Vice-President-Enterprise-Data-Platforms-2026.pdf",
+     "why": "New head of data platforms"
+    },
+    {
+     "name": "Jon Crosier",
+     "title": "Chief Technology Officer",
+     "url": "https://s203.q4cdn.com/231149128/files/doc_news/American-Healthcare-REIT-Names-Jon-Crosier-Chief-Technology-Officer-2026.pdf",
+     "why": "CTO since Sept 2026; Hunter reports to him"
+    }
+   ]
+  },
+  {
+   "source": "research",
+   "signal": "leadership",
+   "id": "cur:recycle-track-systems",
+   "company": "Recycle Track Systems (RTS)",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "date": "2026-12-10",
+   "detail": "RTS promoted Sean Sheil, who joined in January 2026, to Chief Technology Officer leading Product & Technology; RTS serves more than 30,000 locations with products such as Pello AI container monitoring and RTS Verify invoice reconciliation.",
+   "angle": "New CTO at a waste-logistics tech company whose CEO is pushing AI at scale. CHI can add data/AI and IoT engineering capacity for container monitoring and route/operations data.",
+   "score": 76,
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419033/0/en/recycle-track-systems-names-sean-sheil-chief-technology-officer.html",
+   "site": "https://www.rts.com",
+   "hq": "New York, United States",
+   "about": "North American waste and recycling management technology company.",
+   "people": [
+    {
+     "name": "Sean Sheil",
+     "title": "Chief Technology Officer",
+     "url": "https://www.globenewswire.com/news-release/2026/12/10/3419033/0/en/recycle-track-systems-names-sean-sheil-chief-technology-officer.html",
+     "why": "New CTO; leads product and technology"
+    },
+    {
+     "name": "Greg Lettieri",
+     "title": "Co-Founder and CEO",
+     "url": "https://www.globenewswire.com/news-release/2026/12/10/3419033/0/en/recycle-track-systems-names-sean-sheil-chief-technology-officer.html",
+     "why": "CEO; AI agenda"
+    }
+   ]
+  },
+  {
+   "source": "research",
+   "signal": "leadership",
+   "id": "cur:cloudbees",
+   "company": "CloudBees",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "product",
+   "country": "United States",
+   "size": "mid",
+   "date": "2026-12-14",
+   "detail": "CloudBees appointed Prabhat Jha, who led a 200+ person engineering organization at IBM after its DataStax acquisition, as Chief Technology Officer; CEO Moritz Plassnig returned in June 2026.",
+   "angle": "New CTO under a returning CEO, focused on the CloudBees Unify governance product. CHI can offer dedicated or white-label product engineering capacity for integrations and platform work.",
+   "score": 74,
+   "url": "https://www.globenewswire.com/news-release/2026/12/14/3420740/0/en/cloudbees-taps-veteran-engineering-leader-prabhat-jha-as-chief-technology-officer.html",
+   "site": "https://www.cloudbees.com",
+   "hq": "San Francisco, United States",
+   "founded": "2010",
+   "about": "Software delivery and governance platform vendor (CloudBees Unify, Jenkins-based tools).",
+   "people": [
+    {
+     "name": "Prabhat Jha",
+     "title": "Chief Technology Officer",
+     "url": "https://www.globenewswire.com/news-release/2026/12/14/3420740/0/en/cloudbees-taps-veteran-engineering-leader-prabhat-jha-as-chief-technology-officer.html",
+     "why": "New CTO"
+    },
+    {
+     "name": "Moritz Plassnig",
+     "title": "CEO",
+     "url": "https://www.globenewswire.com/news-release/2026/12/14/3420740/0/en/cloudbees-taps-veteran-engineering-leader-prabhat-jha-as-chief-technology-officer.html",
+     "why": "CEO since June 2026"
+    }
+   ]
+  },
+  {
+   "source": "research",
+   "signal": "leadership",
+   "id": "cur:ausdal-financial-partners",
+   "company": "Ausdal Financial Partners",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "product",
+   "country": "United States",
+   "size": "mid",
+   "date": "2026-12-08",
+   "detail": "Ausdal Financial Partners, an advisor- and employee-owned broker-dealer and RIA, appointed former Capital One technology leader Kyle Schneider as CTO to lead technology strategy and cybersecurity.",
+   "angle": "First announced CTO at a wealth broker-dealer, owning tech strategy and cybersecurity. CHI's 3-week fixed-price Wealth Platform Health Check is a natural first step.",
+   "score": 72,
+   "url": "https://www.prnewswire.com/news-releases/ausdal-financial-partners-appoints-kyle-schneider-as-new-cto-302961073.html",
+   "hq": "Davenport, Iowa, United States",
+   "about": "Independent broker-dealer and registered investment adviser serving financial professionals.",
+   "people": [
+    {
+     "name": "Kyle Schneider",
+     "title": "Chief Technology Officer",
+     "url": "https://www.prnewswire.com/news-releases/ausdal-financial-partners-appoints-kyle-schneider-as-new-cto-302961073.html",
+     "why": "New CTO; tech strategy and cybersecurity"
+    },
+    {
+     "name": "Jeff Simpson",
+     "title": "CEO",
+     "url": "https://www.prnewswire.com/news-releases/ausdal-financial-partners-appoints-kyle-schneider-as-new-cto-302961073.html",
+     "why": "CEO"
+    }
+   ]
+  },
+  {
+   "id": "cur:arx-robotics",
+   "company": "ARX Robotics",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Germany",
+   "size": "mid",
+   "employees": "300",
+   "signal": "leadership",
+   "date": "2026-11-17",
+   "detail": "ARX Robotics (Munich; unmanned ground vehicles GEREON, Mithra OS) appointed Mirko Reuter, formerly SVP and Head of Innovation and Technology at Airbus Defence and Space and ex-head of Audi's autonomous driving division, as CTO from January 1, 2027, to oversee AI, software and autonomous systems, scale existing platforms and strengthen R&D.",
+   "angle": "A new CTO arriving in January to scale robot platforms and expand R&D is a natural moment to bring in extra embedded and robotics software capacity; CHI could offer 1-2 embedded specialists (firmware, RTOS, Yocto, secure boot, OTA) to support the platform scale-up. Note: defence customer base - check internal policy fit.",
+   "score": 82,
+   "url": "https://www.arx-robotics.com/article/mirko-reuter-appointed-chief-technology-officer-at-arx-robotics",
+   "source": "research",
+   "site": "https://www.arx-robotics.com",
+   "hq": "Munich, Germany",
+   "about": "European defence technology company building unmanned ground vehicles and Mithra OS, an AI operating system that upgrades legacy platforms.",
+   "people": [
+    {
+     "name": "Mirko Reuter",
+     "title": "Chief Technology Officer (from January 1, 2027)",
+     "url": "https://www.arx-robotics.com/article/mirko-reuter-appointed-chief-technology-officer-at-arx-robotics",
+     "why": "Incoming CTO responsible for AI, software, autonomous systems and R&D expansion."
+    },
+    {
+     "name": "Marc Wietfeld",
+     "title": "CEO and Co-founder",
+     "url": "https://www.arx-robotics.com/article/mirko-reuter-appointed-chief-technology-officer-at-arx-robotics",
+     "why": "CEO who announced the appointment."
+    }
+   ]
+  },
+  {
+   "id": "cur:cognex",
+   "company": "Cognex",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "United States",
+   "size": "mid",
+   "employees": "2,745 (Dec 31, 2025)",
+   "signal": "ma",
+   "date": "2026-12-02",
+   "detail": "Cognex completed its acquisition of RealSense (Cupertino; depth-sensing cameras and robotic perception), announced September 22, 2026 at about $500 million in cash plus a $56.5 million three-year retention program and about $50 million in RSUs, expanding Cognex into robotic perception.",
+   "angle": "Right after closing, Cognex is combining RealSense depth cameras with its machine vision portfolio into what its CEO calls a broader visual intelligence platform; integration of camera firmware, SDKs and edge AI is natural extra-capacity work, where CHI can add 1-2 embedded or edge AI specialists.",
+   "score": 80,
+   "url": "https://www.sec.gov/Archives/edgar/data/0000851205/000085120526000092/a12126-8kxexhibit991.htm",
+   "source": "research",
+   "site": "https://www.cognex.com",
+   "linkedin": "https://www.linkedin.com/company/cognex-corporation",
+   "hq": "Natick, Massachusetts, United States",
+   "founded": "1981",
+   "about": "Industrial machine vision and barcode reading systems, now expanding into robotic perception.",
+   "people": [
+    {
+     "name": "Matt Moschner",
+     "title": "President and Chief Executive Officer",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000851205/000085120526000092/a12126-8kxexhibit991.htm",
+     "why": "CEO leading the RealSense integration into a visual intelligence platform."
+    },
+    {
+     "name": "Nadav Orbach",
+     "title": "CEO, RealSense",
+     "url": "https://s2.q4cdn.com/773500753/files/doc_news/Cognex-to-Acquire-RealSense-Expanding-Machine-Vision-Leadership-into-High-Growth-Robotic-Perception-Market-2026.pdf",
+     "why": "Led the acquired depth-camera business (named in the Sept 2026 deal announcement)."
+    }
+   ]
+  },
+  {
+   "id": "cur:delaval",
+   "company": "DeLaval",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Sweden",
+   "size": "mid",
+   "employees": "more than 4,900",
+   "signal": "ma",
+   "date": "2026-12-01",
+   "detail": "DeLaval (Tetra Laval Group) completed the acquisition of Austrian Hetwin Automation Systems GmbH (Langkampfen, Tyrol), maker of feeding robots (Aranom, Aramis II, Athos), the Astor bedding system and the Avenger manure robot, adding feeding and barn automation to its range; price not disclosed.",
+   "angle": "Bringing Hetwin's in-house-built robots (own electronics and software) into the DeLaval range raises natural questions on connectivity, farm-management integration and EU Cyber Resilience Act readiness; CHI can offer an Embedded & Cyber Resilience Act review (2-3 weeks) or 1-2 embedded specialists for the integration.",
+   "score": 85,
+   "url": "https://www.delaval.com/global/newsroom/articles/delaval-acquires-hetwin-to-advance-feeding-and-barn-automation/",
+   "source": "research",
+   "site": "https://www.delaval.com",
+   "linkedin": "https://www.linkedin.com/company/delaval",
+   "hq": "Tumba, Sweden",
+   "founded": "1883",
+   "about": "Dairy farming equipment and milking robots; part of the Tetra Laval Group.",
+   "people": [
+    {
+     "name": "Paul Löfgren",
+     "title": "President and CEO, DeLaval",
+     "url": "https://www.agrarwelt.com/delaval-uebernimmt-hetwin-und-erweitert-sein-stallrobotik-angebot/",
+     "why": "CEO behind the acquisition."
+    },
+    {
+     "name": "Josef Hetzenauer",
+     "title": "Managing Director, Hetwin",
+     "url": "https://www.topagrar.com/rind/news/delaval-kauft-tiroler-hersteller-hetwin-20031847.html",
+     "why": "Founder and MD of the acquired robot maker."
+    }
+   ]
+  },
+  {
+   "id": "cur:agilox",
+   "company": "AGILOX",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Austria",
+   "size": "mid",
+   "employees": "more than 250",
+   "signal": "ma",
+   "date": "2026-11-18",
+   "detail": "Rockwell Automation signed a definitive agreement to acquire AGILOX (Neukirchen bei Lambach; forklift autonomous mobile robots, over 2,500 AMRs deployed); AGILOX will combine with OTTO's flatbed AMR platform and join Rockwell's Intelligent Devices segment, with closing expected in Q2 of Rockwell's fiscal 2027.",
+   "angle": "Ahead of closing, AGILOX will need to align its AMR software and fleet control with Rockwell's OTTO platform and Rockwell's systems; extra embedded and robotics software capacity can help through that integration, where CHI can offer 1-2 embedded specialists or a short embedded review.",
+   "score": 72,
+   "url": "https://rockwellautomation.com/en-us/company/news/press-releases/Rockwell-Automation-Signs-Definitive-Agreement-to-Acquire-AGILOX.html",
+   "source": "research",
+   "site": "https://www.agilox.net",
+   "hq": "Neukirchen bei Lambach, Austria",
+   "about": "Maker of autonomous mobile robots (forklift AMRs) for intralogistics.",
+   "people": [
+    {
+     "name": "Dirk Erlacher",
+     "title": "Co-CEO and Co-Founder",
+     "url": "https://rockwellautomation.com/en-us/company/news/press-releases/Rockwell-Automation-Signs-Definitive-Agreement-to-Acquire-AGILOX.html",
+     "why": "Co-leads AGILOX through the Rockwell integration."
+    },
+    {
+     "name": "David Niedermaier",
+     "title": "Co-CEO and Co-Founder",
+     "url": "https://rockwellautomation.com/en-us/company/news/press-releases/Rockwell-Automation-Signs-Definitive-Agreement-to-Acquire-AGILOX.html",
+     "why": "Co-leads AGILOX through the Rockwell integration."
+    }
+   ]
+  },
+  {
+   "id": "cur:gbank-financial-holdings",
+   "company": "GBank Financial Holdings (GBank)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "179 FTE (Sep 30, 2026)",
+   "signal": "leadership",
+   "date": "2026-12-10",
+   "detail": "GBank named Blair Ramsey EVP and Chief Payments and FinTech Officer (effective Dec 7, 2026) to lead its Payments & FinTech Division; a day earlier it reported the BoltBetz digital wallet it supports had launched at Terrible's Gaming in Nevada. Total assets $1.5bn (Sep 30, 2026).",
+   "angle": "A new payments leader taking over a division that is rolling out gaming wallets and payments integrations (BVNKROLL with the AXES casino system, due by end-2026) is a natural moment to review the payments and integration stack. Fits the Core & Integration Modernisation Assessment (digital banking/payments change).",
+   "score": 86,
+   "url": "https://stockhouse.com/news/press-releases/2026/12/10/gbank-names-blair-ramsey-chief-payments-and-fintech-officer",
+   "source": "research",
+   "site": "https://www.gbankfinancialholdings.com/",
+   "hq": "Las Vegas, United States",
+   "about": "Nasdaq-listed (GBFH) Las Vegas bank holding company focused on gaming and payments, commercial banking and SBA lending.",
+   "people": [
+    {
+     "name": "Blair Ramsey",
+     "title": "EVP and Chief Payments and FinTech Officer",
+     "url": "https://stockhouse.com/news/press-releases/2026/12/10/gbank-names-blair-ramsey-chief-payments-and-fintech-officer",
+     "why": "Newly appointed head of the Payments & FinTech Division; ex-Hard Rock Digital, DraftKings"
+    },
+    {
+     "name": "Jeffrey Newgard",
+     "title": "President and CEO",
+     "url": "https://stockhouse.com/news/press-releases/2026/12/10/gbank-names-blair-ramsey-chief-payments-and-fintech-officer",
+     "why": "CEO sponsoring the gaming and payments growth strategy"
+    }
+   ]
+  },
+  {
+   "id": "cur:national-capital-bancorp",
+   "company": "National Capital Bancorp (ex-ODNB Financial / The National Capital Bank of Washington)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-08",
+   "detail": "ODNB Financial completed its merger with National Capital Bancorp on Dec 8, 2026 and renamed itself National Capital Bancorp (Nasdaq: NACB from Dec 9); Old Dominion National Bank merged into The National Capital Bank of Washington, creating a $2.5bn-asset bank with branches in DC, VA, MD, FL and PA/NJ.",
+   "angle": "Just after legal close the combined bank folds two banks' operations, channels and data together (both already run the same data processing system, per the June 2026 announcement). A natural time for the Core & Integration Modernisation Assessment around post-merger integration and data consolidation.",
+   "score": 78,
+   "url": "https://www.prnewswire.com/news-releases/odnb-financial-corporation-completes-merger-and-rebrands-as-national-capital-bancorp-inc-302959872.html",
+   "source": "research",
+   "hq": "Washington, D.C., United States",
+   "about": "Community bank holding company for The National Capital Bank of Washington and Centre 1st Bank.",
+   "people": [
+    {
+     "name": "Mark S. Merrill",
+     "title": "Chief Executive Officer",
+     "url": "https://www.prnewswire.com/news-releases/odnb-financial-corporation-completes-merger-and-rebrands-as-national-capital-bancorp-inc-302959872.html",
+     "why": "CEO of the combined company, leading the integration"
+    }
+   ]
+  },
+  {
+   "id": "cur:regent-bank",
+   "company": "Regent Bank",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "enterprise",
+   "country": "United States",
+   "size": "mid",
+   "employees": "276",
+   "signal": "regulation",
+   "date": "2026-11-27",
+   "detail": "FDIC enforcement release of 2026-11-27 lists an October 2026 consent order against Regent Bank (Tulsa, OK); per FinTech Futures it addresses BSA/AML compliance and third-party partnership management",
+   "angle": "A published consent order sets a clear remediation agenda for AML and partner oversight; a natural moment to offer the Compliance & Data Readiness Sprint (AML data and monitoring workflows)",
+   "score": 76,
+   "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/4341523",
+   "source": "research",
+   "site": "https://www.regent.bank/",
+   "hq": "Tulsa, United States",
+   "about": "Oklahoma community bank serving clients in Oklahoma, Missouri and Texas.",
+   "people": [
+    {
+     "name": "Sean Kouplen",
+     "title": "Chairman, President and CEO",
+     "url": "https://www.regent.bank/about/leadership",
+     "why": "Accountable to the board for the remediation"
+    },
+    {
+     "name": "Taylor Bates",
+     "title": "EVP/Chief Operations Officer",
+     "url": "https://www.regent.bank/about/leadership",
+     "why": "Owns operations and controls affected by the order"
+    },
+    {
+     "name": "Steve Baker",
+     "title": "EVP/Chief Innovation Officer",
+     "url": "https://www.regent.bank/about/leadership",
+     "why": "Likely owner of fintech partnerships under third-party oversight"
+    }
+   ]
+  },
+  {
+   "id": "cur:ameris-bancorp",
+   "company": "Ameris Bancorp (Ameris Bank)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United States",
+   "size": "enterprise",
+   "employees": "2,673 (Dec 31, 2025)",
+   "signal": "ma",
+   "date": "2026-11-16",
+   "detail": "Ameris ($28.5bn assets) signed a definitive all-stock merger to acquire Bank of Central Florida Holding Company (Lakeland, FL; $1.2bn assets) at 0.6279 Ameris shares per share. Closing is expected in Q1 2027.",
+   "angle": "A bank acquisition expected to close in Q1 2027 leads into customer, data and systems conversion during 2027. Fits the Core & Integration Modernisation Assessment (merger conversion).",
+   "score": 72,
+   "url": "https://www.sec.gov/Archives/edgar/data/0000351569/000035156926000166/ex991november162026pressre.htm",
+   "source": "research",
+   "site": "https://www.amerisbank.com/",
+   "hq": "Atlanta, United States",
+   "about": "Southeastern US regional bank holding company.",
+   "people": [
+    {
+     "name": "Palmer Proctor",
+     "title": "CEO, Ameris Bancorp",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000351569/000035156926000166/ex991november162026pressre.htm",
+     "why": "Sponsor of the acquisition"
+    },
+    {
+     "name": "Paul J. Noris",
+     "title": "Founder, Chairman and CEO, Bank of Central Florida Holding Company",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000351569/000035156926000166/ex991november162026pressre.htm",
+     "why": "Joins Ameris to oversee Lakeland and Tampa markets"
+    }
+   ]
+  },
+  {
+   "id": "cur:atlanticus-holdings",
+   "company": "Atlanticus Holdings",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "enterprise",
+   "country": "United States",
+   "size": "mid",
+   "employees": "576 (Dec 31, 2025)",
+   "signal": "ma",
+   "date": "2026-12-14",
+   "detail": "Fintech lender Atlanticus agreed (merger agreement dated Dec 11, 2026) to acquire Axiom Bancshares, parent of Axiom Bank, N.A. (Orlando-area, about $716m assets). The deal is stock-for-stock at Axiom's book value, subject to OCC and Federal Reserve approval, and would make Atlanticus a bank holding company.",
+   "angle": "Bringing a fintech's data, analytics and servicing platform together with a community bank's core and deposit systems is a significant integration and compliance build. Fits the Wealth/Platform Health Check, extended to the bank integration.",
+   "score": 80,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001464343/000143774926039566/ex_1057779.htm",
+   "source": "research",
+   "site": "https://www.atlanticus.com/",
+   "hq": "Atlanta, United States",
+   "about": "Financial technology company providing consumer credit through bank partners; serves over 23 million customers.",
+   "people": [
+    {
+     "name": "Jeff Howard",
+     "title": "President and CEO, Atlanticus (to become CEO of Axiom Bank)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001464343/000143774926039566/atlc20261214d_defa14a.htm",
+     "why": "Leads the acquisition and will run the bank"
+    },
+    {
+     "name": "Ross Breunig",
+     "title": "President, Axiom Bank",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001464343/000143774926039566/atlc20261214d_defa14a.htm",
+     "why": "Remains bank president through integration"
+    }
+   ]
+  },
+  {
+   "id": "cur:carson-group",
+   "company": "Carson Group",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-09",
+   "detail": "Carson Group (over $66bn AUM) added Sterling Investment Advisors (about $1.1bn AUM, Berwyn, PA) on Dec 9, 2026, a week after acquiring The Norden Group ($1.8bn AUM, Utah; Dec 2, 2026). The CEO says six billion-dollar firms have joined Carson in 2026.",
+   "angle": "A steady flow of acquired RIAs moving onto one Carson Wealth platform puts weight on onboarding, data migration and advisor tooling. Fits the Wealth Platform Health Check.",
+   "score": 74,
+   "url": "https://www.globenewswire.com/news-release/2026/12/09/3418255/0/en/carson-group-welcomes-sterling-investment-advisors-as-new-carson-wealth-office-in-pennsylvania.html",
+   "source": "research",
+   "site": "https://www.carsongroup.com/",
+   "hq": "Omaha, United States",
+   "about": "Wealth management firm with 165+ partner offices, including 50+ Carson Wealth locations, serving 60,000+ client families.",
+   "people": [
+    {
+     "name": "Burt White",
+     "title": "CEO",
+     "url": "https://www.globenewswire.com/news-release/2026/12/09/3418255/0/en/carson-group-welcomes-sterling-investment-advisors-as-new-carson-wealth-office-in-pennsylvania.html",
+     "why": "Drives the acquisition strategy"
+    },
+    {
+     "name": "Michael Belluomini",
+     "title": "SVP, Mergers & Acquisitions",
+     "url": "https://www.globenewswire.com/news-release/2026/12/09/3418255/0/en/carson-group-welcomes-sterling-investment-advisors-as-new-carson-wealth-office-in-pennsylvania.html",
+     "why": "Runs deal and integration pipeline"
+    }
+   ]
+  },
+  {
+   "id": "cur:mosaic-digitalwell",
+   "company": "Mosaic (a DigitalWell Company)",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "data_ai",
+   "country": "United Kingdom",
+   "size": "startup",
+   "signal": "ma",
+   "date": "2026-12-14",
+   "detail": "Irish technology services firm DigitalWell completed the acquisition of London-based AI and data consultancy Mosaic in a deal valued at €5 million; Mosaic (offices in London, Budapest and Dublin) projects 50% revenue growth in 2026 and plans to hire more Forward Deployed Engineers.",
+   "angle": "Mosaic's CEO says demand is running ahead of capacity, and DigitalWell is now introducing Mosaic to its 500+ enterprise customers; CHI can supply AI/data and software engineers as white-label capacity behind Mosaic's forward-deployed engineers.",
+   "score": 66,
+   "url": "https://www.techcentral.ie/digitalwell-acquires-ai-and-data-consultancy-mosaic-in-e5m-deal/",
+   "source": "research",
+   "site": "https://digitalwell.com",
+   "hq": "London, United Kingdom",
+   "about": "AI and data consultancy delivering AI agents, intelligent automation, bespoke software and technical resourcing; now part of Dublin-based DigitalWell.",
+   "people": [
+    {
+     "name": "Mike Newall",
+     "title": "CEO, Mosaic",
+     "url": "https://www.techcentral.ie/digitalwell-acquires-ai-and-data-consultancy-mosaic-in-e5m-deal/",
+     "why": "Runs the acquired consultancy and owns delivery capacity."
+    },
+    {
+     "name": "Ross Murray",
+     "title": "CEO, DigitalWell",
+     "url": "https://www.techcentral.ie/digitalwell-acquires-ai-and-data-consultancy-mosaic-in-e5m-deal/",
+     "why": "Led the acquisition and plans further investment in Mosaic."
+    }
+   ]
+  },
+  {
+   "id": "cur:techwise-group",
+   "company": "TechWise Group",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "enterprise",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-08",
+   "detail": "TechWise Group announced it acquired Atlanta-based Microsoft Dynamics consultancy Aisling Dynamics Business Solutions (founded 2009, 350+ clients served), effective 30 November 2026; it follows the July 2026 merger of Lumen21, L&L Consulting Services and TechWise Group.",
+   "angle": "Two consolidation steps in six months mean a larger Microsoft Dynamics client base to serve; CHI can provide Dynamics/Azure and integration engineers as a dedicated or white-label team while the combined firm integrates.",
+   "score": 70,
+   "url": "https://techwisegroup.com/press-release/twg-aquires-aisling-dynamics/",
+   "source": "research",
+   "site": "https://techwisegroup.com",
+   "hq": "Conshohocken, PA, United States",
+   "about": "US IT services and Microsoft-focused consultancy with hubs in Chicago, Philadelphia and Los Angeles.",
+   "people": [
+    {
+     "name": "Munir Latif",
+     "title": "Partner, TechWise Group",
+     "url": "https://techwisegroup.com/press-release/twg-aquires-aisling-dynamics/",
+     "why": "Quoted partner on the acquisition."
+    },
+    {
+     "name": "Josephine deRuiter",
+     "title": "Microsoft ERP Project Manager and Senior Consultant, TechWise Group (Aisling founder)",
+     "url": "https://techwisegroup.com/press-release/twg-aquires-aisling-dynamics/",
+     "why": "Leads the acquired Dynamics practice's delivery."
+    }
+   ]
+  },
+  {
+   "id": "cur:ntara",
+   "company": "Ntara",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "product",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-07",
+   "detail": "Clear Peak Capital-backed Ntara acquired New York digital asset management consultancy AVP to expand its DAM practice; terms not disclosed; AVP's Kara Van Malssen will lead the expanded DAM practice.",
+   "angle": "A PE-backed buy-and-build adding a new practice and partners; CHI can provide integration, PIM/DAM and AI engineering capacity as a dedicated or white-label team as Ntara scales implementations.",
+   "score": 68,
+   "url": "https://pulse2.com/ntara-acquires-avp-to-expand-its-digital-asset-management-practice/",
+   "source": "research",
+   "site": "https://www.ntara.com",
+   "hq": "Johnson City, Tennessee, United States",
+   "founded": "1999",
+   "about": "Product experience management (PXM) consultancy helping brands manage product data and digital assets.",
+   "people": [
+    {
+     "name": "Andy Didyk",
+     "title": "CEO, Ntara",
+     "url": "https://pulse2.com/ntara-acquires-avp-to-expand-its-digital-asset-management-practice/",
+     "why": "Leads the acquirer."
+    },
+    {
+     "name": "Kara Van Malssen",
+     "title": "Partner and Managing Director, AVP; leads Ntara's expanded DAM practice",
+     "url": "https://pulse2.com/ntara-acquires-avp-to-expand-its-digital-asset-management-practice/",
+     "why": "Owns the expanded DAM practice."
+    },
+    {
+     "name": "Chris Lacinak",
+     "title": "CEO, AVP",
+     "url": "https://pulse2.com/ntara-acquires-avp-to-expand-its-digital-asset-management-practice/",
+     "why": "Joins Ntara's AI Product and Services division as strategic advisor."
+    }
+   ]
+  },
+  {
+   "id": "cur:east-coast-warehouse-distribution",
+   "company": "East Coast Warehouse & Distribution",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "practice": "enterprise",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-02",
+   "detail": "Temperature-controlled 3PL acquired assets of P. Judge & Sons Trucking and Port Elizabeth Terminal & Warehouse (NY, NJ, PA, GA); combined network now 14 warehouse locations in six states with over 5 million sq ft, over 160,000 containers, 6,500+ railcars and 57,000+ truck shipments a year. Terms not disclosed.",
+   "angle": "Folding a 100-year-old trucking and rail-served warehouse operator into a port-centric cold-chain network means merging WMS, yard, trucking and billing data across new sites. CHI can offer a short TMS/WMS integration and data-consolidation assessment (enterprise/data practices) while the integration plan is being set.",
+   "score": 82,
+   "url": "https://finance.yahoo.com/small-business/articles/east-coast-warehouse-distribution-acquires-140000142.html",
+   "source": "research",
+   "hq": "Elizabeth, NJ, United States",
+   "about": "Temperature-controlled 3PL with port warehouses in NY/NJ, Philadelphia, Baltimore, Savannah, Charleston and Houston; backed by Equity Group Investments since January 2022.",
+   "people": [
+    {
+     "name": "Jamie Overley",
+     "title": "Chief Executive Officer",
+     "url": "https://finance.yahoo.com/small-business/articles/east-coast-warehouse-distribution-acquires-140000142.html",
+     "why": "Leads the acquisition and network integration."
+    },
+    {
+     "name": "Tyler Mitchell",
+     "title": "President",
+     "url": "https://www.businesswire.com/news/home/20260713808592/en/East-Coast-Warehouse-Distribution-Appoints-Tyler-Mitchell-as-President",
+     "why": "Appointed July 2026 to oversee operations, customer experience and geographic expansion; ex-Siemens."
+    },
+    {
+     "name": "Patrick J. Wynne",
+     "title": "President, P. Judge & Sons Trucking",
+     "url": "https://finance.yahoo.com/small-business/articles/east-coast-warehouse-distribution-acquires-140000142.html",
+     "why": "Leader of the acquired trucking operation."
+    }
+   ]
+  },
+  {
+   "id": "cur:states-logistics",
+   "company": "States Logistics Services",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ai_launch",
+   "date": "2026-12-01",
+   "detail": "Employee-owned 3PL (5.5M+ sq ft, 100+ company trucks, 400+ clients in California and Arizona) expanded its OneTrack partnership to deploy the AiOn agentic AI platform across WMS, transportation, timekeeping and billing data; says AI agents replaced about 80% of manual weekly reporting and plans a rate recommendation tool next.",
+   "angle": "With agents now sitting on top of WMS, TMS, timekeeping and billing, the next step it names (rate recommendations from historical activity and cost data) depends on clean, connected operational data. CHI's data_ai practice can offer a data-platform and integration review to support that roll-out.",
+   "score": 74,
+   "url": "https://www.prnewswire.com/news-releases/onetrack-and-states-logistics-expand-their-partnership-to-deploy-agentic-ai-in-3pl-operations-302954141.html",
+   "source": "research",
+   "site": "https://stateslogistics.com",
+   "hq": "Buena Park, CA, United States",
+   "founded": "1958",
+   "about": "Employee-owned 3PL offering warehousing, transportation and packaging in California and Arizona.",
+   "people": [
+    {
+     "name": "Jesse Sevilla",
+     "title": "Director of Sales and Operations",
+     "url": "https://www.prnewswire.com/news-releases/onetrack-and-states-logistics-expand-their-partnership-to-deploy-agentic-ai-in-3pl-operations-302954141.html",
+     "why": "Quoted owner of the AI agent roll-out."
+    }
+   ]
+  },
+  {
+   "id": "cur:xpt-specialty",
+   "company": "XPT Specialty",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "practice": "enterprise",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-11",
+   "detail": "Wholesale broker XPT Specialty acquired Rodco Worldwide, a Metairie, Louisiana MGA (founded 1975) in oil & gas, commercial property and general liability E&S lines; deal closed December 1, terms undisclosed; Rodco keeps binding authority and carrier relationships and extends XPT from Texas into Louisiana.",
+   "angle": "Absorbing an MGA that keeps its own binding authority means connecting another underwriting, rating and bordereaux stack into a growing wholesale platform. CHI can offer an integration and data-consolidation review for acquired MGAs (enterprise/data practices).",
+   "score": 76,
+   "url": "https://coverager.com/xpt-specialty-acquires-louisiana-mga-rodco-worldwide/",
+   "source": "research",
+   "site": "https://www.xptspecialty.com",
+   "hq": "United States",
+   "about": "Wholesale brokerage and binding authority firm for commercial and personal insurance.",
+   "people": [
+    {
+     "name": "Kyle Stevens",
+     "title": "Executive Partner",
+     "url": "https://insurance-edge.net/2026/12/11/deals-xpt-specialty-buys-rodco-worldwide-inc/",
+     "why": "Quoted XPT executive on the deal."
+    },
+    {
+     "name": "Michael Rodrigue Jr.",
+     "title": "Executive Vice President, Regional Leader (joining from Rodco)",
+     "url": "https://insurance-edge.net/2026/12/11/deals-xpt-specialty-buys-rodco-worldwide-inc/",
+     "why": "Leads the acquired Louisiana business inside XPT."
+    }
+   ]
+  },
+  {
+   "id": "cur:burns-wilcox",
+   "company": "Burns & Wilcox",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "practice": "enterprise",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-11-17",
+   "detail": "Burns & Wilcox (H.W. Kaufman Group) is acquiring Mercury Underwriters, a New Orleans P&C MGA and broker founded in 1992, folding it into its New Orleans team; follows its May 2026 purchase of Mercury's Garage book.",
+   "angle": "A serial MGA acquirer (US, Canada, UK) folding another MGA book into its branch network faces repeated policy, agent and carrier-data migrations. CHI can offer a core/integration review aimed at making each acquired book faster to onboard (enterprise practice).",
+   "score": 72,
+   "url": "https://www.insurancejournal.com/news/southcentral/2026/11/17/892901.htm",
+   "source": "research",
+   "site": "https://www.burnsandwilcox.com",
+   "hq": "United States",
+   "about": "Specialty insurance wholesale broker and underwriting manager owned by H.W. Kaufman Group, operating in the US, Canada and UK.",
+   "people": [
+    {
+     "name": "Danny Kaufman",
+     "title": "President",
+     "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/burns-and-wilcox-completes-mercury-underwriters-buy-in-louisiana-597682.aspx",
+     "why": "Quoted on the Mercury deal; drives the acquisition strategy."
+    }
+   ]
+  },
   {
    "id": "cur:beta-bionics",
    "company": "Beta Bionics",
