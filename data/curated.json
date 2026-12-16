@@ -1,6 +1,728 @@
 {
- "updated": "2026-12-15 06:58 Madrid",
+ "updated": "2026-12-16 06:53 Madrid",
  "items": [
+  {
+   "id": "cur:investar-holding-corporation",
+   "company": "Investar Holding Corporation (Investar Bank)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "421",
+   "signal": "leadership",
+   "date": "2026-12-04",
+   "detail": "Investar realigned its executive structure effective December 1, 2026: Kristy Kaiser promoted to Chief Operations Officer overseeing Loan, Deposit and Treasury Management Operations and eBanking; CFO John Campbell promoted to Managing Director with Operations, Facilities, Finance, HR and IT; parent had about $3.9 billion in total assets as of September 30, 2026 (36 branches in LA, TX, AL).",
+   "angle": "A new COO now owns operations and eBanking while IT moves under a new Managing Director, a natural moment to review how core, digital banking and operations systems fit together. Fits the FIN-2 Core & Integration Modernisation Assessment or the Lending & Credit Workflow Review.",
+   "score": 85,
+   "url": "https://investors.investarbank.com/news/investar-realigning-organizational-structure-for-strategic-growth/70dc3f50-92b1-4d70-911a-409125f75ef5",
+   "source": "research",
+   "site": "https://www.investarbank.com",
+   "hq": "Baton Rouge, United States",
+   "founded": "2006",
+   "about": "Nasdaq-listed (ISTR) bank holding company for Investar Bank, a community bank with 36 branches in Louisiana, Texas and Alabama.",
+   "people": [
+    {
+     "name": "Kristy Kaiser",
+     "title": "Chief Operations Officer",
+     "url": "https://investors.investarbank.com/news/investar-realigning-organizational-structure-for-strategic-growth/70dc3f50-92b1-4d70-911a-409125f75ef5",
+     "why": "Newly promoted COO; oversees loan, deposit and treasury operations and eBanking."
+    },
+    {
+     "name": "John Campbell",
+     "title": "Managing Director",
+     "url": "https://investors.investarbank.com/news/investar-realigning-organizational-structure-for-strategic-growth/70dc3f50-92b1-4d70-911a-409125f75ef5",
+     "why": "Newly promoted; oversees Operations, Facilities, Finance, HR and IT."
+    },
+    {
+     "name": "John D'Angelo",
+     "title": "President and Chief Executive Officer",
+     "url": "https://investors.investarbank.com/news/investar-realigning-organizational-structure-for-strategic-growth/70dc3f50-92b1-4d70-911a-409125f75ef5",
+     "why": "CEO and final decision maker."
+    }
+   ]
+  },
+  {
+   "id": "cur:clearbank",
+   "company": "ClearBank",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "product",
+   "country": "United Kingdom",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-09",
+   "detail": "UK clearing bank ClearBank agreed to acquire Inmar Services, LLC, the payments subsidiary of Inmar Intelligence, gaining 48 US money transmitter licenses (subject to state regulator approvals) to enter the US market; it plans to invest in product, technology and local partnerships after closing.",
+   "angle": "ClearBank has said it will invest in product, technology and local partnerships in the US once the Inmar deal closes. A natural time to offer a dedicated engineering team for the US build-out and integration of the acquired payments business (product, modern).",
+   "score": 75,
+   "url": "https://www.fintechfutures.com/m-a/clearbank-to-acquire-inmar-services",
+   "source": "research",
+   "hq": "London, United Kingdom",
+   "about": "UK-based clearing bank providing payment infrastructure and clearing to financial institutions, digital asset firms and large corporates in the UK and Europe.",
+   "people": [
+    {
+     "name": "Mark Fairless",
+     "title": "Group Chief Executive Officer & Executive Director",
+     "url": "https://ffnews.com/news/clearbank-accelerates-us-expansion-with-proposed-acquisition-717bee4d",
+     "why": "CEO leading the US expansion and acquisition."
+    }
+   ]
+  },
+  {
+   "id": "cur:koho",
+   "company": "KOHO Financial",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "product",
+   "country": "Canada",
+   "size": "mid",
+   "signal": "leadership",
+   "date": "2026-12-10",
+   "detail": "KOHO named David Merriby (ex-chief compliance officer, Amex Bank of Canada) CEO of the future KOHO Bank, plus Scott Selig as Chief Compliance Officer and Chief Legal Officer and Kelly Brink as CFO and head of HR, as it works toward a Canadian bank licence; KOHO reports 2.9 million users.",
+   "angle": "KOHO is forming the leadership team of a future KOHO Bank while it works toward a Canadian bank licence. A natural moment to introduce the FIN-1 Wealth Platform Health Check format (3 weeks) or added product and data engineering capacity as the new team plans.",
+   "score": 65,
+   "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/10/financial-technology-company-koho-names-david-merriby-as-ceo-of-the-future-koho-bank/",
+   "source": "research",
+   "hq": "Toronto, Canada",
+   "about": "Canadian fintech with 2.9 million users that is working toward a bank licence (future KOHO Bank).",
+   "people": [
+    {
+     "name": "David Merriby",
+     "title": "CEO, future KOHO Bank",
+     "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/10/financial-technology-company-koho-names-david-merriby-as-ceo-of-the-future-koho-bank/",
+     "why": "Newly appointed CEO of the bank entity."
+    },
+    {
+     "name": "Daniel Eberhard",
+     "title": "CEO, KOHO",
+     "url": "https://ffnews.com/news/koho-names-leadership-team-for-future-koho-bank-as-it-enters-its-next-chapter-da59c774",
+     "why": "Group CEO and founder-level decision maker."
+    },
+    {
+     "name": "Scott Selig",
+     "title": "Chief Compliance Officer and Chief Legal Officer",
+     "url": "https://ffnews.com/news/koho-names-leadership-team-for-future-koho-bank-as-it-enters-its-next-chapter-da59c774",
+     "why": "Owns the compliance readiness for the licence."
+    }
+   ]
+  },
+  {
+   "id": "cur:tampa-bay-federal-credit-union",
+   "company": "Tampa Bay Federal Credit Union",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "signal": "platform",
+   "date": "2026-12-11",
+   "detail": "Tampa Bay Federal Credit Union selected Alkami's Digital Banking Platform to modernise online and mobile banking (unified experience, external transfers, card controls, SavvyMoney, account aggregation, spending insights), using Alkami's SDK to customise the experience over time.",
+   "angle": "The credit union has selected Alkami and plans to use Alkami's SDK to customise the experience over time. CHI can offer integration and SDK engineering capacity during rollout (Core & Integration Modernisation Assessment format, digital-banking change).",
+   "score": 55,
+   "url": "https://www.cuinsight.com/press-release/tampa-bay-federal-credit-union-selects-alkami-to-transform-its-digital-banking-experience/",
+   "source": "research",
+   "hq": "Tampa, United States",
+   "about": "Florida-based federal credit union with members in all 50 states.",
+   "people": [
+    {
+     "name": "Richard Grammatica",
+     "title": "Chief Executive Officer and President",
+     "url": "https://www.cuinsight.com/press-release/tampa-bay-federal-credit-union-selects-alkami-to-transform-its-digital-banking-experience/",
+     "why": "CEO sponsoring the digital banking change."
+    }
+   ]
+  },
+  {
+   "id": "cur:terrepower",
+   "company": "TERREPOWER (formerly BBB Industries)",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "enterprise",
+   "country": "United States",
+   "size": "enterprise",
+   "signal": "leadership",
+   "date": "2026-12-15",
+   "detail": "TERREPOWER named Richard Longsdorf Chief Technology Officer effective Dec. 15, 2026, expanding his remit beyond global IT to digital transformation and automation strategy.",
+   "angle": "A newly expanded CTO remit covering digital transformation and automation across 19 plants is a natural moment to offer engineering capacity for factory automation software, data platforms and ERP/MES integration (enterprise/data_ai practices).",
+   "score": 82,
+   "url": "https://www.prnewswire.com/news-releases/terrepower-names-richard-longsdorf-chief-technology-officer-302968064.html",
+   "source": "research",
+   "site": "https://www.terrepower.com",
+   "linkedin": "https://linkedin.com/company/bbbindustries",
+   "hq": "Daphne, Alabama, United States",
+   "founded": "1987",
+   "about": "Remanufacturer and aftermarket supplier of automotive and industrial components with 28 brands sold in 90+ countries.",
+   "people": [
+    {
+     "name": "Richard Longsdorf",
+     "title": "Chief Technology Officer",
+     "url": "https://www.prnewswire.com/news-releases/terrepower-names-richard-longsdorf-chief-technology-officer-302968064.html",
+     "why": "Newly appointed CTO owning IT, digital transformation and automation strategy."
+    },
+    {
+     "name": "Duncan Gillis",
+     "title": "CEO",
+     "url": "https://www.prnewswire.com/news-releases/terrepower-names-richard-longsdorf-chief-technology-officer-302968064.html",
+     "why": "CEO who announced the appointment; sponsor of the technology agenda."
+    }
+   ]
+  },
+  {
+   "id": "cur:terma",
+   "company": "Terma",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Denmark",
+   "size": "mid",
+   "employees": "More than 2,700 worldwide",
+   "signal": "ma",
+   "date": "2026-12-14",
+   "detail": "Terma completed the acquisition of Aalborg-based satellite manufacturer Space Inventor, merging it with Terma's space business into a unit of 500+ space specialists led by Head of Space Mats Warstedt.",
+   "angle": "Merging Space Inventor's satellite platforms with Terma's space electronics, control software and AI creates integration work on onboard and ground software; CHI can offer embedded specialists or an Embedded & Cyber Resilience Act review for the combined product line.",
+   "score": 80,
+   "url": "https://www.terma.com/news-events/news/latest-news/terma-acquires-space-inventor-to-become-one-of-northern-europes-leading-satellite-companies/",
+   "source": "research",
+   "site": "https://www.terma.com",
+   "linkedin": "https://www.linkedin.com/company/terma",
+   "hq": "Lystrup, Denmark",
+   "founded": "1949",
+   "about": "Danish defence, security and space technology company supplying radar, space electronics and mission systems.",
+   "people": [
+    {
+     "name": "Mats Warstedt",
+     "title": "Head of Space, Terma",
+     "url": "https://www.terma.com/news-events/news/latest-news/terma-acquires-space-inventor-to-become-one-of-northern-europes-leading-satellite-companies/",
+     "why": "Leads the new combined space unit that will integrate Space Inventor."
+    },
+    {
+     "name": "Henriette Hallberg Thygesen",
+     "title": "CEO, Terma",
+     "url": "https://www.terma.com/news-events/news/latest-news/terma-acquires-space-inventor-to-become-one-of-northern-europes-leading-satellite-companies/",
+     "why": "Group CEO driving the satellite strategy."
+    },
+    {
+     "name": "Karl Kaas",
+     "title": "Founder and CEO, Space Inventor",
+     "url": "https://www.terma.com/news-events/news/latest-news/terma-acquires-space-inventor-to-become-one-of-northern-europes-leading-satellite-companies/",
+     "why": "Founder of the acquired satellite builder; key to integration."
+    }
+   ]
+  },
+  {
+   "id": "cur:automated-industrial-robotics",
+   "company": "Automated Industrial Robotics (AIR)",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "United States",
+   "size": "mid",
+   "employees": "More than 630",
+   "signal": "ma",
+   "date": "2026-12-15",
+   "detail": "AIR acquired Michigan-based Elite Automated Solutions (about 80 staff in Macomb, MI and Hyderabad, India), adding robotic simulation and virtual commissioning; Elite becomes a business unit within AIR.",
+   "angle": "Folding simulation/virtual commissioning into AIR's machine-building and AIR 360 lifecycle services is a fit for CHI embedded and software engineers on controls, digital-twin tooling and connected-equipment support (embedded/modern).",
+   "score": 76,
+   "url": "https://www.financialcontent.com/article/bizwire-2026-12-15-automated-industrial-robotics-inc-acquires-elite-automated-solutions",
+   "source": "research",
+   "site": "https://www.industrialrobotics.com",
+   "hq": "United States (release datelined Los Angeles); locations in US, UK, Ireland, India",
+   "founded": "2023",
+   "about": "Industrial automation group that acquires and grows automation and machine-building companies across the US, UK, Ireland and India.",
+   "people": [
+    {
+     "name": "Darragh de Stonndún",
+     "title": "CEO",
+     "url": "https://www.financialcontent.com/article/bizwire-2026-12-15-automated-industrial-robotics-inc-acquires-elite-automated-solutions",
+     "why": "CEO leading the buy-and-build integration."
+    },
+    {
+     "name": "Brian Klos",
+     "title": "Executive Chairman",
+     "url": "https://www.financialcontent.com/article/bizwire-2026-12-15-automated-industrial-robotics-inc-acquires-elite-automated-solutions",
+     "why": "Co-founder and executive chairman behind the acquisition strategy."
+    },
+    {
+     "name": "Nick Barrett",
+     "title": "President, Elite Automated Solutions",
+     "url": "https://www.financialcontent.com/article/bizwire-2026-12-15-automated-industrial-robotics-inc-acquires-elite-automated-solutions",
+     "why": "Runs the acquired simulation/engineering unit."
+    }
+   ]
+  },
+  {
+   "id": "cur:graymatter",
+   "company": "GrayMatter",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "signal": "ma",
+   "date": "2026-12-07",
+   "detail": "GrayMatter acquired Cocoa, Florida-based control systems integrator Guardian Manufacturing, its fifth acquisition of 2026; Guardian will operate as \"Guardian, powered by GrayMatter\".",
+   "angle": "A fifth 2026 acquisition combining controls integration with OT cybersecurity and digital operations points to integration of delivery and tooling; CHI can supply dedicated engineering capacity for OT/IT integration and industrial data work (modern/data_ai).",
+   "score": 70,
+   "url": "https://www.plantautomation-technology.com/pressreleases/graymatter-acquires-guardian-manufacturing",
+   "source": "research",
+   "site": "https://graymattersystems.com",
+   "hq": "Pittsburgh, Pennsylvania, United States",
+   "founded": "1991",
+   "about": "Industrial technology and digital transformation company providing automation, OT infrastructure, cybersecurity and industrial intelligence; backed by Tailwind Capital.",
+   "people": [
+    {
+     "name": "Paul Galeski",
+     "title": "CEO, GrayMatter",
+     "url": "https://www.plantautomation-technology.com/pressreleases/graymatter-acquires-guardian-manufacturing",
+     "why": "CEO driving the acquisition and integration programme."
+    },
+    {
+     "name": "Steve Smith",
+     "title": "CEO, Guardian Manufacturing",
+     "url": "https://www.plantautomation-technology.com/pressreleases/graymatter-acquires-guardian-manufacturing",
+     "why": "Leads the acquired controls integrator."
+    }
+   ]
+  },
+  {
+   "id": "cur:asteelflash",
+   "company": "Asteelflash",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "data_ai",
+   "country": "France",
+   "size": "enterprise",
+   "employees": "More than 6,000 worldwide",
+   "signal": "platform",
+   "date": "2026-12-08",
+   "detail": "Asteelflash (a USI subsidiary) selected Aegis Software's FactoryLogix as its global MES standard across 13 manufacturing sites, also to serve as its data platform for AI and analytics.",
+   "angle": "A group-wide MES standardisation across 13 EMS sites creates integration and data work (ERP/test-system connectors, traceability data, analytics); CHI can offer data engineering and integration capacity alongside the rollout (data_ai/enterprise).",
+   "score": 66,
+   "url": "https://iconnect007.com/article/152672/asteelflash-selects-aegis-softwares-factorylogix-as-global-mes-standard-across-13-manufacturing-sites/152669/aep",
+   "source": "research",
+   "site": "https://asteelflash.com",
+   "hq": "Greater Paris Area, France",
+   "founded": "1999",
+   "about": "Electronics manufacturing services (EMS) provider with 13 manufacturing sites in eight countries; wholly owned by USI (ASE group).",
+   "people": [
+    {
+     "name": "Nicolas Denis",
+     "title": "CEO",
+     "url": "https://asteelflash.com/about-us/",
+     "why": "CEO quoted on the MES standardisation decision."
+    },
+    {
+     "name": "Felix Timmermann",
+     "title": "Executive Vice President, Asteelflash Eastern Europe",
+     "url": "https://asteelflash.com/about-us/",
+     "why": "Runs the European plant network affected by the rollout."
+    }
+   ]
+  },
+  {
+   "id": "cur:ms-direct",
+   "company": "MS Direct AG (MS Direct Group)",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "practice": "modern",
+   "country": "Switzerland",
+   "size": "mid",
+   "employees": "over 1,000 (group)",
+   "signal": "leadership",
+   "date": "2026-12-15",
+   "detail": "MS Direct AG appointed Jan Baudewig (ex-VP Technology, LeMans Corporation) as Chief Technology Officer and member of the management board from 1 January 2027, covering the technology organisation, robotics and warehouse automation, and AI in business processes; Group CEO Milo Stössel had been interim CTO since September 2026.",
+   "angle": "A new CTO taking over fulfilment tech (AutoStore control NOVA, cross-border platform CBX) from 1 January is a natural point to discuss WMS/automation integration and AI-in-operations roadmaps; CHI can offer modernisation and integration capacity or a dedicated engineering team under LOG-1.",
+   "score": 88,
+   "url": "https://www.klamm.de/news/ms-direct-ag-holt-jan-baudewig-als-chief-technology-officer-4N1324883.html",
+   "source": "research",
+   "site": "https://www.ms-direct.ch",
+   "hq": "St. Gallen, Switzerland",
+   "about": "Swiss family-run group for e-commerce fulfilment, cross-border logistics, customer services and data management (subsidiaries MS Direct AG, DialogWorld AG, Qmart AG, brain'print GmbH).",
+   "people": [
+    {
+     "name": "Jan Baudewig",
+     "title": "Chief Technology Officer (from 1 Jan 2027)",
+     "url": "https://loginfo24.com/en/2026/12/15/jan-baudewig-appointed-new-cto-at-ms-direct/",
+     "why": "Newly appointed CTO owning robotics, warehouse automation and AI"
+    },
+    {
+     "name": "Milo Stössel",
+     "title": "Group CEO, MS Direct Group",
+     "url": "https://www.klamm.de/news/ms-direct-ag-holt-jan-baudewig-als-chief-technology-officer-4N1324883.html",
+     "why": "Group CEO and interim CTO since Sept 2026; sponsor of the tech agenda"
+    }
+   ]
+  },
+  {
+   "id": "cur:filewave",
+   "company": "FileWave AG",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "product",
+   "country": "Switzerland",
+   "size": "mid",
+   "employees": "about 85 (company About page)",
+   "signal": "leadership",
+   "date": "2026-12-08",
+   "detail": "Swiss endpoint-management software vendor FileWave appointed Samuel Rutishauser (nearly 10 years in technical leadership at Amazon: retail, Prime Air, Amazon Business) as Chief Operating Officer, responsible for operations and customer success.",
+   "angle": "A newly appointed COO with an Amazon engineering background takes over operations and customer success. A natural point to introduce CHI as a flexible product engineering partner (dedicated team or outstaffed specialists).",
+   "score": 60,
+   "url": "https://www.netzwoche.ch/news/2026-12-08/filewave-ernennt-chief-operating-officer",
+   "source": "research",
+   "site": "https://www.filewave.com",
+   "linkedin": "https://linkedin.com/company/filewave",
+   "hq": "Wil, Switzerland",
+   "founded": "1992",
+   "about": "Swiss vendor of unified endpoint management software with over 30 years in the market.",
+   "people": [
+    {
+     "name": "Samuel Rutishauser",
+     "title": "Chief Operating Officer",
+     "url": "https://www.itreseller.ch/Artikel/106775/Samuel_Rutishauser_ist_neuer_COO_von_Filewave.html",
+     "why": "Newly appointed COO (ex-Amazon tech leader) running operations and customer success"
+    },
+    {
+     "name": "Nikola Gander",
+     "title": "CEO",
+     "url": "https://filewave.com/about",
+     "why": "CEO; quoted on the appointment"
+    },
+    {
+     "name": "Valery Burmistrov",
+     "title": "CTO",
+     "url": "https://filewave.com/about",
+     "why": "Owns engineering and product technology"
+    }
+   ]
+  },
+  {
+   "id": "cur:wuestenrot-wuerttembergische",
+   "company": "Wüstenrot & Württembergische AG (W&W)",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "practice": "modern",
+   "country": "Germany",
+   "size": "enterprise",
+   "employees": "about 13,000 (internal and field staff, per CIO.de)",
+   "signal": "leadership",
+   "date": "2026-12-11",
+   "detail": "W&W named Volker Löhr (55), managing director of IT subsidiary W&W Informatik since May 2025 and formerly 23+ years at AXA (incl. its Guidewire programme), as group board member for IT and Operations from January 2027, succeeding the retiring Jens Wieland.",
+   "angle": "A new IT and Operations board member with a Guidewire/core-platform track record starts in January, a natural time to plan core insurance and data modernisation work; CHI's INS-1 offer (core policy/claims, Solvency/DORA data, AI claims) and modernisation capacity fit.",
+   "score": 70,
+   "url": "https://www.boersen-zeitung.de/personen/ww-benennt-neue-vorstaende-fuer-it-und-versicherungen",
+   "source": "research",
+   "site": "https://www.ww-ag.com",
+   "hq": "Kornwestheim, Germany",
+   "founded": "1999",
+   "about": "Listed German financial-services group for insurance and housing finance (Württembergische insurers, Wüstenrot Bausparkasse).",
+   "people": [
+    {
+     "name": "Volker Löhr",
+     "title": "Board member IT and Operations (from January 2027); Managing Director, W&W Informatik",
+     "url": "https://www.it-finanzmagazin.de/volker-loehr-it-vorstand-ww-255801/",
+     "why": "Incoming group IT board member"
+    },
+    {
+     "name": "Jürgen A. Junker",
+     "title": "CEO, Chairman of the Executive Board",
+     "url": "https://www.ww-ag.com/en/about-us/boards",
+     "why": "Group CEO"
+    },
+    {
+     "name": "Zeliha Hanning",
+     "title": "Head of W&W Insurance Division; CEO Württembergische Versicherung AG",
+     "url": "https://www.ww-ag.com/en/about-us/boards",
+     "why": "Business owner of P&C insurance platforms"
+    }
+   ]
+  },
+  {
+   "id": "cur:structure-health",
+   "company": "Structure Health (formerly Cotiviti)",
+   "seg": "healthtech",
+   "icp": "HLT-3",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "enterprise",
+   "signal": "leadership",
+   "date": "2026-12-07",
+   "detail": "Structure Health named Chris Schremser (ex-CTO of ZirMed and Waystar) Chief Technology Officer, reporting to CEO Ric Sinclair, to lead enterprise technology and engineering strategy focused on AI, analytics and automation; announced days after Cotiviti rebranded as Structure Health (Business Wire, Dec 2026).",
+   "angle": "A new CTO, starting right after the rebrand from payment-accuracy vendor to 'healthcare infrastructure' platform, will be setting AI/analytics and engineering priorities. A 2-week workflow/data-platform review (HLT-3) or data engineering/agentic AI capacity fits that roadmap work.",
+   "score": 82,
+   "url": "https://finance.yahoo.com/healthcare/articles/chris-schremser-joins-structure-health-143000486.html",
+   "source": "research",
+   "hq": "Salt Lake City area, United States (dateline)",
+   "about": "Healthcare infrastructure company (ex-Cotiviti) providing payment accuracy, risk adjustment, quality, engagement and data exchange to 200+ payer clients, including the 25 largest US health plans.",
+   "people": [
+    {
+     "name": "Chris Schremser",
+     "title": "Chief Technology Officer",
+     "url": "https://finance.yahoo.com/healthcare/articles/chris-schremser-joins-structure-health-143000486.html",
+     "why": "Newly appointed CTO owning AI, analytics, automation and engineering strategy"
+    },
+    {
+     "name": "Ric Sinclair",
+     "title": "President and CEO",
+     "url": "https://finance.yahoo.com/healthcare/articles/chris-schremser-joins-structure-health-143000486.html",
+     "why": "CEO driving the Structure Health repositioning; CTO reports to him"
+    }
+   ]
+  },
+  {
+   "id": "cur:clinical-ink",
+   "company": "Clinical ink",
+   "seg": "healthtech",
+   "icp": "HLT-3",
+   "practice": "product",
+   "country": "United States",
+   "size": "mid",
+   "signal": "leadership",
+   "date": "2026-12-01",
+   "detail": "Clinical ink appointed Kim Rejndrup (ex-CTO of Zelta/Merative and of Ametris, formerly ActiGraph; ~20 years at Oracle) as Chief Technology Officer, leading technology strategy, AI, engineering, software quality and cybersecurity/IT.",
+   "angle": "A new CTO at a clinical-trial eCOA/eSource technology vendor typically reviews the platform, AI and engineering roadmap in the first months; a 2-week workflow/data-platform review (HLT-3) or added product engineering capacity is a natural offer.",
+   "score": 86,
+   "url": "https://www.prweb.com/releases/clinical-ink-appoints-kim-rejndrup-as-chief-technology-officer-302953688.html",
+   "source": "research",
+   "hq": "Winston-Salem, North Carolina, United States",
+   "about": "Clinical trial technology company headquartered in Winston-Salem, NC, with offices in Iowa, Pennsylvania and Copenhagen.",
+   "people": [
+    {
+     "name": "Kim Rejndrup",
+     "title": "Chief Technology Officer",
+     "url": "https://www.prweb.com/releases/clinical-ink-appoints-kim-rejndrup-as-chief-technology-officer-302953688.html",
+     "why": "Newly appointed CTO leading AI, engineering, software quality and cybersecurity/IT"
+    },
+    {
+     "name": "Jonathan Goldman, MD",
+     "title": "CEO",
+     "url": "https://www.prweb.com/releases/clinical-ink-appoints-kim-rejndrup-as-chief-technology-officer-302953688.html",
+     "why": "CEO who made the appointment"
+    }
+   ]
+  },
+  {
+   "id": "cur:66degrees",
+   "company": "66degrees",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "signal": "leadership",
+   "date": "2026-12-09",
+   "detail": "66degrees, an AI-native Google Cloud Diamond Partner (2026 Google Cloud Partner of the Year for AI), appointed Alex Lowe (ex-SVP Product Management at Celonis, ex-Twilio) as Chief Product Officer to scale its Paradigm agentic delivery platform.",
+   "angle": "A new CPO tasked with scaling a delivery platform and platform-enabled services at a growing Google Cloud partner is a natural opening for white-label engineering or a dedicated product/AI team (outstaff, PRT).",
+   "score": 80,
+   "url": "https://www.prnewswire.com/news-releases/66degrees-appoints-alex-lowe-as-chief-product-officer-to-scale-paradigm-and-deliver-platform-enabled-services-to-lines-of-business-302962164.html",
+   "source": "research",
+   "site": "https://66degrees.com",
+   "hq": "Chicago, United States (dateline)",
+   "about": "AI-native consultancy focused on Google Cloud, Google Cloud Diamond Partner, running the Paradigm agentic delivery platform.",
+   "people": [
+    {
+     "name": "Alex Lowe",
+     "title": "Chief Product Officer",
+     "url": "https://www.prnewswire.com/news-releases/66degrees-appoints-alex-lowe-as-chief-product-officer-to-scale-paradigm-and-deliver-platform-enabled-services-to-lines-of-business-302962164.html",
+     "why": "New CPO owning the Paradigm product organization"
+    },
+    {
+     "name": "Ben Kessler",
+     "title": "CEO",
+     "url": "https://www.prnewswire.com/news-releases/66degrees-appoints-alex-lowe-as-chief-product-officer-to-scale-paradigm-and-deliver-platform-enabled-services-to-lines-of-business-302962164.html",
+     "why": "CEO; decides on delivery partners"
+    }
+   ]
+  },
+  {
+   "id": "cur:introhive",
+   "company": "Introhive",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "product",
+   "country": "Canada",
+   "size": "mid",
+   "signal": "leadership",
+   "date": "2026-12-14",
+   "detail": "Introhive appointed Michelle Bradbury (ex-6sense product strategy lead, prior exec roles at Cognism, TetraScience, Humanyze) as Chief Product Officer, completing a product/technology team with CTO Brian Austin (named CTO in October 2026).",
+   "angle": "A freshly rebuilt product and technology leadership team at a relationship-intelligence SaaS vendor usually resets the AI/API roadmap; extra product engineering capacity or a dedicated team (product practice) fits that build-out.",
+   "score": 72,
+   "url": "https://signalnewsbinghamton.com/press-releases/165723/introhive-strengthens-executive-leadership-team-to-advance-relationship-intelligence-in-the-ai-era/",
+   "source": "research",
+   "site": "https://www.introhive.com",
+   "hq": "Fredericton, New Brunswick, Canada",
+   "about": "Relationship Intelligence SaaS platform supporting 250,000+ users in 90+ countries.",
+   "people": [
+    {
+     "name": "Michelle Bradbury",
+     "title": "Chief Product Officer",
+     "url": "https://wisevoter.com/world/ca/nb/fredericton/2026/12/14/introhive-appoints-michelle-bradbury-chief-product-officer",
+     "why": "Newly appointed CPO setting product and API/MCP strategy"
+    },
+    {
+     "name": "Brian Austin",
+     "title": "Chief Technology Officer",
+     "url": "https://signalnewsbinghamton.com/press-releases/165723/introhive-strengthens-executive-leadership-team-to-advance-relationship-intelligence-in-the-ai-era/",
+     "why": "CTO since October 2026, owns engineering"
+    },
+    {
+     "name": "Lee Blakemore",
+     "title": "Chief Executive Officer",
+     "url": "https://signalnewsbinghamton.com/press-releases/165723/introhive-strengthens-executive-leadership-team-to-advance-relationship-intelligence-in-the-ai-era/",
+     "why": "CEO"
+    }
+   ]
+  },
+  {
+   "id": "cur:circana",
+   "company": "Circana",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "enterprise",
+   "signal": "leadership",
+   "date": "2026-12-07",
+   "detail": "Circana appointed Lindsey Allen (ex-CPO Boson AI, ex-Microsoft GM of Azure Databricks) as Chief Product Officer, alongside Mike Ng as Chief Revenue Officer, to accelerate AI-powered growth.",
+   "angle": "A new CPO with a data-platform background at a consumer/retail data and analytics provider is likely to reshape AI product delivery; data engineering and agentic AI capacity (data_ai) fits that agenda.",
+   "score": 72,
+   "url": "https://www.globenewswire.com/news-release/2026/12/07/3416493/0/en/circana-appoints-lindsey-allen-as-chief-product-officer-and-mike-ng-as-chief-revenue-officer-to-accelerate-ai-powered-growth.html",
+   "source": "research",
+   "site": "https://www.circana.com",
+   "hq": "Chicago, United States (dateline)",
+   "about": "Provider of technology, AI and data to CPG companies, durables manufacturers and retailers.",
+   "people": [
+    {
+     "name": "Lindsey Allen",
+     "title": "Chief Product Officer",
+     "url": "https://www.globenewswire.com/news-release/2026/12/07/3416493/0/en/circana-appoints-lindsey-allen-as-chief-product-officer-and-mike-ng-as-chief-revenue-officer-to-accelerate-ai-powered-growth.html",
+     "why": "Newly appointed CPO leading AI product strategy"
+    },
+    {
+     "name": "Stuart Aitken",
+     "title": "President and CEO",
+     "url": "https://www.globenewswire.com/news-release/2026/12/07/3416493/0/en/circana-appoints-lindsey-allen-as-chief-product-officer-and-mike-ng-as-chief-revenue-officer-to-accelerate-ai-powered-growth.html",
+     "why": "CEO"
+    }
+   ]
+  },
+  {
+   "id": "cur:txp",
+   "company": "TXP",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "product",
+   "country": "United Kingdom",
+   "size": "mid",
+   "signal": "leadership",
+   "date": "2026-12-13",
+   "detail": "Birmingham-based digital transformation consultancy TXP appointed Gary Richardson (ex-6point6, KPMG, EY, Capgemini) as CTO and Sunil Sanikop as Director of M&A and Corporate Development; on 15 Dec 2026 it acquired Birmingham Microsoft Dynamics 365/Power Platform partner Circyl, its third deal after Metatech (May 2025) and Vigil (Jan 2026).",
+   "angle": "A new CTO who now leads the engineering function, plus a PE-backed buy-and-build adding a Microsoft partner, is a natural point to plan delivery capacity. CHI can offer a dedicated or white-label engineering team for TXP's software development, legacy modernisation and data/AI work.",
+   "score": 86,
+   "url": "https://bdaily.co.uk/articles/2026/12/13/txp-targets-further-growth-with-double-senior-hire",
+   "source": "research",
+   "site": "https://www.txp.co.uk/",
+   "linkedin": "https://www.linkedin.com/company/txp-technology-x-people",
+   "hq": "Birmingham, United Kingdom",
+   "about": "UK technology consultancy and systems integrator providing legacy modernisation, data and AI, cloud, product development, managed operations and technology resourcing to public and private sector clients; backed by Aliter Capital.",
+   "people": [
+    {
+     "name": "Gary Richardson",
+     "title": "Chief Technology Officer",
+     "url": "https://bdaily.co.uk/articles/2026/12/13/txp-targets-further-growth-with-double-senior-hire",
+     "why": "Newly appointed CTO overseeing technology strategy and leading the engineering team."
+    },
+    {
+     "name": "John Antunes",
+     "title": "Chief Executive",
+     "url": "https://bdaily.co.uk/articles/2026/12/13/txp-targets-further-growth-with-double-senior-hire",
+     "why": "CEO driving the growth and buy-and-build strategy."
+    },
+    {
+     "name": "Sunil Sanikop",
+     "title": "Director of M&A and Corporate Development",
+     "url": "https://bdaily.co.uk/articles/2026/12/13/txp-targets-further-growth-with-double-senior-hire",
+     "why": "Newly appointed to source acquisitions; relevant for capacity and integration planning."
+    },
+    {
+     "name": "Jason Betteridge",
+     "title": "Managing Director, Circyl (joining TXP executive leadership team)",
+     "url": "https://www.iteuropa.com/news/txp-acquires-microsoft-partner-buy-and-build-continues",
+     "why": "Leads the newly acquired Microsoft Dynamics 365/Power Platform business."
+    }
+   ]
+  },
+  {
+   "id": "cur:digital-survival-company",
+   "company": "Digital Survival Company",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "modern",
+   "country": "Netherlands",
+   "size": "mid",
+   "employees": "about 450 after the Transfer Solutions acquisition (Transfer Solutions: 170)",
+   "signal": "ma",
+   "date": "2026-12-15",
+   "detail": "Nieuwegein-based IT services group Digital Survival Company (backed by Lexar Partners since 2024) acquired Leerdam-based Oracle specialist Transfer Solutions (170 staff), growing to about 450 employees; terms not disclosed.",
+   "angle": "Integrating a fourth acquisition (after Product League, Cloudiction and E-mergo) while scaling software development and AI-led legacy modernisation is a natural moment to add flexible capacity. CHI can provide a dedicated or white-label team for application, cloud and modernisation projects.",
+   "score": 76,
+   "url": "https://www.techzine.nl/nieuws/applications/585068/oracle-integrator-transfer-solutions-uit-leerdam-wordt-overgenomen/",
+   "source": "research",
+   "hq": "Nieuwegein, Netherlands",
+   "about": "Dutch IT services group that builds, manages and renews IT environments (cloud, modern workplace, security, networks, data/BI, software development) in public and sovereign European cloud; buy-and-build since 2018.",
+   "people": [
+    {
+     "name": "Steven Klompenhouwer",
+     "title": "CEO, Digital Survival Company",
+     "url": "https://www.techzine.nl/nieuws/applications/585068/oracle-integrator-transfer-solutions-uit-leerdam-wordt-overgenomen/",
+     "why": "CEO leading the acquisition and group growth."
+    },
+    {
+     "name": "Jurgen Duijster",
+     "title": "Managing Director, Transfer Solutions",
+     "url": "https://mspbusiness.com/algemeen/digital-survival-company-neemt-oracle-specialist-transfer-solutions-over/",
+     "why": "Continues to lead the acquired Oracle and AI-first software development business."
+    }
+   ]
+  },
+  {
+   "id": "cur:sodalis-capital",
+   "company": "Sodalis Capital",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "practice": "enterprise",
+   "country": "United Kingdom",
+   "size": "startup",
+   "signal": "ma",
+   "date": "2026-12-07",
+   "detail": "London-based specialty insurance intermediary group Sodalis Capital acquired 100% of Prague-based underwriting agency CEE Specialty s.r.o. (Marine Hull, Bonds, Liability; operations in Romania) for total cash consideration of EUR 15.0m (GBP 12.5m); it is the group's second international acquisition.",
+   "angle": "Sodalis now runs a multi-line MGA (Amiga Specialty), a wholesale broker (Brecon Specialty) and a Czech/Romanian MGA, so bringing a cross-border business onto shared underwriting, bordereaux and reporting workflows is a natural next step; CHI's enterprise integration and data practice can support post-acquisition platform and data consolidation for INS-1 MGA M&A.",
+   "score": 55,
+   "url": "https://www.reinsurancene.ws/sodalis-expands-into-central-and-eastern-europe-with-acquisition-of-cee-specialty/",
+   "source": "research",
+   "hq": "London, United Kingdom",
+   "founded": "2025",
+   "about": "London-headquartered specialty insurance intermediary group (underwriting and wholesale broking) founded by Colin Thompson with backing from B.P. Marsh and Alliant Insurance Services.",
+   "people": [
+    {
+     "name": "Colin Thompson",
+     "title": "Founder and Group CEO, Sodalis Capital",
+     "url": "https://www.reinsurancene.ws/sodalis-expands-into-central-and-eastern-europe-with-acquisition-of-cee-specialty/",
+     "why": "Leads the group's acquisition strategy and integration of acquired MGAs."
+    },
+    {
+     "name": "James Grindley",
+     "title": "Co-Founder, CEE Specialty",
+     "url": "https://www.reinsurancene.ws/sodalis-expands-into-central-and-eastern-europe-with-acquisition-of-cee-specialty/",
+     "why": "Continues to lead the acquired Prague MGA within Sodalis."
+    },
+    {
+     "name": "Tomáš Maršálek",
+     "title": "Co-Founder, CEE Specialty",
+     "url": "https://www.reinsurancene.ws/sodalis-expands-into-central-and-eastern-europe-with-acquisition-of-cee-specialty/",
+     "why": "Continues to lead the acquired Prague MGA within Sodalis."
+    }
+   ]
+  },
   {
    "source": "research",
    "signal": "leadership",
