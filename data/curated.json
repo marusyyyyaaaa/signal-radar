@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 06:53 Madrid",
+ "updated": "2026-12-17 06:54 Madrid",
  "items": [
   {
    "id": "cur:investar-holding-corporation",
@@ -2266,36 +2266,6 @@
    "source": "research"
   },
   {
-   "id": "cur:aureka-biotechnologies",
-   "company": "Aureka Biotechnologies",
-   "seg": "healthtech",
-   "icp": "HLT-3",
-   "country": "US",
-   "size": "startup",
-   "signal": "funding",
-   "date": "2026",
-   "detail": "Series B $100M",
-   "angle": "Workflow automation with reviewer-in-the-loop",
-   "score": 74,
-   "url": "https://www.dealstreetasia.com/stories/aureka-series-b-granite-asia-491777",
-   "source": "research"
-  },
-  {
-   "id": "cur:xellar-biosystems",
-   "company": "Xellar Biosystems",
-   "seg": "healthtech",
-   "icp": "HLT-3",
-   "country": "",
-   "size": "startup",
-   "signal": "funding",
-   "date": "2026",
-   "detail": "Series A / A+ $50M",
-   "angle": "Multi-omics data store and pipelines",
-   "score": 72,
-   "url": "https://www.citybiz.co/?p=868056",
-   "source": "research"
-  },
-  {
    "id": "cur:i-care",
    "company": "I-care",
    "seg": "industrial",
@@ -2323,96 +2293,6 @@
    "angle": "Embedded specialists for porting and testing, CRA",
    "score": 66,
    "url": "https://timestech.in/hms-networks-launches-anybus-one-for-unified-industrial-connectivity/",
-   "source": "research"
-  },
-  {
-   "id": "cur:abb-intelleqt",
-   "company": "ABB (Intelleqt)",
-   "seg": "industrial",
-   "icp": "IND-1",
-   "country": "Switzerland",
-   "size": "enterprise",
-   "signal": "product",
-   "date": "2026",
-   "detail": "Intelligent motor with edge computing, broad launch in 2027",
-   "angle": "Motor data into Databricks, embedded",
-   "score": 60,
-   "url": "https://themachinemaker.com/?p=116704",
-   "source": "research"
-  },
-  {
-   "id": "cur:sanctuary-wealth",
-   "company": "Sanctuary Wealth",
-   "seg": "fintech",
-   "icp": "FIN-1",
-   "country": "US",
-   "size": "mid",
-   "signal": "platform",
-   "date": "2026",
-   "detail": "Was on Wove; BNY Pershing is winding the platform down",
-   "angle": "Stack audit before replacement; Cache Invest case",
-   "score": 84,
-   "url": "https://www.wealthmanagement.com/ria-news/bny-pershing-revamping-wove-wealth-platform",
-   "source": "research"
-  },
-  {
-   "id": "cur:steward-partners",
-   "company": "Steward Partners",
-   "seg": "fintech",
-   "icp": "FIN-1",
-   "country": "US",
-   "size": "mid",
-   "signal": "platform",
-   "date": "2026",
-   "detail": "Was on Wove; BNY Pershing is winding the platform down",
-   "angle": "Stack audit before replacement; Cache Invest case",
-   "score": 84,
-   "url": "https://www.wealthmanagement.com/ria-news/bny-pershing-revamping-wove-wealth-platform",
-   "source": "research"
-  },
-  {
-   "id": "cur:tiaa",
-   "company": "TIAA",
-   "seg": "fintech",
-   "icp": "FIN-1",
-   "country": "US",
-   "size": "enterprise",
-   "signal": "platform",
-   "date": "2026",
-   "detail": "Publicly implemented Wove, which is being wound down",
-   "angle": "Health Check and a zero-downtime migration plan",
-   "score": 72,
-   "url": "https://www.wealthmanagement.com/ria-news/bny-pershing-revamping-wove-wealth-platform",
-   "source": "research"
-  },
-  {
-   "id": "cur:evelyn-partners",
-   "company": "Evelyn Partners",
-   "seg": "fintech",
-   "icp": "FIN-1",
-   "country": "United Kingdom",
-   "size": "enterprise",
-   "signal": "platform",
-   "date": "2026",
-   "detail": "£65bn: a team for one platform (Xplan + Aladdin)",
-   "angle": "Governed data layer, reporting",
-   "score": 70,
-   "url": "https://citywire.com/wealth-manager/news/evelyn-to-migrate-109-wms-to-xplan-as-herculian-tech-battle-nears-end/a2475152",
-   "source": "research"
-  },
-  {
-   "id": "cur:rbc-wealth-management-u-s",
-   "company": "RBC Wealth Management U.S.",
-   "seg": "fintech",
-   "icp": "FIN-1",
-   "country": "US",
-   "size": "enterprise",
-   "signal": "platform",
-   "date": "2026",
-   "detail": "Chose the Broadridge platform",
-   "angle": "Integrations and adviser portals around the new core",
-   "score": 62,
-   "url": "https://a-teaminsight.com/rbc-wealth-management-us-selects-broadridge-platform-for-technology-transformation/?brand=ati",
    "source": "research"
   },
   {
@@ -7283,6 +7163,599 @@
     }
    ],
    "source": "research"
+  },
+  {
+   "id": "cur:westfield-specialty-international",
+   "company": "Westfield Specialty International",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "practice": "data_ai",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "over 2,500 (Westfield group, nationwide, per Wikipedia)",
+   "signal": "leadership",
+   "date": "2026-12-15",
+   "detail": "Westfield Specialty International named Nicki Tang (ex-CIO, Tokio Marine HCC International) as London-based Chief Information Officer, reporting to Westfield Enterprise CIO Lloyd Scholz, to lead the international business's technology strategy.",
+   "angle": "A new CIO is setting the technology strategy for the international specialty business while Westfield says it is investing in technology and data. Timing suits an intro for INS-1 data and underwriting/claims platform work (data_ai, modern).",
+   "score": 82,
+   "url": "https://www.reinsurancene.ws/westfield-specialty-international-names-nicki-tang-as-new-chief-information-officer/",
+   "source": "research",
+   "site": "https://www.westfieldinsurance.com",
+   "hq": "London, United Kingdom (parent: Westfield Center, Ohio, USA)",
+   "founded": "1848",
+   "about": "Specialty insurance arm of US mutual insurer Westfield, run from London.",
+   "people": [
+    {
+     "name": "Nicki Tang",
+     "title": "Chief Information Officer, Westfield Specialty International",
+     "url": "https://www.insurancebusinessmag.com/uk/news/breaking-news/insurance-moves-westfield-specialty-fuedi-hdi-global-601278.aspx",
+     "why": "Newly appointed CIO who owns the international technology strategy"
+    },
+    {
+     "name": "Anthony Baldwin",
+     "title": "President, Westfield Specialty International",
+     "url": "https://www.insurancebusinessmag.com/uk/news/breaking-news/insurance-moves-westfield-specialty-fuedi-hdi-global-601278.aspx",
+     "why": "Business head quoted on the appointment"
+    },
+    {
+     "name": "Lloyd Scholz",
+     "title": "Enterprise Chief Information Officer, Westfield",
+     "url": "https://www.westfieldinsurance.com/about-us/leadership/lloyd-scholz",
+     "why": "Group CIO that Tang reports to"
+    }
+   ]
+  },
+  {
+   "id": "cur:luxury-presence",
+   "company": "Luxury Presence",
+   "seg": "proptech",
+   "icp": "PRP-1",
+   "practice": "product",
+   "country": "United States",
+   "size": "mid",
+   "employees": "500 (Built In)",
+   "signal": "leadership",
+   "date": "2026-12-16",
+   "detail": "Real estate marketing platform Luxury Presence named Richa Khandelwal (ex-Senior Director of Engineering, HubSpot) VP of Engineering, alongside a new CFO and VPs of sales, marketing and design.",
+   "angle": "A new VP of Engineering with a data/AI platform background joins as the company expands its leadership after passing $100M ARR (May 2026). Timing suits an offer of engineering capacity or a dedicated team for its AI growth platform (product, data_ai).",
+   "score": 80,
+   "url": "https://www.businesswire.com/news/home/20261216347619/en/Luxury-Presence-Names-CFO-and-Four-VPs-to-Lead-the-Reinvention-of-Agent-Marketing",
+   "source": "research",
+   "site": "https://www.luxurypresence.com",
+   "hq": "Austin, United States",
+   "founded": "2016",
+   "about": "AI marketing and website platform used by 20,000+ real estate agents and teams.",
+   "people": [
+    {
+     "name": "Richa Khandelwal",
+     "title": "VP of Engineering",
+     "url": "https://www.businesswire.com/news/home/20261216347619/en/Luxury-Presence-Names-CFO-and-Four-VPs-to-Lead-the-Reinvention-of-Agent-Marketing",
+     "why": "Newly appointed engineering head; ex-HubSpot, Slack, Nike ML"
+    },
+    {
+     "name": "Malte Kramer",
+     "title": "Founder and CEO",
+     "url": "https://www.businesswire.com/news/home/20261216347619/en/Luxury-Presence-Names-CFO-and-Four-VPs-to-Lead-the-Reinvention-of-Agent-Marketing",
+     "why": "CEO quoted on the leadership expansion"
+    },
+    {
+     "name": "Ahsan Malik",
+     "title": "Chief Financial Officer",
+     "url": "https://www.businesswire.com/news/home/20261216347619/en/Luxury-Presence-Names-CFO-and-Four-VPs-to-Lead-the-Reinvention-of-Agent-Marketing",
+     "why": "New CFO named in the same release (budget owner)"
+    }
+   ]
+  },
+  {
+   "id": "cur:genan",
+   "company": "Genan",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "enterprise",
+   "country": "Denmark",
+   "size": "mid",
+   "employees": "255+ (company site, 2026)",
+   "signal": "leadership",
+   "date": "2026-12-01",
+   "detail": "Tyre recycler Genan appointed Steen Nordahl Schmidt Group Chief IT Officer (CIO) from 1 Dec 2026; he leads the internal IT team from Viborg HQ and joins management after 30+ years as an external IT adviser via IT Forum Gruppen.",
+   "angle": "A new group CIO is leading the in-house IT team with a remit to strengthen IT skills across the company and link operations to long-term strategy, across six plants including Weiden (acquired 2026). Timing suits an offer of specialists or a dedicated team for plant/operations systems and integration (enterprise, data_ai).",
+   "score": 76,
+   "url": "https://genan.de/knowledge/news/steen-schmidt-als-neuer-cio-der-gruppe/",
+   "source": "research",
+   "site": "https://genan.com",
+   "hq": "Viborg, Denmark",
+   "founded": "",
+   "about": "Self-described world's largest recycler of end-of-life tyres into rubber powder, granulate, steel and textile fibres.",
+   "people": [
+    {
+     "name": "Steen Nordahl Schmidt",
+     "title": "Group Chief IT Officer (CIO)",
+     "url": "https://genan.de/knowledge/news/steen-schmidt-als-neuer-cio-der-gruppe/",
+     "why": "Newly appointed group CIO leading internal IT"
+    }
+   ]
+  },
+  {
+   "id": "cur:hempel",
+   "company": "Hempel",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "enterprise",
+   "country": "Denmark",
+   "size": "enterprise",
+   "employees": "more than 7,000 (company site)",
+   "signal": "leadership",
+   "date": "2026-12-15",
+   "detail": "Coatings maker Hempel appointed Mikael A. Ludvigsen (ex-CIO Novonesis, led IT integration after the Novozymes/Chr. Hansen merger) as EVP & CIO and member of Executive Group Management from 1 Jan 2027, succeeding René Overgaard Jensen.",
+   "angle": "A new CIO joins group management on 1 January 2027 under a new CEO (Eric Alström, appointed July 2026), and the CEO cites his experience leading complex IT transformations. Timing suits an intro for enterprise integration and data work (enterprise, data_ai). Note: headcount is above the 5,000 ICP band.",
+   "score": 62,
+   "url": "https://via.ritzau.dk/pressemeddelelse/15351126/mikael-a-ludvigsen-appointed-evp-and-cio-of-hempel-as?publisherId=13560360&lang=da",
+   "source": "research",
+   "site": "https://www.hempel.com",
+   "hq": "Copenhagen, Denmark",
+   "founded": "1915",
+   "about": "Global supplier of protective, marine, decorative and fire-protection coatings.",
+   "people": [
+    {
+     "name": "Mikael A. Ludvigsen",
+     "title": "EVP & Chief Information Officer (from 1 Jan 2027)",
+     "url": "https://via.ritzau.dk/pressemeddelelse/15351126/mikael-a-ludvigsen-appointed-evp-and-cio-of-hempel-as?publisherId=13560360&lang=da",
+     "why": "Newly appointed CIO on Executive Group Management"
+    },
+    {
+     "name": "Eric Alström",
+     "title": "Group President & CEO",
+     "url": "https://via.ritzau.dk/pressemeddelelse/15351126/mikael-a-ludvigsen-appointed-evp-and-cio-of-hempel-as?publisherId=13560360&lang=da",
+     "why": "CEO quoted on the appointment"
+    }
+   ]
+  },
+  {
+   "id": "cur:fulton-financial-corporation",
+   "company": "Fulton Financial Corporation (Fulton Bank)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "enterprise",
+   "country": "United States",
+   "size": "mid",
+   "employees": "more than 3,400",
+   "signal": "leadership",
+   "date": "2026-12-16",
+   "detail": "Fulton Financial (about $35 billion in assets, 200+ financial centers in PA, MD, DE, NJ, VA) created a new Senior EVP and Chief Operating Officer role and named Atul Malhotra (currently Senior EVP and CRO) to it, effective Jan. 4, 2027; Meg Mueller becomes Chief Risk Officer.",
+   "angle": "A newly created COO role, which the CEO said will focus on streamlining workflows and using resources efficiently across the company, starts on Jan. 4, 2027. That makes the first months of 2027 a natural time to offer the COO a Lending & Credit Workflow Review or a Core & Integration Modernisation Assessment (enterprise practice: process automation and integration).",
+   "score": 80,
+   "url": "https://www.sec.gov/Archives/edgar/data/0000700564/000070056426000047/fultonfinancialcorporati.htm",
+   "source": "research",
+   "site": "https://www.fultonbank.com",
+   "linkedin": "",
+   "hq": "Lancaster, Pennsylvania, United States",
+   "founded": "",
+   "about": "Financial holding company operating Fulton Bank, N.A., with about $35 billion in assets and more than 200 financial centers in five Mid-Atlantic states.",
+   "people": [
+    {
+     "name": "Atul Malhotra",
+     "title": "Senior EVP and Chief Operating Officer (effective Jan. 4, 2027)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000700564/000070056426000047/fultonfinancialcorporati.htm",
+     "why": "Newly appointed to a newly created COO role tasked with streamlining workflows and productivity"
+    },
+    {
+     "name": "Meg Mueller",
+     "title": "Senior EVP and Chief Risk Officer (effective Jan. 4, 2027)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000700564/000070056426000047/fultonfinancialcorporati.htm",
+     "why": "New CRO who keeps responsibility for the credit team, relevant to the credit workflow offer"
+    },
+    {
+     "name": "Curt Myers",
+     "title": "Chairman, CEO and President",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000700564/000070056426000047/fultonfinancialcorporati.htm",
+     "why": "Executive sponsor of the new operating-model change"
+    }
+   ]
+  },
+  {
+   "id": "cur:civista-bancshares",
+   "company": "Civista Bancshares (Civista Bank)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "",
+   "signal": "ma",
+   "date": "2026-12-14",
+   "detail": "Civista Bancshares (over $4 billion in assets) agreed to acquire Farmers Financial Corp., parent of The Farmers Bank of Milton (KY), for $33.75 million, adding about $302M in assets; combined about $4.6 billion, with closing expected in Q2 2027.",
+   "angle": "This is Civista's second bank acquisition in about a year, after The Farmers Savings Bank deal. With closing expected in Q2 2027, the lead-up to closing is the natural time to offer a Core & Integration Modernisation Assessment that plans the merger systems conversion (modern practice: integration).",
+   "score": 72,
+   "url": "https://www.bankingdive.com/news/civista-ohio-acquire-farmers-bank-milton-kentucky-indiana-33-million/877243/",
+   "source": "research",
+   "site": "https://www.civista.bank",
+   "linkedin": "",
+   "hq": "Sandusky, Ohio, United States",
+   "founded": "",
+   "about": "Ohio-based bank holding company (Civista Bank) with more than $4 billion in assets that is growing through acquisitions.",
+   "people": [
+    {
+     "name": "Chuck Parcher",
+     "title": "CEO, Civista Bancshares",
+     "url": "https://www.bankingdive.com/news/civista-ohio-acquire-farmers-bank-milton-kentucky-indiana-33-million/877243/",
+     "why": "Quoted on the deal; owns the acquisition strategy"
+    },
+    {
+     "name": "David Hertz",
+     "title": "President and CEO, The Farmers Bank of Milton",
+     "url": "https://www.bankingdive.com/news/civista-ohio-acquire-farmers-bank-milton-kentucky-indiana-33-million/877243/",
+     "why": "Leads the target bank being integrated"
+    }
+   ]
+  },
+  {
+   "id": "cur:cab-payments-holdings",
+   "company": "CAB Payments Holdings plc (Crown Agents Bank)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "",
+   "signal": "ma",
+   "date": "2026-12-16",
+   "detail": "The Helios Consortium's final cash offer of USD 1.15 per share for CAB Payments (holding company of Crown Agents Bank, a UK-listed FX and cross-border payments business) has reached about 69.51% ownership once agreed purchases settle; the $297 million take-private offer stays open.",
+   "angle": "London-based CAB Payments is moving to majority ownership by an Africa-focused private equity consortium. That makes a new owner's review of the bank's cross-border payments and FX platform a natural next step, which fits the Core & Integration Modernisation Assessment (payments change). The source does not state the owners' plans for technology or operations.",
+   "score": 62,
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3423183/0/en/helios-final-offer-for-cab-payments-holdings-plc.html",
+   "source": "research",
+   "site": "https://www.crownagentsbank.com",
+   "linkedin": "",
+   "hq": "London, United Kingdom",
+   "founded": "",
+   "about": "Holding company for Crown Agents Bank, a UK-listed foreign exchange and cross-border payments business focused on emerging markets.",
+   "people": []
+  },
+  {
+   "id": "cur:enfuce",
+   "company": "Enfuce",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "product",
+   "country": "Finland",
+   "size": "mid",
+   "employees": "",
+   "signal": "leadership",
+   "date": "2026-11-24",
+   "detail": "Finnish card issuing and processing company Enfuce named CMO Vanessa Schotes to a newly created Chief Operating Officer role combining customer onboarding, operations and marketing, with a remit including growth in the DACH region; Crédit Agricole had selected Enfuce as card processor and BIN sponsor for Crédit Agricole Deutschland earlier in November.",
+   "angle": "A new COO now owns customer onboarding and operations as Enfuce expands in DACH, including the newly announced Crédit Agricole Deutschland programme. That makes this a natural time to offer engineering capacity for onboarding and operations tooling (product practice) or a platform health check.",
+   "score": 70,
+   "url": "https://www.fintechfutures.com/job-cuts-new-hires/enfuce-vanessa-schotes-promoted-to-coo",
+   "source": "research",
+   "site": "https://enfuce.com",
+   "linkedin": "",
+   "hq": "Helsinki, Finland",
+   "founded": "2016",
+   "about": "European card issuing and processing company (issuer processor and BIN sponsor) founded in Finland in 2016.",
+   "people": [
+    {
+     "name": "Vanessa Schotes",
+     "title": "Chief Operating Officer and Chief Marketing Officer",
+     "url": "https://thefinrate.com/enfuce-coo-appointment-vanessa-schotes/",
+     "why": "Newly appointed to the new COO role owning onboarding, operations and the end-to-end customer journey"
+    },
+    {
+     "name": "Denise Johansson",
+     "title": "CEO and co-founder",
+     "url": "https://thefinrate.com/enfuce-coo-appointment-vanessa-schotes/",
+     "why": "Said the operating model must develop at the same pace as technology and commercial capabilities"
+    }
+   ]
+  },
+  {
+   "id": "cur:meyer-sound",
+   "company": "Meyer Sound",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "United States",
+   "size": "mid",
+   "employees": "about 300 (Wikipedia, 2015)",
+   "signal": "leadership",
+   "date": "2026-12-14",
+   "detail": "Meyer Sound promoted Katie Murphy Khulusi to the newly created role of Vice President of Engineering, leading its global engineering organization across loudspeakers, transducers, electronics, firmware and software.",
+   "angle": "A newly created VP Engineering role uniting loudspeaker, electronics, firmware and software teams worldwide, because the company says loudspeakers now carry more processing power and tighter software integration. A natural moment to offer 1-2 embedded/firmware specialists or a 2-3 week Embedded & Cyber Resilience Act review of its connected products.",
+   "score": 80,
+   "url": "https://www.livedesignonline.com/news/meyer-sounds-katie-murphy-khulusi-promoted-vice-president-engineering",
+   "source": "research",
+   "site": "https://meyersound.com",
+   "linkedin": "",
+   "hq": "Berkeley, California, United States",
+   "founded": "1979",
+   "about": "Professional loudspeaker and audio systems manufacturer founded by John and Helen Meyer, holding more than 100 patents.",
+   "people": [
+    {
+     "name": "Katie Murphy Khulusi",
+     "title": "Vice President of Engineering",
+     "url": "https://www.prosoundweb.com/meyer-sound-promotes-katie-murphy-khulusi-to-vice-president-of-engineering/",
+     "why": "Newly appointed head of global engineering incl. electronics, firmware and software"
+    },
+    {
+     "name": "John McMahon",
+     "title": "COO",
+     "url": "https://www.livedesignonline.com/news/meyer-sounds-katie-murphy-khulusi-promoted-vice-president-engineering",
+     "why": "Quoted on the promotion; earlier also took over R&D and operations oversight"
+    },
+    {
+     "name": "John Meyer",
+     "title": "President & CEO",
+     "url": "https://www.livedesignonline.com/news/meyer-sounds-katie-murphy-khulusi-promoted-vice-president-engineering",
+     "why": "Founder; new VP Engineering works closely with him"
+    }
+   ]
+  },
+  {
+   "id": "cur:primacy-systems",
+   "company": "Primacy Systems",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "more than 700",
+   "signal": "ma",
+   "date": "2026-12-07",
+   "detail": "MiddleGround Capital combined Xtrac, Helix, New Eagle and Zoerkler into Primacy Systems, an integrated powertrain/drivetrain engineering group (motors, inverters, drive units, ECUs, embedded software) with 700+ employees in 7 facilities across the US, UK, Austria and Vietnam, operating as one business since December 1, 2026.",
+   "angle": "Four companies just became one group aiming to engineer, build and test complete integrated electric drive units, with electronic control units and embedded/control software in scope. Natural timing to offer 1-2 embedded/controls specialists or a short embedded review as the group aligns engineering across brands.",
+   "score": 74,
+   "url": "https://www.airframer.com/news/release/middleground-capital-announces-launch-of-primacy-systems-a-vertically",
+   "source": "research",
+   "site": "",
+   "linkedin": "",
+   "hq": "Thatcham, United Kingdom",
+   "founded": "",
+   "about": "MiddleGround Capital-backed engineering and precision manufacturing group for powertrains and drivetrains (Xtrac, Helix, New Eagle, Zoerkler).",
+   "people": [
+    {
+     "name": "Laurent Rossi",
+     "title": "Group CEO, Primacy Systems",
+     "url": "https://roboticsandautomationnews.com/2026/12/07/middleground-launches-precision-manufacturing-group-primacy-systems/108210/",
+     "why": "Leads the newly combined group"
+    },
+    {
+     "name": "Roland Veldhuijzen van Zanten",
+     "title": "Managing Director, MiddleGround Capital",
+     "url": "https://www.airframer.com/news/release/middleground-capital-announces-launch-of-primacy-systems-a-vertically",
+     "why": "Sponsor-side owner of the integration thesis"
+    }
+   ]
+  },
+  {
+   "id": "cur:weidmuller",
+   "company": "Weidmüller",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Germany",
+   "size": "enterprise",
+   "employees": "about 6,000",
+   "signal": "ma",
+   "date": "2026-12-15",
+   "detail": "Weidmüller acquired MSB Elektronik & Gerätebau GmbH (Crailsheim, ~80 employees), a maker of custom power electronics such as DC-DC converters, inverters, battery chargers and motor controls, to expand its power management and custom OEM power-electronics offering.",
+   "angle": "Both companies say they will jointly plan further integration of MSB's custom power electronics (inverters, chargers, motor controls) into Weidmüller's power management portfolio. Good timing to offer embedded/firmware specialists or an Embedded & Cyber Resilience Act review for the combined product line.",
+   "score": 68,
+   "url": "https://www.pressebox.de/pressemitteilung/weidmueller/MSB-wird-Teil-der-Weidmller-Gruppe/boxid/1324912",
+   "source": "research",
+   "site": "https://www.weidmueller.com",
+   "linkedin": "",
+   "hq": "Detmold, Germany",
+   "founded": "1850",
+   "about": "Family-owned German company founded in 1850, headquartered in Detmold, present in over 80 countries with revenue over EUR 1 billion in fiscal 2025.",
+   "people": [
+    {
+     "name": "Dr. Timo Berger",
+     "title": "Technology Board Member (Technologievorstand), Weidmüller Group",
+     "url": "https://www.pressebox.de/pressemitteilung/weidmueller/MSB-wird-Teil-der-Weidmller-Gruppe/boxid/1324912",
+     "why": "Technology executive sponsoring the MSB acquisition"
+    },
+    {
+     "name": "Sascha Dreifert",
+     "title": "New Managing Director, MSB",
+     "url": "https://www.pressebox.de/pressemitteilung/weidmueller/MSB-wird-Teil-der-Weidmller-Gruppe/boxid/1324912",
+     "why": "Runs the acquired power-electronics unit during integration"
+    }
+   ]
+  },
+  {
+   "id": "cur:gentex",
+   "company": "Gentex Corporation",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "embedded",
+   "country": "United States",
+   "size": "enterprise",
+   "employees": "6,398 (31 Dec 2025, S&P Global via StockAnalysis)",
+   "signal": "expansion",
+   "date": "2026-12-16",
+   "detail": "Gentex launched Gentex Electronics Manufacturing Services (Gentex EMS), a new North American contract electronics manufacturing unit offering design and engineering, PCB assembly, supply chain and final assembly, with supply agreements already signed with multiple OEM and Tier 1 automotive suppliers.",
+   "angle": "A brand-new EMS business that sells design and engineering services to automotive OEMs and Tier 1s needs engineering capacity as it onboards customers; CHI can offer 1-2 embedded specialists or a dedicated embedded team working under the Gentex EMS brand.",
+   "score": 60,
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422634/0/en/gentex-launches-gentex-electronics-manufacturing-services.html",
+   "source": "research",
+   "site": "https://www.gentex.com",
+   "hq": "Zeeland, Michigan, United States",
+   "founded": "1974",
+   "about": "US automotive electronics manufacturer now also offering contract electronics manufacturing through Gentex EMS.",
+   "people": [
+    {
+     "name": "Steve Downing",
+     "title": "President and Chief Executive Officer",
+     "url": "https://www.globenewswire.com/news-release/2026/12/16/3422634/0/en/gentex-launches-gentex-electronics-manufacturing-services.html",
+     "why": "Announced the launch of the new EMS unit."
+    }
+   ]
+  },
+  {
+   "id": "cur:kibo-ventures",
+   "company": "Kibo Ventures",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "product",
+   "country": "Spain",
+   "size": "startup",
+   "employees": "not disclosed",
+   "signal": "funding",
+   "date": "2026-12-14",
+   "detail": "Madrid-based Kibo Ventures closed its fourth fund at EUR 150 million (above a EUR 120 million target), its largest to date, to lead or co-lead EUR 2-6 million early-stage rounds in AI, robotics, cybersecurity, defence and space, and added partner Jose Gaytan de Ayala from Kinnevik.",
+   "angle": "A freshly closed fund with about 20% deployed into six companies so far means a wave of new early-stage portfolio companies; CHI can offer Kibo a portfolio engineering partnership (dedicated teams or outstaffed engineers for robotics, AI and product builds).",
+   "score": 60,
+   "url": "https://tech.eu/2026/12/14/theker-backer-kibo-ventures-closes-eur150m-fund/",
+   "source": "research",
+   "site": "https://kiboventures.com",
+   "hq": "Madrid, Spain",
+   "founded": "",
+   "about": "Spanish early-stage VC firm backing European tech founders in AI, robotics, cybersecurity, defence and space.",
+   "people": [
+    {
+     "name": "Aquilino Pena",
+     "title": "Cofounder and Managing Partner",
+     "url": "https://tech.eu/2026/12/14/theker-backer-kibo-ventures-closes-eur150m-fund/",
+     "why": "Leads the firm that closed Fund IV."
+    },
+    {
+     "name": "Jose Gaytan de Ayala",
+     "title": "Partner",
+     "url": "https://tech.eu/2026/12/14/theker-backer-kibo-ventures-closes-eur150m-fund/",
+     "why": "Newly added partner (ex-Kinnevik software and AI investments)."
+    },
+    {
+     "name": "Jordi Vidal",
+     "title": "Partner",
+     "url": "https://www.democrata.es/en/economy/kibo-ventures-closes-its-fourth-fund-with-150-million-and-adds-a-partner-to-grow-in-europe/",
+     "why": "Leads Kibo's new pre-seed vehicle (eight investments so far)."
+    }
+   ]
+  },
+  {
+   "id": "cur:poloworks",
+   "company": "PoloWorks (Marco Capital)",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "practice": "modern",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "about 1,400 (combined PoloWorks + Pro Global, 15 offices)",
+   "signal": "ma",
+   "date": "2026-12-14",
+   "detail": "Marco Capital completed its acquisition of Pro Global after regulatory approval; Pro Global will be integrated into PoloWorks under a single brand, creating a ~1,400-employee insurance services group across 15 offices; Rob Gibbs becomes CEO of both businesses.",
+   "angle": "Two insurance-services operations (underwriting support, delegated authority, claims, audit, accounting) are now being merged under one brand while clients keep their contracts and teams; the group cites capacity to invest in technology, automation and AI. Natural moment to offer CHI modernisation/integration support (modern) and data & AI work (data_ai) for the combined platform.",
+   "score": 76,
+   "url": "https://www.globalreinsurance.com/home/marco-capital-completes-pro-global-acquisition/1460595.article",
+   "source": "research",
+   "site": "https://pro-global.com",
+   "linkedin": "",
+   "hq": "United Kingdom",
+   "founded": "",
+   "about": "PoloWorks is the insurance services arm of P&C legacy consolidator Marco Capital; now combined with Pro Global.",
+   "people": [
+    {
+     "name": "Rob Gibbs",
+     "title": "CEO, PoloWorks and Pro Global",
+     "url": "https://www.globalreinsurance.com/home/marco-capital-completes-pro-global-acquisition/1460595.article",
+     "why": "Leads the integration of both businesses; said his first priority is spending time with colleagues across both."
+    },
+    {
+     "name": "Simon Minshall",
+     "title": "Group CEO, Marco Capital; Executive Chairman, PoloWorks",
+     "url": "https://www.globalreinsurance.com/home/marco-capital-completes-pro-global-acquisition/1460595.article",
+     "why": "Sponsor of the deal; cites investment in technology, innovation and operational excellence."
+    }
+   ]
+  },
+  {
+   "id": "cur:new-look",
+   "company": "New Look",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "practice": "cloud",
+   "country": "United Kingdom",
+   "size": "enterprise",
+   "employees": "not stated in sources (309 stores)",
+   "signal": "cyber",
+   "date": "2026-12-14",
+   "detail": "New Look took down its website and app and paused online trading after a 'cyber incident' during peak Christmas trading, working with specialist cyber security experts; stores remain open and no restoration time was confirmed.",
+   "angle": "About 40% of New Look's revenue is online (Just Style, Aug 2026), and its digital channels are paused while it investigates. CEO Lynda Petherick is a former CIO/COO. After restoration, CHI can offer recovery-phase engineering capacity for platform hardening, cloud/DevOps resilience and integration rework (cloud/modern). Do not speculate on the cause of the incident.",
+   "score": 72,
+   "url": "https://www.itv.com/news/2026-12-14/new-look-takes-down-website-and-app-as-it-deals-with-cyber-incident",
+   "source": "research",
+   "site": "https://www.newlook.com",
+   "linkedin": "",
+   "hq": "United Kingdom",
+   "founded": "",
+   "about": "UK omnichannel women's fashion retailer with 309 stores and about 40% of revenue online.",
+   "people": [
+    {
+     "name": "Lynda Petherick",
+     "title": "CEO",
+     "url": "https://www.just-style.com/news/new-look-lynda-petherick-ceo/",
+     "why": "Appointed CEO Aug 2026; joined in 2024 as CIO, then COO; ex-Accenture MD."
+    }
+   ]
+  },
+  {
+   "id": "cur:group-claes",
+   "company": "Group Claes (Foodpartners International)",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "practice": "enterprise",
+   "country": "Belgium",
+   "size": "mid",
+   "employees": "not stated in source",
+   "signal": "platform",
+   "date": "2026-12-14",
+   "detail": "Group Claes, a food wholesale group operating in Belgium, the Netherlands and France and part of Foodpartners International, selected IFS Softeon WMS (with integrator Lanark) for its new Goods-to-Person automated distribution facility in Tessenderlo, Belgium.",
+   "angle": "The new WMS will integrate with the existing ERP and other systems as operations relocate to an automated ambient/cooled facility, so the timing suits an offer of CHI integration and process-automation capacity (enterprise) plus warehouse data/analytics (data_ai) alongside the vendor and integrator.",
+   "score": 70,
+   "url": "https://technode.global/prnasia/group-claes-part-of-foodpartners-international-selects-ifs-softeon-to-power-next-generation-automated-warehouse-in-belgium/",
+   "source": "research",
+   "site": "",
+   "linkedin": "",
+   "hq": "Tessenderlo, Belgium",
+   "founded": "",
+   "about": "International food wholesale group (Belgium, Netherlands, France), part of Foodpartners International.",
+   "people": [
+    {
+     "name": "Willem-Jan Strijbosch",
+     "title": "CEO, Foodpartners International",
+     "url": "https://technode.global/prnasia/group-claes-part-of-foodpartners-international-selects-ifs-softeon-to-power-next-generation-automated-warehouse-in-belgium/",
+     "why": "Quoted in the WMS selection release."
+    }
+   ]
+  },
+  {
+   "id": "cur:transporeon",
+   "company": "Transporeon",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "practice": "cloud",
+   "country": "Germany",
+   "size": "mid",
+   "employees": "about 589 (Revelio Labs estimate, June 2026)",
+   "signal": "ma",
+   "date": "2026-12-15",
+   "detail": "Trimble agreed to sell its Transportation & Logistics segment for $2.2bn; Advent International and Generation Investment Management will acquire Transporeon, Enterprise and Forestry, with closing expected in H1 2027 subject to regulatory approvals.",
+   "angle": "The carve-out from Trimble involves pre-closing reorganisations and transition services (per the 8-K), so the business will have to stand up its own infrastructure and systems under new private-equity owners. Fits CHI cloud/DevOps separation and modernisation support (cloud/modern), or a dedicated engineering team for the TMS product.",
+   "score": 70,
+   "url": "https://www.sec.gov/Archives/edgar/data/0000864749/000086474926000125/trimbletodivesttlpressrele.htm",
+   "source": "research",
+   "site": "https://www.transporeon.com",
+   "linkedin": "",
+   "hq": "Ulm, Germany",
+   "founded": "",
+   "about": "Global transportation management platform acquired by Trimble in 2023; being sold to Advent/GIM.",
+   "people": [
+    {
+     "name": "Rob Painter",
+     "title": "President and CEO, Trimble (seller)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000864749/000086474926000125/trimbletodivesttlpressrele.htm",
+     "why": "Announced the sale; not a Transporeon contact."
+    }
+   ]
   }
  ]
 }
