@@ -1,113 +1,113 @@
 {
-"updated": "2026-12-18 05:29 UTC",
+"updated": "2026-12-18 06:08 UTC",
 "sources": {
 "FDIC (US banks)": {
 "found": 191,
 "new": 1,
 "ok": true,
-"checked": "2026-12-18 05:22 UTC"
+"checked": "2026-12-18 05:59 UTC"
 },
 "Banks in financial centres (Wikidata)": {
 "found": 0,
 "new": 0,
 "ok": true,
-"checked": "2026-12-18 05:22 UTC"
+"checked": "2026-12-18 05:59 UTC"
 },
 "Company news from the base": {
 "found": 15,
-"new": 14,
+"new": 1,
 "ok": true,
-"checked": "2026-12-18 05:22 UTC"
+"checked": "2026-12-18 06:00 UTC"
 },
 "CPSC electronics recalls": {
 "found": 15,
 "new": 6,
 "ok": true,
-"checked": "2026-12-18 05:22 UTC"
+"checked": "2026-12-18 06:00 UTC"
 },
 "openFDA recalls": {
 "found": 165,
 "new": 0,
 "ok": true,
-"checked": "2026-12-18 05:22 UTC"
+"checked": "2026-12-18 06:00 UTC"
 },
 "openFDA PMA (software)": {
 "found": 58,
 "new": 32,
 "ok": true,
-"checked": "2026-12-18 05:22 UTC"
+"checked": "2026-12-18 06:00 UTC"
 },
 "NVD (CVE)": {
 "found": 2,
 "new": 2,
 "ok": true,
-"checked": "2026-12-18 05:23 UTC"
+"checked": "2026-12-18 06:01 UTC"
 },
 "USAspending (US contracts)": {
 "found": 18,
 "new": 17,
 "ok": true,
-"checked": "2026-12-18 05:23 UTC"
+"checked": "2026-12-18 06:01 UTC"
 },
 "openFDA 510(k)": {
 "found": 237,
 "new": 182,
 "ok": true,
-"checked": "2026-12-18 05:23 UTC"
+"checked": "2026-12-18 06:01 UTC"
 },
 "CISA ICS": {
 "found": 60,
 "new": 1,
 "ok": true,
-"checked": "2026-12-18 05:23 UTC"
+"checked": "2026-12-18 06:01 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 305,
 "new": 229,
 "ok": true,
-"checked": "2026-12-18 05:23 UTC"
+"checked": "2026-12-18 06:01 UTC"
 },
 "NIH SBIR": {
 "found": 500,
 "new": 205,
 "ok": true,
-"checked": "2026-12-18 05:23 UTC"
+"checked": "2026-12-18 06:01 UTC"
 },
 "SEC Form D": {
 "found": 87,
-"new": 41,
+"new": 24,
 "ok": true,
-"checked": "2026-12-18 05:26 UTC"
+"checked": "2026-12-18 06:04 UTC"
 },
 "TED awards": {
 "found": 636,
-"new": 284,
+"new": 220,
 "ok": true,
-"checked": "2026-12-18 05:26 UTC"
+"checked": "2026-12-18 06:04 UTC"
 },
 "Google News": {
-"found": 138,
-"new": 50,
+"found": 140,
+"new": 4,
 "ok": true,
-"checked": "2026-12-18 05:27 UTC"
+"checked": "2026-12-18 06:05 UTC"
 },
 "Clutch partners": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-18 05:27 UTC"
+"checked": "2026-12-18 06:05 UTC"
 },
 "Company job openings": {
-"found": 6,
+"found": 7,
 "new": 1,
 "ok": true,
-"checked": "2026-12-18 05:29 UTC"
+"checked": "2026-12-18 06:07 UTC"
 },
 "SEC filings: leaders, incidents, IT control weaknesses": {
 "found": 17,
 "new": 0,
 "ok": true,
-"checked": "2026-12-18 05:29 UTC"
+"checked": "2026-12-18 06:08 UTC"
 }
 },
 "errors": [
@@ -3335,6 +3335,22 @@
 "source": "careers",
 "auto": true,
 "firstSeen": "2026-12-16"
+},
+{
+"id": "careers:biointellisense:6-open-roles-engineering-3-dat",
+"company": "BioIntelliSense",
+"seg": "healthtech",
+"icp": "HLT-1",
+"signal": "hiring",
+"date": "2026-12-18",
+"detail": "6 open roles (engineering: 3, data/AI: 1) on Lever. E.g.: Android Engineer; Full Stack Data Engineer; Manufacturing Engineer (Medical Device)",
+"url": "https://jobs.lever.co/biointellisense",
+"angle": "Hiring device engineers: offer 1–2 embedded/QA engineers or the FDA Cyber & Software Gap Review",
+"score": 73,
+"size": "",
+"source": "careers",
+"auto": true,
+"firstSeen": "2026-12-18"
 },
 {
 "id": "sec:aseko-inc:sec-form-d-other-technology-6-",
@@ -20624,24 +20640,6 @@
 "firstSeen": "2026-12-18"
 },
 {
-"id": "news:cdc-director-announces-some-laid-off-employees-are-returning",
-"company": "",
-"seg": "partners",
-"icp": "PRT",
-"signal": "layoffs",
-"date": "2026-12-18",
-"detail": "CDC director announces some laid-off employees are returning to agency",
-"url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPb2NTeExjYTBTZ2RUSkdTQnBjZUc2akNPSkFUYUpTSnU2aWtSU3N2V0lGRzZyaWNSVF85X29QOWJQRFotYTVWS1BJZVl4QzJBNzZxR3ZYTHFFSXJQMzFqdWhxLVNOSGZHWDcwRkQ4RXZ1b3RSekhpRjlLMC1Mdld1UjNaemZRMzNXcUNsVUhnN1R6WHUyMk5mT3JaSEkyQlZHU1ZIT0VualhOYWd6MTFDY1c5eXZyRVZYY0NVYmxIc29ZZHlZMHZCeDB4WG4xTkV3N3h6cTB4NUtCVVlsb0N0MFZCY3VJWUMzVkY1MDQyWDNpNWhyWjBWd2NJUQ?oc=5",
-"angle": "Agency layoffs: replacing people on current projects",
-"score": 55,
-"size": "",
-"source": "news",
-"auto": true,
-"news": true,
-"domain": "Idaho State Journal",
-"firstSeen": "2026-12-18"
-},
-{
 "id": "news:a-christmas-present-from-stellantis-short-time-working-and-l",
 "company": "",
 "seg": "partners",
@@ -20657,6 +20655,60 @@
 "auto": true,
 "news": true,
 "domain": "World Socialist Web Site",
+"firstSeen": "2026-12-18"
+},
+{
+"id": "news:ram-recalls-62-874-trucks-and-6-039-mopar-air-bags-over-side",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "fda_recall",
+"date": "2026-12-18",
+"detail": "Ram Recalls 62,874 Trucks and 6,039 Mopar Air Bags Over Side Curtain Inflators That May Rupture",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeG9qSzQ4aEJkd1NhUEd2WlBvZWRVUXlyMThsWUY4aW51RGhFc3BIdUpGbHBrTnJ1ZzUtUWxhODI4cjNseDlBWURHak1LTlNBZ2Zndk9TSHpfQ1RUc1cyemF0XzRZa2tMTFNqTjFiVFZMdnlRTFJldDhDZkQzWlZ5VlNWMDB3Skhf?oc=5",
+"angle": "Firmware recall: embedded review, OTA",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "openclassactions.com",
+"firstSeen": "2026-12-18"
+},
+{
+"id": "news:amazon-recalls-1-298-amazon-basics-floor-jacks-because-the-l",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "fda_recall",
+"date": "2026-12-18",
+"detail": "Amazon Recalls 1,298 Amazon Basics Floor Jacks Because the Lifting Arm May Release Under a Car",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTjhpbzR6NU5sbTdjc2dUZE5tSHYweDMyUVp5UW1tX0R4d3JxZTUzbDlEY0hwSmxmVURINEI2a2pGVFpHZmJTajB6RjZGakpfdXFDVnBtSDdUUEhBdDY0S09LYkg4ejltS2lzYzFfOTB1bWstbFRfdlZFWG9jZkMzYjNQZ0R3LXk5c0E?oc=5",
+"angle": "Firmware recall: embedded review, OTA",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "openclassactions.com",
+"firstSeen": "2026-12-18"
+},
+{
+"id": "news:mci-recalls-3-882-coaches-because-braun-wheelchair-lift-cont",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "fda_recall",
+"date": "2026-12-18",
+"detail": "MCI Recalls 3,882 Coaches Because Braun Wheelchair Lift Controls Are Missing Required Labels",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXRCNTJ2c0x1YVFQbWM5TnpzU05iY2xiM2RCWFQ0eXgtZUo3Ti1IWmdreVpORkd6QnZnZXd4M3BEWG5wanRFSEVvMF83UDRlODhPSWxieUQ0eDhQNmJHcTF6SW00a2xWWkpVa1BzOWV6dEwwbkhKdi15ZW1tZjJjbDNZVXBqRURS?oc=5",
+"angle": "Firmware recall: embedded review, OTA",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "openclassactions.com",
 "firstSeen": "2026-12-18"
 },
 {
@@ -27500,6 +27552,24 @@
 "firstSeen": "2026-12-17"
 },
 {
+"id": "news:cdc-director-announces-some-laid-off-employees-are-returning",
+"company": "",
+"seg": "partners",
+"icp": "PRT",
+"signal": "layoffs",
+"date": "2026-12-17",
+"detail": "CDC director announces some laid-off employees are returning to agency",
+"url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMThDTzlYREVlUXZqRDYzRzVnZlE2WEp1SkNLeHRsTmZraUlKRVg4TkpVYW1WSVpETU1WcDF6NzNCcEZwc1pCMDNpcE42V0pWMWhnNjI2SVNMZ1RtYWRhckNHSFR0NmVmYnhtRktQRlpiMnpaa08zLVJJNmU2dmd3VUtKd09VcWxVMXNRT2ZiN0sweVY0UTFqVFRiVGtSRU9yazRibzR4UTUydEgyd0dMbmtEVHExclpFVU9tbUpONXJpTHR6MlJ0dUJOajRGZVNTbVFIbmFtUTA2eGpTNDJES1J4Rms4cDEyOXA5TEtBaG12WHN6TV9tWWd1RVc?oc=5",
+"angle": "Agency layoffs: replacing people on current projects",
+"score": 54,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Bozeman Daily Chronicle",
+"firstSeen": "2026-12-18"
+},
+{
 "id": "news:stocks-to-watch-today-december-17-2026-modi-s-navnirman-rpp-",
 "company": "",
 "seg": "healthtech",
@@ -28073,6 +28143,24 @@
 "auto": true,
 "news": true,
 "domain": "Beinsure",
+"firstSeen": "2026-12-18"
+},
+{
+"id": "news:thor-industries-signs-carthago-acquisition-letter-of-intent",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "ma",
+"date": "2026-12-17",
+"detail": "THOR Industries signs Carthago acquisition letter of intent",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3cydDlxNTllYXhmbjVFbUpVSzQzX3BCc0FJVE1qcnk5dWwwa3JhR0xvZXBxZlJia0pjQW1vUXJTeUhUdnFhSk5sdDdxY3JrSDl2SUN6S1NXa0lTNi1vRXAtRWJubWNNdWxWSUk2b1pyWmVLTk9CNzF0d3IzNmwySkVQVmtDUVFxclU3Nlh3UVFjNks0?oc=5",
+"angle": "M&A: product and firmware integration",
+"score": 54,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "grafa.com",
 "firstSeen": "2026-12-18"
 },
 {
