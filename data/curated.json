@@ -1,6 +1,598 @@
 {
- "updated": "2026-12-17 06:54 Madrid",
+ "updated": "2026-12-18 06:59 Madrid",
  "items": [
+  {
+   "id": "cur:byline-bancorp",
+   "company": "Byline Bancorp (Byline Bank)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "1,027 (1,018 full-time, 9 part-time) as of Dec 31, 2025 (stockanalysis.com, from company filings)",
+   "signal": "ma",
+   "date": "2026-12-17",
+   "detail": "Byline Bancorp (about $9.9 billion in assets, Chicago) signed a definitive agreement to acquire F.N.B.C. of La Grange, parent of FNBC Bank & Trust (about $575.3 million in assets, three branches, about $1.8 billion in assets under administration), in an all-stock deal valued at about $66.5 million, expected to close in Q2 2027; it is Byline's second pending deal after Illinois State Bancorp (announced October 2026), for a combined franchise of about $11.1 billion in assets and 51 branches.",
+   "angle": "Two pending acquisitions closing into 2027, one with a wealth and trust business ($1.8bn assets under administration), mean several back-to-back customer, deposit, loan and trust-data conversions. CHI's Core & Integration Modernisation Assessment could help Byline plan these conversions and the integrations around them before the 2027 closings, and add delivery capacity for the migration work.",
+   "score": 80,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001702750/000119312526501547/by-ex99_1.htm",
+   "source": "research",
+   "site": "https://www.bylinebank.com",
+   "hq": "Chicago, United States",
+   "about": "Chicago-based bank holding company for Byline Bank, a commercial bank with about 44 branches in the Chicago and Milwaukee areas.",
+   "people": [
+    {
+     "name": "Roberto R. Herencia",
+     "title": "Executive Chairman and CEO, Byline Bancorp",
+     "url": "https://stockhouse.com/news/press-releases/2026/12/17/byline-bancorp-inc-and-f-n-b-c-of-la-grange-inc-announce-definitive-merger",
+     "why": "Quoted on the deal in the merger announcement; sponsor of acquisition strategy"
+    },
+    {
+     "name": "Alberto J. Paracchini",
+     "title": "President, Byline Bancorp",
+     "url": "https://stockhouse.com/news/press-releases/2026/12/17/byline-bancorp-inc-and-f-n-b-c-of-la-grange-inc-announce-definitive-merger",
+     "why": "Quoted on the deal; likely oversees operational integration"
+    }
+   ]
+  },
+  {
+   "id": "cur:cambridge-counties-bank",
+   "company": "Cambridge & Counties Bank",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "",
+   "signal": "ma",
+   "date": "2026-12-15",
+   "detail": "Cambridge & Counties Bank agreed to acquire specialist SME lender Redwood Bank (founded 2017; £484m customer lending and £540m deposits at end-2025), subject to regulatory approval. This is its first acquisition since it was established in 2012, and it creates a specialist UK bank with about £2.5bn in assets, £1.9bn in lending and more than £2.1bn in deposits.",
+   "angle": "The CEO has said integration will follow completion with a 'carefully managed approach', so the lending, deposit and data platforms of two specialist banks will need to be brought together. A Core & Integration Modernisation Assessment, or a Lending & Credit Workflow Review across the combined SME lending book, gives the integration team an independent baseline before completion.",
+   "score": 72,
+   "url": "https://www.financialreporter.co.uk/cambridge-and-counties-bank-to-acquire-redwood-bank.html",
+   "source": "research",
+   "site": "https://www.ccbank.co.uk",
+   "hq": "United Kingdom",
+   "founded": "2012",
+   "about": "UK specialist bank lending to SMEs and property investors, funded by savings deposits.",
+   "people": [
+    {
+     "name": "Donald Kerr",
+     "title": "Chief Executive Officer, Cambridge & Counties Bank",
+     "url": "https://theintermediary.co.uk/2026/12/cambridge-counties-bank-to-acquire-redwood-bank/",
+     "why": "Leads the acquisition and has committed publicly to a managed post-completion integration"
+    },
+    {
+     "name": "Patrick Newberry",
+     "title": "Chairman, Cambridge & Counties Bank",
+     "url": "https://theintermediary.co.uk/2026/12/cambridge-counties-bank-to-acquire-redwood-bank/",
+     "why": "Board sponsor of the bank's first M&A deal"
+    },
+    {
+     "name": "Gary Wilkinson",
+     "title": "Chief Executive Officer, Redwood Bank",
+     "url": "https://theintermediary.co.uk/2026/12/cambridge-counties-bank-to-acquire-redwood-bank/",
+     "why": "Target-side CEO, relevant to integration planning"
+    }
+   ]
+  },
+  {
+   "id": "cur:advanced-cooling-technologies",
+   "company": "Advanced Cooling Technologies (ACT)",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "United States",
+   "size": "mid",
+   "employees": "ACT headcount not disclosed; acquired Creare group has a combined staff of 300 (PR Newswire release, 2026-12-16)",
+   "signal": "ma",
+   "date": "2026-12-16",
+   "detail": "Blackstone-backed ACT acquired Creare, LLC (Hanover, NH; with Edare and Brayton Energy) and ThermAvant Technologies (Columbia, MO), adding cryocoolers, space-grade electronics and oscillating heat pipe cooling; terms undisclosed.",
+   "angle": "Two acquisitions on one day add space-grade electronics and new product lines, and Blackstone says it will fund more manufacturing capacity. Bringing three engineering organisations together is a natural moment to add embedded firmware and electronics capacity without new hires. CHI's embedded practice can provide 1-2 embedded specialists or run a short review of control electronics and firmware across the combined portfolio.",
+   "score": 63,
+   "url": "https://www.prnewswire.com/news-releases/act-acquires-creare-and-thermavant-302968850.html",
+   "source": "research",
+   "hq": "Lancaster, United States",
+   "about": "Thermal management manufacturer (heat pipes and cooling systems) for defense, space, energy and electronics; a Blackstone Energy Transition Partners portfolio company.",
+   "people": [
+    {
+     "name": "Jon Zuo",
+     "title": "CEO and Co-Founder, ACT",
+     "url": "https://www.prnewswire.com/news-releases/act-acquires-creare-and-thermavant-302968850.html",
+     "why": "Leads the acquiring company and the integration"
+    },
+    {
+     "name": "Jay Rozzi",
+     "title": "Partner and Principal Engineer, Creare",
+     "url": "https://www.prnewswire.com/news-releases/act-acquires-creare-and-thermavant-302968850.html",
+     "why": "Engineering lead at the acquired electronics/cryocooler business"
+    },
+    {
+     "name": "Joe Boswell",
+     "title": "CEO, ThermAvant",
+     "url": "https://www.prnewswire.com/news-releases/act-acquires-creare-and-thermavant-302968850.html",
+     "why": "Leads the acquired electronics-cooling business"
+    }
+   ]
+  },
+  {
+   "id": "cur:sje",
+   "company": "SJE, Inc.",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "United States",
+   "size": "mid",
+   "employees": "not disclosed (PR Newswire release, 2026-11-30, says the company is privately held with locations in the U.S., Mexico and Asia)",
+   "signal": "ma",
+   "date": "2026-11-30",
+   "detail": "SJE acquired Piedmont Automation and affiliate Industrial Control Panels, Inc. (Winston-Salem, NC), a systems integrator and UL-certified control panel maker; they join SJE's Engineered Control Solutions Division.",
+   "angle": "SJE is folding a PLC, SCADA and control-panel integrator into its Engineered Control Solutions Division to serve water, wastewater and industrial customers on the East Coast. Bringing the controls together is a good time to align controller firmware and remote-monitoring software across its brands. CHI can add 1-2 embedded specialists or run a short embedded review of its connected control products.",
+   "score": 60,
+   "url": "https://finance.yahoo.com/technology/articles/sje-acquires-piedmont-automation-industrial-002200553.html",
+   "source": "research",
+   "hq": "Detroit Lakes, United States",
+   "founded": "1975",
+   "about": "Maker of control products (pump and alarm controls, control panels) for residential, commercial, municipal, water/wastewater and industrial markets, with more than 13 brands.",
+   "people": [
+    {
+     "name": "Bjorn Haldorsen",
+     "title": "CEO, SJE",
+     "url": "https://finance.yahoo.com/technology/articles/sje-acquires-piedmont-automation-industrial-002200553.html",
+     "why": "CEO and sponsor of the acquisition"
+    },
+    {
+     "name": "Andy Wilson",
+     "title": "President, Engineered Control Solutions Division, SJE",
+     "url": "https://finance.yahoo.com/technology/articles/sje-acquires-piedmont-automation-industrial-002200553.html",
+     "why": "Owns the division absorbing the acquired integrator"
+    }
+   ]
+  },
+  {
+   "id": "cur:interlink-electronics",
+   "company": "Interlink Electronics",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "United States",
+   "size": "mid",
+   "employees": "93 full-time (Form 10-K, as of 2025-12-31); target EMP not disclosed",
+   "signal": "ma",
+   "date": "2026-12-03",
+   "detail": "Interlink Electronics (Nasdaq: LINK) agreed to acquire Electro-Mechanical Products, Inc. (Denver metro, CO) for up to $20 million: $5M cash, $5M stock and up to $10M earnout; EMP expects more than $46M revenue in fiscal 2026; closing expected by end of 2026.",
+   "angle": "The sensor and HMI maker is adding a precision electro-mechanical assembly business that serves semiconductor, medical, defense and aerospace customers, and it is aiming to offer integrated solutions. Combining sensors with assemblies tends to bring more embedded electronics and firmware work. CHI can provide 1-2 embedded specialists or run a short embedded review of its sensor and HMI product lines.",
+   "score": 56,
+   "url": "https://www.globenewswire.com/news-release/2026/12/03/3414780/0/en/interlink-electronics-signs-definitive-agreement-to-acquire-electro-mechanical-products-inc.html",
+   "source": "research",
+   "hq": "Fremont, United States",
+   "founded": "1985",
+   "about": "Maker of force-sensing, HMI and environmental sensor technologies, with sites in California, Shenzhen, Irvine (Scotland) and Rotherham (England).",
+   "people": [
+    {
+     "name": "Steven N. Bronson",
+     "title": "Chief Executive Officer, Interlink Electronics",
+     "url": "https://www.globenewswire.com/news-release/2026/12/03/3414780/0/en/interlink-electronics-signs-definitive-agreement-to-acquire-electro-mechanical-products-inc.html",
+     "why": "CEO driving the acquisition and integration"
+    },
+    {
+     "name": "David Morris",
+     "title": "Chief Executive Officer, EMP",
+     "url": "https://www.globenewswire.com/news-release/2026/12/03/3414780/0/en/interlink-electronics-signs-definitive-agreement-to-acquire-electro-mechanical-products-inc.html",
+     "why": "Stays in a senior role after the deal"
+    }
+   ]
+  },
+  {
+   "id": "cur:open-gi",
+   "company": "Open GI",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "practice": "modern",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "",
+   "signal": "leadership",
+   "date": "2026-12-17",
+   "detail": "Open GI, a technology provider to the UK general insurance market (brokers, MGAs, insurers), appointed Sam Webster as Chief Operating Officer in a newly created role combining operational, transformation and customer-facing functions; he joins in December 2026 from Deloitte.",
+   "angle": "A brand-new COO role spanning operations and transformation at an insurance software platform usually comes with a fresh review of delivery capacity and roadmap. CHI can offer architecture/integration modernisation support or a dedicated engineering team to help the new COO move transformation work forward without growing permanent headcount.",
+   "score": 76,
+   "url": "https://www.reinsurancene.ws/open-gi-appoints-sam-webster-as-coo/",
+   "source": "research",
+   "hq": "United Kingdom",
+   "about": "Technology provider (software platforms) to the UK general insurance market, serving brokers, MGAs and insurers.",
+   "people": [
+    {
+     "name": "Sam Webster",
+     "title": "Chief Operating Officer",
+     "url": "https://www.reinsurancene.ws/open-gi-appoints-sam-webster-as-coo/",
+     "why": "Newly appointed COO (new role covering operations, transformation and customer functions); ex-Deloitte, Direct Line, Towergate, Inigo."
+    },
+    {
+     "name": "James Barnard",
+     "title": "Group Chief Executive Officer",
+     "url": "https://www.insurancetimes.co.uk/news/open-gi-appoints-new-chief-operating-officer/1460428.article",
+     "why": "Group CEO who made the appointment; sponsor of transformation agenda."
+    }
+   ]
+  },
+  {
+   "id": "cur:beacon-financial",
+   "company": "Beacon Financial Corporation (Beacon Bank & Trust)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "enterprise",
+   "employees": "not verified ($21.9 billion in assets, 145+ branches per company release)",
+   "signal": "leadership",
+   "date": "2026-11-19",
+   "detail": "Beacon Financial Corporation (NYSE: BBT), Boston-based holding company of $21.9bn-asset Beacon Bank & Trust, named Sumant Pustake Chief Operating Officer effective immediately; he was previously the bank's Chief Digital & Data Officer.",
+   "angle": "A COO promoted from the Chief Digital & Data Officer seat at a recently combined $21.9bn regional bank is a natural moment to look at operations, data and integration priorities. CHI's Core & Integration Modernisation Assessment or Compliance & Data Readiness Sprint gives the new COO a fixed-scope, independent view to plan from.",
+   "score": 78,
+   "url": "https://www.globenewswire.com/news-release/2026/11/19/3407115/0/en/beacon-financial-corporation-announces-leadership-appointments.html",
+   "source": "research",
+   "hq": "Boston, United States",
+   "about": "Bank holding company for Beacon Bank & Trust, with more than 145 branches across New England and New York, plus equipment finance, SBA lending and private wealth units.",
+   "people": [
+    {
+     "name": "Sumant Pustake",
+     "title": "Chief Operating Officer",
+     "url": "https://www.globenewswire.com/news-release/2026/11/19/3407115/0/en/beacon-financial-corporation-announces-leadership-appointments.html",
+     "why": "Newly appointed COO, previously Chief Digital & Data Officer; reports to the CEO."
+    },
+    {
+     "name": "Sean Gray",
+     "title": "Chief Executive Officer",
+     "url": "https://www.globenewswire.com/news-release/2026/11/19/3407115/0/en/beacon-financial-corporation-announces-leadership-appointments.html",
+     "why": "CEO to whom the new COO reports."
+    }
+   ]
+  },
+  {
+   "id": "cur:rpm-freight-systems",
+   "company": "RPM Freight Systems (RPM)",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "285 (Built In company profile)",
+   "signal": "leadership",
+   "date": "2026-12-11",
+   "detail": "RPM, the asset-light finished-vehicle logistics company backed by Trive Capital and Bluejay Capital, named Mario Paluzzi Chief Operating Officer (previously Chief Product and Strategy Officer) to run operations serving customers, carriers and drivers, working with CTO Binu Panicker.",
+   "angle": "A new COO who came from the product side and is pairing with the CTO on operations is a natural moment to talk about how RPM's custom-engineered logistics platform supports carriers, drivers and customers. CHI can offer architecture and integration work (modern practice) or a dedicated engineering team to add capacity alongside RPM's in-house product and tech group.",
+   "score": 78,
+   "url": "https://www.prnewswire.com/news-releases/rpm-names-mario-paluzzi-chief-operating-officer-302963974.html",
+   "source": "research",
+   "site": "https://www.rpmmoves.com",
+   "hq": "Birmingham, Michigan, United States",
+   "founded": "2012",
+   "about": "Asset-light logistics provider for finished vehicles and specialty freight in North America and Europe, built on custom-engineered technology.",
+   "people": [
+    {
+     "name": "Mario Paluzzi",
+     "title": "Chief Operating Officer",
+     "url": "https://www.prnewswire.com/news-releases/rpm-names-mario-paluzzi-chief-operating-officer-302963974.html",
+     "why": "Newly appointed COO (Dec 11, 2026), formerly Chief Product and Strategy Officer"
+    },
+    {
+     "name": "Binu Panicker",
+     "title": "Chief Technology Officer",
+     "url": "https://www.rpmmoves.com/leadership-team",
+     "why": "Owns technology and was named in the release as Paluzzi's key partner"
+    },
+    {
+     "name": "John Perkovich",
+     "title": "President of RPM North America",
+     "url": "https://www.rpmmoves.com/leadership-team",
+     "why": "Senior executive quoted on the appointment"
+    }
+   ]
+  },
+  {
+   "id": "cur:novocure",
+   "company": "Novocure",
+   "seg": "healthtech",
+   "icp": "HLT-1",
+   "practice": "product",
+   "country": "Switzerland",
+   "size": "mid",
+   "employees": "",
+   "signal": "leadership",
+   "date": "2026-12-15",
+   "detail": "Novocure (Nasdaq: NVCR, maker of Tumor Treating Fields devices) said COO Mukund Paravasthu will become Chief Technology Officer leading all product innovation, and General Counsel Barak Ben-Arye will become COO over global supply chain and manufacturing, both effective February 1, 2027.",
+   "angle": "A new CTO who takes over all product-innovation functions from February 2027 will be setting priorities for the device and software roadmap. The timing suits CHI's FDA Cyber & Software Gap Review (2 weeks, fixed price) as an independent baseline for the incoming CTO, with product engineering capacity available afterwards if useful.",
+   "score": 82,
+   "url": "https://www.biospace.com/press-releases/novocure-announces-company-leadership-transition-december-15-2026",
+   "source": "research",
+   "site": "https://www.novocure.com",
+   "hq": "Baar, Switzerland (U.S. HQ: Portsmouth, New Hampshire)",
+   "about": "Oncology medical device company that develops Tumor Treating Fields therapy (Optune), with R&D in Haifa, Israel.",
+   "people": [
+    {
+     "name": "Mukund Paravasthu",
+     "title": "Chief Technology Officer (effective Feb 1, 2027; currently COO)",
+     "url": "https://www.biospace.com/press-releases/novocure-announces-company-leadership-transition-december-15-2026",
+     "why": "Incoming CTO who will lead all product innovation functions"
+    },
+    {
+     "name": "Barak Ben-Arye",
+     "title": "Chief Operating Officer and General Counsel (effective Feb 1, 2027)",
+     "url": "https://www.biospace.com/press-releases/novocure-announces-company-leadership-transition-december-15-2026",
+     "why": "Incoming COO over global supply chain and manufacturing"
+    },
+    {
+     "name": "Frank Leonard",
+     "title": "Chief Executive Officer",
+     "url": "https://www.biospace.com/press-releases/novocure-announces-company-leadership-transition-december-15-2026",
+     "why": "CEO who announced the leadership changes"
+    }
+   ]
+  },
+  {
+   "id": "cur:ovative-group",
+   "company": "Ovative Group",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": "257 (Built In company profile)",
+   "signal": "leadership",
+   "date": "2026-12-15",
+   "detail": "Ovative Group, a Minneapolis media, measurement and creative firm, named Sathish Gaddipati (ex-CTO of Cardlytics, Syntellis, Passport Labs and Victory Live) as its first Chief Technology Officer to lead its EMRge marketing intelligence platform and expand agentic AI capabilities.",
+   "angle": "A first-ever CTO tasked with scaling a proprietary platform (EMRge) and adding agentic capabilities usually has to build an engineering roadmap faster than a 257-person services firm can hire; CHI can offer a dedicated data/AI engineering team or white-label delivery capacity working under Ovative's own brand and technical leadership.",
+   "score": 80,
+   "url": "https://www.mediapost.com/publications/article/420070/ovative-group-names-gaddipati-cto-ups-agentic-cap.html",
+   "source": "research",
+   "site": "https://ovative.com",
+   "hq": "Minneapolis, United States",
+   "founded": "2009",
+   "about": "Digital-first media, measurement and creative firm (paid/owned media, omni-channel measurement, strategy consulting) serving brands such as Best Buy, Polaris and American Eagle Outfitters.",
+   "people": [
+    {
+     "name": "Sathish Gaddipati",
+     "title": "Chief Technology Officer",
+     "url": "https://www.mediapost.com/publications/article/420070/ovative-group-names-gaddipati-cto-ups-agentic-cap.html",
+     "why": "Newly appointed first CTO; owns EMRge platform and agentic AI roadmap"
+    },
+    {
+     "name": "Dale Nitschke",
+     "title": "CEO",
+     "url": "https://finance.yahoo.com/technology/ai/articles/ovative-group-names-gaddipati-cto-160000111.html",
+     "why": "CEO who announced the hire to advance EMRge and agentic capabilities"
+    }
+   ]
+  },
+  {
+   "id": "cur:naitiv",
+   "company": "Naitiv",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "enterprise",
+   "country": "United States",
+   "size": "mid",
+   "employees": "not disclosed; press release cites a 'large employee footprint' across the US, Canada, Honduras and the UK (GlobeNewswire, 2026-12-17)",
+   "signal": "ma",
+   "date": "2026-12-17",
+   "detail": "Denver-based AI-native ServiceNow consultancy Naitiv acquired ServiceNow partner MavenNext and secured new investment from private equity firm M|C Partners to fund the deal, expand its services team and build AI-native delivery assets; it targets ServiceNow Elite partner status in 2027.",
+   "angle": "Fresh PE capital earmarked for expanding the services team, plus integration of an acquired partner and a recent UK expansion, means delivery capacity has to grow quickly; CHI can supply a dedicated or white-label engineering team (integrations, custom apps, AI/agent development around ServiceNow) that scales with Naitiv's pipeline.",
+   "score": 74,
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423469/0/en/servicenow-consultancy-naitiv-acquires-mavennext-secures-new-funding.html",
+   "source": "research",
+   "site": "https://www.naitiv.com",
+   "hq": "Denver, United States",
+   "founded": "2026",
+   "about": "AI-native ServiceNow consultancy formed in April 2026 by combining ServiceNow partners Cloudworks and Inspira Systems.",
+   "people": [
+    {
+     "name": "Jon Reynolds",
+     "title": "CEO",
+     "url": "https://www.globenewswire.com/news-release/2026/12/17/3423469/0/en/servicenow-consultancy-naitiv-acquires-mavennext-secures-new-funding.html",
+     "why": "CEO driving the acquisition and services-team expansion"
+    },
+    {
+     "name": "Arnold De La Fuente",
+     "title": "Managing Partner, Alliances and Marketing (MavenNext founder)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/17/3423469/0/en/servicenow-consultancy-naitiv-acquires-mavennext-secures-new-funding.html",
+     "why": "Leads alliances; natural owner of delivery-partner relationships"
+    }
+   ]
+  },
+  {
+   "id": "cur:arobs",
+   "company": "AROBS Transilvania Software",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "product",
+   "country": "Romania",
+   "size": "mid",
+   "employees": "more than 1,100 specialists (ZEISS press release, 2026-12-16); 1,226 as of 30 June 2026 (StockAnalysis)",
+   "signal": "ma",
+   "date": "2026-12-16",
+   "detail": "AROBS signed an agreement to acquire 100% of Carl Zeiss Digital Innovation GmbH (Dresden, 250+ employees in Germany and Hungary, incl. P8 Software Technologies Kft.) from Carl Zeiss AG for about EUR 8.8m in cash; closing expected in early 2027.",
+   "angle": "Carving a 250-person German engineering unit out of ZEISS and integrating it into a new DACH platform for MedTech, semiconductors, pharma and industrial clients is a period when specialist demand can outrun the combined bench; CHI could act as an overflow or white-label delivery partner (embedded, data/AI, product engineering) for AROBS's DACH accounts.",
+   "score": 70,
+   "url": "https://www.zeiss.com/corporate/en/about-zeiss/present/newsroom/press-releases/2026/arobs-acquires-zeiss-digital-innovation.html",
+   "source": "research",
+   "site": "https://arobs.com",
+   "hq": "Cluj-Napoca, Romania",
+   "founded": "1998",
+   "about": "Bucharest Stock Exchange-listed software services and solutions group with operations in Romania and abroad.",
+   "people": [
+    {
+     "name": "Voicu Oprean",
+     "title": "Founder and CEO",
+     "url": "https://www.zeiss.com/corporate/en/about-zeiss/present/newsroom/press-releases/2026/arobs-acquires-zeiss-digital-innovation.html",
+     "why": "CEO leading the acquisition and DACH expansion"
+    },
+    {
+     "name": "Alfred Mönch",
+     "title": "Managing Director, ZEISS Digital Innovation (to co-lead the new entity)",
+     "url": "https://www.zeiss.com/corporate/en/about-zeiss/present/newsroom/press-releases/2026/arobs-acquires-zeiss-digital-innovation.html",
+     "why": "Will co-run the acquired German unit through integration"
+    }
+   ]
+  },
+  {
+   "id": "cur:proximity-capital",
+   "company": "Proximity Capital",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "product",
+   "country": "Italy",
+   "size": "startup",
+   "employees": "not disclosed",
+   "signal": "funding",
+   "date": "2026-12-15",
+   "detail": "Milan-based Proximity Capital reached a EUR 40 million first close of a fund targeting EUR 60 million, managed by Gradiente SGR with CDP Venture Capital as anchor investor, to back pre-seed and seed B2B software startups in Italy and Europe.",
+   "angle": "A newly closed pre-seed/seed B2B software fund will be writing first cheques to teams that often need to ship an MVP or scale a product before they can hire; CHI can be offered to the fund as a portfolio engineering partner (dedicated teams for portfolio companies).",
+   "score": 50,
+   "url": "https://www.eu-startups.com/2026/12/italys-proximity-capital-secures-e40-million-to-back-b2b-software-startups-built-to-withstand-ai-disruption/",
+   "source": "research",
+   "hq": "Milan, Italy",
+   "about": "Early-stage venture fund (early Satispay investor) investing in pre-seed and seed B2B software companies.",
+   "people": [
+    {
+     "name": "Antonio Assereto",
+     "title": "Founder",
+     "url": "https://techfundingnews.com/proximity-capital-40m-first-close-b2b-software-fund",
+     "why": "Founder who runs the fund; decides on portfolio support partners"
+    },
+    {
+     "name": "Michele Cermele",
+     "title": "Co-lead of the fund (title not stated)",
+     "url": "https://www.eu-startups.com/2026/12/italys-proximity-capital-secures-e40-million-to-back-b2b-software-startups-built-to-withstand-ai-disruption/",
+     "why": "Runs the fund with Assereto"
+    }
+   ]
+  },
+  {
+   "id": "cur:relatient",
+   "company": "Relatient",
+   "seg": "healthtech",
+   "icp": "HLT-3",
+   "practice": "product",
+   "country": "United States",
+   "size": "mid",
+   "employees": "about 281 (Revelio Labs, June 2026)",
+   "signal": "leadership",
+   "date": "2026-12-09",
+   "detail": "Atlanta-based patient access and scheduling software company Relatient named Ian McDaniel Chief Operating Officer and Mark Privitera Chief Product Officer (Business Wire, Dec 9, 2026); the company says it is trusted by over 50,000 providers and manages about 170 million appointments annually.",
+   "angle": "A new CPO and COO taking over product and operations at the same time typically set the next product roadmap and delivery model; CHI can offer added product engineering capacity for scheduling and AI patient-access features, plus a 2-week workflow/data-platform review to support the new leaders' first planning cycle.",
+   "score": 84,
+   "url": "https://finance.yahoo.com/healthcare/articles/relatient-names-ian-mcdaniel-chief-141500436.html",
+   "source": "research",
+   "site": "https://www.relatient.com",
+   "hq": "Atlanta, United States",
+   "founded": "2014",
+   "about": "Healthcare technology company providing patient scheduling and patient access software for provider organisations.",
+   "people": [
+    {
+     "name": "Mark Privitera",
+     "title": "Chief Product Officer",
+     "url": "https://finance.yahoo.com/healthcare/articles/relatient-names-ian-mcdaniel-chief-141500436.html",
+     "why": "Newly appointed product leader (ex-Cerner, QGenda, RLDatix); owns roadmap and build decisions."
+    },
+    {
+     "name": "Ian McDaniel",
+     "title": "Chief Operating Officer",
+     "url": "https://finance.yahoo.com/healthcare/articles/relatient-names-ian-mcdaniel-chief-141500436.html",
+     "why": "Newly appointed COO (ex-BioIntelliSense, Biofourmis, Lumeris); owns operations and delivery."
+    },
+    {
+     "name": "Jeff Gartland",
+     "title": "CEO",
+     "url": "https://finance.yahoo.com/healthcare/articles/relatient-names-ian-mcdaniel-chief-141500436.html",
+     "why": "CEO who made both appointments."
+    }
+   ]
+  },
+  {
+   "id": "cur:dale-underwriting-partners",
+   "company": "Dale Underwriting Partners",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "practice": "modern",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "about 140 (CVC press release, 3 Dec 2026)",
+   "signal": "ma",
+   "date": "2026-12-03",
+   "detail": "Nationwide signed a definitive agreement to acquire Dale Partners Group (Dale Underwriting Partners, Lloyd's Syndicate 1729, about $1bn GWP per Reinsurance News) from CVC and management; Dale will become a new segment within Nationwide's P&C division, with closing expected in 2027 subject to regulatory approval.",
+   "angle": "Joining a US carrier's P&C division usually means connecting a Lloyd's platform to new group reporting, data and technology standards; Nationwide says it will provide technology resources to support Dale's platform. CHI can support the integration and data work with architecture/integration engineers as Dale prepares for completion in 2027.",
+   "score": 70,
+   "url": "https://www.cvc.com/media/news/2026/nationwide-to-acquire-dale-underwriting-partners-from-cvc-and-management-shareholders-in-strategic-lloyd-s-transaction/",
+   "source": "research",
+   "hq": "London, United Kingdom",
+   "about": "Specialist Lloyd's underwriter operating Syndicate 1729 and Dale Dual MGU.",
+   "people": [
+    {
+     "name": "Duncan Dale",
+     "title": "CEO, Dale Underwriting Partners",
+     "url": "https://www.cvc.com/media/news/2026/nationwide-to-acquire-dale-underwriting-partners-from-cvc-and-management-shareholders-in-strategic-lloyd-s-transaction/",
+     "why": "CEO who will continue to lead Dale as a Nationwide segment through the integration."
+    }
+   ]
+  },
+  {
+   "id": "cur:deret-group",
+   "company": "Deret Group (Deret Logistique / Deret Transporteur)",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "practice": "enterprise",
+   "country": "France",
+   "size": "mid",
+   "employees": "2,400 (GEODIS press release, 9 Dec 2026)",
+   "signal": "ma",
+   "date": "2026-12-09",
+   "detail": "GEODIS completed the acquisition of Deret Logistique and Deret Transporteur with subsidiaries Sogipac, Logtex and Deret Services Numériques (13 transport branches, 28 logistics sites, 2,400 employees); the operations join GEODIS's Contract Logistics business line.",
+   "angle": "Moving 28 logistics sites and Deret's digital subsidiary into GEODIS's Contract Logistics line typically brings WMS/TMS alignment, system integration and data migration work; CHI can provide integration and process-automation engineers to the combined team during the transition.",
+   "score": 66,
+   "url": "https://www.webwire.com/ViewPressRel.asp?aId=365333",
+   "source": "research",
+   "site": "https://www.geodis.com",
+   "hq": "Orléans area, France",
+   "founded": "1947",
+   "about": "French transport and contract logistics group (luxury, cosmetics, textile, pharma logistics), now part of GEODIS.",
+   "people": [
+    {
+     "name": "Marie-Christine Lombard",
+     "title": "Chairwoman of the Management Board, GEODIS",
+     "url": "https://www.webwire.com/ViewPressRel.asp?aId=365333",
+     "why": "Buyer-side executive who announced the deal and integration into Contract Logistics."
+    }
+   ]
+  },
+  {
+   "id": "cur:sportsmans-warehouse",
+   "company": "Sportsman's Warehouse",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "about 4,800 outfitters (1,800 full-time, 3,000 part-time) as of Jan 31, 2026 (FY2025 10-K)",
+   "signal": "ma",
+   "date": "2026-12-14",
+   "detail": "Great American Outdoors Group (Bass Pro Shops parent) agreed to acquire Sportsman's Warehouse for $3.05 per share in cash via tender offer and merger; Sportsman's will become a division of Great American Outdoors Group, with closing expected in early 2027. Sportsman's runs 147 stores in 32 states and e-commerce is over 20% of sales.",
+   "angle": "Becoming a division of Bass Pro's parent usually brings decisions on how storefronts, omnichannel services (BOPIS, ship-from-store) and commerce systems fit together; CHI can support commerce integration and architecture work as the teams plan post-close steps.",
+   "score": 66,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001132105/000119312526496229/d181705dex991.htm",
+   "source": "research",
+   "site": "https://www.sportsmans.com",
+   "hq": "West Jordan, United States",
+   "about": "US outdoor sporting goods retailer with 147 stores in 32 states and an e-commerce business.",
+   "people": [
+    {
+     "name": "Paul Stone",
+     "title": "CEO",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001132105/000119312526496229/d181705dex991.htm",
+     "why": "CEO leading the company into the combination."
+    }
+   ]
+  },
   {
    "id": "cur:investar-holding-corporation",
    "company": "Investar Holding Corporation (Investar Bank)",
