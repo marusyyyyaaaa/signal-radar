@@ -1,113 +1,113 @@
 {
-"updated": "2026-12-20 20:13 UTC",
+"updated": "2026-12-20 23:41 UTC",
 "sources": {
 "FDIC (US banks)": {
 "found": 191,
 "new": 1,
 "ok": true,
-"checked": "2026-12-20 20:04 UTC"
+"checked": "2026-12-20 23:34 UTC"
 },
 "Banks in financial centres (Wikidata)": {
 "found": 0,
 "new": 0,
 "ok": true,
-"checked": "2026-12-20 20:04 UTC"
+"checked": "2026-12-20 23:34 UTC"
 },
 "Company news from the base": {
 "found": 2,
 "new": 2,
 "ok": true,
-"checked": "2026-12-20 20:05 UTC"
+"checked": "2026-12-20 23:35 UTC"
 },
 "CPSC electronics recalls": {
 "found": 15,
 "new": 6,
 "ok": true,
-"checked": "2026-12-20 20:05 UTC"
+"checked": "2026-12-20 23:35 UTC"
 },
 "openFDA recalls": {
 "found": 167,
 "new": 0,
 "ok": true,
-"checked": "2026-12-20 20:05 UTC"
+"checked": "2026-12-20 23:35 UTC"
 },
 "openFDA PMA (software)": {
 "found": 58,
 "new": 32,
 "ok": true,
-"checked": "2026-12-20 20:05 UTC"
+"checked": "2026-12-20 23:35 UTC"
 },
 "NVD (CVE)": {
 "found": 2,
 "new": 2,
 "ok": true,
-"checked": "2026-12-20 20:05 UTC"
+"checked": "2026-12-20 23:35 UTC"
 },
 "USAspending (US contracts)": {
 "found": 14,
 "new": 13,
 "ok": true,
-"checked": "2026-12-20 20:06 UTC"
+"checked": "2026-12-20 23:35 UTC"
 },
 "openFDA 510(k)": {
 "found": 235,
 "new": 181,
 "ok": true,
-"checked": "2026-12-20 20:06 UTC"
+"checked": "2026-12-20 23:35 UTC"
 },
 "CISA ICS": {
 "found": 60,
 "new": 1,
 "ok": true,
-"checked": "2026-12-20 20:06 UTC"
+"checked": "2026-12-20 23:35 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 300,
 "new": 225,
 "ok": true,
-"checked": "2026-12-20 20:06 UTC"
+"checked": "2026-12-20 23:35 UTC"
 },
 "NIH SBIR": {
 "found": 500,
-"new": 206,
+"new": 204,
 "ok": true,
-"checked": "2026-12-20 20:06 UTC"
+"checked": "2026-12-20 23:35 UTC"
 },
 "SEC Form D": {
 "found": 100,
 "new": 34,
 "ok": true,
-"checked": "2026-12-20 20:10 UTC"
+"checked": "2026-12-20 23:38 UTC"
 },
 "TED awards": {
 "found": 587,
 "new": 213,
 "ok": true,
-"checked": "2026-12-20 20:10 UTC"
+"checked": "2026-12-20 23:38 UTC"
 },
 "Google News": {
-"found": 139,
-"new": 35,
+"found": 140,
+"new": 4,
 "ok": true,
-"checked": "2026-12-20 20:10 UTC"
+"checked": "2026-12-20 23:39 UTC"
 },
 "Clutch partners": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-20 20:10 UTC"
+"checked": "2026-12-20 23:39 UTC"
 },
 "Company job openings": {
 "found": 7,
-"new": 1,
+"new": 0,
 "ok": true,
-"checked": "2026-12-20 20:13 UTC"
+"checked": "2026-12-20 23:41 UTC"
 },
 "SEC filings: leaders, incidents, IT control weaknesses": {
 "found": 13,
 "new": 0,
 "ok": true,
-"checked": "2026-12-20 20:13 UTC"
+"checked": "2026-12-20 23:41 UTC"
 }
 },
 "errors": [
@@ -20879,6 +20879,42 @@
 "auto": true,
 "news": true,
 "domain": "GeneOnline",
+"firstSeen": "2026-12-20"
+},
+{
+"id": "news:5-tech-brands-owned-by-hp-you-probably-haven-t-heard-of",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "ma",
+"date": "2026-12-20",
+"detail": "5 Tech Brands Owned By HP You Probably Haven't Heard Of",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5NEE4ZmZqdE10MjZhWUU0THdRNDdCSnV2UVpfZ1lCZkE2dWxXY1RYRF82N1RtZWpaR2hkZncwWjd0QUlVcF94S0FnU3h6Y1BsQ1BESnZWeEgxSVhPYVQ5TzFIOA?oc=5",
+"angle": "M&A: product and firmware integration",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "BGR",
+"firstSeen": "2026-12-20"
+},
+{
+"id": "news:volvo-and-man-failed-volkswagen-succeeded-the-story-of-scani",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "ma",
+"date": "2026-12-20",
+"detail": "Volvo and MAN failed, Volkswagen succeeded – the story of Scania’s acquisition",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWHVxOUVJbWFwSEJ0MHFHd1Z5S0FqY0Y4Ym9Rdmd1a2NJZGlUc3NPelZNd1pONG5QU29UcVFQVWVvNWRQaVJpSlcxajdaZU95QldhU1dlWlV0TGtnU2FXMENhU210LVBFc05XWFE0cVg4RnppX005QjNqTVh5WHZoRFFHTTE4ZjM2TmZDRDBERjAtZzAzbjYwWWptM05RNzB1dWNxYWo4SzY0YlBMdzNqWTBNeFk?oc=5",
+"angle": "M&A: product and firmware integration",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Magyarbusz [Info]",
 "firstSeen": "2026-12-20"
 },
 {
@@ -61766,6 +61802,24 @@
 "auto": true,
 "news": true,
 "domain": "CryptoRank",
+"firstSeen": "2026-12-20"
+},
+{
+"id": "news:volkswagen-class-action-lawsuit-claims-mib3-system-failures-",
+"company": "",
+"seg": "industrial",
+"icp": "IND-1",
+"signal": "fda_recall",
+"date": "2026-12-15",
+"detail": "Volkswagen class action lawsuit claims MIB3 system failures create driving safety risks",
+"url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdG9nQ1gzUXhPNE85UG96TmVFWTF6Tjh4el9WSmY3LV9OcWtfT1l6Wkhwc3hGQm5ic3kxcUFwVGJxOFMtaUs0R0xFVkFMNC0zOFliSk1teUE5bndrUlJqczNXQ1R4S2h0VHBlN3hIR0xiT3pzWU9fbWwxVVptd2swOWE3VTRpMWxhTkxiRHozSHBMa0kxWVA0Z0FwZU84akstb3AtRUx6enBDVTRlU1J1U2FZam9BclRIRmZTUXZidmdfbzlRc0llTGloSmtiSjhINkhoQXBhcjFIX1I4RVp6a0RBOA?oc=5",
+"angle": "Firmware recall: embedded review, OTA",
+"score": 49,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Top Class Actions",
 "firstSeen": "2026-12-20"
 },
 {
