@@ -1,6 +1,346 @@
 {
- "updated": "2026-12-18 06:59 Madrid",
+ "updated": "2026-12-21 07:03 Madrid",
  "items": [
+  {
+   "id": "cur:arenit-industrie",
+   "company": "ARENIT Industrie SE",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Germany",
+   "size": "mid",
+   "employees": "not stated in source (group of fourteen operating companies, per ARENIT release on MFN/Cision)",
+   "signal": "ma",
+   "date": "2026-12-02",
+   "detail": "ARENIT completed its acquisition of Digitaltest Group (Stutensee, Germany; automated test systems for electronic circuit boards with proprietary software; about EUR 8 million 2025 revenue), to be consolidated in its Devices and Industrial Solutions segment.",
+   "angle": "A just-closed acquisition of a maker of software-driven electronics test systems, being folded into ARENIT's Devices and Industrial Solutions segment, is a natural moment to offer embedded specialists or a 2-3 week Embedded & Cyber Resilience Act review of the acquired product line's software and firmware as part of integration.",
+   "score": 60,
+   "url": "https://mfn.se/all/a/arenit-industrie/arenit-industrie-se-arenit-completes-acquisition-of-digitaltest-group-in-germany-5df0d101",
+   "source": "research",
+   "founded": "2016",
+   "about": "German industrial group that acquires and develops small and medium-sized industrial businesses in the DACH region; fourteen operating companies (twelve in Germany, two in Switzerland).",
+   "people": [
+    {
+     "name": "Dr. Stefan Niemeier",
+     "title": "Co-CEO",
+     "url": "https://mfn.se/all/a/arenit-industrie/arenit-industrie-se-arenit-completes-acquisition-of-digitaltest-group-in-germany-5df0d101",
+     "why": "Named contact on the acquisition release; owns integration of the acquired business"
+    },
+    {
+     "name": "Dr. Nils Schlag",
+     "title": "Co-CEO",
+     "url": "https://mfn.se/all/a/arenit-industrie/arenit-industrie-se-arenit-completes-acquisition-of-digitaltest-group-in-germany-5df0d101",
+     "why": "Named contact on the acquisition release"
+    }
+   ]
+  },
+  {
+   "id": "cur:bogota-financial-corp",
+   "company": "Bogota Financial Corp. (Bogota Savings Bank)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "not stated in source",
+   "signal": "ma",
+   "date": "2026-12-04",
+   "detail": "Bogota Financial Corp. (Nasdaq: BSBK) and GSL Savings Bank received all regulatory approvals to merge GSL into Bogota Savings Bank. The merger is targeted to close on or about January 1, 2027, adding GSL's Guttenberg and Fairview, NJ locations to Bogota's eight offices.",
+   "angle": "The merger closes on or about 1 January 2027, so customer, account and data migration from GSL comes right after. A Core & Integration Modernisation Assessment or a Compliance & Data Readiness Sprint fits the post-close integration window.",
+   "score": 55,
+   "url": "https://www.globenewswire.com/news-release/2026/12/04/3415548/0/en/bogota-savings-bank-and-gsl-savings-bank-announce-receipt-of-regulatory-approvals-and-targeted-closing-date-of-pending-merger.html",
+   "source": "research",
+   "hq": "Teaneck, NJ, United States",
+   "about": "New Jersey savings bank holding company (mid-tier, majority-owned by Bogota Financial, MHC) with eight offices.",
+   "people": [
+    {
+     "name": "Kevin Pace",
+     "title": "President and CEO, Bogota Financial Corp.",
+     "url": "https://www.globenewswire.com/news-release/2026/12/04/3415548/0/en/bogota-savings-bank-and-gsl-savings-bank-announce-receipt-of-regulatory-approvals-and-targeted-closing-date-of-pending-merger.html",
+     "why": "Leads the acquiring bank through integration."
+    },
+    {
+     "name": "Frank Giancola",
+     "title": "President and CEO, GSL Savings Bank",
+     "url": "https://www.globenewswire.com/news-release/2026/12/04/3415548/0/en/bogota-savings-bank-and-gsl-savings-bank-announce-receipt-of-regulatory-approvals-and-targeted-closing-date-of-pending-merger.html",
+     "why": "CEO of the target bank."
+    }
+   ]
+  },
+  {
+   "id": "cur:aztec-group",
+   "company": "Aztec Group",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "data_ai",
+   "country": "Jersey (Channel Islands)",
+   "size": "mid",
+   "employees": "not stated in source",
+   "signal": "leadership",
+   "date": "2026-12-09",
+   "detail": "Fund administrator Aztec Group appointed Rob Carter, formerly global head of professional services at Amundi Technology and a former KPMG partner, as Chief Transformation Officer on its executive committee, effective 1 January 2027. He will lead the group's transformation agenda across process, technology, data, AI and ways of working.",
+   "angle": "A new executive-committee transformation leader, starting 1 January 2027 with a remit across process, technology, data and AI for the next operating model, has a natural need early on for an outside baseline of the platform landscape. A 3-week Wealth Platform Health Check fits, with data_ai or modernisation delivery as follow-on.",
+   "score": 80,
+   "url": "https://www.assetservicingtimes.com/assetservicesnews/industryarticle.php?article_id=18640",
+   "source": "research",
+   "site": "https://aztec.group",
+   "about": "Fund and corporate administration group with operations in Guernsey, Ireland, Jersey, Luxembourg, the UK and the US.",
+   "people": [
+    {
+     "name": "Rob Carter",
+     "title": "Chief Transformation Officer (from 1 January 2027)",
+     "url": "https://www.assetservicingtimes.com/assetservicesnews/industryarticle.php?article_id=18640",
+     "why": "New transformation leader owning technology, data and AI change."
+    },
+    {
+     "name": "Benjamin Lucas",
+     "title": "CEO, Aztec Group",
+     "url": "https://www.assetservicingtimes.com/assetservicesnews/industryarticle.php?article_id=18640",
+     "why": "Sponsor of the transformation agenda; quoted on the hire."
+    }
+   ]
+  },
+  {
+   "id": "cur:neuronetics",
+   "company": "Neuronetics, Inc.",
+   "seg": "healthtech",
+   "icp": "HLT-1",
+   "practice": "embedded",
+   "country": "United States",
+   "size": "mid",
+   "employees": "658 employees as of December 31, 2025 (StockAnalysis, from company filings)",
+   "signal": "regulation",
+   "date": "2026-12-16",
+   "detail": "FDA cleared the NeuroStar Advanced Therapy System for accelerated TMS (aTMS) protocols in adults with major depressive disorder, allowing multiple sessions per day.",
+   "angle": "A new FDA clearance changes how the NeuroStar platform is used: multiple sessions per day, supported by Contact Sensing, NeuroSITE coil positioning and the TrakStar patient management system. That is a natural moment to offer the FDA Cyber & Software Gap Review (2 weeks, fixed price) covering device software, TrakStar data flows and connected components ahead of wider aTMS rollout.",
+   "score": 60,
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422580/0/en/neurostar-receives-fda-clearance-for-accelerated-tms-protocols-improving-access-to-depression-treatment-for-adult-patients-with-major-depressive-disorder.html",
+   "source": "research",
+   "site": "https://neuronetics.com",
+   "hq": "Malvern, Pennsylvania, United States",
+   "about": "Maker of the NeuroStar Advanced Therapy System for transcranial magnetic stimulation (TMS) treatment of depression (NASDAQ: STIM).",
+   "people": [
+    {
+     "name": "Dan Reuvers",
+     "title": "President and CEO",
+     "url": "https://www.globenewswire.com/news-release/2026/12/16/3422580/0/en/neurostar-receives-fda-clearance-for-accelerated-tms-protocols-improving-access-to-depression-treatment-for-adult-patients-with-major-depressive-disorder.html",
+     "why": "Quoted on the aTMS clearance; owns commercial rollout"
+    }
+   ]
+  },
+  {
+   "id": "cur:idbs",
+   "company": "IDBS (a Danaher company)",
+   "seg": "healthtech",
+   "icp": "HLT-3",
+   "practice": "data_ai",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "201-500 (ZoomInfo)",
+   "signal": "ai_launch",
+   "date": "2026-12-16",
+   "detail": "IDBS launched IDBS Polar Co-Scientist, an AI co-scientist built into the IDBS Polar platform that answers plain-language questions grounded in an organization's scientific data, with links to source records.",
+   "angle": "A newly launched AI layer on the Polar scientific data platform will need integrations, data pipelines and customer rollout work. Natural timing for a 2-week workflow or data-platform review, or added engineering capacity for LLM/RAG features and Polar integrations (data_ai, product).",
+   "score": 58,
+   "url": "https://www.prnewswire.com/news-releases/idbs-launches-polar-co-scientist-with-built-in-ai-to-help-scientists-unlock-the-value-of-connected-knowledge-302969315.html",
+   "source": "research",
+   "site": "https://www.idbs.com",
+   "hq": "Woking, United Kingdom",
+   "founded": "1989",
+   "about": "Scientific informatics company (part of Danaher) providing cloud software and services to biopharma from R&D through manufacturing; long-term partner to 75% of the top 20 biopharma companies.",
+   "people": [
+    {
+     "name": "Pietro Forgione",
+     "title": "General Manager, IDBS",
+     "url": "https://www.prnewswire.com/news-releases/idbs-launches-polar-co-scientist-with-built-in-ai-to-help-scientists-unlock-the-value-of-connected-knowledge-302969315.html",
+     "why": "Business head quoted on the Polar Co-Scientist launch"
+    }
+   ]
+  },
+  {
+   "id": "cur:genedata",
+   "company": "Genedata (a Danaher company)",
+   "seg": "healthtech",
+   "icp": "HLT-3",
+   "practice": "data_ai",
+   "country": "Switzerland",
+   "size": "mid",
+   "employees": "about 363 employees as of June 2026 (Revelio Labs)",
+   "signal": "partner",
+   "date": "2026-12-09",
+   "detail": "Genedata and HighRes expanded their partnership to offer a closed-loop 'Lab-in-the-Loop' approach linking automated lab execution with Genedata's scientific data management and AI; multiple joint biopharma projects are underway.",
+   "angle": "Connecting lab automation (HighRes) with Genedata's data management and AI decisioning is integration- and data-pipeline-heavy work across customer projects. Fits a 2-week workflow or data-platform review, plus integration and data engineering capacity (data_ai, modern).",
+   "score": 55,
+   "url": "https://finance.yahoo.com/healthcare/articles/genedata-highres-partner-accelerate-lab-130000895.html",
+   "source": "research",
+   "site": "https://www.genedata.com",
+   "hq": "Basel, Switzerland",
+   "founded": "1997",
+   "about": "Enterprise software that digitalizes and automates data-intensive biopharma R&D; joined Danaher in 2024.",
+   "people": [
+    {
+     "name": "Othmar Pfannes, Ph.D.",
+     "title": "President, Genedata",
+     "url": "https://finance.yahoo.com/healthcare/articles/genedata-highres-partner-accelerate-lab-130000895.html",
+     "why": "Quoted on the expanded HighRes partnership"
+    },
+    {
+     "name": "Ira Hoffman",
+     "title": "CEO, HighRes",
+     "url": "https://finance.yahoo.com/healthcare/articles/genedata-highres-partner-accelerate-lab-130000895.html",
+     "why": "Partner CEO; the integration spans both companies"
+    }
+   ]
+  },
+  {
+   "id": "cur:misumi-americas",
+   "company": "MISUMI Americas",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": "Not disclosed for MISUMI Americas; Fictiv, which it absorbed, had about 400 employees (FreightWaves, Apr 2025). Parent MISUMI Group is a large Japanese supplier.",
+   "signal": "leadership",
+   "date": "2026-12-14",
+   "detail": "MISUMI Americas named Bala Venkatrao (ex-Harness GM, ex-Atlassian SVP/GM) Chief Product Officer, leading product, digital and data strategy, including expanding its AI-powered sourcing platform.",
+   "angle": "New product/digital/data leader, plus a first President of Factory Automation, at a business formed in 2026 by combining MISUMI's North American operations with Fictiv. The release says he will expand the AI-powered sourcing platform, which fits CHI data/AI and product engineering capacity.",
+   "score": 72,
+   "url": "https://www.prnewswire.com/news-releases/misumi-americas-taps-industry-veterans-to-meet-rising-demand-for-automation-and-digital-manufacturing-302966387.html",
+   "source": "research",
+   "site": "https://us.misumi-ec.com",
+   "founded": "2026 (MISUMI Americas launched); Fictiv founded 2013",
+   "about": "Specification-driven sourcing partner for mechanical components and assemblies, formed from MISUMI's North American business and Fictiv.",
+   "people": [
+    {
+     "name": "Bala Venkatrao",
+     "title": "Chief Product Officer",
+     "url": "https://www.prnewswire.com/news-releases/misumi-americas-taps-industry-veterans-to-meet-rising-demand-for-automation-and-digital-manufacturing-302966387.html",
+     "why": "Newly appointed; owns product, digital and data strategy and the AI sourcing platform"
+    },
+    {
+     "name": "Dave Evans",
+     "title": "President & CEO, MISUMI Americas",
+     "url": "https://www.prnewswire.com/news-releases/misumi-americas-taps-industry-veterans-to-meet-rising-demand-for-automation-and-digital-manufacturing-302966387.html",
+     "why": "CEO; both new executives report to him"
+    },
+    {
+     "name": "Kris Van Dalen",
+     "title": "President of Factory Automation",
+     "url": "https://www.prnewswire.com/news-releases/misumi-americas-taps-industry-veterans-to-meet-rising-demand-for-automation-and-digital-manufacturing-302966387.html",
+     "why": "Newly appointed (ex-Fastenal VP Manufacturing); leads core business for machine builders"
+    }
+   ]
+  },
+  {
+   "id": "cur:hone-health",
+   "company": "Hone Health",
+   "seg": "healthtech",
+   "icp": "HLT-3",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": "201-500 employees (Remote Rocketship company profile)",
+   "signal": "leadership",
+   "date": "2026-12-08",
+   "detail": "Hone Health named Manish Malik (ex-Snapchat, Apple, Microsoft) Chief Technology Officer to lead its technology infrastructure, AI capabilities and digital health platform; co-founder Matt Buckleman moves from CTO to Chief Architect.",
+   "angle": "New CTO arrives three weeks after the $228M funding announced Nov. 18 and is tasked with the AI clinical platform (Longevity OS) and digital health platform. Two signals (new CTO + funding); fits CHI data/AI and product engineering capacity.",
+   "score": 78,
+   "url": "https://www.prnewswire.com/news-releases/manish-malik-joins-hone-health-as-chief-technology-officer-302959440.html",
+   "source": "research",
+   "site": "https://honehealth.com",
+   "hq": "New York, United States",
+   "founded": "2018",
+   "about": "Physician-led longevity and telehealth platform offering biomarker testing, physician consultations and personalized treatment.",
+   "people": [
+    {
+     "name": "Manish Malik",
+     "title": "Chief Technology Officer",
+     "url": "https://www.prnewswire.com/news-releases/manish-malik-joins-hone-health-as-chief-technology-officer-302959440.html",
+     "why": "Newly appointed; leads technology infrastructure, AI and the digital health platform"
+    },
+    {
+     "name": "Saad Alam",
+     "title": "Founder and CEO",
+     "url": "https://www.prnewswire.com/news-releases/manish-malik-joins-hone-health-as-chief-technology-officer-302959440.html",
+     "why": "CEO, quoted on growth in demand"
+    },
+    {
+     "name": "Matt Buckleman",
+     "title": "Co-founder; moving from CTO to Chief Architect",
+     "url": "https://www.prnewswire.com/news-releases/manish-malik-joins-hone-health-as-chief-technology-officer-302959440.html",
+     "why": "Owns architecture; involved in the CTO hire"
+    }
+   ]
+  },
+  {
+   "id": "cur:debenhams-group",
+   "company": "Debenhams Group",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "practice": "data_ai",
+   "country": "United Kingdom",
+   "size": "enterprise",
+   "employees": "Not found in sources opened (not verified)",
+   "signal": "ai_launch",
+   "date": "2026-12-15",
+   "detail": "Signed a multi-year collaboration with Google Cloud and is rolling out a Virtual Stylist (photo-based try-on), an AI Shopping Assistant (search by style, size and budget) and The Product Lab, a design platform built on Gemini; Google search technology is also used on the Debenhams website.",
+   "angle": "The group is launching several generative-AI customer and design tools at once across its brands (Debenhams, PrettyLittleThing, boohoo, MAN, Karen Millen). Integrating these into product data, search and the marketplace (marketplace was 38.9% of GMV per Retail Gazette) creates data engineering and LLM integration work where CHI's data_ai team can add capacity.",
+   "score": 62,
+   "url": "https://cxtoday.com/in-brief/debenhams-group-taps-google-cloud-for-ai-shopping-assistance",
+   "source": "research",
+   "site": "https://www.debenhams.com",
+   "about": "UK online retailer and marketplace group (formerly boohoo group) owning Debenhams, PrettyLittleThing, boohoo, boohooMAN and Karen Millen.",
+   "people": [
+    {
+     "name": "Daniel Finley",
+     "title": "Group CEO, Debenhams Group",
+     "url": "https://cxtoday.com/in-brief/debenhams-group-taps-google-cloud-for-ai-shopping-assistance",
+     "why": "Leads the AI and marketplace strategy named in the announcement"
+    }
+   ]
+  },
+  {
+   "id": "cur:prima-assicurazioni",
+   "company": "Prima Assicurazioni (Prima)",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "practice": "data_ai",
+   "country": "Italy",
+   "size": "mid",
+   "employees": "1,593 (Built In company listing; description says 'over 1,000 people')",
+   "signal": "ai_launch",
+   "date": "2026-12-04",
+   "detail": "Prima deployed ElevenLabs voice and WhatsApp AI agents: an inbound voice agent and a WhatsApp car-insurance quote agent in Spain, and a voice agent replacing its phone menu in Italy; it reports halving repeat calls on some critical requests and is building agents for three of its busiest request types in Italy (tens of thousands of calls a month).",
+   "angle": "Prima is scaling AI agents across customer service and sales in Italy and Spain, with more use cases being built. Connecting these agents to policy, quote and claims data (each motor quote needs about 40 mandatory data points) is integration and agentic-AI work that fits CHI's data_ai practice as extra engineering capacity.",
+   "score": 62,
+   "url": "https://elevenlabs.io/blog/prima",
+   "source": "research",
+   "site": "https://www.helloprima.com",
+   "hq": "Milan, Italy",
+   "founded": "2015",
+   "about": "Digital motor and home insurer with more than 5 million active customers in Italy, Spain and the UK.",
+   "people": [
+    {
+     "name": "Niccolò Robba",
+     "title": "Chief Product Officer, Prima",
+     "url": "https://elevenlabs.io/blog/prima",
+     "why": "Product owner of the AI agent rollout"
+    },
+    {
+     "name": "Riccardo Queri",
+     "title": "Director of Product, Prima",
+     "url": "https://elevenlabs.io/blog/prima",
+     "why": "Quoted on the voice and WhatsApp agent build"
+    },
+    {
+     "name": "George Ottathycal",
+     "title": "CEO (amministratore delegato), Prima",
+     "url": "https://www.milanofinanza.it/news/prima-sale-a-5-milioni-di-clienti-2698187",
+     "why": "Company leader"
+    }
+   ]
+  },
   {
    "id": "cur:byline-bancorp",
    "company": "Byline Bancorp (Byline Bank)",
