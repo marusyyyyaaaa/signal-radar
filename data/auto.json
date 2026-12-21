@@ -1,116 +1,117 @@
 {
-"updated": "2026-12-21 05:49 UTC",
+"updated": "2026-12-21 06:13 UTC",
 "sources": {
 "FDIC (US banks)": {
 "found": 191,
 "new": 1,
 "ok": true,
-"checked": "2026-12-21 05:39 UTC"
+"checked": "2026-12-21 06:03 UTC"
 },
 "Banks in financial centres (Wikidata)": {
 "found": 0,
 "new": 0,
 "ok": true,
-"checked": "2026-12-21 05:39 UTC"
+"checked": "2026-12-21 06:03 UTC"
 },
 "Company news from the base": {
 "found": 10,
-"new": 10,
+"new": 3,
 "ok": true,
-"checked": "2026-12-21 05:40 UTC"
+"checked": "2026-12-21 06:03 UTC"
 },
 "CPSC electronics recalls": {
 "found": 15,
 "new": 6,
 "ok": true,
-"checked": "2026-12-21 05:40 UTC"
+"checked": "2026-12-21 06:03 UTC"
 },
 "openFDA recalls": {
 "found": 161,
 "new": 0,
 "ok": true,
-"checked": "2026-12-21 05:40 UTC"
+"checked": "2026-12-21 06:03 UTC"
 },
 "openFDA PMA (software)": {
 "found": 58,
 "new": 32,
 "ok": true,
-"checked": "2026-12-21 05:40 UTC"
+"checked": "2026-12-21 06:03 UTC"
 },
 "NVD (CVE)": {
 "found": 2,
 "new": 2,
 "ok": true,
-"checked": "2026-12-21 05:41 UTC"
+"checked": "2026-12-21 06:04 UTC"
 },
 "USAspending (US contracts)": {
-"found": 15,
+"found": 14,
 "new": 14,
-"ok": true,
-"checked": "2026-12-21 05:41 UTC"
+"ok": false,
+"checked": "2026-12-21 06:05 UTC"
 },
 "openFDA 510(k)": {
 "found": 235,
 "new": 181,
 "ok": true,
-"checked": "2026-12-21 05:41 UTC"
+"checked": "2026-12-21 06:05 UTC"
 },
 "CISA ICS": {
 "found": 60,
 "new": 1,
 "ok": true,
-"checked": "2026-12-21 05:41 UTC"
+"checked": "2026-12-21 06:05 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 297,
 "new": 224,
 "ok": true,
-"checked": "2026-12-21 05:41 UTC"
+"checked": "2026-12-21 06:05 UTC"
 },
 "NIH SBIR": {
 "found": 500,
-"new": 205,
+"new": 204,
 "ok": true,
-"checked": "2026-12-21 05:41 UTC"
+"checked": "2026-12-21 06:05 UTC"
 },
 "SEC Form D": {
 "found": 100,
 "new": 34,
 "ok": true,
-"checked": "2026-12-21 05:44 UTC"
+"checked": "2026-12-21 06:09 UTC"
 },
 "TED awards": {
 "found": 589,
-"new": 276,
+"new": 224,
 "ok": true,
-"checked": "2026-12-21 05:44 UTC"
+"checked": "2026-12-21 06:09 UTC"
 },
 "Google News": {
-"found": 184,
-"new": 39,
+"found": 182,
+"new": 2,
 "ok": true,
-"checked": "2026-12-21 05:45 UTC"
+"checked": "2026-12-21 06:10 UTC"
 },
 "Clutch partners": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-21 05:45 UTC"
+"checked": "2026-12-21 06:10 UTC"
 },
 "Company job openings": {
-"found": 2,
+"found": 6,
 "new": 0,
 "ok": true,
-"checked": "2026-12-21 05:48 UTC"
+"checked": "2026-12-21 06:13 UTC"
 },
 "SEC filings: leaders, incidents, IT control weaknesses": {
 "found": 12,
 "new": 0,
 "ok": true,
-"checked": "2026-12-21 05:49 UTC"
+"checked": "2026-12-21 06:13 UTC"
 }
 },
 "errors": [
+"usaspending 541511: The read operation timed out",
 "Clutch partners: CLUTCH_PASS secret not set, partner monitoring skipped"
 ],
 "items": [
@@ -1240,7 +1241,7 @@
 "seg": "partners",
 "icp": "PRT",
 "signal": "hiring",
-"date": "2026-12-20",
+"date": "2026-12-21",
 "detail": "22 open roles (engineering: 13, data/AI: 1, .NET/Java/migration: 1) on Ashby. E.g.: Security GRC Engineer; Global Application Security Engineer; Global Product Security Engineer",
 "url": "https://jobs.ashbyhq.com/cloudbees",
 "angle": "The partner is hiring actively: offer outstaffing or a white-label team",
@@ -1352,7 +1353,7 @@
 "seg": "healthtech",
 "icp": "HLT-3",
 "signal": "hiring",
-"date": "2026-12-20",
+"date": "2026-12-21",
 "detail": "24 open roles (engineering: 9, data/AI: 3) on Ashby. E.g.: Antibody Engineering; Software Engineer, Scientific Products; Design Engineer",
 "url": "https://jobs.ashbyhq.com/chaidiscovery",
 "angle": "Hiring data/AI: offer a team for the data platform and pipelines",
@@ -1448,7 +1449,7 @@
 "seg": "insurance",
 "icp": "INS-1",
 "signal": "hiring",
-"date": "2026-12-20",
+"date": "2026-12-21",
 "detail": "100 open roles (engineering: 7, data/AI: 5) on SmartRecruiters. E.g.: EA - Functional Architect; EA - Functional Architect; Regional Head of Data Strategy, CER & NER Region",
 "url": "https://jobs.smartrecruiters.com/coface",
 "angle": "The partner is hiring actively: offer outstaffing or a white-label team",
@@ -1608,7 +1609,7 @@
 "seg": "healthtech",
 "icp": "HLT-3",
 "signal": "hiring",
-"date": "2026-12-20",
+"date": "2026-12-21",
 "detail": "11 open roles (engineering: 5, data/AI: 2) on Ashby. E.g.: Research Engineer, Machine Learning; Software Engineer, Security; Software Engineer, Infrastructure & Platform",
 "url": "https://jobs.ashbyhq.com/boltz",
 "angle": "Hiring data/AI: offer a team for the data platform and pipelines",
@@ -1736,7 +1737,7 @@
 "seg": "healthtech",
 "icp": "HLT-1",
 "signal": "hiring",
-"date": "2026-12-20",
+"date": "2026-12-21",
 "detail": "36 open roles (engineering: 4, embedded/firmware: 1, data/AI: 3) on Greenhouse. E.g.: Senior Manager, Applied AI Engineering; Senior/Staff Data Scientist; Senior/Staff Embedded Engineer",
 "url": "https://boards.greenhouse.io/ceribell",
 "angle": "Hiring device engineers: offer 1–2 embedded/QA engineers or the FDA Cyber & Software Gap Review",
@@ -1955,22 +1956,6 @@
 "firstSeen": "2026-12-16"
 },
 {
-"id": "careers:biointellisense:6-open-roles-engineering-3-dat",
-"company": "BioIntelliSense",
-"seg": "healthtech",
-"icp": "HLT-1",
-"signal": "hiring",
-"date": "2026-12-20",
-"detail": "6 open roles (engineering: 3, data/AI: 1) on Lever. E.g.: Android Engineer; Full Stack Data Engineer; Manufacturing Engineer (Medical Device)",
-"url": "https://jobs.lever.co/biointellisense",
-"angle": "Hiring device engineers: offer 1–2 embedded/QA engineers or the FDA Cyber & Software Gap Review",
-"score": 73,
-"size": "",
-"source": "careers",
-"auto": true,
-"firstSeen": "2026-12-18"
-},
-{
 "id": "careers:orakl-oncology:8-open-roles-engineering-3-dat",
 "company": "Orakl Oncology",
 "seg": "healthtech",
@@ -1980,6 +1965,22 @@
 "detail": "8 open roles (engineering: 3, data/AI: 1) on Ashby. E.g.: Senior Data Engineer; Senior Program Manager, Platform & Operations ; Senior Platform Engineer",
 "url": "https://jobs.ashbyhq.com/orakloncology",
 "angle": "Hiring data/AI: offer a team for the data platform and pipelines",
+"score": 73,
+"size": "",
+"source": "careers",
+"auto": true,
+"firstSeen": "2026-12-18"
+},
+{
+"id": "careers:biointellisense:6-open-roles-engineering-3-dat",
+"company": "BioIntelliSense",
+"seg": "healthtech",
+"icp": "HLT-1",
+"signal": "hiring",
+"date": "2026-12-21",
+"detail": "6 open roles (engineering: 3, data/AI: 1) on Lever. E.g.: Android Engineer; Full Stack Data Engineer; Manufacturing Engineer (Medical Device)",
+"url": "https://jobs.lever.co/biointellisense",
+"angle": "Hiring device engineers: offer 1–2 embedded/QA engineers or the FDA Cyber & Software Gap Review",
 "score": 73,
 "size": "",
 "source": "careers",
@@ -45222,6 +45223,24 @@
 "firstSeen": "2026-12-21"
 },
 {
+"id": "news:phonepe-ipo-could-reset-paytm-valuation-as-revenues-converge",
+"company": "",
+"seg": "insurance",
+"icp": "INS-1",
+"signal": "leadership",
+"date": "2026-12-18",
+"detail": "PhonePe IPO Could Reset Paytm Valuation as Revenues Converge",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KVWFyQU5hU1Q3WDJKSXhNV3BzeEo4Sm00RGNjUTYwZG51a29XRU9xNnVKRGRFWHQ3cnlmT1MzY0FwdGdkT1Myd1B5SHAyUC1aaV9XVzRUU3hseXdPVFFncElQa0xIU1pF?oc=5",
+"angle": "New tech leader at an insurer: congratulate, then talk priorities (core modernisation, data, AI claims)",
+"score": 51,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Elets BFSI",
+"firstSeen": "2026-12-21"
+},
+{
 "id": "cpsc:hultafors-group-north-america-inc-of-mequon-wisconsin:cpsc-hultafors-group-north-ame",
 "company": "Hultafors Group North America, Inc., of Mequon, Wisconsin",
 "seg": "industrial",
@@ -60905,24 +60924,6 @@
 "firstSeen": "2026-12-17"
 },
 {
-"id": "news:another-challenger-for-sa-s-big-banks-as-pepkor-gets-banking",
-"company": "",
-"seg": "fintech",
-"icp": "FIN-1",
-"signal": "license",
-"date": "2026-12-15",
-"detail": "Another challenger for SA’s big banks as Pepkor gets banking licence",
-"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZS1hZWtucEhfSVBCamVVdGFGLTdFZmU2RGlReWltZUtLVF93dlFhZ0VyeUIxNy1Oa2N2Nm42czB4amhHd1hNcml3WEVhbnhCZDFIMkQtVjcyYlVTbUc3SnBKRl9lQWJzQzlLQUd2UEI1UDNmQ1hGelRTaEUtZEFUWUlMMVhIT29hNkVrM1J2alR1SUtlYlR2SWh4VXRETFlzX0ZVcm5ZLXd3OHhZbGpCazQ1MA?oc=5",
-"angle": "Fresh licence: build-out of platform, reporting and compliance under regulator scrutiny",
-"score": 49,
-"size": "",
-"source": "news",
-"auto": true,
-"news": true,
-"domain": "Perspectify",
-"firstSeen": "2026-12-17"
-},
-{
 "id": "news:flex-targets-7-margin-as-axiom-spin-off-reshapes-21-billion-",
 "company": "",
 "seg": "insurance",
@@ -72187,6 +72188,24 @@
 "firstSeen": "2026-12-20"
 },
 {
+"id": "news:another-challenger-for-sa-s-big-banks-as-pepkor-gets-banking",
+"company": "",
+"seg": "fintech",
+"icp": "FIN-1",
+"signal": "license",
+"date": "2026-12-15",
+"detail": "Another challenger for SA’s big banks as Pepkor gets banking licence",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZS1hZWtucEhfSVBCamVVdGFGLTdFZmU2RGlReWltZUtLVF93dlFhZ0VyeUIxNy1Oa2N2Nm42czB4amhHd1hNcml3WEVhbnhCZDFIMkQtVjcyYlVTbUc3SnBKRl9lQWJzQzlLQUd2UEI1UDNmQ1hGelRTaEUtZEFUWUlMMVhIT29hNkVrM1J2alR1SUtlYlR2SWh4VXRETFlzX0ZVcm5ZLXd3OHhZbGpCazQ1MA?oc=5",
+"angle": "Fresh licence: build-out of platform, reporting and compliance under regulator scrutiny",
+"score": 48,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Perspectify",
+"firstSeen": "2026-12-17"
+},
+{
 "id": "news:rent-the-runway-raises-25-million-reports-q3-beat-and-names-",
 "company": "",
 "seg": "retail",
@@ -81484,6 +81503,24 @@
 "news": true,
 "domain": "Yahoo Finance",
 "firstSeen": "2026-12-20"
+},
+{
+"id": "news:respiratory-start-up-arete-launches-respicorder-device",
+"company": "",
+"seg": "healthtech",
+"icp": "HLT-1",
+"signal": "grant",
+"date": "2026-12-14",
+"detail": "Respiratory start-up Arete launches Respicorder device",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNazA2UC02OG9RS3VBeGMyNDlsMnRTMGNyN3o1ek9BOUdsUVpNNEo0aHdxMTNpNF90b1Bmb3ZYdHY0SnZvLTF2M0VJS2FCd0Y0Rl9mdmFkLXJ6S190VUE3Y2w3YTExTlkxbXRjTTFOV0l1eUV6cmpaanZqUU5yYVhERC1NNE5ZVUxJZWJzTA?oc=5",
+"angle": "Grant for a device or digital-health project: software, embedded, data",
+"score": 47,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Med-Tech Insights",
+"firstSeen": "2026-12-21"
 },
 {
 "id": "news_co:farmers-bank-trust:farmers-bank-trust-names-monty",
