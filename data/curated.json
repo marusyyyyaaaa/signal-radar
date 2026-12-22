@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 07:03 Madrid",
+ "updated": "2026-12-22 07:06 Madrid",
  "items": [
   {
    "id": "cur:arenit-industrie",
@@ -8686,6 +8686,1011 @@
      "title": "President and CEO, Trimble (seller)",
      "url": "https://www.sec.gov/Archives/edgar/data/0000864749/000086474926000125/trimbletodivesttlpressrele.htm",
      "why": "Announced the sale; not a Transporeon contact."
+    }
+   ]
+  },
+  {
+   "id": "cur:wsfs-financial",
+   "company": "WSFS Financial Corporation (WSFS Bank)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United States",
+   "size": "enterprise",
+   "employees": "2,335",
+   "signal": "leadership",
+   "date": "2026-12-08",
+   "detail": "WSFS named EVP and CFO David Burg as EVP and Chief Operating Officer effective April 1, 2027, succeeding the retiring Arthur J. Bacci; the bank has $22.1 billion in total assets and 115 offices.",
+   "angle": "A new COO takes over operations at a $22.1bn regional bank in April 2027, which is a natural point to review operating workflows. Fits CHI's Core & Integration Modernisation Assessment or Lending & Credit Workflow Review.",
+   "score": 80,
+   "url": "https://finviz.com/news/431213/wsfs-announces-retirement-of-chief-operating-officer-arthur-bacci-appoints-david-burg-to-the-role",
+   "source": "research",
+   "site": "https://www.wsfsbank.com",
+   "linkedin": "",
+   "hq": "Wilmington, Delaware, United States",
+   "founded": "",
+   "about": "Regional bank and wealth manager operating in Delaware, Pennsylvania, New Jersey and Virginia.",
+   "people": [
+    {
+     "name": "David Burg",
+     "title": "EVP and Chief Operating Officer (effective April 1, 2027); currently EVP and CFO",
+     "url": "https://finviz.com/news/431213/wsfs-announces-retirement-of-chief-operating-officer-arthur-bacci-appoints-david-burg-to-the-role",
+     "why": "Newly appointed COO; joined WSFS in 2024 after about 17 years at Citigroup."
+    },
+    {
+     "name": "Rodger Levenson",
+     "title": "Chairman, President and CEO",
+     "url": "https://ffnews.com/news/wsfs-announces-retirement-of-chief-operating-officer-arthur-bacci-appoints-david-d7f4548a",
+     "why": "CEO who announced the appointment."
+    }
+   ]
+  },
+  {
+   "id": "cur:zone-co",
+   "company": "Zone & Co",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": 250,
+   "signal": "leadership",
+   "date": "2026-12-16",
+   "detail": "Zone & Co promoted Global Head of Product Billie Miric to Chief Product Officer, leading product and engineering as one organization; the ERP-native finance operations platform has about 4,500 customers.",
+   "angle": "A new CPO now runs both product and engineering while the company pushes AI in its NetSuite-native finance platform, so extra engineering capacity may be needed. Fits CHI product development and agentic AI teams (product / data_ai).",
+   "score": 75,
+   "url": "https://www.zoneandco.com/newsroom/zone-co-accelerates-its-ai-evolution-with-appointment-of-billie-miric-to-chief-product-officer",
+   "source": "research",
+   "site": "https://www.zoneandco.com",
+   "linkedin": "https://linkedin.com/company/zoneandco",
+   "hq": "Boston, United States",
+   "founded": "2013",
+   "about": "ERP-native, AI-powered financial operations platform (AP, billing, reconciliation, reporting, payroll) for NetSuite.",
+   "people": [
+    {
+     "name": "Billie Miric",
+     "title": "Chief Product Officer",
+     "url": "https://www.zoneandco.com/newsroom/zone-co-accelerates-its-ai-evolution-with-appointment-of-billie-miric-to-chief-product-officer",
+     "why": "Newly promoted CPO leading product and engineering; previously at Vertex and Enfusion."
+    },
+    {
+     "name": "Thomas Kim",
+     "title": "CEO",
+     "url": "https://www.zoneandco.com/newsroom/zone-co-accelerates-its-ai-evolution-with-appointment-of-billie-miric-to-chief-product-officer",
+     "why": "CEO quoted on the appointment."
+    }
+   ]
+  },
+  {
+   "id": "cur:second-front-systems",
+   "company": "Second Front Systems",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "cloud",
+   "country": "United States",
+   "size": "mid",
+   "employees": 140,
+   "signal": "leadership",
+   "date": "2026-12-16",
+   "detail": "Second Front named Paul Puckett, former first Director of the U.S. Army Enterprise Cloud Management Agency and CTO of Clarity Innovations, as Chief Product Officer leading product strategy, design and delivery.",
+   "angle": "A new CPO takes over product strategy and delivery at a public-benefit software company that brings commercial software into FedRAMP, DoW Impact Level and NATO environments. CHI could offer white-label engineering or DevSecOps capacity (cloud / product).",
+   "score": 72,
+   "url": "https://www.financialcontent.com/article/bizwire-2026-12-16-second-front-names-paul-puckett-chief-product-officer",
+   "source": "research",
+   "site": "https://www.secondfront.com",
+   "linkedin": "https://linkedin.com/company/secondfront",
+   "hq": "Wilmington, Delaware, United States",
+   "founded": "2014",
+   "about": "Public-benefit software company that helps commercial software reach the U.S. government and allies through accredited environments.",
+   "people": [
+    {
+     "name": "Paul Puckett",
+     "title": "Chief Product Officer",
+     "url": "https://www.financialcontent.com/article/bizwire-2026-12-16-second-front-names-paul-puckett-chief-product-officer",
+     "why": "Newly appointed CPO; former Army cloud agency director and DevSecOps pioneer at NGA."
+    },
+    {
+     "name": "TJ Rowe",
+     "title": "President and Chief Business Officer",
+     "url": "https://www.financialcontent.com/article/bizwire-2026-12-16-second-front-names-paul-puckett-chief-product-officer",
+     "why": "Executive quoted on the appointment."
+    }
+   ]
+  },
+  {
+   "id": "cur:foundation-source",
+   "company": "Foundation Source",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "cloud",
+   "country": "United States",
+   "size": "mid",
+   "employees": 226,
+   "signal": "leadership",
+   "date": "2026-12-17",
+   "detail": "Foundation Source named Jayant Sonsurkar, former CISO at Liquidity.io, as Chief Information Security Officer; the company administers over $55 billion in charitable assets for more than 5,600 private foundations.",
+   "angle": "A new CISO, reporting to CTO Manu Sood, joins a philanthropic software and services platform that administers $55bn+ in assets. A natural time for a security and platform review; fits CHI's Wealth Platform Health Check (cloud / modern).",
+   "score": 72,
+   "url": "https://www.prnewswire.com/news-releases/foundation-source-names-jayant-sonsurkar-chief-information-security-officer-302969915.html",
+   "source": "research",
+   "site": "https://foundationsource.com",
+   "linkedin": "https://linkedin.com/company/foundation-source",
+   "hq": "Fairfield, Connecticut, United States",
+   "founded": "2001",
+   "about": "Philanthropic software and services provider for private foundations, donor-advised funds and planned giving programs.",
+   "people": [
+    {
+     "name": "Jayant Sonsurkar",
+     "title": "Chief Information Security Officer",
+     "url": "https://www.prnewswire.com/news-releases/foundation-source-names-jayant-sonsurkar-chief-information-security-officer-302969915.html",
+     "why": "Newly appointed CISO with about 25 years in financial services, fintech and SaaS security."
+    },
+    {
+     "name": "Manu Sood",
+     "title": "Chief Technology Officer",
+     "url": "https://www.prnewswire.com/news-releases/foundation-source-names-jayant-sonsurkar-chief-information-security-officer-302969915.html",
+     "why": "CTO; the new CISO reports to him."
+    },
+    {
+     "name": "Joseph Mrak III",
+     "title": "CEO",
+     "url": "https://www.prnewswire.com/news-releases/foundation-source-names-jayant-sonsurkar-chief-information-security-officer-302969915.html",
+     "why": "CEO quoted on the appointment."
+    }
+   ]
+  },
+  {
+   "id": "cur:agilon-health",
+   "company": "agilon health",
+   "seg": "healthtech",
+   "icp": "HLT-3",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": 556,
+   "signal": "leadership",
+   "date": "2026-12-15",
+   "detail": "agilon health's board appointed Varun Anand as Chief Technology Officer on December 15, 2026; he had been interim CTO since July 2026 and earlier led clinical data products.",
+   "angle": "The interim CTO is now permanent, so the technology roadmap can be planned beyond the interim period. His background is in clinical data products, so CHI's data-platform review (2 weeks) fits (data_ai).",
+   "score": 68,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001831097/000162828026080664/agl-20261215.htm",
+   "source": "research",
+   "site": "https://www.agilonhealth.com",
+   "linkedin": "",
+   "hq": "Westerville, Ohio, United States",
+   "founded": "2016",
+   "about": "Healthcare services and technology company that supports physician groups in value-based care.",
+   "people": [
+    {
+     "name": "Varun Anand",
+     "title": "Chief Technology Officer",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001831097/000162828026080664/agl-20261215.htm",
+     "why": "Newly appointed permanent CTO (interim since July 2026); co-founder of mphrX."
+    }
+   ]
+  },
+  {
+   "id": "cur:branch",
+   "company": "Branch",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": 345,
+   "signal": "leadership",
+   "date": "2026-12-09",
+   "detail": "Branch, an embedded financial services provider for workforces, appointed former UnitedHealthcare Chief Data Scientist Josh Cutler as its first Chief AI Officer to lead company AI strategy.",
+   "angle": "A newly created Chief AI Officer role points to an AI strategy that is just starting. CHI's data engineering and agentic AI teams could support delivery (data_ai).",
+   "score": 66,
+   "url": "https://www.prnewswire.com/news-releases/branch-appoints-josh-cutler-as-its-first-chief-ai-officer-302961096.html",
+   "source": "research",
+   "site": "",
+   "linkedin": "",
+   "hq": "Minneapolis, United States",
+   "founded": "2015",
+   "about": "Embedded financial services for workforces: faster pay access, accounts and financial tools offered through employers and platforms.",
+   "people": [
+    {
+     "name": "Josh Cutler",
+     "title": "Chief AI Officer",
+     "url": "https://www.prnewswire.com/news-releases/branch-appoints-josh-cutler-as-its-first-chief-ai-officer-302961096.html",
+     "why": "First Chief AI Officer; former Chief Data Scientist at UnitedHealthcare and CTO of Yardstik."
+    }
+   ]
+  },
+  {
+   "id": "cur:otava",
+   "company": "OTAVA",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "cloud",
+   "country": "United States",
+   "size": "mid",
+   "employees": 120,
+   "signal": "leadership",
+   "date": "2026-12-08",
+   "detail": "OTAVA, a provider of secure, compliant multi-cloud solutions, appointed Zach Gates, founder of Bevel Work and co-founder of Cloud49, as Vice President of Engineering.",
+   "angle": "A new VP of Engineering at a multi-cloud and professional-services provider. Partner angle: CHI could supply white-label or dedicated cloud and DevOps engineers for OTAVA's service delivery (cloud).",
+   "score": 60,
+   "url": "https://www.prnewswire.com/news-releases/otava-appoints-zach-gates-as-vice-president-of-engineering-302960631.html",
+   "source": "research",
+   "site": "",
+   "linkedin": "",
+   "hq": "Indianapolis, United States",
+   "founded": "1994",
+   "about": "Provider of secure, compliant multi-cloud, colocation and professional services.",
+   "people": [
+    {
+     "name": "Zach Gates",
+     "title": "Vice President of Engineering",
+     "url": "https://www.prnewswire.com/news-releases/otava-appoints-zach-gates-as-vice-president-of-engineering-302960631.html",
+     "why": "Newly appointed VP of Engineering; built an SRE practice and led state-agency cloud migrations at Cloud49."
+    },
+    {
+     "name": "Donnie Gerault",
+     "title": "CEO",
+     "url": "https://www.prnewswire.com/news-releases/otava-appoints-zach-gates-as-vice-president-of-engineering-302960631.html",
+     "why": "CEO quoted on the appointment."
+    }
+   ]
+  },
+  {
+   "id": "cur:skipton-international",
+   "company": "Skipton International",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "Guernsey",
+   "size": "mid",
+   "employees": "100+",
+   "signal": "leadership",
+   "date": "2026-12-21",
+   "detail": "Guernsey-based offshore bank (part of the Skipton group) has appointed Robert Trench as chief information officer (already joined); Dominic Simpson joins as CFO and executive director in the new year. Total assets not stated in source.",
+   "angle": "A new CIO, who is to 'lead the continued development of Skipton International's technology strategy', usually reviews the stack in the first months. Good timing for a Core & Integration Modernisation Assessment across its savings, mortgage and expat buy-to-let lending systems.",
+   "score": 74,
+   "url": "https://www.fintechfutures.com/job-cuts-new-hires/skipton-international-hires-new-cio-and-cfo",
+   "source": "research",
+   "site": "",
+   "linkedin": "",
+   "hq": "St Peter Port, Guernsey",
+   "founded": "2009",
+   "about": "Offshore bank offering savings accounts and mortgages to Guernsey and Jersey residents and buy-to-let loans for expats and non-UK nationals.",
+   "people": [
+    {
+     "name": "Robert Trench",
+     "title": "Chief Information Officer",
+     "url": "https://www.fintechfutures.com/job-cuts-new-hires/skipton-international-hires-new-cio-and-cfo",
+     "why": "Newly appointed CIO; ex-PayPal (CIO APAC, CTO international), Standard Chartered, RBS"
+    },
+    {
+     "name": "Dominic Simpson",
+     "title": "Chief Financial Officer (incoming)",
+     "url": "https://www.fintechfutures.com/job-cuts-new-hires/skipton-international-hires-new-cio-and-cfo",
+     "why": "Incoming CFO and board member from RBS International; joins in 2027"
+    },
+    {
+     "name": "Susan Fouquier",
+     "title": "Chief Executive Officer",
+     "url": "https://www.jerseyfinance.com/news/skipton-international-strengthens-leadership-team-with-two-senior-appointments/",
+     "why": "CEO building out the leadership team during 2026"
+    }
+   ]
+  },
+  {
+   "id": "cur:opportunity-bancorp",
+   "company": "Opportunity Bancorp, Inc. (Opportunity Bank of Montana; formerly Eagle Bancorp Montana)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "",
+   "signal": "leadership",
+   "date": "2026-12-18",
+   "detail": "Helena, Montana bank holding company ($2.28 billion total assets at Sept 30, 2026; 30 banking offices) named President P. Darryl Rensmon, its former CIO and COO, as next CEO effective May 4, 2027, weeks after renaming itself from Eagle Bancorp Montana (Nov 23, 2026; ticker EBMT to OBMT).",
+   "angle": "A CEO with a CIO/COO background is taking over just after a corporate rebrand. That makes 2027 a natural planning window for a Core & Integration Modernisation Assessment or a Lending & Credit Workflow Review.",
+   "score": 74,
+   "url": "https://finviz.com/news/435361/opportunity-bancorp-announces-chief-executive-officer-laura-f-clark-retirement-and-planned-leadership-succession",
+   "source": "research",
+   "site": "https://opportunitybank.com",
+   "linkedin": "",
+   "hq": "Helena, United States",
+   "founded": "1922",
+   "about": "Montana community bank (Opportunity Bank of Montana) with 30 banking offices; holding company listed on Nasdaq as OBMT.",
+   "people": [
+    {
+     "name": "P. Darryl Rensmon",
+     "title": "President; CEO effective May 4, 2027",
+     "url": "https://finviz.com/news/435361/opportunity-bancorp-announces-chief-executive-officer-laura-f-clark-retirement-and-planned-leadership-succession",
+     "why": "Incoming CEO; joined in 2016 as VP/CIO, later SVP/COO"
+    },
+    {
+     "name": "Laura F. Clark",
+     "title": "Chief Executive Officer (retiring May 3, 2027)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1478454/000117184326008174/f8k_121826.htm",
+     "why": "Outgoing CEO; stays on the boards"
+    },
+    {
+     "name": "Miranda J. Spaulding",
+     "title": "Executive Vice President & CFO",
+     "url": "https://www.sec.gov/Archives/edgar/data/1478454/000117184326008174/f8k_121826.htm",
+     "why": "CFO and signatory of the 8-K"
+    }
+   ]
+  },
+  {
+   "id": "cur:uwharrie-capital-corp",
+   "company": "Uwharrie Capital Corp (Uwharrie Bank)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "cloud",
+   "country": "United States",
+   "size": "mid",
+   "employees": "",
+   "signal": "breach",
+   "date": "2026-12-18",
+   "detail": "The Qilin ransomware group listed Uwharrie on its leak site (Dec 16, 2026). The bank said this is the same incident it disclosed on its website the previous month. Total assets were $1.23 billion at Sept 30, 2026.",
+   "angle": "The bank has publicly disclosed a security incident, and the ransomware group now claims to hold its files. Security and data controls will be a priority, so a Compliance & Data Readiness Sprint fits. Keep the outreach factual and do not speculate about the incident.",
+   "score": 62,
+   "url": "https://www.americanbanker.com/news/ransomware-group-claims-files-from-north-carolina-bank",
+   "source": "research",
+   "site": "https://uwharrie.com",
+   "linkedin": "",
+   "hq": "Albemarle, United States",
+   "founded": "",
+   "about": "North Carolina community bank holding company offering personal and business banking, mortgages, loans and wealth management.",
+   "people": []
+  },
+  {
+   "id": "cur:texas-heritage-national-bank",
+   "company": "Texas Heritage National Bank",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "enterprise",
+   "country": "United States",
+   "size": "mid",
+   "employees": "",
+   "signal": "ma",
+   "date": "2026-12-18",
+   "detail": "Texas Heritage National Bank (Daingerfield, about $951 million in assets, 7 locations) agreed to acquire First Capital Bank (Quanah, about $111 million, 2 locations), creating a bank with over $1 billion in assets. Closing is expected in Q2 2027.",
+   "angle": "The acquisition will take the bank past $1 billion in assets and requires integrating a second bank in 2027. Natural timing for a Core & Integration Modernisation Assessment ahead of the conversion. The source does not describe conversion plans.",
+   "score": 55,
+   "url": "https://ffnews.com/news/texas-heritage-national-bank-and-first-capital-bank-announce-agreement-for-acqui-cdfae5f8",
+   "source": "research",
+   "site": "",
+   "linkedin": "",
+   "hq": "Daingerfield, United States",
+   "founded": "",
+   "about": "Texas community bank with seven locations.",
+   "people": [
+    {
+     "name": "Russell Alexander",
+     "title": "Chief Executive Officer",
+     "url": "https://ffnews.com/news/texas-heritage-national-bank-and-first-capital-bank-announce-agreement-for-acqui-cdfae5f8",
+     "why": "CEO leading the acquisition"
+    }
+   ]
+  },
+  {
+   "id": "cur:killik-co",
+   "company": "Killik & Co",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "modern",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "",
+   "signal": "leadership",
+   "date": "2026-12-18",
+   "detail": "London wealth manager appointed Chris Handley, ex-group technology director at Rathbones, as CTO. He will oversee tech operations, cyber security, data and software engineering, and simplify the technology estate.",
+   "angle": "The new CTO's stated remit is to simplify the technology estate, improve how change is delivered and shape the build-vs-buy approach using in-house engineering. That fits a Wealth Platform Health Check, or extra engineering capacity alongside the in-house team.",
+   "score": 84,
+   "url": "https://www.wealthbriefing.com/posts/tech",
+   "source": "research",
+   "site": "https://www.killik.com",
+   "linkedin": "",
+   "hq": "London, United Kingdom",
+   "founded": "1989",
+   "about": "Independent UK wealth management partnership offering investment advice, managed investing and wealth planning.",
+   "people": [
+    {
+     "name": "Chris Handley",
+     "title": "Chief Technology Officer",
+     "url": "https://www.wealthbriefing.com/posts/tech",
+     "why": "Newly appointed CTO; led the Investec W&I UK integration at Rathbones"
+    },
+    {
+     "name": "Sarah Threadgould",
+     "title": "Managing Partner",
+     "url": "https://www.wealthbriefing.com/posts/tech",
+     "why": "Managing partner quoted on the digital transformation agenda"
+    }
+   ]
+  },
+  {
+   "id": "cur:apella-wealth",
+   "company": "Apella Wealth",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "enterprise",
+   "country": "United States",
+   "size": "mid",
+   "employees": "",
+   "signal": "ma",
+   "date": "2026-12-18",
+   "detail": "Apella Wealth (over $12.6 billion AUM) acquired Alliger Financial, an Exton, Pennsylvania practice with about $254 million AUM. This is its 33rd acquisition overall and its 22nd since partnering with Wealth Partners Capital Group.",
+   "angle": "Rapid serial acquisitions (33 so far) mean repeated onboarding of practices onto Apella's platform and tech stack. A Wealth Platform Health Check on integration and onboarding workflows fits.",
+   "score": 58,
+   "url": "https://ffnews.com/news/apella-wealth-welcomes-the-addition-of-alliger-financial-843dd6bd",
+   "source": "research",
+   "site": "",
+   "linkedin": "",
+   "hq": "",
+   "founded": "",
+   "about": "US wealth management firm growing through acquisitions of advisory practices, backed by Wealth Partners Capital Group.",
+   "people": [
+    {
+     "name": "Bradford Alliger",
+     "title": "Partner and Senior Wealth Advisor",
+     "url": "https://ffnews.com/news/apella-wealth-welcomes-the-addition-of-alliger-financial-843dd6bd",
+     "why": "Leader of the acquired practice"
+    }
+   ]
+  },
+  {
+   "id": "cur:optima-packaging-group",
+   "company": "OPTIMA packaging group",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "data_ai",
+   "country": "Germany",
+   "size": "enterprise",
+   "employees": "about 3,700",
+   "signal": "leadership",
+   "date": "2026-12-02",
+   "detail": "Achim Zimmermann, former CIO of Duravit, took over as Group Director IT (CIO) at OPTIMA packaging group in November 2026, with IT management and AI as his stated focus areas.",
+   "angle": "A new group CIO who says he wants to push digitalization further and is focused on AI is still setting his agenda, so this is a natural time to talk. Offer an Embedded & Cyber Resilience Act review for OPTIMA's connected filling and packaging lines, or data/AI engineering support for its digital services.",
+   "score": 76,
+   "url": "https://www.cio.de/article/4255227/nach-20-monaten-duravit-cio-achim-zimmermann-steuert-optima-it.html",
+   "source": "research",
+   "site": "https://www.optima-packaging.com",
+   "linkedin": "",
+   "hq": "Schwäbisch Hall, Germany",
+   "founded": "1922",
+   "about": "Family-owned maker of filling and packaging machines for pharma, consumer goods and hygiene products, with about €850m in annual sales.",
+   "people": [
+    {
+     "name": "Achim Zimmermann",
+     "title": "Group Director IT (CIO)",
+     "url": "https://www.cio.de/article/4255227/nach-20-monaten-duravit-cio-achim-zimmermann-steuert-optima-it.html",
+     "why": "Newly appointed group IT head with a focus on AI; previously CIO at Duravit and head of data integration and digital innovation at Heidelberger Druckmaschinen."
+    },
+    {
+     "name": "Hans Bühler",
+     "title": "Managing Director / CEO",
+     "url": "https://www.optima-packaging.com/en/optima-group",
+     "why": "Group leader, named on the company's group portrait page."
+    }
+   ]
+  },
+  {
+   "id": "cur:ig-group",
+   "company": "IG Group",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "cloud",
+   "country": "United Kingdom",
+   "size": "enterprise",
+   "employees": "2,311",
+   "signal": "leadership",
+   "date": "2026-12-21",
+   "detail": "London-listed trading and investing platform IG Group hired Luke Steadman, formerly head of cyber at PEXA UK and head of cyber defence at Direct Line Group, as Chief Information Security Officer.",
+   "angle": "A new CISO in his first weeks is reviewing the security set-up across a platform with 1.43m funded customers and trading, investing and digital-asset businesses. Offer a short cloud and DevSecOps review, or engineering capacity for security automation work, which he did at Direct Line.",
+   "score": 74,
+   "url": "https://www.financemagnates.com/executives/moves/ig-group-hires-luke-steadman-as-chief-information-security-officer/",
+   "source": "research",
+   "site": "https://www.ig.com",
+   "linkedin": "https://linkedin.com/company/igcom",
+   "hq": "London, United Kingdom",
+   "founded": "",
+   "about": "London-listed online trading and investing group with trading, investing and digital-asset businesses and £22.4bn in assets under administration.",
+   "people": [
+    {
+     "name": "Luke Steadman",
+     "title": "Chief Information Security Officer",
+     "url": "https://www.financemagnates.com/executives/moves/ig-group-hires-luke-steadman-as-chief-information-security-officer/",
+     "why": "Newly appointed CISO; his team at Direct Line brought AI agents and automation into security workflows."
+    }
+   ]
+  },
+  {
+   "id": "cur:acronis",
+   "company": "Acronis",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "product",
+   "country": "Switzerland",
+   "size": "mid",
+   "employees": "1,800+ (2024)",
+   "signal": "leadership",
+   "date": "2026-12-17",
+   "detail": "Acronis appointed Andrew Young, former Chief Product Officer of WatchGuard, as CTO to lead technology-driven M&A and secure AI adoption, and ex-AWS security executive Himanshu Verma as Chief Growth Officer.",
+   "angle": "The new CTO's remit is technology-driven M&A and secure AI adoption; at WatchGuard he led seven acquisitions. Offer a dedicated engineering team or outstaffed specialists to help integrate acquired products and build AI features on its MSP cyber platform. Fit is partial: Acronis is a software vendor, not an IT agency.",
+   "score": 58,
+   "url": "https://www.acronis.com/en/blog/posts/acronis-appoints-andrew-young-as-chief-technology-officer-and-himanshu-verma-as-chief-growth-officer/",
+   "source": "research",
+   "site": "https://www.acronis.com",
+   "linkedin": "",
+   "hq": "Schaffhausen, Switzerland",
+   "founded": "2003",
+   "about": "Cyber protection software vendor (backup, disaster recovery, security, endpoint management) serving 21,000+ service providers and 750,000+ businesses.",
+   "people": [
+    {
+     "name": "Andrew Young",
+     "title": "Chief Technology Officer",
+     "url": "https://www.acronis.com/en/blog/posts/acronis-appoints-andrew-young-as-chief-technology-officer-and-himanshu-verma-as-chief-growth-officer/",
+     "why": "New CTO leading technology-driven M&A and secure AI adoption; ex-WatchGuard CPO."
+    },
+    {
+     "name": "Himanshu Verma",
+     "title": "Chief Growth Officer",
+     "url": "https://www.acronis.com/en/blog/posts/acronis-appoints-andrew-young-as-chief-technology-officer-and-himanshu-verma-as-chief-growth-officer/",
+     "why": "New CGO leading marketing and global go-to-market."
+    },
+    {
+     "name": "Gerald Caron",
+     "title": "Chief Information Security Officer",
+     "url": "https://www.storagenewsletter.com/2026/12/01/acronis-appoints-gerald-caron-as-chief-information-security-officer/",
+     "why": "Appointed CISO on 1 December 2026, a second recent tech-leadership hire."
+    }
+   ]
+  },
+  {
+   "id": "cur:spx-technologies",
+   "company": "SPX Technologies",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "United States",
+   "size": "enterprise",
+   "employees": "",
+   "signal": "ma",
+   "date": "2026-12-17",
+   "detail": "SPX announced the acquisition of Aries Industries (Waukesha, WI; ~120 employees; ~$50M expected 2026 revenue), a maker of robotic inspection equipment for underground infrastructure, for about $61M in cash; Aries joins the Detection & Measurement segment's Location and Inspection platform.",
+   "angle": "Folding a robotics inspection equipment maker into the Location and Inspection platform is a natural moment for an Embedded & Cyber Resilience Act review of the acquired product line, or for 1-2 embedded specialists to support integration of the Aries robotics into the platform.",
+   "score": 62,
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423565/0/en/spx-technologies-announces-acquisition-of-aries-industries.html",
+   "source": "research",
+   "site": "https://www.spx.com",
+   "linkedin": "",
+   "hq": "Charlotte, United States",
+   "founded": "",
+   "about": "Diversified industrial manufacturer of HVAC and detection & measurement products.",
+   "people": [
+    {
+     "name": "Gene Lowe",
+     "title": "President and CEO, SPX Technologies",
+     "url": "https://www.globenewswire.com/news-release/2026/12/17/3423565/0/en/spx-technologies-announces-acquisition-of-aries-industries.html",
+     "why": "Quoted on the Aries acquisition."
+    },
+    {
+     "name": "Larry Brown",
+     "title": "President and CEO, Aries Industries",
+     "url": "https://www.globenewswire.com/news-release/2026/12/17/3423565/0/en/spx-technologies-announces-acquisition-of-aries-industries.html",
+     "why": "Leads the acquired robotics inspection business."
+    }
+   ]
+  },
+  {
+   "id": "cur:telit-cinterion",
+   "company": "Telit Cinterion",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "United States",
+   "size": "mid",
+   "employees": "",
+   "signal": "expansion",
+   "date": "2026-12-14",
+   "detail": "Telit Cinterion opened an 8,000 sq ft U.S. manufacturing operation in Bristol, Pennsylvania (with MFG Innovations) for programming, testing, provisioning and validation of 4G/5G cellular IoT modules and customer routers and gateways.",
+   "angle": "A new domestic production and validation operation for IoT modules and gateways creates fresh firmware, provisioning and test-tooling work; CHI can offer 1-2 embedded specialists or an Embedded & Cyber Resilience Act review for module and gateway firmware.",
+   "score": 64,
+   "url": "https://www.prnewswire.com/news-releases/telit-cinterion-celebrates-opening-of-us-manufacturing-operation-in-bristol-pennsylvania-302966896.html",
+   "source": "research",
+   "site": "https://www.telit.com",
+   "linkedin": "",
+   "hq": "Boca Raton, United States",
+   "founded": "",
+   "about": "IoT company providing cellular modules, connectivity and connected-device solutions.",
+   "people": [
+    {
+     "name": "Paolo Dal Pino",
+     "title": "CEO, Telit Cinterion",
+     "url": "https://www.prnewswire.com/news-releases/telit-cinterion-celebrates-opening-of-us-manufacturing-operation-in-bristol-pennsylvania-302966896.html",
+     "why": "Quoted on the Bristol opening as the 'first building block' of U.S. production."
+    }
+   ]
+  },
+  {
+   "id": "cur:eagle-wireless",
+   "company": "Eagle Wireless",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "United States",
+   "size": "mid",
+   "employees": "about 250",
+   "signal": "funding",
+   "date": "2026-12-15",
+   "detail": "Eagle Wireless raised $25M (led by funds advised by The O.H.I.O. Fund; $55M total in 2026) to advance U.S. design and manufacturing of 5G IoT and automotive cellular modules and connected devices at a 70,000 sq ft factory in Solon, Ohio; headcount of about 250 expected to exceed 500 in 2027.",
+   "angle": "Fresh capital plus a plan to double headcount in 2027 around 5G modules, telematics, routers and public-safety devices points to growing embedded workload; CHI can add 1-2 embedded specialists or run an Embedded & Cyber Resilience Act review for devices sold into Europe.",
+   "score": 58,
+   "url": "https://www.businesswire.com/news/home/20261215094367/en/Eagle-Wireless-Advances-U.S.-based-Design-and-Manufacturing-of-Cellular-Modules-and-Devices-with-$25-Million-in-New-Funding",
+   "source": "research",
+   "site": "",
+   "linkedin": "",
+   "hq": "Cleveland, United States",
+   "founded": "",
+   "about": "U.S. designer and manufacturer of 5G cellular modules and connected devices (telematics, routers, public-safety devices).",
+   "people": [
+    {
+     "name": "Norbert Muhrer",
+     "title": "CEO, Eagle Wireless",
+     "url": "https://www.businesswire.com/news/home/20261215094367/en/Eagle-Wireless-Advances-U.S.-based-Design-and-Manufacturing-of-Cellular-Modules-and-Devices-with-$25-Million-in-New-Funding",
+     "why": "Leads the company through the scale-up."
+    },
+    {
+     "name": "T.J. Dembinski",
+     "title": "Co-founder and President, Eagle Wireless",
+     "url": "https://www.businesswire.com/news/home/20261215094367/en/Eagle-Wireless-Advances-U.S.-based-Design-and-Manufacturing-of-Cellular-Modules-and-Devices-with-$25-Million-in-New-Funding",
+     "why": "Co-founder quoted in the funding release."
+    }
+   ]
+  },
+  {
+   "id": "cur:note-ab",
+   "company": "NOTE AB",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "embedded",
+   "country": "Sweden",
+   "size": "mid",
+   "employees": "about 1,800",
+   "signal": "expansion",
+   "date": "2026-12-10",
+   "detail": "Swedish EMS provider NOTE inaugurated its expanded factory in Hyvinkää, Finland, growing total area from 1,900 to 3,200 m2 and roughly doubling production space to 2,000 m2, its largest Finnish investment since 2005.",
+   "angle": "An EMS maker adding capacity in Northern Europe will see more box-build and product work; CHI can partner as a white-label firmware, test-software and connected-product development team for NOTE's customers.",
+   "score": 60,
+   "url": "https://via.tt.se/pressmeddelande/4685516/note-inviger-ny-fabrik-i-finland?lang=sv",
+   "source": "research",
+   "site": "https://www.note-ems.com",
+   "linkedin": "",
+   "hq": "Sweden",
+   "founded": "",
+   "about": "Nasdaq Stockholm-listed EMS provider of PCBA, subassemblies and box build, with sites in Sweden, Finland, England, Estonia, Bulgaria and China.",
+   "people": [
+    {
+     "name": "Tom Garvey",
+     "title": "Acting CEO and Group CEO, NOTE",
+     "url": "https://via.tt.se/pressmeddelande/4685516/note-inviger-ny-fabrik-i-finland?lang=sv",
+     "why": "Quoted on strengthening NOTE's position in Northern Europe."
+    },
+    {
+     "name": "Tommi Kiviranta",
+     "title": "Managing Director, NOTE Hyvinkää",
+     "url": "https://via.tt.se/pressmeddelande/4685516/note-inviger-ny-fabrik-i-finland?lang=sv",
+     "why": "Runs the expanded Finnish site."
+    }
+   ]
+  },
+  {
+   "id": "cur:unosquare",
+   "company": "Unosquare",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "product",
+   "country": "United States",
+   "size": "mid",
+   "employees": "over 1,000",
+   "signal": "ma",
+   "date": "2026-12-09",
+   "detail": "Unosquare, a software engineering firm with 1,000+ professionals, acquired Portland-based CIAM specialist Next Reason, its first acquisition since a 2025 recapitalization led by Ridgemont Equity Partners, and says more specialist acquisitions are planned.",
+   "angle": "A PE-backed engineering firm on an acquisition path is adding services lines; CHI can extend its delivery as outstaff capacity or a dedicated white-label team, e.g. for embedded, data or cloud work outside its core.",
+   "score": 58,
+   "url": "https://pulse2.com/unosquare-acquires-next-reason-to-expand-enterprise-ai-identity-security-and-managed-services/",
+   "source": "research",
+   "site": "https://www.unosquare.com",
+   "linkedin": "",
+   "hq": "United States",
+   "founded": "",
+   "about": "Software engineering and digital delivery firm serving financial services, healthcare, higher education and technology clients across the U.S., Latin America, Europe and Asia.",
+   "people": [
+    {
+     "name": "Giancarlo Di Vece",
+     "title": "CEO, Unosquare",
+     "url": "https://pulse2.com/unosquare-acquires-next-reason-to-expand-enterprise-ai-identity-security-and-managed-services/",
+     "why": "Quoted on the acquisition and AI strategy."
+    },
+    {
+     "name": "Adam Lynch",
+     "title": "COO, Unosquare",
+     "url": "https://pulse2.com/unosquare-acquires-next-reason-to-expand-enterprise-ai-identity-security-and-managed-services/",
+     "why": "Owns delivery operations; relevant for capacity partnerships."
+    }
+   ]
+  },
+  {
+   "id": "cur:tierpoint",
+   "company": "TierPoint",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "cloud",
+   "country": "United States",
+   "size": "mid",
+   "employees": "",
+   "signal": "partner",
+   "date": "2026-11-30",
+   "detail": "TierPoint earned the Microsoft Azure Expert MSP designation after an independent audit and expanded its Azure Managed Services to cover Azure Site Recovery; it runs 40 data centers in 20 markets.",
+   "angle": "A newly audited Azure Expert MSP expanding its Azure services may need extra engineers; CHI can supply outstaff Azure/DevOps capacity or a white-label migration and modernisation team.",
+   "score": 52,
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411960/0/en/tierpoint-earns-azure-expert-msp-designation-expands-azure-managed-services.html",
+   "source": "research",
+   "site": "https://www.tierpoint.com",
+   "linkedin": "",
+   "hq": "St. Louis, United States",
+   "founded": "",
+   "about": "Hybrid IT, data center and managed cloud services provider.",
+   "people": [
+    {
+     "name": "Greg Ahlheim",
+     "title": "Senior Vice President of Product Development, TierPoint",
+     "url": "https://www.globenewswire.com/news-release/2026/11/30/3411960/0/en/tierpoint-earns-azure-expert-msp-designation-expands-azure-managed-services.html",
+     "why": "Quoted on the Azure Expert MSP designation."
+    }
+   ]
+  },
+  {
+   "id": "cur:seven-senders",
+   "company": "Seven Senders",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "practice": "modern",
+   "country": "Germany",
+   "size": "mid",
+   "employees": "about 180",
+   "signal": "ma",
+   "date": "2026-12-10",
+   "detail": "Austrian Post agreed on 10 December 2026 to buy 90% of Berlin cross-border parcel tech company Seven Senders for about EUR 100 million; closing expected in Q1 2027, founders keep 10% and stay as managing directors.",
+   "angle": "Seven Senders' platform connects to customer systems from checkout to last mile and returns, and it will now sit in one group with euShipments.com and FHB Group. Post-deal platform and carrier integration work is a natural point to offer an integration and architecture assessment (modern) or extra engineering capacity (product).",
+   "score": 72,
+   "url": "https://logistik-heute.de/news/e-commerce-oesterreichische-post-uebernimmt-seven-senders-297507.html",
+   "source": "research",
+   "site": "https://www.sevensenders.com/",
+   "linkedin": "",
+   "hq": "Berlin, Germany",
+   "founded": "2015",
+   "about": "Logistics tech platform for cross-border parcel shipping in Europe, serving more than 100 shipping clients.",
+   "people": [
+    {
+     "name": "Johannes Plehn",
+     "title": "Managing Director and co-founder",
+     "url": "https://logistik-heute.de/news/e-commerce-oesterreichische-post-uebernimmt-seven-senders-297507.html",
+     "why": "Stays as managing director after the deal and owns the platform roadmap."
+    },
+    {
+     "name": "Thomas Hagemann",
+     "title": "Managing Director and co-founder",
+     "url": "https://logistik-heute.de/news/e-commerce-oesterreichische-post-uebernimmt-seven-senders-297507.html",
+     "why": "Co-leads the business through integration into Austrian Post."
+    },
+    {
+     "name": "Peter Umundum",
+     "title": "Deputy CEO and Board member for Parcel & Logistics, Austrian Post",
+     "url": "https://logistik-heute.de/news/e-commerce-oesterreichische-post-uebernimmt-seven-senders-297507.html",
+     "why": "Acquirer-side owner of the parcel and logistics integration."
+    }
+   ]
+  },
+  {
+   "id": "cur:keylane",
+   "company": "Keylane",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "practice": "product",
+   "country": "Netherlands",
+   "size": "mid",
+   "employees": "715",
+   "signal": "ma",
+   "date": "2026-12-11",
+   "detail": "Pollen Street-backed core insurance software provider Keylane agreed to acquire Berlin-based InsurTech EMIL Group (cloud-native EMIL Insurance Suite) to expand in DACH; completion expected in early 2027.",
+   "angle": "Keylane plans significant investment in EMIL's team, delivery and AI development and will extend its Automate platform to EMIL customers. Running EMIL alongside Keylane Axon is a good moment to offer dedicated engineering capacity or a white-label delivery team (product), plus integration and architecture support (modern).",
+   "score": 68,
+   "url": "https://www.orrick.com/en/News/2026/12/InsurTech-EMIL-Group-To-Be-Acquired-By-Pollen-Street-backed-Keylane",
+   "source": "research",
+   "site": "https://www.keylane.com/",
+   "linkedin": "",
+   "hq": "Utrecht, Netherlands",
+   "founded": "",
+   "about": "Provider of core systems for insurers and pension providers across Benelux, DACH, the Nordics and the UK.",
+   "people": [
+    {
+     "name": "John Reynders",
+     "title": "CEO, Keylane",
+     "url": "https://inforcapital.com/news/keylane-acquires-emil-group-to-expand-its-dach-business/",
+     "why": "Sponsor of the EMIL acquisition and the DACH expansion."
+    },
+    {
+     "name": "Bastian Knutzen",
+     "title": "EMIL co-founder; to lead Keylane DACH",
+     "url": "https://www.orrick.com/en/News/2026/12/InsurTech-EMIL-Group-To-Be-Acquired-By-Pollen-Street-backed-Keylane",
+     "why": "Will lead the combined DACH leadership team."
+    },
+    {
+     "name": "Chris Maslowski",
+     "title": "EMIL co-founder; to lead Keylane DACH",
+     "url": "https://www.orrick.com/en/News/2026/12/InsurTech-EMIL-Group-To-Be-Acquired-By-Pollen-Street-backed-Keylane",
+     "why": "Will lead the combined DACH leadership team."
+    }
+   ]
+  },
+  {
+   "id": "cur:the-fragrance-shop",
+   "company": "The Fragrance Shop",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "practice": "data_ai",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "501-1000",
+   "signal": "partner",
+   "date": "2026-12-16",
+   "detail": "The Fragrance Shop partnered with UiPath to use AI for data-driven forecasting and recommendations that improve stock allocation and product availability across its stores.",
+   "angle": "The retailer is starting to use AI in buying and merchandising decisions. Forecasting depends on clean, connected store, stock and online data, so a data engineering and AI integration offer (data_ai) fits this early stage.",
+   "score": 66,
+   "url": "https://retailtechinnovationhub.com/category/ai/the-fragrance-shop-partners-with-uipath-for-ai-technology-powered-retail-forecasting-initiative",
+   "source": "research",
+   "site": "https://www.thefragranceshop.co.uk/",
+   "linkedin": "https://www.linkedin.com/company/the-fragrance-shop",
+   "hq": "Trafford Park, United Kingdom",
+   "founded": "1994",
+   "about": "The UK's largest independent omnichannel fragrance retailer.",
+   "people": [
+    {
+     "name": "Rachel Bough",
+     "title": "Buying and Merchandising Director",
+     "url": "https://retailtechinnovationhub.com/category/ai/the-fragrance-shop-partners-with-uipath-for-ai-technology-powered-retail-forecasting-initiative",
+     "why": "Business owner of the AI forecasting project."
+    },
+    {
+     "name": "Paul Menzies",
+     "title": "Chief Digital Officer",
+     "url": "https://careers.thefragranceshop.co.uk/about-us",
+     "why": "Digital lead likely to own data and AI delivery."
+    },
+    {
+     "name": "Julian Holt",
+     "title": "Chief Operating Officer",
+     "url": "https://careers.thefragranceshop.co.uk/about-us",
+     "why": "Owns operations affected by stock allocation."
+    }
+   ]
+  },
+  {
+   "id": "cur:cdiscount",
+   "company": "Cdiscount",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "practice": "modern",
+   "country": "France",
+   "size": "mid",
+   "employees": "1,440",
+   "signal": "breach",
+   "date": "2026-12-16",
+   "detail": "Cdiscount told customers that names, dates of birth, postal and email addresses and passwords typed on its site may have been captured by a third party; it reset passwords, says bank data was not affected and will notify the CNIL. It had also shut its site overnight after a cyberattack on Cyber Monday, 30 November.",
+   "angle": "Cdiscount says its information system was not breached, but data was intercepted while customers typed it on the site. A web front-end and integration security review, with stack hardening (modern), fits right after the incident and peak season.",
+   "score": 62,
+   "url": "https://clubic.com/actualite-644671-cdiscount-cyberattaque-mots-de-passe-captes-reinitialises.html",
+   "source": "research",
+   "site": "https://www.cdiscount.com/",
+   "linkedin": "",
+   "hq": "France",
+   "founded": "1999",
+   "about": "French online retailer and marketplace, part of the Plesio group (former Casino group).",
+   "people": []
+  },
+  {
+   "id": "cur:stuart",
+   "company": "Stuart",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "practice": "cloud",
+   "country": "France",
+   "size": "mid",
+   "employees": "500",
+   "signal": "breach",
+   "date": "2026-12-11",
+   "detail": "Tesco diverted all Whoosh rapid-delivery orders to other providers after a data breach at last-mile partner Stuart that may have exposed customers' names, addresses, phone numbers and dates of birth.",
+   "angle": "Stuart says an attacker copied delivery data from part of its technical systems (UK, France and Poland clients) and it has brought in external cybersecurity specialists. Its largest client has moved volume away, so this is a natural time to offer a cloud/infra security and platform hardening engagement (cloud) to help win back client trust.",
+   "score": 60,
+   "url": "https://retailgazette.co.uk/blog/2026/12/tesco-diverts-whoosh-orders-after-delivery-partner-hit-by-data-breach",
+   "source": "research",
+   "site": "https://stuart.com/",
+   "linkedin": "",
+   "hq": "Paris, France",
+   "founded": "2015",
+   "about": "Last-mile delivery platform connecting retailers and restaurants with courier networks in the UK, France and Poland.",
+   "people": []
+  },
+  {
+   "id": "cur:bristol-farms",
+   "company": "Bristol Farms (Good Food Holdings)",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": "not disclosed (14 Bristol Farms stores; parent runs five banners)",
+   "signal": "platform",
+   "date": "2026-12-16",
+   "detail": "Bristol Farms is rolling out Simbe's store intelligence platform and Tally shelf-scanning robots across all 14 stores, so stores and its e-commerce site work from the same current shelf view; it plans AI-driven ordering next.",
+   "angle": "Shelf data will feed the online catalogue, inventory correction and planned AI-driven ordering. Joining that data with e-commerce and ordering systems is a natural opening for data engineering and AI work (data_ai).",
+   "score": 58,
+   "url": "https://chainstoreage.com/bristol-farms-collects-shelf-data-autonomous-scanning-robots",
+   "source": "research",
+   "site": "https://www.bristolfarms.com/",
+   "linkedin": "",
+   "hq": "Carson, California, United States",
+   "founded": "1982",
+   "about": "Southern California specialty grocer owned by Good Food Holdings, which also runs Lazy Acres, Metropolitan Market, New Seasons Market and New Leaf.",
+   "people": [
+    {
+     "name": "Andrew Krysiak",
+     "title": "VP, Digital, Good Food Holdings",
+     "url": "https://chainstoreage.com/bristol-farms-collects-shelf-data-autonomous-scanning-robots",
+     "why": "Leads the digital and shelf-data programme."
+    },
+    {
+     "name": "Adam Caldecott",
+     "title": "CEO, Good Food Holdings (since October 2026)",
+     "url": "https://www.grocerydive.com/news/good-food-holdings-ceo-retires-neil-stern-adam-caldecott/832355/",
+     "why": "New group CEO across five grocery banners."
+    }
+   ]
+  },
+  {
+   "id": "cur:form-property",
+   "company": "Form Property",
+   "seg": "proptech",
+   "icp": "PRP-1",
+   "practice": "enterprise",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "not disclosed",
+   "signal": "platform",
+   "date": "2026-12-08",
+   "detail": "Form Property selected Yardi's cloud platform (Voyager, RentCafe CRM Flex, MyCafe app, Maintenance IQ, Procure to Pay) for its first build-to-rent scheme, 211 homes at Upper Trinity Street, Birmingham, the first phase of a 943-home masterplan.",
+   "angle": "The firm is setting up its first BTR operating stack on Yardi and plans to scale with the masterplan. Integrating Yardi with its existing commercial and residential management tools and reporting is a natural fit for ERP/CRM integration and process automation (enterprise).",
+   "score": 48,
+   "url": "https://www.prnewswire.co.uk/news-releases/form-property-selects-yardi-to-support-its-first-move-into-build-to-rent-302959166.html",
+   "source": "research",
+   "site": "https://formproperty.co.uk/",
+   "linkedin": "",
+   "hq": "Manchester, United Kingdom",
+   "founded": "",
+   "about": "Manchester-based property management specialist (BTR, commercial, estates, residential) with more than GBP 1 billion of assets under management.",
+   "people": [
+    {
+     "name": "Anthony Rothwell",
+     "title": "Joint Managing Director",
+     "url": "https://www.prnewswire.co.uk/news-releases/form-property-selects-yardi-to-support-its-first-move-into-build-to-rent-302959166.html",
+     "why": "Oversees operations and compliance, quoted on the Yardi selection."
+    },
+    {
+     "name": "Jack Pinkney",
+     "title": "Joint Managing Director",
+     "url": "https://www.prnewswire.co.uk/news-releases/form-property-selects-yardi-to-support-its-first-move-into-build-to-rent-302959166.html",
+     "why": "Leads commercial strategy and growth, quoted on the Yardi selection."
     }
    ]
   }
