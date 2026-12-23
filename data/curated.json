@@ -1,6 +1,877 @@
 {
- "updated": "2026-12-22 07:06 Madrid",
+ "updated": "2026-12-23 07:06 Madrid",
  "items": [
+  {
+   "id": "cur:sela-europe-revolgy",
+   "company": "Sela (Sela Europe, formerly Revolgy)",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "cloud",
+   "country": "Czech Republic",
+   "size": "mid",
+   "employees": "Sela group: more than 500 cloud engineers (Feb 2026 merger release); Revolgy: 64 (Built In)",
+   "signal": "ma",
+   "date": "2026-12-22",
+   "detail": "Cloud and AI services company Sela acquired Revolgy, a Google Cloud Premier partner with offices in Prague and London (signed and completed 17 Dec, announced 22 Dec 2026); Revolgy becomes Sela Europe and adds Azure and AWS to its offer.",
+   "angle": "Sela Europe is moving from a Google Cloud shop to a multi-cloud offer for European clients right after the deal. While the team grows into Azure and AWS work, CHI can add white-label or dedicated cloud, DevOps and data engineers so Sela Europe can take on new projects without waiting to hire.",
+   "score": 60,
+   "url": "https://finance.yahoo.com/technology/ai/articles/revolgy-leading-google-cloud-partner-095400906.html",
+   "source": "research",
+   "site": "https://www.revolgy.com",
+   "linkedin": "",
+   "hq": "Prague, Czech Republic (Revolgy / Sela Europe)",
+   "founded": "1996 (Revolgy, as Netmail; renamed 2018)",
+   "about": "Google Cloud Premier partner that has served more than 1,500 customers in 47 countries, now the European arm of multi-cloud services firm Sela.",
+   "people": [
+    {
+     "name": "Miroslav Vlasák",
+     "title": "CEO of Revolgy and General Manager of Sela Europe",
+     "url": "https://finance.yahoo.com/technology/ai/articles/revolgy-leading-google-cloud-partner-095400906.html",
+     "why": "Leads the European business after the deal; owns delivery capacity."
+    },
+    {
+     "name": "Ron Sprinzak",
+     "title": "CEO, Sela",
+     "url": "https://finance.yahoo.com/technology/ai/articles/revolgy-leading-google-cloud-partner-095400906.html",
+     "why": "Group CEO driving the multi-cloud expansion into Europe."
+    }
+   ]
+  },
+  {
+   "id": "cur:pixel-health",
+   "company": "Pixel Health",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "enterprise",
+   "country": "United States",
+   "size": "mid",
+   "employees": "about 87 (LeadIQ, Dec 2026); 51-200 band",
+   "signal": "ma",
+   "date": "2026-12-08",
+   "detail": "Thurston Group-backed healthcare technology consulting and managed services firm Pixel Health acquired HealthNET Systems Consulting, an EHR and ERP selection, implementation and optimization advisor to hospitals (PR Newswire, 8 Dec 2026; terms not disclosed).",
+   "angle": "A PE-backed buy-and-build adding EHR/ERP implementation work usually brings more delivery than the core team can staff at once. CHI can offer a dedicated or white-label team for integrations, interfaces and patient-access software (e.g. around its One Thread experience layer), so Pixel Health can deliver the combined offer without slowing down to hire.",
+   "score": 58,
+   "url": "https://www.webull.com/news/16061047829955584",
+   "source": "research",
+   "site": "",
+   "linkedin": "https://www.linkedin.com/company/go-pixel-health",
+   "hq": "Holyoke, Massachusetts, USA",
+   "founded": "2007 (per press release)",
+   "about": "Healthcare technology consulting and managed services firm for hospitals: large IT and telecom implementations, contact centers, digital front doors and change management; Thurston Group portfolio company.",
+   "people": [
+    {
+     "name": "Brad Mondschein",
+     "title": "CEO, Pixel Health",
+     "url": "https://www.webull.com/news/16061047829955584",
+     "why": "Leads the acquisition and integration of HealthNET."
+    },
+    {
+     "name": "Mary Ann Keane",
+     "title": "President, HealthNET Systems Consulting",
+     "url": "https://www.webull.com/news/16061047829955584",
+     "why": "Runs the acquired EHR/ERP advisory practice that may need implementation capacity."
+    }
+   ]
+  },
+  {
+   "id": "cur:cogito-capital-partners",
+   "company": "Cogito Capital Partners",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "product",
+   "country": "Poland",
+   "size": "startup",
+   "employees": "not stated in source",
+   "signal": "funding",
+   "date": "2026-12-17",
+   "detail": "Cogito Capital Partners held an oversubscribed final close of Cogito Fund II at €180m (about $200m), above its €125m target and €150m hard cap, to back growth-stage B2B tech with €10-15m minority tickets in companies with at least €10m annual revenue.",
+   "angle": "A newly closed growth fund is about to deploy into enterprise software, fintech, physical AI and healthcare tech companies that must scale product and engineering fast. CHI can be a go-to engineering partner for the portfolio, offering dedicated teams or due-diligence-to-delivery support for companies after each investment.",
+   "score": 55,
+   "url": "https://cogitocap.com/general-news/cogito-capital-partners-closes-oversubscribed-cogito-fund-ii-at-e180m-to-back-growth-tech-leaders/",
+   "source": "research",
+   "site": "https://cogitocap.com",
+   "linkedin": "",
+   "hq": "Warsaw, Poland and New York, USA",
+   "about": "Growth-stage VC investing in B2B technology (enterprise software, fintech, physical AI, healthcare tech); portfolio includes Alcatraz, Finom, Katana, Nomagic, Payhawk and Preply. LPs include EIF, EBRD, IFC and PFR.",
+   "people": [
+    {
+     "name": "Sylwester Janik",
+     "title": "Co-founder and Managing Partner",
+     "url": "https://cogitocap.com/general-news/cogito-capital-partners-closes-oversubscribed-cogito-fund-ii-at-e180m-to-back-growth-tech-leaders/",
+     "why": "Decision maker on portfolio support and partner programs."
+    },
+    {
+     "name": "Martin Jasinski",
+     "title": "Co-founder and Managing Partner",
+     "url": "https://cogitocap.com/general-news/cogito-capital-partners-closes-oversubscribed-cogito-fund-ii-at-e180m-to-back-growth-tech-leaders/",
+     "why": "Decision maker on portfolio support and partner programs."
+    }
+   ]
+  },
+  {
+   "id": "cur:brainlab",
+   "company": "Brainlab",
+   "seg": "healthtech",
+   "icp": "HLT-1",
+   "practice": "embedded",
+   "country": "Germany",
+   "size": "mid",
+   "employees": "1,350 (Brainlab fact sheet, 2019)",
+   "signal": "fda_recall",
+   "date": "2026-12-12",
+   "detail": "FDA posted a Class 1 recall (Z-0658-2027 and related Z-0655-2027) of Brainlab SE's Navigation SW Cranial EM using Universal Atlas 6.0: in neonates and infants the software submodule may make surface matching registration impossible or unusable; 254 units (Z-0658) in commerce, field safety notice dated 11/12/26, user guide update planned for December 2026.",
+   "angle": "A Class 1 recall tied to navigation software behaviour is a natural moment to recheck software verification and risk coverage across related releases. CHI can offer its 2-week fixed-price FDA Cyber & Software Gap Review, or extra engineers for test automation and validation of image-guided software, without claiming certifications.",
+   "score": 66,
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=223871",
+   "source": "research",
+   "site": "https://brainlab.com",
+   "linkedin": "",
+   "hq": "Munich, Germany",
+   "founded": "1989",
+   "about": "Medical technology company making software-driven image-guided surgery, navigation and radiosurgery systems.",
+   "people": [
+    {
+     "name": "Rainer Birkenbach",
+     "title": "CEO",
+     "url": "https://brainlab.com/about-brainlab/company",
+     "why": "Executive accountable for the recall response and product quality."
+    },
+    {
+     "name": "Florian Hoffmann",
+     "title": "COO",
+     "url": "https://brainlab.com/about-brainlab/company",
+     "why": "Operations lead for corrective actions and software release processes."
+    }
+   ]
+  },
+  {
+   "id": "cur:neurobell",
+   "company": "NeuroBell",
+   "seg": "healthtech",
+   "icp": "HLT-1",
+   "practice": "embedded",
+   "country": "Ireland",
+   "size": "startup",
+   "employees": "not stated in source",
+   "signal": "fda_510k",
+   "date": "2026-12-02",
+   "detail": "FDA cleared NeuroBell Luna (K262480, product code OMB, decision 12/02/2026), a wireless neonatal brain monitor with a Wi-Fi-connected portable EEG amplifier, AI seizure detection algorithm and cloud-connected EEG streaming; the company announced it on 18 Dec 2026 and plans to expand its US sales team.",
+   "angle": "With clearance in hand and a US commercial rollout starting, NeuroBell will need to support a connected device, cloud streaming and AI software in hospitals. CHI can help with firmware, cloud and companion-software capacity or a 2-week FDA Cyber & Software Gap Review ahead of scaling.",
+   "score": 52,
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262480",
+   "source": "research",
+   "site": "",
+   "linkedin": "",
+   "hq": "Ballincollig, Cork, Ireland",
+   "about": "Medtech startup building AI-powered neonatal brain monitoring; raised $5.5 million in June 2026 led by Elkstone.",
+   "people": [
+    {
+     "name": "Mark O'Sullivan",
+     "title": "Co-founder and CEO",
+     "url": "https://www.massdevice.com/neurobell-earns-fda-clearance-for-ai-powered-neonatal-brain-monitoring-tech/",
+     "why": "Leads commercialization after clearance."
+    }
+   ]
+  },
+  {
+   "id": "cur:path-robotics",
+   "company": "Path Robotics",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "United States",
+   "size": "mid",
+   "employees": "not stated in source (Thomasnet: 750 planned jobs would more than triple the current workforce)",
+   "signal": "expansion",
+   "date": "2026-12-14",
+   "detail": "Path Robotics plans to invest $150 million in the Columbus region and create 750 new jobs by the end of 2031, growing R&D, manufacturing and facilities; this follows a $300 million round in November at a $2.45 billion valuation.",
+   "angle": "A planned build-out of R&D and production for AI welding robots, on top of fresh funding, is a natural time to add outside engineering capacity. CHI can offer 1-2 embedded specialists (firmware, Linux/Yocto, robot-cell connectivity, OTA) or a short Embedded & Cyber Resilience Act review as the product scales to more customers.",
+   "score": 70,
+   "url": "https://abc6onyourside.com/news/local/ohio-robotics-company-plans-750-jobs-as-demand-for-manufacturing-ai-grows",
+   "source": "research",
+   "site": "https://www.path-robotics.com",
+   "hq": "Columbus, Ohio, USA",
+   "founded": "2018",
+   "about": "Maker of AI-driven robotic welding systems, with a 200,000 sq ft manufacturing facility in West Columbus.",
+   "people": [
+    {
+     "name": "Alex Lonsberry",
+     "title": "Co-founder and CTO",
+     "url": "https://abc6onyourside.com/news/local/ohio-robotics-company-plans-750-jobs-as-demand-for-manufacturing-ai-grows",
+     "why": "Owns the technology roadmap behind the R&D expansion"
+    },
+    {
+     "name": "Andy Lonsberry",
+     "title": "Co-founder and CEO",
+     "url": "https://abc6onyourside.com/news/local/ohio-robotics-company-plans-750-jobs-as-demand-for-manufacturing-ai-grows",
+     "why": "Announced the $150M expansion and sets hiring priorities"
+    }
+   ]
+  },
+  {
+   "id": "cur:advanced-navigation",
+   "company": "Advanced Navigation",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "not stated in source",
+   "signal": "office",
+   "date": "2026-12-10",
+   "detail": "Advanced Navigation EMEA opened a Positioning, Navigation and Timing (PNT) Centre of Excellence in Newcastle upon Tyne to integrate and qualify navigation systems for European and Middle East customers, funded from its £83 million Series C, and says it is looking for European technology partners and acquisitions.",
+   "angle": "A new UK engineering and integration centre that explicitly seeks European technology partners is an open door. CHI can support integration and qualification work with embedded specialists (firmware, sensor fusion software, secure boot/OTA) and an Embedded & Cyber Resilience Act review for products sold into the EU.",
+   "score": 65,
+   "url": "https://www.airframer.com/news/release/103472",
+   "source": "research",
+   "site": "https://www.advancednavigation.com",
+   "hq": "Sydney, Australia",
+   "founded": "",
+   "about": "Maker of inertial navigation and GPS-independent positioning systems (fibre-optic gyroscope systems) for defence, robotics and mining.",
+   "people": [
+    {
+     "name": "David Leniewski",
+     "title": "Managing Director, Advanced Navigation EMEA",
+     "url": "https://www.airframer.com/news/release/103472",
+     "why": "Leads the new Newcastle centre and the European partnership search"
+    },
+    {
+     "name": "Chris Shaw",
+     "title": "CEO and co-founder",
+     "url": "https://www.advancednavigation.com/news/advanced-navigation-secures-us110m-series-c-to-catalyze-the-next-era-of-autonomous-systems/",
+     "why": "Group decision maker on expansion spend"
+    }
+   ]
+  },
+  {
+   "id": "cur:dyemansion",
+   "company": "DyeMansion",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Germany",
+   "size": "mid",
+   "employees": "not stated in source",
+   "signal": "ma",
+   "date": "2026-12-03",
+   "detail": "DyeMansion acquired AMT's PostPro Pure vapour smoothing technology, patents and IP, plus rights to the PostPro SF100 Pure, after AMT went into administration; it plans to fit the SF100 Pure (or a variant) into its Print-to-Product workflow and support the installed base.",
+   "angle": "Taking over another maker's machine line means bringing its controls software, service tools and installed-base support in-house. CHI can provide 1-2 embedded specialists for machine firmware and HMI (e.g. Qt) integration, or connectivity for remote service, while DyeMansion decides how to offer the SF100 Pure.",
+   "score": 62,
+   "url": "https://www.tctmagazine.com/dyemansion-confirms-acquisition-of-amts-green-vapour-smoothing-technology/",
+   "source": "research",
+   "site": "https://dyemansion.com",
+   "hq": "Munich, Germany",
+   "founded": "2013",
+   "about": "Maker of industrial surface finishing and dyeing systems for powder-based 3D-printed polymer parts; over 1,500 machines installed in 50 countries (3Dnatives).",
+   "people": [
+    {
+     "name": "Felix Ewald",
+     "title": "CEO and co-founder",
+     "url": "https://develop3d.com/3d-printing/dyemansion-acquire-amts-postpro-pure-assets-following-administration/",
+     "why": "Led the acquisition and decides on the SF100 Pure integration"
+    }
+   ]
+  },
+  {
+   "id": "cur:dstny",
+   "company": "Dstny",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "product",
+   "country": "Belgium",
+   "size": "mid",
+   "employees": "over 1,000",
+   "signal": "leadership",
+   "date": "2026-12-22",
+   "detail": "Dstny named Matteo Gatta (ex-CEO of BICS, Proximus Group) Chief Technology Officer and promoted Michal Podoski (VP Product since March 2026) to Chief Product Officer, both effective 1 December 2026 and reporting to CEO Daan De Wever.",
+   "angle": "A new CTO and CPO taking over at the same time at a communications provider that calls itself AI-first and serves 200+ service-provider partners usually means new roadmap priorities. CHI can offer a dedicated or white-label engineering team for AI voice features, partner integrations and platform work while the new leaders set the plan.",
+   "score": 72,
+   "url": "https://www.prnewswire.com/news-releases/dstny-appoints-matteo-gatta-as-cto-and-promotes-michal-podoski-to-cpo-302971737.html",
+   "source": "research",
+   "site": "https://www.dstny.com",
+   "hq": "Brussels, Belgium",
+   "about": "European provider of AI-first, mobile-centric orchestrated communications delivered through service providers; over 1,000 employees in more than 10 countries and 5M+ users.",
+   "people": [
+    {
+     "name": "Matteo Gatta",
+     "title": "Chief Technology Officer",
+     "url": "https://www.prnewswire.com/news-releases/dstny-appoints-matteo-gatta-as-cto-and-promotes-michal-podoski-to-cpo-302971737.html",
+     "why": "Newly appointed CTO (effective 1 Dec 2026), owns the technology roadmap"
+    },
+    {
+     "name": "Michal Podoski",
+     "title": "Chief Product Officer",
+     "url": "https://www.prnewswire.com/news-releases/dstny-appoints-matteo-gatta-as-cto-and-promotes-michal-podoski-to-cpo-302971737.html",
+     "why": "Newly promoted CPO, owns product priorities"
+    },
+    {
+     "name": "Daan De Wever",
+     "title": "CEO",
+     "url": "https://www.prnewswire.com/news-releases/dstny-appoints-matteo-gatta-as-cto-and-promotes-michal-podoski-to-cpo-302971737.html",
+     "why": "Both new leaders report to him"
+    }
+   ]
+  },
+  {
+   "id": "cur:docupace",
+   "company": "Docupace",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "104 (Built In company profile)",
+   "signal": "leadership",
+   "date": "2026-12-22",
+   "detail": "Docupace, a back-office software provider for wealth management firms, appointed Biju Babu (former Head of Engineering for Envestnet's Unified Managed Platform) as Executive Vice President of Engineering, reporting to COO Mike Zebrowski.",
+   "angle": "The CEO says Babu's experience integrating acquired engineering teams suits the role. Docupace runs several product lines (Docupace, Hubly, PreciseFP, ComplianceEdge), so a new engineering head is a natural moment to offer a Wealth Platform Health Check or extra engineering capacity for integration and modernisation work.",
+   "score": 70,
+   "url": "https://www.prnewswire.com/news-releases/docupace-appoints-wealthtech-veteran-biju-babu-as-executive-vice-president-of-engineering-302972964.html",
+   "source": "research",
+   "hq": "Holmdel, New Jersey (release dateline); Built In lists Los Angeles, California",
+   "founded": "2002",
+   "about": "Back-office software for broker-dealers, RIAs and financial advisors; products include Docupace, Hubly, PreciseFP and ComplianceEdge.",
+   "people": [
+    {
+     "name": "Biju Babu",
+     "title": "Executive Vice President of Engineering",
+     "url": "https://www.prnewswire.com/news-releases/docupace-appoints-wealthtech-veteran-biju-babu-as-executive-vice-president-of-engineering-302972964.html",
+     "why": "Newly appointed engineering head"
+    },
+    {
+     "name": "Mike Zebrowski",
+     "title": "COO",
+     "url": "https://www.prnewswire.com/news-releases/docupace-appoints-wealthtech-veteran-biju-babu-as-executive-vice-president-of-engineering-302972964.html",
+     "why": "Babu reports to him"
+    },
+    {
+     "name": "Brian Filanowski",
+     "title": "CEO",
+     "url": "https://www.prnewswire.com/news-releases/docupace-appoints-wealthtech-veteran-biju-babu-as-executive-vice-president-of-engineering-302972964.html",
+     "why": "Quoted on the appointment and product delivery goals"
+    }
+   ]
+  },
+  {
+   "id": "cur:hiab",
+   "company": "Hiab",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Finland",
+   "size": "enterprise",
+   "employees": "about 5,200",
+   "signal": "leadership",
+   "date": "2026-12-17",
+   "detail": "Hiab appointed Kalle Alppi, its CIO for the past two years, as Executive Vice President and CIO and a member of the Leadership Team from 1 January 2027. The CEO linked the move to 'the next phase of our digital journey': scaling IT globally, digitalisation and AI.",
+   "angle": "Putting the CIO on the leadership team, with digitalisation and AI named as priorities, gives a clear opening. CHI could offer connected-equipment and data work (telematics, condition monitoring, machine data platforms) or 1-2 embedded specialists. One caveat: this is a promotion of the sitting CIO, not a new hire.",
+   "score": 68,
+   "url": "https://www.inderes.fi/en/releases/changes-in-hiabs-leadership-team-1",
+   "source": "research",
+   "site": "https://www.hiab.com",
+   "hq": "Finland (Nasdaq Helsinki: HIAB)",
+   "about": "Load-handling solutions for road vehicles; 2025 sales about EUR 1.6bn, about 5,200 employees, 3,000 sales and service locations in 100+ countries.",
+   "people": [
+    {
+     "name": "Kalle Alppi",
+     "title": "Executive Vice President and CIO",
+     "url": "https://www.inderes.fi/en/releases/changes-in-hiabs-leadership-team-1",
+     "why": "Joins the leadership team 1 Jan 2027 to lead the next digital phase"
+    },
+    {
+     "name": "Scott Phillips",
+     "title": "President and CEO",
+     "url": "https://www.inderes.fi/en/releases/changes-in-hiabs-leadership-team-1",
+     "why": "Set out the digitalisation and AI priorities"
+    }
+   ]
+  },
+  {
+   "id": "cur:truelook",
+   "company": "TrueLook",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "United States",
+   "size": "mid",
+   "employees": "not stated in source",
+   "signal": "leadership",
+   "date": "2026-12-15",
+   "detail": "TrueLook, a maker of construction-site cameras with AI analytics, promoted Steve McDowall from SVP of Product and Engineering to Chief Technology Officer as it 'doubles down on jobsite intelligence and AI'.",
+   "angle": "A new CTO at a company that sells connected camera hardware with a growing AI layer (TrueAI, PPE and equipment detection) is a natural moment to offer embedded and edge-AI engineering capacity: camera firmware, OTA, and the device-data pipeline into analytics.",
+   "score": 60,
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421791/0/en/truelook-promotes-steve-mcdowall-to-chief-technology-officer-as-company-doubles-down-on-jobsite-intelligence-and-ai.html",
+   "source": "research",
+   "site": "https://www.truelook.com",
+   "hq": "Winston-Salem, North Carolina",
+   "founded": "1995 (as Perceptual Robotics, per company page)",
+   "about": "Jobsite intelligence company: PTZ, fixed and mobile-trailer construction cameras, time-lapse, security monitoring and TrueAI analytics for thousands of North American customers.",
+   "people": [
+    {
+     "name": "Steve McDowall",
+     "title": "Chief Technology Officer",
+     "url": "https://www.globenewswire.com/news-release/2026/12/15/3421791/0/en/truelook-promotes-steve-mcdowall-to-chief-technology-officer-as-company-doubles-down-on-jobsite-intelligence-and-ai.html",
+     "why": "Newly promoted CTO"
+    },
+    {
+     "name": "Roger Yarrow",
+     "title": "CEO",
+     "url": "https://www.truelook.com/ai-reference-page",
+     "why": "Company leader listed on official page"
+    }
+   ]
+  },
+  {
+   "id": "cur:signant-health",
+   "company": "Signant Health",
+   "seg": "healthtech",
+   "icp": "HLT-3",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": "about 2,902 (Revelio Labs, June 2026)",
+   "signal": "leadership",
+   "date": "2026-12-08",
+   "detail": "Signant Health, a clinical-trial technology company (eCOA, wearables, EDC, eConsent, RTSM), appointed Joseph Schmidt, former COO of Medidata, as Chief Operating Officer to oversee global operations.",
+   "angle": "A new COO focused on operational excellence and consistent execution across a broad eClinical portfolio is a fair moment to offer a 2-week workflow or data-platform review, or added engineering capacity for trial-data and wearables integration.",
+   "score": 66,
+   "url": "https://www.prnewswire.com/news-releases/signant-health-appoints-joseph-schmidt-as-chief-operating-officer-302958208.html",
+   "source": "research",
+   "hq": "Blue Bell, Pennsylvania (Revelio Labs); release dateline Philadelphia",
+   "about": "'The evidence generation company': eCOA, Ametris wearables, EDC, eConsent, RTSM, clinical supply and data-quality analytics for 600+ sponsors and CROs.",
+   "people": [
+    {
+     "name": "Joseph Schmidt",
+     "title": "Chief Operating Officer",
+     "url": "https://www.prnewswire.com/news-releases/signant-health-appoints-joseph-schmidt-as-chief-operating-officer-302958208.html",
+     "why": "Newly appointed COO overseeing global operations"
+    }
+   ]
+  },
+  {
+   "id": "cur:mark-it-express-logistics",
+   "company": "Mark-It Express Logistics",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "practice": "enterprise",
+   "country": "United States",
+   "size": "mid",
+   "employees": "not stated in source",
+   "signal": "leadership",
+   "date": "2026-12-16",
+   "detail": "Mark-It Express, described as the Midwest's largest independent asset-based intermodal drayage provider (200+ power units, 500+ chassis, five terminals), promoted Scott Finlayson from Vice President to Chief Operating Officer.",
+   "angle": "The new COO owns dispatch, driver recruiting, equipment management and compliance, all areas where TMS and dispatch automation, telematics and integration work apply. CHI could offer a short process-automation or TMS-integration review as he takes over.",
+   "score": 58,
+   "url": "https://finance.yahoo.com/small-business/articles/mark-express-names-scott-finlayson-133200993.html",
+   "source": "research",
+   "hq": "Lemont, Illinois",
+   "founded": "2009",
+   "about": "Independently owned, debt-free intermodal drayage carrier with 24/7 support and real-time tracking for shippers, carriers and brokers.",
+   "people": [
+    {
+     "name": "Scott Finlayson",
+     "title": "Chief Operating Officer",
+     "url": "https://www.ajot.com/news/mark-it-express-names-finlayson-coo",
+     "why": "Newly promoted COO running day-to-day operations"
+    },
+    {
+     "name": "Anthony Apa",
+     "title": "President and Owner",
+     "url": "https://www.ajot.com/news/mark-it-express-names-finlayson-coo",
+     "why": "Owner and decision maker"
+    }
+   ]
+  },
+  {
+   "id": "cur:bank-first-corporation",
+   "company": "Bank First Corporation (Bank First)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "not stated in source",
+   "signal": "ma",
+   "date": "2026-12-04",
+   "detail": "Bank First announced completion of its acquisition of PSB Holdings (Peoples State Bank), effective December 5, 2026; Peoples State Bank locations began operating under the Bank First name and systems on December 7, 2026; the company cites about $7.5 billion in assets and 49 locations in Wisconsin and the Illinois Stateline Region.",
+   "angle": "The systems conversion has just happened, so the next few months are about stabilising the merged core, digital banking and integrations. A Core & Integration Modernisation Assessment can review the converted estate and list the integration work left to do, without the bank having to add permanent headcount.",
+   "score": 70,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001746109/000110465926135015/tm2631284d1_ex99-1.htm",
+   "source": "research",
+   "site": "https://www.bankfirst.com",
+   "linkedin": "",
+   "hq": "Manitowoc, Wisconsin, USA",
+   "about": "Wisconsin community bank holding company (Nasdaq: BFC), parent of Bank First, N.A.",
+   "people": [
+    {
+     "name": "Mike Molepske",
+     "title": "Chairman and Chief Executive Officer, Bank First",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001746109/000110465926135015/tm2631284d1_ex99-1.htm",
+     "why": "CEO who owns post-merger integration priorities"
+    }
+   ]
+  },
+  {
+   "id": "cur:northrim-bancorp",
+   "company": "Northrim BanCorp (Northrim Bank)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "not stated in source",
+   "signal": "ma",
+   "date": "2026-12-21",
+   "detail": "Northrim BanCorp received all regulatory approvals (Federal Reserve, FDIC, Oregon and Alaska regulators) for its acquisition of PBCO Financial Corporation (People's Bank of Commerce, Oregon); the deal is expected to close on or around January 1, 2027.",
+   "angle": "With closing set for around January 1, 2027, the Alaska and Oregon banks now have to plan how they bring their operations together. A Core & Integration Modernisation Assessment can map both banks' core, digital and payments systems and set out a plan for converting them, at the point when those decisions get made.",
+   "score": 72,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001163370/000116337026000038/pressrelease-nrimxpbcoregu.htm",
+   "source": "research",
+   "site": "https://www.northrim.com",
+   "linkedin": "",
+   "hq": "Anchorage, Alaska, USA",
+   "about": "Alaska-based community bank holding company (NASDAQ: NRIM) with 21 branches, plus Sallyport Commercial Finance and Residential Mortgage subsidiaries.",
+   "people": [
+    {
+     "name": "Mike Huston",
+     "title": "Chairman, President and CEO, Northrim Bank",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001163370/000116337026000038/pressrelease-nrimxpbcoregu.htm",
+     "why": "Leads the acquisition and integration"
+    },
+    {
+     "name": "Jed Ballard",
+     "title": "Chief Financial Officer, Northrim",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001163370/000116337026000038/pressrelease-nrimxpbcoregu.htm",
+     "why": "Owns deal economics and integration budget"
+    }
+   ]
+  },
+  {
+   "id": "cur:community-bank-na",
+   "company": "Community Bank, N.A. (Community Financial System)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": "not stated in source",
+   "signal": "ai_launch",
+   "date": "2026-12-21",
+   "detail": "Community Bank, N.A. (over $17 billion in assets, about 200 customer facilities across Upstate NY, NE Pennsylvania, Vermont, Western Massachusetts and Southern New Hampshire) is bringing Taktile's Agentic Decision Platform into its business lending operations, using AI agents to flag missing documents and items for review while lenders keep credit decisions.",
+   "angle": "The bank is building AI agents into its business-lending workflow right now. A Lending & Credit Workflow Review can sit alongside the Taktile rollout and look at the integrations, data flows and remaining manual steps between origination and underwriting.",
+   "score": 66,
+   "url": "https://www.financialcontent.com/article/bizwire-2026-12-21-taktile-enhances-business-lending-experience-through-partnership-with-community-bank-na-a-top-us-bank",
+   "source": "research",
+   "site": "https://cbna.com",
+   "linkedin": "",
+   "hq": "DeWitt, New York, USA",
+   "about": "Subsidiary bank of Community Financial System, Inc. (NYSE: CBU); among the 100 largest US banks.",
+   "people": [
+    {
+     "name": "Aaron Friot",
+     "title": "SVP and Chief Technology Officer, Community Bank, N.A.",
+     "url": "https://www.financialcontent.com/article/bizwire-2026-12-21-taktile-enhances-business-lending-experience-through-partnership-with-community-bank-na-a-top-us-bank",
+     "why": "Quoted tech leader driving the AI lending rollout"
+    }
+   ]
+  },
+  {
+   "id": "cur:banner-corporation",
+   "company": "Banner Corporation (Banner Bank)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "not stated in source",
+   "signal": "leadership",
+   "date": "2026-12-16",
+   "detail": "Banner Corporation announced that Chief Banking Officer Mark C. Borrecco will become President and CEO of Banner Corporation and Banner Bank on July 1, 2027, succeeding Mark J. Grescovich; Borrecco joins the boards on January 1, 2027.",
+   "angle": "A CEO handover announced six months ahead gives the incoming leader time to set technology and operations priorities. A Core & Integration Modernisation Assessment can give him a fact-based view of the core, digital and integration estate before he takes over.",
+   "score": 60,
+   "url": "https://www.sec.gov/Archives/edgar/data/946673/000094667326000208/banr-20261216.htm",
+   "source": "research",
+   "site": "https://www.bannerbank.com",
+   "linkedin": "",
+   "hq": "Walla Walla, Washington, USA",
+   "about": "Regional bank holding company for Banner Bank, serving the western United States.",
+   "people": [
+    {
+     "name": "Mark C. Borrecco",
+     "title": "EVP and Chief Banking Officer; incoming President and CEO (effective July 1, 2027)",
+     "url": "https://www.sec.gov/Archives/edgar/data/946673/000094667326000208/banr-20261216.htm",
+     "why": "Newly named CEO successor"
+    },
+    {
+     "name": "Mark J. Grescovich",
+     "title": "President and CEO (until July 1, 2027)",
+     "url": "https://www.sec.gov/Archives/edgar/data/946673/000094667326000208/banr-20261216.htm",
+     "why": "Current CEO during transition"
+    }
+   ]
+  },
+  {
+   "id": "cur:perspective-financial-group",
+   "company": "Perspective Financial Group",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "enterprise",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "not stated in source",
+   "signal": "ma",
+   "date": "2026-12-21",
+   "detail": "Perspective announced five acquisitions (Kenley Financial, A.R.D. Consultancy, Investment Partnership LLP, Teesside Financial Management, DTE Risk & Financial Management), adding about £600 million, nine advisers, 25 staff and offices in Caterham, Falkirk and Bury; it now has £18 billion in assets under advice after 25 acquisitions in 2026 and 151 since 2008.",
+   "angle": "After 25 deals in a year, onboarding acquired firms onto shared technology is ongoing work, and the release itself highlights Perspective's 'M&A and integration capability'. A Wealth Platform Health Check can look at how acquired client books, data and adviser tools are being brought together, and where automation would help.",
+   "score": 64,
+   "url": "https://www.pfgl.co.uk/news/latest-news/perspective-reaches-18bn-in-assets-under-advice-following-25-acquisitions-in-2026/",
+   "source": "research",
+   "site": "https://www.pfgl.co.uk",
+   "linkedin": "",
+   "hq": "United Kingdom",
+   "founded": "2008",
+   "about": "UK financial planning and wealth consolidator with £18 billion in assets under advice.",
+   "people": [
+    {
+     "name": "Ian Wilkinson",
+     "title": "Chief Executive Officer",
+     "url": "https://www.pfgl.co.uk/news/latest-news/perspective-reaches-18bn-in-assets-under-advice-following-25-acquisitions-in-2026/",
+     "why": "CEO driving acquisition strategy"
+    },
+    {
+     "name": "Sam Ward",
+     "title": "Head of Mergers & Acquisitions",
+     "url": "https://www.pfgl.co.uk/news/latest-news/perspective-reaches-18bn-in-assets-under-advice-following-25-acquisitions-in-2026/",
+     "why": "Owns M&A and integration capability"
+    }
+   ]
+  },
+  {
+   "id": "cur:pathstone",
+   "company": "Pathstone",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": "not stated in source",
+   "signal": "ma",
+   "date": "2026-12-17",
+   "detail": "Pathstone (Englewood, NJ; about $211 billion in aggregate client assets as of June 30) agreed to acquire Austin-based Meridian Wealth Advisors (nearly $2 billion AUM, 13 employees, about 250 client relationships), its third Austin deal, expected to close in Q1 2027.",
+   "angle": "Each acquisition adds more client data, reporting and custodial feeds to merge into Pathstone's platform. A Wealth Platform Health Check before the Q1 2027 close can test how reliably its data and reporting cope with repeated tuck-ins.",
+   "score": 58,
+   "url": "https://www.investmentnews.com/ria-news/pathstone-acquisition-adds-2b-meridian-its-third-austin-ria-deal/269549",
+   "source": "research",
+   "site": "https://pathstone.com",
+   "linkedin": "",
+   "hq": "Englewood, New Jersey, USA",
+   "about": "Multigenerational wealth management and family office firm backed by Kelso & Company and Lovell Minnick Partners.",
+   "people": [
+    {
+     "name": "Matthew Fleissig",
+     "title": "CEO, Pathstone",
+     "url": "https://www.wealthmanagement.com/ria-news/pathstone-acquires-2b-meridian-wealth-advisors",
+     "why": "CEO leading acquisition strategy"
+    }
+   ]
+  },
+  {
+   "id": "cur:true-north-advisors",
+   "company": "True North Advisors",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": "not stated in source",
+   "signal": "ma",
+   "date": "2026-12-11",
+   "detail": "Dallas-based RIA and multi-family office True North Advisors closed its acquisition of Houston's Tanglewood Legacy Advisors (about $770 million AUM) on December 11, 2026, opening its first Houston office and reaching about $6.6 billion AUM, after earlier deals for Clear Rock Advisors (2024) and Blue Investment Partners (2025).",
+   "angle": "With three acquisitions in three years and offices now in four cities, True North has more client data, reporting and systems to unify. A Wealth Platform Health Check can show where consolidating data and tools would help now that this deal has closed.",
+   "score": 50,
+   "url": "https://www.familywealthreport.com/posts/true-north-advisors-enters-houston-with-tanglewood-legacy-acquisition",
+   "source": "research",
+   "site": "",
+   "linkedin": "",
+   "hq": "Dallas, Texas, USA",
+   "founded": "2000",
+   "about": "Texas registered investment advisor and multi-family office; minority-backed by Wealth Partners Capital Group and HGGC.",
+   "people": [
+    {
+     "name": "Mark Gehlbach",
+     "title": "President and co-founder",
+     "url": "https://www.fa-mag.com/news/-true-north-establishes-office-in-houston-with--770m-ria-acquisition-89618.html",
+     "why": "Leads the firm and acquisition integration"
+    }
+   ]
+  },
+  {
+   "id": "cur:big-ass-fans",
+   "company": "Big Ass Fans",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "699",
+   "signal": "platform",
+   "date": "2026-12-09",
+   "detail": "Replatformed its global ecommerce business to a composable, headless storefront on BigCommerce Catalyst (built by agency Orium), launching four storefronts across three continents in about six months; on launch day it switched payment processors and began selling HVLS fans online for the first time.",
+   "angle": "A newly launched composable stack with four storefronts, a new payment processor and first-time online sales of products that used to be quote-only usually brings a second wave of integration work (ERP, quoting, B2B pricing, content). CHI's modern practice can add engineering capacity for integrations and storefront features once the launch settles.",
+   "score": 62,
+   "url": "https://finviz.com/news/431664/big-ass-fans-replatforms-its-global-ecommerce-business-on-bigcommerce",
+   "source": "research",
+   "site": "https://www.bigassfans.com",
+   "hq": "Lexington, Kentucky, USA",
+   "founded": "1999",
+   "about": "Maker of high-volume, low-speed ceiling fans, floor fans and evaporative coolers; owned by Madison Industries since 2021.",
+   "people": [
+    {
+     "name": "Laura Felthaus",
+     "title": "Vice President of Marketing",
+     "url": "https://finviz.com/news/431664/big-ass-fans-replatforms-its-global-ecommerce-business-on-bigcommerce",
+     "why": "Quoted owner of the ecommerce replatform"
+    },
+    {
+     "name": "Ken Walma",
+     "title": "CEO",
+     "url": "https://en.wikipedia.org/wiki/Big_Ass_Fans",
+     "why": "Executive sponsor for digital channel growth"
+    }
+   ]
+  },
+  {
+   "id": "cur:selective-insurance",
+   "company": "Selective Insurance Group",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": "2,800 (Dec 31, 2025)",
+   "signal": "ai_launch",
+   "date": "2026-12-02",
+   "detail": "Announced a strategic engagement with Elysian to expand AI in claims quality assurance using the Ely Audit platform, currently on closed auto bodily injury and general liability claim files, with other AI uses possible later.",
+   "angle": "Selective is moving AI into claims quality review and says more AI uses may follow, so claims data pipelines and integration work are likely next. CHI's data_ai practice can provide data engineering for claim-file ingestion and help build agentic workflows alongside the vendor platform.",
+   "score": 62,
+   "url": "https://insurancenewsnet.com/oarticle/selective-insurance-engages-elysian-to-expand-claims-quality-insights-through-ai",
+   "source": "research",
+   "site": "https://www.selective.com",
+   "hq": "Branchville, New Jersey, USA",
+   "about": "Nasdaq-listed (SIGI) holding company for 10 property and casualty insurers rated A+ by AM Best, selling standard and specialty lines through independent agents.",
+   "people": [
+    {
+     "name": "Paul Kush",
+     "title": "Chief Claims Officer",
+     "url": "https://insurancenewsnet.com/oarticle/selective-insurance-engages-elysian-to-expand-claims-quality-insights-through-ai",
+     "why": "Owner of the AI claims QA program"
+    }
+   ]
+  },
+  {
+   "id": "cur:ohio-mutual-insurance-group",
+   "company": "Ohio Mutual Insurance Group",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "not stated in source",
+   "signal": "platform",
+   "date": "2026-12-10",
+   "detail": "Went live with Kyber's claims correspondence platform, replacing a legacy system, individual Word documents and email exchanges with centralized letter preparation, review and shared templates.",
+   "angle": "Replacing a legacy claims correspondence system is often one step in a wider move away from older claims tooling. CHI's modern practice can help with integration between claims and policy systems and with legacy decommissioning as the 125-year-old mutual keeps modernizing.",
+   "score": 52,
+   "url": "https://coverager.com/ohio-mutual-goes-live-with-kyber-to-bring-greater-consistency-and-visibility-to-claims-communications/",
+   "source": "research",
+   "site": "https://www.omig.com",
+   "hq": "Bucyrus, Ohio, USA",
+   "founded": "1901",
+   "about": "Regional mutual P&C insurer working with nearly 600 independent agencies in nine states; A.M. Best A / Stable for 34 consecutive years.",
+   "people": [
+    {
+     "name": "Mark C. Russell",
+     "title": "President and CEO",
+     "url": "https://en.wikipedia.org/wiki/Ohio_Mutual_Insurance_Group",
+     "why": "Sponsor of operational modernization"
+    },
+    {
+     "name": "Andrea Presler",
+     "title": "Claims Operations Leader",
+     "url": "https://coverager.com/ohio-mutual-goes-live-with-kyber-to-bring-greater-consistency-and-visibility-to-claims-communications/",
+     "why": "Quoted lead on the claims system change"
+    }
+   ]
+  },
+  {
+   "id": "cur:dx-group",
+   "company": "DX (DX Group)",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "practice": "enterprise",
+   "country": "United Kingdom",
+   "size": "enterprise",
+   "employees": "more than 5,000 colleagues (company site)",
+   "signal": "ma",
+   "date": "2026-12-17",
+   "detail": "Acquired Countrywide Freight Group (Newtownabbey, Northern Ireland; 255 staff, eight depots in the UK and Ireland, customs brokerage and warehousing), its third acquisition of 2026; Countrywide CEO Roger Clements will lead integration into DX.",
+   "angle": "A third acquisition in one year, with Countrywide's customs brokerage and depot network moving into DX, means systems integration across TMS, customs and warehouse tools. CHI's enterprise practice can help with integration and process automation while the merger is under way.",
+   "score": 55,
+   "url": "https://www.irishnews.com/news/business/co-antrim-logistics-firm-acquired-by-english-group-dx-2QZOP2J5INHHFCUXVVB7GRNGLI/",
+   "source": "research",
+   "site": "https://www.dxlogistics.com",
+   "hq": "Slough, England, UK",
+   "founded": "1975",
+   "about": "UK and Ireland parcel, freight, secure and logistics delivery group, taken private by H.I.G. Capital in 2024.",
+   "people": [
+    {
+     "name": "Ian Truesdale",
+     "title": "Chief Executive Officer",
+     "url": "https://www.dxlogistics.com/about/leadership-team",
+     "why": "Leads the acquisition strategy"
+    },
+    {
+     "name": "Michael Sherry",
+     "title": "IT Director",
+     "url": "https://www.dxlogistics.com/about/leadership-team",
+     "why": "Owns IT, solutions development and BI for systems integration"
+    },
+    {
+     "name": "Roger Clements",
+     "title": "Chief Executive, Countrywide Freight",
+     "url": "https://www.irishnews.com/news/business/co-antrim-logistics-firm-acquired-by-english-group-dx-2QZOP2J5INHHFCUXVVB7GRNGLI/",
+     "why": "Leads integration into DX"
+    }
+   ]
+  },
+  {
+   "id": "cur:baltic-classifieds-group",
+   "company": "Baltic Classifieds Group",
+   "seg": "proptech",
+   "icp": "PRP-1",
+   "practice": "data_ai",
+   "country": "Lithuania",
+   "size": "mid",
+   "employees": "174 (Apr 30, 2026)",
+   "signal": "ma",
+   "date": "2026-12-01",
+   "detail": "Completed the acquisition of CityNow.lt, a Lithuanian new-build residential map and data platform, on 1 December 2026; it is BCG's third property data deal since June, after Cenubanka.lv and Dongo.lt (EUR 1.8m together).",
+   "angle": "BCG says these deals strengthen its data layer for future agentic features, and three property-data acquisitions in six months now have to be merged into one product. CHI's data_ai practice can add data engineering and LLM/agent development capacity for that roadmap.",
+   "score": 60,
+   "url": "https://www.onlinemarketplaces.com/articles/baltic-classifieds-group-buys-citynow-in-third-property-data-deal-in-six-months/",
+   "source": "research",
+   "site": "https://balticclassifieds.com",
+   "hq": "Lithuania",
+   "about": "LSE-listed operator of 14 online classifieds sites across the Baltics (real estate, auto, jobs, generalist); real estate was 30% of group revenue in the six months to October.",
+   "people": [
+    {
+     "name": "Justinas Simkus",
+     "title": "CEO",
+     "url": "https://www.onlinemarketplaces.com/articles/baltic-classifieds-group-buys-citynow-in-third-property-data-deal-in-six-months/",
+     "why": "Owns the property-data acquisition strategy"
+    }
+   ]
+  },
   {
    "id": "cur:arenit-industrie",
    "company": "ARENIT Industrie SE",
