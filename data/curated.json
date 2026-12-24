@@ -1,6 +1,1128 @@
 {
- "updated": "2026-12-23 07:06 Madrid",
+ "updated": "2026-12-24 07:05 Madrid",
  "items": [
+  {
+   "id": "cur:blue-sky-bank",
+   "company": "Blue Sky Bank (N.B.C. Bancshares in Pawhuska, Inc.)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "154 (FDIC call report data via visbanking.com, Q3 2026)",
+   "signal": "leadership",
+   "date": "2026-12-16",
+   "detail": "Blue Sky Bank named 22-year BOK Financial veteran David Jeter Chief Executive Officer; he began on December 16, 2026 and is based in Tulsa.",
+   "angle": "A new CEO arrives while the bank is moving to Jack Henry core processing, Banno digital banking, LoanVantage lending and Treasury Management (selected February 2026), and he has said he plans to sharpen the bank's strategy. This makes a natural moment for a Core & Integration Modernisation Assessment or a Lending & Credit Workflow Review around the LoanVantage consolidation.",
+   "score": 82,
+   "url": "https://fortworthbusiness.com/banking/blue-sky-bank-names-bok-financial-veteran-david-jeter-chiefexecutive-officer/",
+   "source": "research",
+   "site": "https://www.bluesky.bank",
+   "linkedin": "",
+   "hq": "Pawhuska, Oklahoma, United States",
+   "founded": "1905",
+   "about": "Oklahoma community bank with 15 branches across Oklahoma and Texas and about $1.39bn in total assets (Q3 2026).",
+   "people": [
+    {
+     "name": "David Jeter",
+     "title": "Chief Executive Officer",
+     "url": "https://fortworthbusiness.com/banking/blue-sky-bank-names-bok-financial-veteran-david-jeter-chiefexecutive-officer/",
+     "why": "New CEO from December 16, 2026; ex-BOK Financial executive director of commercial banking"
+    },
+    {
+     "name": "Hayden Blackford",
+     "title": "Senior Vice President of Information Technology",
+     "url": "https://finviz.com/news/307241/blue-sky-bank-turns-to-jack-henry-to-drive-innovation-elevate-customer-service-and-support-growth",
+     "why": "IT lead quoted on the Jack Henry core and digital selection"
+    },
+    {
+     "name": "Mark Warren",
+     "title": "Chief Lending Officer",
+     "url": "https://www.bluesky.bank/leadership/executive-team",
+     "why": "Owns the lending workflow being consolidated on LoanVantage"
+    },
+    {
+     "name": "Noreen Skelly",
+     "title": "Chief Financial Officer",
+     "url": "https://www.bluesky.bank/leadership/executive-team",
+     "why": "Finance owner for technology spend"
+    }
+   ]
+  },
+  {
+   "id": "cur:cashmere-valley-bank",
+   "company": "Cashmere Valley Bank",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "130 (stockanalysis.com)",
+   "signal": "leadership",
+   "date": "2026-12-17",
+   "detail": "Cashmere Valley Bank's board announced Len Devaisher as President and CEO effective January 1, 2027, succeeding Greg Oakes, who retires at year-end after 13 years as CEO.",
+   "angle": "A CEO change at a $2.3bn bank, with Devaisher (who joined in October 2026 from Nicolet National Bank) taking over on January 1, 2027, is a natural point to review the operating and technology roadmap. That makes a good opening for a Core & Integration Modernisation Assessment or a Lending & Credit Workflow Review.",
+   "score": 72,
+   "url": "https://markets.chroniclejournal.com/chroniclejournal/article/accwirecq-2026-12-17-cashmere-valley-bank-board-announces-len-devaisher-as-president-and-chief-executive-officer",
+   "source": "research",
+   "site": "https://www.cashmerevalleybank.com",
+   "linkedin": "",
+   "hq": "Cashmere, Washington, United States",
+   "founded": "1932",
+   "about": "Washington State community bank with 11 retail offices in Chelan, Douglas, Kittitas and Yakima counties and a municipal lending office in King County; about $2.3bn in assets.",
+   "people": [
+    {
+     "name": "Len Devaisher",
+     "title": "President and Chief Executive Officer (effective January 1, 2027)",
+     "url": "https://markets.chroniclejournal.com/chroniclejournal/article/accwirecq-2026-12-17-cashmere-valley-bank-board-announces-len-devaisher-as-president-and-chief-executive-officer",
+     "why": "Incoming CEO; joined the bank October 5, 2026 from Nicolet National Bank"
+    },
+    {
+     "name": "Mike Lundstrom",
+     "title": "Chief Financial Officer",
+     "url": "https://markets.chroniclejournal.com/chroniclejournal/article/accwirecq-2026-12-17-cashmere-valley-bank-board-announces-len-devaisher-as-president-and-chief-executive-officer",
+     "why": "CFO and media contact on the release"
+    },
+    {
+     "name": "John Doyle",
+     "title": "Chairman",
+     "url": "https://markets.chroniclejournal.com/chroniclejournal/article/accwirecq-2026-12-17-cashmere-valley-bank-board-announces-len-devaisher-as-president-and-chief-executive-officer",
+     "why": "Board chair who announced the appointment"
+    }
+   ]
+  },
+  {
+   "id": "cur:optimumbank-holdings",
+   "company": "OptimumBank Holdings, Inc. (OptimumBank)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "98 (stockanalysis.com, as of December 31, 2025)",
+   "signal": "ma",
+   "date": "2026-12-17",
+   "detail": "OptimumBank Holdings agreed on December 17, 2026 to acquire Florida Bancshares, parent of First National Bank of Pasco (about $283m assets, four Tampa Bay locations), in a deal valued at about $26.6m. It expects to close in Q2 2027, giving a combined company of about $1.9bn in assets.",
+   "angle": "FNB Pasco is to be consolidated into OptimumBank and run on OptimumBank's existing operating infrastructure, so a bank merger and systems conversion is planned for 2027. A Core & Integration Modernisation Assessment (merger systems conversion) fits that timeline.",
+   "score": 70,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001288855/000149315226057241/ex99-1.htm",
+   "source": "research",
+   "site": "https://www.optimumbank.com",
+   "linkedin": "https://linkedin.com/company/optimumbank",
+   "hq": "Fort Lauderdale, Florida, United States",
+   "founded": "",
+   "about": "South Florida commercial bank holding company expanding into the greater Tampa Bay market through the FNB Pasco acquisition.",
+   "people": [
+    {
+     "name": "Moishe Gubin",
+     "title": "Chairman and Chief Executive Officer, OptimumBank Holdings",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001288855/000149315226057241/ex99-1.htm",
+     "why": "Leads the acquirer and the integration"
+    },
+    {
+     "name": "Dr. Paula O'Neil",
+     "title": "President and CEO, First National Bank of Pasco",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001288855/000149315226057241/ex99-1.htm",
+     "why": "Target bank CEO"
+    }
+   ]
+  },
+  {
+   "id": "cur:trustone-financial-credit-union",
+   "company": "TruStone Financial Credit Union",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "",
+   "signal": "ma",
+   "date": "2026-12-18",
+   "detail": "TruStone Financial ($6.1bn in assets, 24 locations) signed an agreement to acquire the assets of First Federal Bank of Wisconsin ($273m in assets, four Milwaukee-area branches) in an all-cash purchase and assumption deal; closing is expected in Q3 2027.",
+   "angle": "Taking over a bank's accounts and branches by purchase and assumption means moving deposit, loan and customer data onto TruStone's own platforms ahead of the Q3 2027 close. TruStone also currently has an interim Chief Technology Officer. A Core & Integration Modernisation Assessment (conversion planning) fits.",
+   "score": 66,
+   "url": "https://www.bankingdive.com/news/minnesota-trustone-credit-union-acquire-first-federal-bank-wisconsin-milwaukee-area-15/886690/",
+   "source": "research",
+   "site": "https://trustonefinancial.org",
+   "linkedin": "",
+   "hq": "Plymouth, Minnesota, United States",
+   "founded": "",
+   "about": "Minnesota and Wisconsin credit union with $6.1bn in assets and about two dozen branches.",
+   "people": [
+    {
+     "name": "Dale Turner",
+     "title": "President and Chief Executive Officer",
+     "url": "https://trustonefinancial.org/about-us/leadership",
+     "why": "CEO quoted on the acquisition"
+    },
+    {
+     "name": "Mayka Thao",
+     "title": "Interim EVP / Chief Technology Officer",
+     "url": "https://trustonefinancial.org/about-us/leadership",
+     "why": "Technology owner for the conversion"
+    },
+    {
+     "name": "Hans Iverson",
+     "title": "EVP / Chief Operations Officer",
+     "url": "https://trustonefinancial.org/about-us/leadership",
+     "why": "Operations owner for branch and account integration"
+    },
+    {
+     "name": "Steve Wierschem",
+     "title": "CEO, First Federal Bank of Wisconsin",
+     "url": "https://www.bankingdive.com/news/minnesota-trustone-credit-union-acquire-first-federal-bank-wisconsin-milwaukee-area-15/886690/",
+     "why": "Target bank CEO"
+    }
+   ]
+  },
+  {
+   "id": "cur:bank-midwest",
+   "company": "Bank Midwest",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "174 (FDIC call report data via visbanking.com, Q3 2026)",
+   "signal": "leadership",
+   "date": "2026-12-09",
+   "detail": "Bank Midwest announced CEO Mary Kay Bates will retire at the end of 2026 and remain board chair; President and Chief Banking Officer Luke Donnenwerth becomes President and CEO effective January 1, 2027.",
+   "angle": "A CEO transition on January 1, 2027 at an employee-owned bank with $1.3bn in assets and 11 locations in Iowa, Minnesota and South Dakota is a natural time to set operating and technology priorities. A Lending & Credit Workflow Review (the bank publishes ag-lending content) or a Core & Integration Modernisation Assessment would fit.",
+   "score": 64,
+   "url": "https://www.bankmidwest.com/blog/mary-kay-bates-to-retire-as-bank-midwest-ceo-will-continue-as-board-chair/",
+   "source": "research",
+   "site": "https://www.bankmidwest.com",
+   "linkedin": "",
+   "hq": "Spirit Lake, Iowa, United States",
+   "founded": "",
+   "about": "Employee-owned community bank with 11 locations across Iowa, Minnesota and South Dakota and about $1.32bn in assets (Q3 2026).",
+   "people": [
+    {
+     "name": "Luke Donnenwerth",
+     "title": "President and CEO (effective January 1, 2027)",
+     "url": "https://bankmidwest.com/blog/news_categories/corporate",
+     "why": "Incoming CEO, currently President and Chief Banking Officer"
+    },
+    {
+     "name": "Shannon Hillesheim",
+     "title": "Chief Banking Officer",
+     "url": "https://bankmidwest.com/blog/news_categories/corporate",
+     "why": "Promoted to CBO in September 2026; owns banking operations"
+    },
+    {
+     "name": "Mary Kay Bates",
+     "title": "CEO (retiring end-2026), continuing as Board Chair",
+     "url": "https://bankmidwest.com/blog/news_categories/corporate",
+     "why": "Outgoing CEO, remains chair"
+    }
+   ]
+  },
+  {
+   "id": "cur:fm-trust",
+   "company": "F&M Trust (Franklin Financial Services Corporation)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "197 (csimarket.com profile, undated - unconfirmed)",
+   "signal": "leadership",
+   "date": "2026-12-15",
+   "detail": "F&M Trust announced that President and COO Chad Carroll will become President and CEO of F&M Trust and Franklin Financial Services Corporation effective January 1, 2028, succeeding Craig Best, who retires December 31, 2027.",
+   "angle": "A planned CEO succession at a $2.3bn bank with 22 locations, with the current COO taking over, gives a set window to plan operational and technology priorities for the new leader's term. Possible fits are a Lending & Credit Workflow Review or a Core & Integration Modernisation Assessment.",
+   "score": 58,
+   "url": "https://www.sec.gov/Archives/edgar/data/0000723646/000143774926039877/ex_1057851.htm",
+   "source": "research",
+   "site": "https://www.fmtrust.bank",
+   "linkedin": "",
+   "hq": "Chambersburg, Pennsylvania, United States",
+   "founded": "",
+   "about": "Pennsylvania community bank with $2.3bn in assets and 22 locations in Pennsylvania and Washington County, Maryland.",
+   "people": [
+    {
+     "name": "Chad Carroll",
+     "title": "President and COO; President and CEO from January 1, 2028",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000723646/000143774926039877/ex_1057851.htm",
+     "why": "CEO-designate and current COO"
+    },
+    {
+     "name": "Craig Best",
+     "title": "Chief Executive Officer (retiring December 31, 2027)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000723646/000143774926039877/ex_1057851.htm",
+     "why": "Outgoing CEO"
+    },
+    {
+     "name": "G. Warren Elliott",
+     "title": "Chairman of the Board",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000723646/000143774926039877/ex_1057851.htm",
+     "why": "Board chair"
+    }
+   ]
+  },
+  {
+   "id": "cur:iba-ag",
+   "company": "iba AG",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "data_ai",
+   "country": "Germany",
+   "size": "mid",
+   "employees": "160 (company site)",
+   "signal": "leadership",
+   "date": "2026-12-08",
+   "detail": "iba's supervisory board appointed Dr. Andreas Quick (with iba since July 2012, most recently Head of Product Management) as CTO on a restructured Executive Board effective January 1, 2027, alongside CEO Ulrich Lettau and new CFO Robert Kappes; co-founder Marta Anhaus moves to chair the supervisory board and COO Harald Opel retires.",
+   "angle": "A newly appointed CTO responsible for technology development at a maker of measurement and process-data acquisition systems for steel, energy and industrial production is a natural moment to offer extra engineering capacity. CHI can offer 1-2 embedded specialists, an Embedded & Cyber Resilience Act review (2-3 weeks) of its hardware/software line, or help with process-data pipelines (SCADA-to-Databricks, condition monitoring).",
+   "score": 80,
+   "url": "https://wileyindustrynews.com/en/news/iba-appoints-two-new-board-members-and-arranges-succession-on-the-supervisory-board",
+   "source": "research",
+   "site": "https://www.iba-ag.com",
+   "linkedin": "",
+   "hq": "Fürth, Germany",
+   "founded": "1984",
+   "about": "Family-owned maker of measurement and data-acquisition hardware and software for industrial production, power generation and energy distribution.",
+   "people": [
+    {
+     "name": "Dr. Andreas Quick",
+     "title": "Chief Technology Officer (from January 1, 2027)",
+     "url": "https://wileyindustrynews.com/en/news/iba-appoints-two-new-board-members-and-arranges-succession-on-the-supervisory-board",
+     "why": "Newly appointed CTO responsible for technology development"
+    },
+    {
+     "name": "Dr. Ulrich Lettau",
+     "title": "CEO",
+     "url": "https://wileyindustrynews.com/en/news/iba-appoints-two-new-board-members-and-arranges-succession-on-the-supervisory-board",
+     "why": "Has led iba since 2008; continues as CEO"
+    },
+    {
+     "name": "Robert Kappes",
+     "title": "CFO (from January 1, 2027); Head of Finance, HR & IT since May 2022",
+     "url": "https://wileyindustrynews.com/en/news/iba-appoints-two-new-board-members-and-arranges-succession-on-the-supervisory-board",
+     "why": "Oversees IT; relevant for data/enterprise topics"
+    }
+   ]
+  },
+  {
+   "id": "cur:fox-factory",
+   "company": "Fox Factory Holding Corp. (FOX)",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "United States",
+   "size": "mid",
+   "employees": "3,700 as of January 2, 2026 (stockanalysis.com, from filings)",
+   "signal": "product",
+   "date": "2026-12-22",
+   "detail": "On Dec. 22, 2026 FOX highlighted its Live Valve semi-active electronic damping system (9 major race wins in 2026, 30 UTV wins since 2019) with a statement from CTO Troy Henige, who was promoted to Chief Technology Officer on Nov. 4, 2026 to lead enterprise technology vision, strategy and product roadmap and chair the enterprise Technology Council.",
+   "angle": "A CTO appointed less than two months ago who now owns the enterprise product roadmap, and who is publicly pushing the electronic Live Valve damping line, makes this a good time to offer embedded capacity. CHI can offer 1-2 embedded specialists for firmware/RTOS, OTA and secure boot work on connected suspension products, or an Embedded & Cyber Resilience Act review (2-3 weeks) for products sold in the EU.",
+   "score": 66,
+   "url": "https://www.globenewswire.com/news-release/2026/12/22/3426299/27025/en/fox-factory-celebrates-2026-motorsports-championship-season-and-live-valve-innovation.html",
+   "source": "research",
+   "site": "https://www.ridefox.com",
+   "linkedin": "",
+   "hq": "Duluth, Georgia, United States",
+   "founded": "",
+   "about": "Designer and manufacturer of premium shocks, suspension and components for powered vehicles and bicycles (brands FOX, Method Race Wheels); Nasdaq: FOXF.",
+   "people": [
+    {
+     "name": "Troy Henige",
+     "title": "Chief Technology Officer",
+     "url": "https://www.globenewswire.com/news-release/2026/11/04/3395737/27025/en/fox-factory-appoints-troy-henige-as-chief-technology-officer.html",
+     "why": "Promoted to CTO Nov 4, 2026; owns technology vision and product roadmap; quoted on Live Valve Dec 22"
+    },
+    {
+     "name": "Doug Grimm",
+     "title": "Interim CEO",
+     "url": "https://www.globenewswire.com/news-release/2026/11/04/3395737/27025/en/fox-factory-appoints-troy-henige-as-chief-technology-officer.html",
+     "why": "CTO reports directly to him"
+    },
+    {
+     "name": "Paul Stecher",
+     "title": "President, Powered Vehicle Group",
+     "url": "https://www.globenewswire.com/news-release/2026/11/04/3395737/27025/en/fox-factory-appoints-troy-henige-as-chief-technology-officer.html",
+     "why": "Works with the CTO on day-to-day engineering priorities"
+    }
+   ]
+  },
+  {
+   "id": "cur:big-dutchman",
+   "company": "Big Dutchman AG",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "modern",
+   "country": "Germany",
+   "size": "mid",
+   "employees": "3,460 (2025, Wikipedia)",
+   "signal": "ma",
+   "date": "2026-12-23",
+   "detail": "Munters signed a binding agreement to sell its FoodTech business area Speria (about 900 employees, 8 main locations, 9M-2026 net sales MSEK 1,380) to Big Dutchman AG at an enterprise value of BSEK 2.7; Speria will become a separate business unit of the Big Dutchman Group, with completion expected in H1 2027.",
+   "angle": "Bringing a ~900-employee business out of Munters and setting it up as a separate unit inside a farm-automation group is a natural point to talk about carve-out and integration work. CHI can help with systems and data separation and integration (modern/enterprise, Odoo where relevant) and offer embedded specialists for farm-automation controllers and connected equipment.",
+   "score": 74,
+   "url": "https://www.munters.com/en-us/news-media/press-releases/2026/munters-signs-an-agreement-to-divest-its-foodtech-business-area-speria/",
+   "source": "research",
+   "site": "https://www.bigdutchman.com",
+   "linkedin": "",
+   "hq": "Vechta-Calveslage, Germany",
+   "founded": "1938",
+   "about": "Family-owned supplier of housing equipment, feeding systems and farm automation for pig and poultry production.",
+   "people": [
+    {
+     "name": "Steffen Bersch",
+     "title": "CEO, Big Dutchman",
+     "url": "https://www.munters.com/en-us/news-media/press-releases/2026/munters-signs-an-agreement-to-divest-its-foodtech-business-area-speria/",
+     "why": "Quoted: 'Speria is a strong strategic fit for us.'"
+    }
+   ]
+  },
+  {
+   "id": "cur:shelly-group",
+   "company": "Shelly Group SE",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Bulgaria",
+   "size": "mid",
+   "employees": "277 as of Dec 31, 2024 (stockanalysis.com, from filings)",
+   "signal": "ma",
+   "date": "2026-12-08",
+   "detail": "Schneider Electric opened the acceptance period (Dec 8, 2026 to Feb 8, 2027) for its EUR 70.00-per-share cash offer for Shelly Group, valuing the smart-device maker at about EUR 1.2 billion; the Bulgarian FSC approved the offer on Dec 3, 2026, and completion is expected in Q1 2027 (95% minimum acceptance).",
+   "angle": "Shelly is moving into Schneider Electric, and Schneider has committed to keep its R&D and engineering in Bulgaria for at least three years. The pending integration of a connected smart-home and smart-building device line is a natural moment to offer an Embedded & Cyber Resilience Act review (2-3 weeks) or 1-2 embedded specialists (firmware, OTA, secure boot).",
+   "score": 68,
+   "url": "https://www.webdisclosure.com/press-release/schneider-electric-announces-opening-of-acceptance-period-for-7000-per-share-cash-offer-for-shelly-group-ZsBIPLmuWVr",
+   "source": "research",
+   "site": "https://corporate.shelly.com",
+   "linkedin": "",
+   "hq": "Sofia, Bulgaria",
+   "founded": "",
+   "about": "Bulgaria-based maker of IoT smart-home and smart-building devices (Shelly brand); listed on Xetra (SLYG).",
+   "people": [
+    {
+     "name": "Leon Kralj",
+     "title": "Chief Technology Officer",
+     "url": "https://corporate.shelly.com/en/executive-team",
+     "why": "Technology owner for the device portfolio during the Schneider integration"
+    },
+    {
+     "name": "Dimitar Dimitrov",
+     "title": "Group CEO & Head of R&D; co-founder",
+     "url": "https://corporate.shelly.com/en/executive-team",
+     "why": "Owns R&D; will tender his shares and reinvest alongside Schneider"
+    },
+    {
+     "name": "Wolfgang Kirsch",
+     "title": "CEO of Shelly Group SE",
+     "url": "https://corporate.shelly.com/en/executive-team",
+     "why": "Co-CEO"
+    }
+   ]
+  },
+  {
+   "id": "cur:polaroid",
+   "company": "Polaroid B.V.",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Netherlands",
+   "size": "mid",
+   "employees": "not verified (company-wide); Bydgoszcz plant starts with about 40 staff (money.pl)",
+   "signal": "expansion",
+   "date": "2026-12-15",
+   "detail": "Polaroid is opening its first in-house camera factory, in a rented hall in Bydgoszcz, Poland. Assembly of the Polaroid Go starts in early January 2027 with about 40 staff. The site will also be an engineering and manufacturing-technology centre, with output planned to double in 2028; electronics and plastic parts come from Polish partners.",
+   "angle": "Polaroid says the Bydgoszcz site is meant to build in-house engineering know-how and test new designs and assembly methods before handing them to contract manufacturers. That makes it a good time to offer embedded engineering capacity (camera firmware, connected-app features) and an Embedded & Cyber Resilience Act review (2-3 weeks) for its connected devices sold in the EU.",
+   "score": 60,
+   "url": "https://money.pl/biznes/polak-wskrzesil-polaroidy-rusza-fabryka-aparatow-7361883416238176a.html",
+   "source": "research",
+   "site": "https://www.polaroid.com",
+   "linkedin": "",
+   "hq": "Netherlands (film production in Enschede)",
+   "founded": "2008 (as The Impossible Project)",
+   "about": "Maker of instant film and instant cameras (Polaroid Go, Now) plus speakers and accessories; brand owned by the former Impossible Project.",
+   "people": [
+    {
+     "name": "Oskar Smołokowski",
+     "title": "CEO",
+     "url": "https://money.pl/biznes/polak-wskrzesil-polaroidy-rusza-fabryka-aparatow-7361883416238176a.html",
+     "why": "Company head"
+    },
+    {
+     "name": "Rafał Pawlak",
+     "title": "Leads Polaroid's Polish operations",
+     "url": "https://petapixel.com/2026/12/18/polaroid-will-open-a-brand-new-manufacturing-plant-next-month/",
+     "why": "Quoted: main goal is to build a centre of engineering excellence"
+    },
+    {
+     "name": "Paweł Lisowski",
+     "title": "Process engineer, Bydgoszcz camera production",
+     "url": "https://petapixel.com/2026/12/18/polaroid-will-open-a-brand-new-manufacturing-plant-next-month/",
+     "why": "Responsible for camera production at the new site"
+    }
+   ]
+  },
+  {
+   "id": "cur:premier-foods",
+   "company": "Premier Foods",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "data_ai",
+   "country": "United Kingdom",
+   "size": "enterprise",
+   "employees": "3,713 (Crustdata profile)",
+   "signal": "leadership",
+   "date": "2026-12-22",
+   "detail": "Premier Foods appointed ex-Unilever Global VP Technology Transformation Alessandro Ventura as Chief Information Officer and executive leadership team member from January, covering IT, data & analytics, cybersecurity and transformation programmes; he succeeds Jo Cullen, who retires at year end.",
+   "angle": "A new CIO starts in January with a remit that explicitly spans IT, data and analytics, cybersecurity and transformation programmes supporting the growth strategy, so his first-100-days agenda is being set now. CHI can offer data & AI and enterprise/modernisation support (data platform, analytics, process automation) as he reviews the transformation portfolio.",
+   "score": 78,
+   "url": "https://retailtechinnovationhub.com/home/2026/12/22/unilever-veteran-alessandro-ventura-takes-on-chief-information-officer-role-at-premier-foods",
+   "source": "research",
+   "site": "https://www.premierfoods.co.uk",
+   "linkedin": "",
+   "hq": "St Albans, Hertfordshire, UK",
+   "founded": "1975",
+   "about": "FTSE 250 British food manufacturer (Mr Kipling, Bisto, Oxo, Bird's).",
+   "people": [
+    {
+     "name": "Alessandro Ventura",
+     "title": "Chief Information Officer (from January 2027)",
+     "url": "https://retailtechinnovationhub.com/home/2026/12/22/unilever-veteran-alessandro-ventura-takes-on-chief-information-officer-role-at-premier-foods",
+     "why": "Newly appointed CIO owning IT, data & analytics, cyber and transformation programmes"
+    },
+    {
+     "name": "Alex Whitehouse",
+     "title": "Chief Executive Officer",
+     "url": "https://en.wikipedia.org/wiki/Premier_Foods",
+     "why": "CEO; sponsor of the growth strategy the CIO role supports"
+    }
+   ]
+  },
+  {
+   "id": "cur:ocuco",
+   "company": "Ocuco",
+   "seg": "healthtech",
+   "icp": "HLT-1",
+   "practice": "data_ai",
+   "country": "Ireland",
+   "size": "mid",
+   "employees": "201-500 (Welcome to the Jungle company profile)",
+   "signal": "leadership",
+   "date": "2026-12-18",
+   "detail": "Dublin-based eyecare software provider Ocuco named Ben Churchill to the newly created role of Chief AI Officer, leading AI strategy across the business, engineering and customer-facing AI features, including AI for its Acuitas 3 practice management platform.",
+   "angle": "Ocuco has just created a Chief AI Officer role to drive AI across engineering and customer-facing features after rolling out AI-assisted development across its engineering teams by April 2026. CHI's data & AI and product engineering teams can add delivery capacity for AI features in Acuitas 3 and related products.",
+   "score": 74,
+   "url": "https://www.visionmonday.com/eyecare/article/ocuco-appoints-ben-churchill-as-chief-ai-officer/",
+   "source": "research",
+   "site": "https://www.ocuco.com",
+   "linkedin": "",
+   "hq": "Dublin, Ireland",
+   "founded": "1993",
+   "about": "Global eyecare software provider (Acuitas practice management, Innovations lab management).",
+   "people": [
+    {
+     "name": "Ben Churchill",
+     "title": "Chief AI Officer",
+     "url": "https://www.visionmonday.com/eyecare/article/ocuco-appoints-ben-churchill-as-chief-ai-officer/",
+     "why": "Newly appointed to new role leading AI strategy, engineering adoption and AI product features"
+    },
+    {
+     "name": "Leo Mac Canna",
+     "title": "CEO",
+     "url": "https://www.visionmonday.com/eyecare/article/ocuco-appoints-ben-churchill-as-chief-ai-officer/",
+     "why": "Announced the appointment; executive sponsor"
+    }
+   ]
+  },
+  {
+   "id": "cur:nexi",
+   "company": "Nexi",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "modern",
+   "country": "Italy",
+   "size": "enterprise",
+   "employees": "9,595 as of 30 June 2026 (StockAnalysis / S&P Global)",
+   "signal": "leadership",
+   "date": "2026-12-10",
+   "detail": "European paytech Nexi created a Group COO role for ex-Santander global tech and operations head David Chaos (started 2 December 2026), responsible for technology and product, AI, cybersecurity, operations transformation and organisation; the role absorbs functions after long-time group CIO Giuseppe Dallona left.",
+   "angle": "A newly created Group COO now owns technology, product, AI and operations transformation, and CEO Bernardo Mingrone has spoken of putting software engineering together with product development and adopting agentic capabilities at scale. CHI can position modernisation, product engineering and data & AI delivery capacity as the new leader restructures the tech organisation.",
+   "score": 62,
+   "url": "https://www.fintechfutures.com/job-cuts-new-hires/nexi-david-chaos-group-coo-appointment",
+   "source": "research",
+   "site": "https://www.nexigroup.com",
+   "linkedin": "",
+   "hq": "Milan, Italy",
+   "founded": "",
+   "about": "European PayTech group serving merchants, banks and businesses in more than 25 countries.",
+   "people": [
+    {
+     "name": "David Chaos",
+     "title": "Group Chief Operating Officer",
+     "url": "https://www.fintechfutures.com/job-cuts-new-hires/nexi-david-chaos-group-coo-appointment",
+     "why": "Newly appointed; owns technology and product, AI, cybersecurity and operations transformation"
+    },
+    {
+     "name": "Bernardo Mingrone",
+     "title": "CEO",
+     "url": "https://www.fintechfutures.com/job-cuts-new-hires/nexi-david-chaos-group-coo-appointment",
+     "why": "Appointed Chaos; publicly driving engineering/product integration and agentic AI adoption"
+    }
+   ]
+  },
+  {
+   "id": "cur:planet-home-lending",
+   "company": "Planet Home Lending",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "979 (Built In)",
+   "signal": "leadership",
+   "date": "2026-12-15",
+   "detail": "Planet Home Lending named Ramnath Iyer (ex-EVP Engineering at PennyMac) Chief Information Officer to lead technology strategy, platform modernization, cybersecurity and expansion of AI and automation.",
+   "angle": "A new CIO who has been given platform modernization, AI and automation as his brief is the natural moment to bring in outside engineering capacity. CHI's modernisation and data/AI practices (legacy servicing/origination platform re-architecture, intelligent automation of mortgage workflows) map directly onto that agenda.",
+   "score": 85,
+   "url": "https://menafn.com/1112118959/Planet-Names-Ramnath-Iyer-Chief-Information-Officer",
+   "source": "research",
+   "site": "https://planethomelending.com",
+   "linkedin": "",
+   "hq": "Meriden, Connecticut, USA",
+   "founded": "2007",
+   "about": "Nationwide mortgage originator and servicer of residential and commercial loans (about $23B servicing portfolio per Built In).",
+   "people": [
+    {
+     "name": "Ramnath Iyer",
+     "title": "Chief Information Officer",
+     "url": "https://menafn.com/1112118959/Planet-Names-Ramnath-Iyer-Chief-Information-Officer",
+     "why": "Newly appointed CIO; owns platform modernization, cybersecurity, AI and automation"
+    },
+    {
+     "name": "Michael Dubeck",
+     "title": "CEO",
+     "url": "https://menafn.com/1112118959/Planet-Names-Ramnath-Iyer-Chief-Information-Officer",
+     "why": "Quoted: technology is central to the ability to compete and grow"
+    }
+   ]
+  },
+  {
+   "id": "cur:owens-and-minor",
+   "company": "Owens & Minor",
+   "seg": "healthtech",
+   "icp": "HLT-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "enterprise",
+   "employees": "more than 14,000 teammates (company release)",
+   "signal": "leadership",
+   "date": "2026-12-16",
+   "detail": "Owens & Minor named Teresa Murphy (ex-SVP enterprise applications, data, AI and growth platforms at Solventum) Chief Digital Information Officer, effective immediately, leading digital products, data and AI strategy, infrastructure, cybersecurity and technology operations.",
+   "angle": "A newly appointed CDIO who has been asked to 'lead the strategic transformation' of digital products, data/AI and infrastructure, at a company that became a private standalone business under Platinum Equity in December 2025, is likely to be setting a fresh technology roadmap. CHI's data & AI, cloud and modernisation teams can support that roadmap as an engineering partner.",
+   "score": 74,
+   "url": "https://www.prnewswire.com/news-releases/owens--minor-names-teresa-murphy-as-chief-digital-information-officer-302969283.html",
+   "source": "research",
+   "site": "https://www.owens-minor.com",
+   "linkedin": "",
+   "hq": "Richmond, Virginia, USA (release dateline)",
+   "founded": "more than 140 years ago (per release)",
+   "about": "Global healthcare solutions company; private standalone company in the Platinum Equity portfolio since December 2025.",
+   "people": [
+    {
+     "name": "Teresa Murphy",
+     "title": "Chief Digital Information Officer",
+     "url": "https://www.prnewswire.com/news-releases/owens--minor-names-teresa-murphy-as-chief-digital-information-officer-302969283.html",
+     "why": "Newly appointed CDIO; owns digital products, data/AI, infrastructure and cybersecurity"
+    },
+    {
+     "name": "Jim Marshall",
+     "title": "CEO",
+     "url": "https://www.prnewswire.com/news-releases/owens--minor-names-teresa-murphy-as-chief-digital-information-officer-302969283.html",
+     "why": "Quoted: a more connected, agile technology infrastructure is fundamental to momentum"
+    }
+   ]
+  },
+  {
+   "id": "cur:parachute-health",
+   "company": "Parachute Health",
+   "seg": "healthtech",
+   "icp": "HLT-1",
+   "practice": "product",
+   "country": "United States",
+   "size": "mid",
+   "employees": "about 300 (Built In)",
+   "signal": "leadership",
+   "date": "2026-12-14",
+   "detail": "Parachute Health named Chris Harber (ex-COO Valenz Health) Chief Operating Officer and Tim Stratford (ex-Optum) Chief Growth Officer as its HME ordering network, which connects 300,000+ clinicians and 3,000 HME provider locations, enters its next phase of scale.",
+   "angle": "The CEO says the network has reached the scale where 'the next phase is bringing transparency to all stakeholders', and a new COO and CGO now own that phase. CHI's product engineering and data/AI teams can add capacity for new payer- and provider-facing platform features and analytics as the platform scales.",
+   "score": 76,
+   "url": "https://www.prnewswire.com/news-releases/parachute-health-strengthens-leadership-team-as-its-hme-ordering-network-enters-next-phase-of-scale-302966604.html",
+   "source": "research",
+   "site": "https://www.parachutehealth.com",
+   "linkedin": "",
+   "hq": "New York, NY, USA",
+   "founded": "2015",
+   "about": "AI-powered platform for ordering durable/home medical equipment, connecting clinicians, HME providers and health plans.",
+   "people": [
+    {
+     "name": "Chris Harber",
+     "title": "Chief Operating Officer",
+     "url": "https://www.prnewswire.com/news-releases/parachute-health-strengthens-leadership-team-as-its-hme-ordering-network-enters-next-phase-of-scale-302966604.html",
+     "why": "Newly appointed COO; leads company-wide operations; ex-Availity, TriZetto, Amwell"
+    },
+    {
+     "name": "Tim Stratford",
+     "title": "Chief Growth Officer",
+     "url": "https://www.prnewswire.com/news-releases/parachute-health-strengthens-leadership-team-as-its-hme-ordering-network-enters-next-phase-of-scale-302966604.html",
+     "why": "Newly appointed; owns partnerships and long-term growth"
+    },
+    {
+     "name": "David Gelbard",
+     "title": "Founder and CEO",
+     "url": "https://www.prnewswire.com/news-releases/parachute-health-strengthens-leadership-team-as-its-hme-ordering-network-enters-next-phase-of-scale-302966604.html",
+     "why": "Sets the 'next phase of scale' agenda"
+    }
+   ]
+  },
+  {
+   "id": "cur:claritev",
+   "company": "Claritev",
+   "seg": "healthtech",
+   "icp": "HLT-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": "3,000 as of Dec 31, 2025 (stockanalysis.com)",
+   "signal": "leadership",
+   "date": "2026-12-17",
+   "detail": "Claritev (NYSE: CTEV) named Dallas Scrip Chief Operating Officer effective December 18, 2026, succeeding retiring COO Jerry Hogge; he will oversee enterprise-wide operations, including using technology and AI for operational efficiency.",
+   "angle": "The new COO's stated focus includes scaling solution delivery and 'leveraging technology and AI to drive operational efficiency' across a business serving 750+ payers. That gives a natural opening for CHI's data/AI and process-automation (enterprise) practices to support operations work.",
+   "score": 74,
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423672/0/en/claritev-names-healthcare-benefits-veteran-dallas-scrip-chief-operating-officer.html",
+   "source": "research",
+   "site": "https://www.claritev.com",
+   "linkedin": "",
+   "hq": "McLean, Virginia, USA (release dateline)",
+   "founded": "",
+   "about": "Healthcare technology, data and insights company (formerly MultiPlan) serving 750+ payers, 100,000+ employers and 1.4M contracted providers.",
+   "people": [
+    {
+     "name": "Dallas Scrip",
+     "title": "Chief Operating Officer",
+     "url": "https://www.globenewswire.com/news-release/2026/12/17/3423672/0/en/claritev-names-healthcare-benefits-veteran-dallas-scrip-chief-operating-officer.html",
+     "why": "Newly appointed COO; owns enterprise operations, including technology and AI for efficiency"
+    },
+    {
+     "name": "Travis Dalton",
+     "title": "President and CEO",
+     "url": "https://www.globenewswire.com/news-release/2026/12/17/3423672/0/en/claritev-names-healthcare-benefits-veteran-dallas-scrip-chief-operating-officer.html",
+     "why": "COO reports to him"
+    }
+   ]
+  },
+  {
+   "id": "cur:preformed-line-products",
+   "company": "PLP (Preformed Line Products)",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "enterprise",
+   "country": "United States",
+   "size": "mid",
+   "employees": "3,734 (stockanalysis.com)",
+   "signal": "leadership",
+   "date": "2026-12-22",
+   "detail": "PLP named CFO Andy Klaus Chief Operating Officer and corporate controller Jerry Franklin CFO (also over corporate IT), both effective January 1, 2027, as EVP of U.S. operations John Hofstetter retires.",
+   "angle": "A new COO (overseeing operational performance and organizational coordination) and a new CFO who also takes over corporate IT, both starting January 1, mark a natural planning point for a multi-country manufacturer. CHI's enterprise practice (ERP/process automation) and embedded practice (connected products) are relevant.",
+   "score": 72,
+   "url": "https://www.citybiz.co/article/950400/plp-appoints-andy-klaus-as-coo-and-jerry-franklin-as-cfo/",
+   "source": "research",
+   "site": "https://www.plp.com",
+   "linkedin": "",
+   "hq": "Mayfield Village, Ohio, USA",
+   "founded": "1947",
+   "about": "Designs and manufactures engineered products for energy, communications and critical-infrastructure networks; operates in 20+ countries.",
+   "people": [
+    {
+     "name": "Andy Klaus",
+     "title": "Chief Operating Officer (from Jan 1, 2027)",
+     "url": "https://www.citybiz.co/article/950400/plp-appoints-andy-klaus-as-coo-and-jerry-franklin-as-cfo/",
+     "why": "Newly appointed COO; leads strategic and operational initiatives"
+    },
+    {
+     "name": "Jerry Franklin",
+     "title": "Chief Financial Officer (from Jan 1, 2027)",
+     "url": "https://www.citybiz.co/article/950400/plp-appoints-andy-klaus-as-coo-and-jerry-franklin-as-cfo/",
+     "why": "New CFO; also oversees corporate IT"
+    },
+    {
+     "name": "Rob Ruhlman",
+     "title": "Executive Chairman",
+     "url": "https://www.citybiz.co/article/950400/plp-appoints-andy-klaus-as-coo-and-jerry-franklin-as-cfo/",
+     "why": "Quoted in the announcement"
+    }
+   ]
+  },
+  {
+   "id": "cur:ryerson",
+   "company": "Ryerson",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "enterprise",
+   "country": "United States",
+   "size": "enterprise",
+   "employees": "about 6,500 incl. Olympic Steel (company release)",
+   "signal": "leadership",
+   "date": "2026-12-22",
+   "detail": "Ryerson (NYSE: RYZ) named Andrew Greiff Executive Vice President and Chief Operating Officer, leading commercial and supply chain efforts in the second year of integration after the Olympic Steel merger; Rick Marabito stays President with expanded duties.",
+   "angle": "A new COO leading commercial and supply-chain work as the combined Ryerson/Olympic Steel (about 150 locations) enters the second year of integration is a natural trigger for CHI's enterprise practice (ERP/CRM consolidation, supply-chain process automation) and modernisation/integration work.",
+   "score": 66,
+   "url": "https://www.prnewswire.com/news-releases/ryerson-names-andrew-greiff-as-chief-operating-officer-rick-marabito-to-continue-as-president-with-expanded-role-302973971.html",
+   "source": "research",
+   "site": "https://www.ryerson.com",
+   "linkedin": "",
+   "hq": "Chicago, Illinois, USA",
+   "founded": "1842",
+   "about": "Value-added processor and distributor of industrial metals with operations in the U.S., Canada, Mexico and China.",
+   "people": [
+    {
+     "name": "Andrew Greiff",
+     "title": "EVP & Chief Operating Officer",
+     "url": "https://www.prnewswire.com/news-releases/ryerson-names-andrew-greiff-as-chief-operating-officer-rick-marabito-to-continue-as-president-with-expanded-role-302973971.html",
+     "why": "Newly appointed COO; leads commercial and supply chain"
+    },
+    {
+     "name": "Rick Marabito",
+     "title": "President",
+     "url": "https://www.prnewswire.com/news-releases/ryerson-names-andrew-greiff-as-chief-operating-officer-rick-marabito-to-continue-as-president-with-expanded-role-302973971.html",
+     "why": "Expanded role over HR, safety, strategic planning and communications"
+    },
+    {
+     "name": "Eddie Lehner",
+     "title": "CEO",
+     "url": "https://www.prnewswire.com/news-releases/ryerson-names-andrew-greiff-as-chief-operating-officer-rick-marabito-to-continue-as-president-with-expanded-role-302973971.html",
+     "why": "Both executives report to him"
+    }
+   ]
+  },
+  {
+   "id": "cur:damovo",
+   "company": "Damovo",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "cloud",
+   "country": "Germany",
+   "size": "mid",
+   "employees": "more than 600 (IT Brief UK / ChannelWeb)",
+   "signal": "ma",
+   "date": "2026-12-21",
+   "detail": "London investment firm Sullivan Street Partners acquired Damovo with its management team (deal completed 25 Nov 2026, announced 21 Dec 2026); the investment is meant to expand Damovo's professional and managed services and its data-sovereign, cloud and AI-enabled offerings.",
+   "angle": "Damovo has new ownership and plans to grow its professional and managed services and to build cloud-native and AI-enabled offerings for regulated sectors. CHI can add outstaff engineers or a dedicated white-label team for cloud, integration and AI work, so Damovo can take on more projects without hiring the whole team itself.",
+   "score": 72,
+   "url": "https://itbrief.co.uk/story/sullivan-street-acquires-damovo-in-private-equity-deal",
+   "source": "research",
+   "site": "https://www.damovo.com",
+   "linkedin": "",
+   "hq": "Düsseldorf, Germany",
+   "founded": "2001",
+   "about": "International ICT services provider: unified communications, enterprise networking, contact centre, cybersecurity and managed services; customers in 150+ countries.",
+   "people": [
+    {
+     "name": "Chris Nickerson",
+     "title": "Chief Executive Officer",
+     "url": "https://itbrief.co.uk/story/sullivan-street-acquires-damovo-in-private-equity-deal",
+     "why": "CEO staying on after the Sullivan Street acquisition and leading the services expansion"
+    },
+    {
+     "name": "Matt Parker",
+     "title": "Chair",
+     "url": "https://uctoday.com/in-brief/sullivan-street-partners-acquires-ict-provider-damovo",
+     "why": "New Chair, joined as part of Sullivan Street's investment"
+    }
+   ]
+  },
+  {
+   "id": "cur:synoptek",
+   "company": "Synoptek",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "enterprise",
+   "country": "United States",
+   "size": "mid",
+   "employees": "1,500 (Built In)",
+   "signal": "partner",
+   "date": "2026-12-23",
+   "detail": "Synoptek earned the Microsoft Agentic Business Solutions specialization (AI agents, intelligent automation and low-code apps on Copilot Studio, Power Automate and Power Apps) and plans to offer its AI agent solutions on Microsoft Marketplace.",
+   "angle": "Synoptek has a new Microsoft agentic-solutions specialization and plans to bring AI agent solutions to Microsoft Marketplace. CHI can supply outstaff engineers or a dedicated team for Copilot Studio, Power Platform and integration delivery, so Synoptek can take on more agent projects as demand grows.",
+   "score": 64,
+   "url": "https://finance.yahoo.com/technology/ai/articles/synoptek-earns-microsoft-agentic-business-150000174.html",
+   "source": "research",
+   "site": "https://synoptek.com",
+   "linkedin": "https://www.linkedin.com/company/synoptek",
+   "hq": "Costa Mesa, California, US",
+   "founded": "2001",
+   "about": "Microsoft Solutions Partner and Managed Experience Provider (Azure Expert MSP, Fabric Featured Partner), backed by Quad-C.",
+   "people": [
+    {
+     "name": "Salil Godika",
+     "title": "Chief Executive Officer",
+     "url": "https://synoptek.com/about-us/news/salil-godika-named-new-ceo-at-synoptek/",
+     "why": "CEO, owns growth and delivery capacity"
+    },
+    {
+     "name": "Gitesh Tripathi",
+     "title": "Chief Technology Officer",
+     "url": "https://synoptek.com/?p=12623",
+     "why": "CTO, technical owner of the new AI agent offerings"
+    },
+    {
+     "name": "Emama Mistry",
+     "title": "Vice President, Delivery Excellence",
+     "url": "https://synoptek.com/?p=12623",
+     "why": "Delivery leader, natural contact for extra delivery capacity"
+    },
+    {
+     "name": "Kelly Ozley",
+     "title": "Strategic Alliance Director for Microsoft",
+     "url": "https://finance.yahoo.com/technology/ai/articles/synoptek-earns-microsoft-agentic-business-150000174.html",
+     "why": "Quoted in the specialization announcement"
+    }
+   ]
+  },
+  {
+   "id": "cur:io",
+   "company": "iO",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "data_ai",
+   "country": "Belgium",
+   "size": "mid",
+   "employees": "2,000+ experts (company press release)",
+   "signal": "expansion",
+   "date": "2026-12-10",
+   "detail": "iO is expanding its Claude practice across the Benelux, Sweden and Denmark and plans to double the number of Claude-certified staff over the coming year, to move clients from AI pilots to production.",
+   "angle": "iO plans to double its Claude-certified team within a year to meet demand for production AI work. CHI can add outstaff AI and software engineers or a white-label dedicated team for Claude-based builds and integrations, so iO can take on projects while its own certified team is still growing.",
+   "score": 66,
+   "url": "https://press.iodigital.com/io-expands-its-claude-practice-to-help-organisations-across-the-benelux-sweden-and-denmark-move-from-ai-pilots-to-production",
+   "source": "research",
+   "site": "https://iodigital.com",
+   "linkedin": "",
+   "hq": "Belgium and the Netherlands (12-13 campuses in BE, NL, SE, DK, BG)",
+   "founded": "2005",
+   "about": "AI-native partner in design, marketing and technology (CX, commerce, sales, service operations); 1,500+ organisations served across Europe.",
+   "people": [
+    {
+     "name": "Pieter Janssens",
+     "title": "CEO",
+     "url": "https://press.iodigital.com/io-expands-its-claude-practice-to-help-organisations-across-the-benelux-sweden-and-denmark-move-from-ai-pilots-to-production",
+     "why": "CEO quoted on growing the Claude practice"
+    }
+   ]
+  },
+  {
+   "id": "cur:maif",
+   "company": "MAIF",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "practice": "data_ai",
+   "country": "France",
+   "size": "enterprise",
+   "employees": "about 5,848 (Revelio Labs, June 2026)",
+   "signal": "leadership",
+   "date": "2026-12-16",
+   "detail": "MAIF created a new deputy general management for member experience and AI; Romain Liberge becomes Directeur général adjoint expérience sociétaire et IA from 1 January 2027, combining marketing, design, data and digital.",
+   "angle": "A newly created executive role whose stated job is to deploy AI across the member experience, with data and digital teams brought under one leader from January 2027. CHI's data_ai practice (AI use cases, data platforms, customer-facing AI products) can offer delivery capacity as the new remit is set up.",
+   "score": 80,
+   "url": "https://entreprise.maif.fr/actualites/presse/2026/changements-comit%C3%A9-DG-MAIF",
+   "source": "research",
+   "site": "https://entreprise.maif.fr",
+   "linkedin": "",
+   "hq": "Niort, France",
+   "founded": "1934",
+   "about": "French mutual insurer with over 4 million members and nearly EUR 6 billion revenue in 2025 (company site).",
+   "people": [
+    {
+     "name": "Romain Liberge",
+     "title": "Directeur général adjoint, expérience sociétaire et IA (from 1 Jan 2027)",
+     "url": "https://entreprise.maif.fr/actualites/presse/2026/changements-comit%C3%A9-DG-MAIF",
+     "why": "Newly appointed to lead AI, data, digital, marketing and design for member experience; MAIF CDO since 2015."
+    },
+    {
+     "name": "Pascal Demurger",
+     "title": "Directeur général, groupe MAIF",
+     "url": "https://entreprise.maif.fr/actualites/presse/2026/changements-comit%C3%A9-DG-MAIF",
+     "why": "CEO who framed the role as putting new technologies, especially AI, at the service of member experience."
+    }
+   ]
+  },
+  {
+   "id": "cur:crum-forster",
+   "company": "Crum & Forster",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "practice": "modern",
+   "country": "United States",
+   "size": "enterprise",
+   "employees": "2,126 (Built In; company description says 2,500+)",
+   "signal": "leadership",
+   "date": "2026-12-15",
+   "detail": "Crum & Forster's Accident & Health Division appointed Craig Belanger SVP, Strategy, Innovation & Transformation; the division is investing in technology modernization, claims effectiveness, automation and expanded use of data.",
+   "angle": "A new transformation leader takes over just as the A&H division says it is investing in technology modernization, claims automation and data. CHI's modern and data_ai practices (core/claims system modernisation, integration, automation, data platforms) fit that agenda.",
+   "score": 72,
+   "url": "https://www.financialcontent.com/article/gnwcq-2026-12-15-crum-and-forster-accident-and-health-division-appoints-craig-belanger-to-senior-vice-president-of-strategy-innovation-and-transformation",
+   "source": "research",
+   "site": "https://www.cfins.com",
+   "linkedin": "",
+   "hq": "Morristown, New Jersey, USA",
+   "founded": "1822",
+   "about": "US commercial property and casualty insurance group (A+ AM Best); its A&H Division writes specialty accident and health insurance and reinsurance.",
+   "people": [
+    {
+     "name": "Craig Belanger",
+     "title": "SVP, Strategy, Innovation & Transformation, Accident & Health Division",
+     "url": "https://www.financialcontent.com/article/gnwcq-2026-12-15-crum-and-forster-accident-and-health-division-appoints-craig-belanger-to-senior-vice-president-of-strategy-innovation-and-transformation",
+     "why": "Newly appointed to lead A&H strategy and transformation; background in technology, data, operations and policy admin services."
+    },
+    {
+     "name": "David Butterfield",
+     "title": "President, Accident & Health, Crum & Forster",
+     "url": "https://www.financialcontent.com/article/gnwcq-2026-12-15-crum-and-forster-accident-and-health-division-appoints-craig-belanger-to-senior-vice-president-of-strategy-innovation-and-transformation",
+     "why": "Division head quoted on the appointment."
+    }
+   ]
+  },
+  {
+   "id": "cur:coolshop",
+   "company": "Coolshop",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "practice": "modern",
+   "country": "Denmark",
+   "size": "mid",
+   "employees": "256 (Revelio Labs, June 2026)",
+   "signal": "platform",
+   "date": "2026-12-19",
+   "detail": "Danish online retailer Coolshop plans a Geekplus SkyCube pallet-to-person system with integrator STL at a 30,000 m2 warehouse: 3,500 pallet locations, 5 lifts, 14 X1200 shuttles and about 100 P800 robots; it already runs 40+ Geekplus shelf-to-person robots over 40,000+ SKUs.",
+   "angle": "Coolshop is adding a second layer of warehouse robotics to support growth, changing ranges and seasonal peaks. CHI's modern practice can help with WMS, OMS and commerce integration and with data on fulfilment performance as the automation footprint grows.",
+   "score": 62,
+   "url": "https://roboticsandautomationnews.com/2026/12/19/coolshop-to-introduce-pallet-automation-system-with-geekplus-and-stl/109018/",
+   "source": "research",
+   "site": "",
+   "linkedin": "",
+   "hq": "Norresundby, Denmark",
+   "founded": "2017",
+   "about": "Danish online retailer (games, toys, electronics and more).",
+   "people": [
+    {
+     "name": "John Møller",
+     "title": "COO, Coolshop",
+     "url": "https://roboticsandautomationnews.com/2026/12/19/coolshop-to-introduce-pallet-automation-system-with-geekplus-and-stl/109018/",
+     "why": "Cited on choosing a scalable automation platform for growth and seasonal peaks."
+    }
+   ]
+  },
+  {
+   "id": "cur:zoopla",
+   "company": "Zoopla (Houseful)",
+   "seg": "proptech",
+   "icp": "PRP-1",
+   "practice": "data_ai",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "737 (Built In, Houseful group)",
+   "signal": "ai_launch",
+   "date": "2026-12-10",
+   "detail": "Zoopla launched AI Smart Leads on ZooplaPro, giving estate agents AI-generated buyer briefings (preferences, indicative budget, move stage, property to sell) built from search behaviour and homeowner data; 6.5m+ people use its MyHome hub.",
+   "angle": "Zoopla is shipping AI products on top of its homeowner and search data and selling them through ZooplaPro. CHI's data_ai and product practices can add engineering capacity for further AI features, data pipelines and agent-facing tools.",
+   "score": 60,
+   "url": "https://www.zoopla.co.uk/press/releases/",
+   "source": "research",
+   "site": "https://www.zoopla.co.uk",
+   "linkedin": "",
+   "hq": "London, United Kingdom",
+   "founded": "",
+   "about": "UK property portal and part of Houseful, a residential property software, data and insight group (Hometrack, Alto, Calcasa and others).",
+   "people": [
+    {
+     "name": "Julian Persaud",
+     "title": "Chief Commercial Officer, Zoopla",
+     "url": "https://thenegotiator.co.uk/news/products-services-news/zoopla-launches-smart-ai-tool-that-briefs-agents-about-buyers/",
+     "why": "Quoted on the AI Smart Leads launch."
+    }
+   ]
+  },
+  {
+   "id": "cur:dachser",
+   "company": "Dachser",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "practice": "enterprise",
+   "country": "Germany",
+   "size": "enterprise",
+   "employees": "about 37,500 (company, 2025)",
+   "signal": "ma",
+   "date": "2026-12-22",
+   "detail": "Dachser intends to acquire French temperature-controlled food carrier Société Chabas SAS (about 730 employees, 16 branches, 2025 revenue about EUR 156 million, 400+ vehicles); closing expected Q1 2027 subject to French competition approval.",
+   "angle": "Bringing a 16-branch carrier into Dachser Food Logistics (which had only two French sites) means branches, fleet and shipments must move onto group processes and systems after closing in Q1 2027. CHI's enterprise and cloud practices (TMS/ERP integration, data migration, fleet telematics integration) fit that integration work.",
+   "score": 55,
+   "url": "https://presseportal.de/pm/81940/6415221",
+   "source": "research",
+   "site": "https://www.dachser.com",
+   "linkedin": "",
+   "hq": "Kempten, Germany",
+   "founded": "",
+   "about": "Family-owned German logistics provider (road, air/sea, contract and food logistics), about EUR 8.3 billion revenue in 2025.",
+   "people": [
+    {
+     "name": "Burkhard Eling",
+     "title": "CEO, Dachser",
+     "url": "https://presseportal.de/pm/81940/6415221",
+     "why": "Quoted on the acquisition."
+    },
+    {
+     "name": "Alexander Tonn",
+     "title": "COO Road Logistics, Dachser",
+     "url": "https://presseportal.de/pm/81940/6415221",
+     "why": "Owns road logistics, where Chabas will be integrated."
+    },
+    {
+     "name": "Cédric Mézard",
+     "title": "Managing Director, Société Chabas SAS",
+     "url": "https://presseportal.de/pm/81940/6415221",
+     "why": "Head of the acquired company."
+    }
+   ]
+  },
+  {
+   "id": "cur:veho",
+   "company": "Veho",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "practice": "embedded",
+   "country": "United States",
+   "size": "mid",
+   "employees": "",
+   "signal": "partner",
+   "date": "2026-12-15",
+   "detail": "Veho and Boston Dynamics are piloting Spot robots carrying parcels from van to doorstep in Boston-area neighborhoods, with Orbit software coordinating drivers and robots; driver training is expected in early 2027 and broader deployment later in 2027.",
+   "angle": "Veho is starting to bring robots into its driver app and delivery network, with a rollout planned for 2027. CHI's embedded and cloud practices (device integration, robot-to-app orchestration, field data) can help connect the robots to Veho's delivery platform.",
+   "score": 58,
+   "url": "https://www.dcvelocity.com/material-handling/robotics/boston-dynamics-offers-robot-dog-for-parcel-delivery-through-veho-deal",
+   "source": "research",
+   "site": "",
+   "linkedin": "",
+   "hq": "New York, USA",
+   "founded": "2016",
+   "about": "US last-mile parcel delivery and returns platform for e-commerce that uses independent driver partners and its own technology.",
+   "people": [
+    {
+     "name": "Itamar Zur",
+     "title": "Co-founder and CEO, Veho",
+     "url": "https://www.robotics247.com/article/boston-dynamics-veho-partner-to-bring-advanced-robotics-to-parcel-delivery",
+     "why": "Quoted on the Spot partnership."
+    },
+    {
+     "name": "Fred Cook",
+     "title": "Co-founder and CTO, Veho",
+     "url": "https://en.wikipedia.org/wiki/Veho_Tech",
+     "why": "Technology lead (per Wikipedia; current title not confirmed by a primary source)."
+    }
+   ]
+  },
   {
    "id": "cur:sela-europe-revolgy",
    "company": "Sela (Sela Europe, formerly Revolgy)",
