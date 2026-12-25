@@ -1,6 +1,749 @@
 {
- "updated": "2026-12-24 07:05 Madrid",
+ "updated": "2026-12-25 07:04 Madrid",
  "items": [
+  {
+   "id": "cur:bcu",
+   "company": "BCU (Baxter Credit Union)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "577-642 (US, Top Workplaces / Great Place to Work)",
+   "signal": "leadership",
+   "date": "2026-12-10",
+   "detail": "BCU (over $6.5bn assets, 370,000 members) appointed Bill Lang, previously SVP & CTO at Wintrust Financial, as EVP and Chief Digital Information Officer overseeing Digital, Data and Technology teams.",
+   "angle": "A new CDIO who will run digital, data and technology together, and work with cybersecurity and enterprise risk on the tech ecosystem, usually spends the first months setting priorities. CHI's Core & Integration Modernisation Assessment is a short, fixed-scope way to give Bill Lang an independent view of integrations and the data layer while he builds his roadmap.",
+   "score": 82,
+   "url": "https://www.cuinsight.com/press-release/bcu-appoints-bill-lang-as-executive-vice-president-and-chief-digital-information-officer/",
+   "source": "research",
+   "site": "https://www.bcu.org",
+   "linkedin": "",
+   "hq": "Vernon Hills, Illinois, USA",
+   "founded": "",
+   "about": "Member-owned credit union with over $6.5bn in assets and 370,000 members.",
+   "people": [
+    {
+     "name": "Bill Lang",
+     "title": "EVP and Chief Digital Information Officer",
+     "url": "https://www.cuinsight.com/press-release/bcu-appoints-bill-lang-as-executive-vice-president-and-chief-digital-information-officer/",
+     "why": "Newly appointed; oversees Digital, Data and Technology"
+    },
+    {
+     "name": "Mike Valentine",
+     "title": "CEO",
+     "url": "https://www.cuinsight.com/press-release/bcu-appoints-bill-lang-as-executive-vice-president-and-chief-digital-information-officer/",
+     "why": "CEO quoted on the appointment"
+    },
+    {
+     "name": "Jim Block",
+     "title": "President",
+     "url": "https://www.cuinsight.com/press-release/bcu-appoints-bill-lang-as-executive-vice-president-and-chief-digital-information-officer/",
+     "why": "President quoted on the digital journey"
+    }
+   ]
+  },
+  {
+   "id": "cur:volksbank-kassel-goettingen",
+   "company": "Volksbank Kassel Göttingen eG (merging with VR PartnerBank eG Chattengau-Schwalm-Eder)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "Germany",
+   "size": "mid",
+   "employees": "about 690 (combined bank)",
+   "signal": "ma",
+   "date": "2026-11-27",
+   "detail": "Members' representatives approved the merger of Volksbank Kassel Göttingen and VR PartnerBank into Volksbank Kassel Göttingen Schwalm-Eder eG (about €5.1bn balance sheet, 43 locations); the legal merger is backdated to 1 Jan 2027 and the technical merger of banking systems is planned for autumn 2027.",
+   "angle": "With the systems merger set for autumn 2027, the combined bank has a fixed date for bringing two banks' data and surrounding applications together. CHI's Compliance & Data Readiness Sprint can help the new seven-member board check data quality, peripheral integrations and reporting ahead of the migration, alongside the bank's existing group IT provider.",
+   "score": 74,
+   "url": "https://atruvia.scene7.com/is/content/atruvia/27-11-2026_Presseinformation_Volksbank_Kassel_Goettingen_und_VR_Partnerbank_Fusion_beschlossenpdf",
+   "source": "research",
+   "site": "https://www.volksbank-kassel-goettingen.de",
+   "linkedin": "",
+   "hq": "Kassel, Germany",
+   "founded": "",
+   "about": "Cooperative bank in northern Hesse/southern Lower Saxony; after the merger about €11bn customer volume, €5.1bn balance sheet, 43 locations.",
+   "people": [
+    {
+     "name": "Wolfgang Osse",
+     "title": "Chairman of the Management Board, Volksbank Kassel Göttingen (chairs the merged bank's board)",
+     "url": "https://atruvia.scene7.com/is/content/atruvia/27-11-2026_Presseinformation_Volksbank_Kassel_Goettingen_und_VR_Partnerbank_Fusion_beschlossenpdf",
+     "why": "Leads the merged bank through the 2027 systems merger"
+    }
+   ]
+  },
+  {
+   "id": "cur:citizens-bancshares-sc",
+   "company": "Citizens Bancshares Corporation (The Citizens Bank, South Carolina)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "202 (The Citizens Bank)",
+   "signal": "ma",
+   "date": "2026-12-11",
+   "detail": "Citizens Bancshares (The Citizens Bank, Olanta SC, 26 branches, $1.2bn assets) agreed to merge with Varn Financial Corporation (Enterprise Bank of South Carolina, 13 branches, $539m assets), creating a 39-location bank with about $1.7bn in assets; closing expected in the first half of 2027.",
+   "angle": "Bringing Enterprise Bank's 13 branches into The Citizens Bank after closing in H1 2027 will mean merging customer, loan and deposit records into one set of systems. CHI's Core & Integration Modernisation Assessment can map integrations and data ahead of the conversion so the combined bank goes in with a clear plan.",
+   "score": 70,
+   "url": "https://www.nelsonmullins.com/insights/news/press_releases/nelson-mullins-represents-varn-financial-corporation-in-merger-with-citizens-bancshares-corporation",
+   "source": "research",
+   "site": "",
+   "linkedin": "",
+   "hq": "Olanta, South Carolina, USA",
+   "founded": "1938 (bank)",
+   "about": "Community bank with 26 branches in the Carolinas; merging with Enterprise Bank of South Carolina.",
+   "people": []
+  },
+  {
+   "id": "cur:dedham-savings",
+   "company": "Dedham Savings (Charlesbridge MHC)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "enterprise",
+   "country": "United States",
+   "size": "mid",
+   "employees": "495 (Charlesbridge MHC, incl. South Shore Bank)",
+   "signal": "leadership",
+   "date": "2026-12-15",
+   "detail": "Dedham Savings (over $2.5bn assets) announced that president Victoria Kane will become CEO in 2027 as CEO Peter Brown retires on 31 Dec 2026; Jim Dunphy becomes CEO of mutual holding company Charlesbridge while remaining president and CEO of South Shore Bank.",
+   "angle": "A CEO handover at the start of 2027, across a holding company that has run two banks since 2023, is a natural moment to review how shared operations and systems support both banks. CHI's Lending & Credit Workflow Review or Core & Integration Modernisation Assessment gives the new leadership an outside view, scoped to their own priorities.",
+   "score": 66,
+   "url": "https://bankerandtradesman.com/leadership-transitions-on-horizon-for-dedham-savings-and-charlesbridge-mhc/",
+   "source": "research",
+   "site": "https://www.dedhamsavings.com",
+   "linkedin": "",
+   "hq": "Dedham, Massachusetts, USA",
+   "founded": "1831",
+   "about": "Massachusetts mutual savings bank; shares mutual holding company Charlesbridge with South Shore Bank.",
+   "people": [
+    {
+     "name": "Victoria Kane",
+     "title": "President; incoming CEO (2027), Dedham Savings",
+     "url": "https://bankerandtradesman.com/leadership-transitions-on-horizon-for-dedham-savings-and-charlesbridge-mhc/",
+     "why": "Newly named CEO"
+    },
+    {
+     "name": "Jim Dunphy",
+     "title": "Incoming CEO, Charlesbridge MHC; President & CEO, South Shore Bank",
+     "url": "https://bankerandtradesman.com/leadership-transitions-on-horizon-for-dedham-savings-and-charlesbridge-mhc/",
+     "why": "New holding-company CEO across both banks"
+    }
+   ]
+  },
+  {
+   "id": "cur:intelliflo",
+   "company": "intelliflo",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "product",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "254 (Intelliflo Limited, UK accounts)",
+   "signal": "leadership",
+   "date": "2026-12-10",
+   "detail": "Carlyle-owned adviser software firm intelliflo named David Gallihawk (CPO & GM at Experian, ex-LSEG and Thomson Reuters) as CEO from 25 Jan 2027, succeeding co-founder Nick Eatock after 22 years; the firm supports over 29,000 advice professionals and about £505bn assets under advice.",
+   "angle": "A new CEO with a B2B SaaS, data and AI product background is taking over just as customers are moving to the new IO NG platform. CHI can add product engineering capacity or a dedicated team for the platform roadmap, timed to the CEO's first planning cycle in early 2027.",
+   "score": 74,
+   "url": "https://ffnews.com/news/intelliflo-co-founder-nick-eatock-to-hand-over-as-ceo-c2855de2",
+   "source": "research",
+   "site": "https://www.intelliflo.com",
+   "linkedin": "",
+   "hq": "London, UK",
+   "founded": "2004",
+   "about": "Adviser software (intelliflo office, IO NG) for financial advice firms in the UK and Australia; owned by Carlyle.",
+   "people": [
+    {
+     "name": "David Gallihawk",
+     "title": "Incoming CEO (from 25 Jan 2027)",
+     "url": "https://ffnews.com/news/intelliflo-co-founder-nick-eatock-to-hand-over-as-ceo-c2855de2",
+     "why": "Newly appointed CEO with SaaS/data/AI product background"
+    },
+    {
+     "name": "Nick Eatock",
+     "title": "Co-founder and CEO (stepping down, remains on Board)",
+     "url": "https://www.wealthbriefing.com/archive/209633/whos-moving-where-in-wealth-management-suntera-winckworth-sherwood-intelliflo",
+     "why": "Outgoing CEO, stays on the Board"
+    }
+   ]
+  },
+  {
+   "id": "cur:w1m",
+   "company": "W1M Wealth Management",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "modern",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "about 430",
+   "signal": "ma",
+   "date": "2026-12-18",
+   "detail": "Aquiline agreed to take a majority stake in W1M (about £30bn AUM), formed by the 2024 merger of London & Capital and Waverton and later buyer of Vermeer Partners; Lovell Minnick exits, management keeps a significant stake, and completion is expected in 2027 subject to regulatory approval.",
+   "angle": "W1M brings together three firms (London & Capital, Waverton, Vermeer), and its new owner says it will back continued investment in W1M's integrated offer. CHI's 3-week Wealth Platform Health Check gives CEO Guy McGlashan's team an independent view of the platform and data setup as the firm moves to new ownership.",
+   "score": 72,
+   "url": "https://www.dechert.com/knowledge/news/2026/12/dechert-advises-aquiline-on-majority-investment-in-w1m-wealth-ma.html",
+   "source": "research",
+   "site": "",
+   "linkedin": "",
+   "hq": "London, UK",
+   "founded": "2024 (merger of London & Capital and Waverton)",
+   "about": "UK wealth and investment manager for HNW/UHNW clients, charities, advisers and institutions; about £30bn AUM.",
+   "people": [
+    {
+     "name": "Guy McGlashan",
+     "title": "CEO",
+     "url": "https://www.wealthbriefing.com/posts/aquiline-agrees-to-buy-most-of-uks-w1m",
+     "why": "Continues to lead W1M under new majority owner"
+    }
+   ]
+  },
+  {
+   "id": "cur:allgon",
+   "company": "Allgon AB",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Sweden",
+   "size": "mid",
+   "employees": "~450 (Dec 2026 deal coverage); 'more than 400' per allgon.com",
+   "signal": "ma",
+   "date": "2026-12-17",
+   "detail": "Allgon (wholly owned by Bure Equity) agreed to acquire Hetronic, an industrial wireless radio remote control maker with ~400 employees and ~USD 57m revenue (FY to April 2026), from Methode Electronics for about USD 100m; the combined group would have four brands and ~SEK 1.3bn net sales, with closing expected in spring 2027 after the carve-out is complete.",
+   "angle": "Allgon is adding a fourth radio remote control brand (Hetronic) to Tele Radio, Åkerströms and Sistematica, and the business is being carved out of Methode before closing in spring 2027. In the months before and after closing, firmware, radio protocols and product roadmaps from the four brands will start being lined up. CHI's embedded team could run a 2-3 week Embedded & Cyber Resilience Act review of the combined portfolio (firmware, secure boot, OTA, CRA vulnerability handling), or supply 1-2 embedded specialists to support CTPO Maria Lexe's roadmap work during integration.",
+   "score": 82,
+   "url": "https://www.bure.se/en/news/allgon-to-acquire-hetronic-from-methode-electronics-2026-12-17-en",
+   "source": "research",
+   "site": "https://allgon.com/",
+   "linkedin": "",
+   "hq": "Västra Frölunda (Gothenburg), Sweden",
+   "founded": "1947",
+   "about": "Swedish maker of industrial radio remote controls (Tele Radio, Åkerströms, Sistematica) for cranes, construction, mining and material handling.",
+   "people": [
+    {
+     "name": "Maria Lexe",
+     "title": "Chief Technology & Product Officer",
+     "url": "https://news.cision.com/allgon-ab/r/allgon-welcomes-maria-lexe-as-its-new-chief-technology---product-officer,c4355311",
+     "why": "Owns the product roadmap and technology; will lead merging of the brands' technology (joined June 2026)"
+    },
+    {
+     "name": "Linda Nyquist-Evenrud",
+     "title": "Group CEO",
+     "url": "https://roboticsandautomationnews.com/2026/12/19/allgon-to-acquire-industrial-wireless-remote-control-specialist-hetronic/109058/",
+     "why": "Sponsor of the Hetronic acquisition and integration"
+    }
+   ]
+  },
+  {
+   "id": "cur:path-robotics",
+   "company": "Path Robotics",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "United States",
+   "size": "mid",
+   "employees": "220 (Built In); the Dec 2026 expansion is set to more than triple the current workforce by end-2031",
+   "signal": "partner",
+   "date": "2026-12-16",
+   "detail": "Path Robotics announced on 2026-12-16 that Keel will install a four-arm Path AI-powered welding cell at its Ladson, South Carolina facility to support Columbia-class submarine component production; on 2026-12-14 Path announced a $150 million investment and 750 new jobs in the Columbus region by the end of 2031.",
+   "angle": "Path is moving quickly from a $300M Series E (November) to more shipbuilding deployments (Anduril on Dec 10, Keel on Dec 16) and a plan to add 750 jobs in Columbus by 2031. More welding cells and the Rove mobile system in the field mean more robot-side software, cell controllers and fleet updates to build and maintain. CHI could provide 1-2 embedded or robotics software engineers who join Path's teams while it hires, under Path's own engineering leadership.",
+   "score": 70,
+   "url": "https://www.path-robotics.com/news/keel-partners-with-path-robotics-ai-powered-welding-cells",
+   "source": "research",
+   "site": "https://www.path-robotics.com/",
+   "linkedin": "https://linkedin.com/company/path-robotics",
+   "hq": "Columbus, Ohio, USA",
+   "founded": "2018",
+   "about": "Physical-AI company building autonomous robotic welding cells (Obsidian model) and the Rove mobile welding system for manufacturers and shipbuilders.",
+   "people": [
+    {
+     "name": "Andy Lonsberry",
+     "title": "Co-founder and CEO",
+     "url": "https://theaiinsider.tech/2026/12/15/path-robotics-plans-150m-ohio-expansion-750-new-jobs-by-2031/",
+     "why": "Leads the Columbus expansion and the defense shipbuilding partnerships"
+    }
+   ]
+  },
+  {
+   "id": "cur:btc-power",
+   "company": "BTC POWER (Broadband TelCom Power)",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "United States",
+   "size": "mid",
+   "employees": "200-500 (Enterprise League)",
+   "signal": "product",
+   "date": "2026-12-21",
+   "detail": "BTC POWER launched a 320 kW All-in-One DC fast charger (160 kW per port, up to 1,000 VDC, OCPP 1.6J and 2.0.1, field-replaceable modular power stacks, Buy America configurations), along with a 60 kW All-in-One DC charger and an L2 Compact AC charger.",
+   "angle": "BTC POWER has just launched three new charger families for NEVI corridor sites, with OCPP 2.0.1 on the 320 kW unit and modular, field-replaceable hardware. New chargers in the field need firmware, back-end integration and update work that keeps going for years. CHI's embedded team could help co-founder and CTO Carlos Cortes's engineering group with charger firmware, OCPP 2.0.1 testing or secure update work through 1-2 specialists, or run a short embedded security review before wider rollout.",
+   "score": 66,
+   "url": "https://www.prnewswire.com/news-releases/btc-power-launches-320-kw-all-in-one-dc-fast-charger-that-meets-nevi-minimums-from-one-enclosure-302972879.html",
+   "source": "research",
+   "site": "https://btcpower.com/",
+   "linkedin": "",
+   "hq": "Irvine, California, USA",
+   "founded": "1999",
+   "about": "North American maker of AC and DC EV charging systems (7.2-350 kW+), with engineering and manufacturing in Irvine and Cebu, Philippines.",
+   "people": [
+    {
+     "name": "Carlos Cortes",
+     "title": "CTO and co-founder",
+     "url": "https://btcpower.com/about/leadership-team/",
+     "why": "Credited on the company site with designing and testing BTC POWER chargers; owns the engineering behind the new product line"
+    },
+    {
+     "name": "Frank Meza",
+     "title": "CEO & President, founder",
+     "url": "https://btcpower.com/about/leadership-team/",
+     "why": "Executive sponsor of the product launch"
+    }
+   ]
+  },
+  {
+   "id": "cur:teradyne-robotics",
+   "company": "Teradyne Robotics (Universal Robots & MiR)",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Denmark",
+   "size": "mid",
+   "employees": "1,400+ before 2025 layoffs of ~10% and ~14% (The Robot Report); division of Teradyne, Inc.",
+   "signal": "office",
+   "date": "2026-12-18",
+   "detail": "Teradyne Robotics opened a combined R&D and customer hub at Manyata Tech Park, Bengaluru, with more than 25 engineers working on physical AI, perception and navigation, simulation and digital twins, machine learning and robotics software; it adds to R&D teams in Denmark, the US and the Philippines.",
+   "angle": "Teradyne Robotics is adding R&D capacity in physical AI, perception, simulation and robotics software across a multi-site network. That makes it a good fit for flexible capacity: CHI could offer 1-2 robotics or embedded software engineers to work with David Brandt's R&D organisation on UR/MiR software, simulation or edge integration, as added help for its own teams.",
+   "score": 58,
+   "url": "https://www.prnewswire.com/in/news-releases/teradyne-robotics-opens-bengaluru-rd-hub-bringing-its-robotics-and-ai-technology-closer-to-customers-and-partners-in-india-302971717.html",
+   "source": "research",
+   "site": "https://www.universal-robots.com/",
+   "linkedin": "",
+   "hq": "Odense, Denmark",
+   "founded": "",
+   "about": "Robotics division of Teradyne, Inc., comprising Universal Robots (collaborative robots) and Mobile Industrial Robots (autonomous mobile robots).",
+   "people": [
+    {
+     "name": "David Brandt",
+     "title": "R&D Vice President and Chief Technology Officer, Teradyne Robotics",
+     "url": "https://www.prnewswire.com/in/news-releases/teradyne-robotics-opens-bengaluru-rd-hub-bringing-its-robotics-and-ai-technology-closer-to-customers-and-partners-in-india-302971717.html",
+     "why": "Leads the global R&D network the new hub joins"
+    },
+    {
+     "name": "Jean-Pierre Hathout",
+     "title": "President, Teradyne Robotics",
+     "url": "https://www.prnewswire.com/in/news-releases/teradyne-robotics-opens-bengaluru-rd-hub-bringing-its-robotics-and-ai-technology-closer-to-customers-and-partners-in-india-302971717.html",
+     "why": "Division head and sponsor of the expansion"
+    }
+   ]
+  },
+  {
+   "id": "cur:skyguide",
+   "company": "Skyguide",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "practice": "modern",
+   "country": "Switzerland",
+   "size": "mid",
+   "employees": "about 1,500",
+   "signal": "leadership",
+   "date": "2026-12-17",
+   "detail": "Skyguide's Board of Directors appointed Olivier Perrin (currently Chief Safety & Security Officer) as Chief Technology Officer effective 1 January 2027, succeeding Götz Ardey, who leaves at the end of 2026; it comes as Skyguide's Executive Board is cut from nine to five members (Operations, Technology, Safety) from 1 January 2027.",
+   "angle": "Skyguide is starting 2027 with a new CTO and a slimmer executive board that groups responsibility under Operations, Technology and Safety. A new CTO usually reviews the technology portfolio and delivery capacity in the first months. CHI's Modernisation practice can offer a short, low-commitment session on where outside engineering capacity could support his roadmap, such as legacy application modernisation, data platforms or internal tooling, without touching certified operational ATM systems.",
+   "score": 72,
+   "url": "https://www.netzwoche.ch/news/2026-12-18/skyguide-ernennt-neuen-cto",
+   "source": "research",
+   "site": "https://www.skyguide.ch",
+   "linkedin": "",
+   "hq": "Geneva, Switzerland",
+   "founded": "",
+   "about": "Swiss air navigation service provider managing civil and military air traffic over Switzerland and adjacent regions; about 1,500 employees at 14 locations.",
+   "people": [
+    {
+     "name": "Olivier Perrin",
+     "title": "Chief Technology Officer (from 1 January 2027; currently Chief Safety & Security Officer)",
+     "url": "https://www.aerotelegraph.com/ticker/skyguide-bekommt-neuen-technologiechef/mdgjdhe",
+     "why": "Newly appointed CTO who will own Skyguide's technology area under the new five-member Executive Board"
+    },
+    {
+     "name": "Peter Merz",
+     "title": "CEO",
+     "url": "https://skyguide.ch/media-centre/post/153220",
+     "why": "CEO leading the restructuring and efficiency programme that consolidates the board around Operations, Technology and Safety"
+    }
+   ]
+  },
+  {
+   "id": "cur:connectwise",
+   "company": "ConnectWise",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "product",
+   "country": "United States",
+   "size": "mid",
+   "employees": 2422,
+   "signal": "leadership",
+   "date": "2026-12-01",
+   "detail": "ConnectWise appointed Prakash Talreja (currently EVP of Engineering; previously VP Engineering at Mimecast) as Chief Technology Officer effective January 1, 2027, succeeding David Raissipour, who leaves at the end of Q4 2026; CEO Manny Rivelo is interim Chief Product Officer while the company searches for a permanent CPO.",
+   "angle": "With an engineering leader stepping up to CTO and the CPO seat filled on an interim basis, ConnectWise's product and engineering organisation is going through a handover. That is a natural time to talk about flexible delivery capacity. CHI's Product practice can provide a dedicated team or white-label engineers to keep the roadmap moving during the transition, on terms that are easy to start small.",
+   "score": 74,
+   "url": "https://www.connectwise.com/company/press/releases/connectwise-appoints-prakash-talreja-as-chief-technology-officer",
+   "source": "research",
+   "site": "https://www.connectwise.com",
+   "linkedin": "https://www.linkedin.com/company/connectwise",
+   "hq": "Tampa, Florida, USA",
+   "founded": "1982",
+   "about": "Software platform for technology solution providers (MSPs/TSPs): business management, RMM, remote control, quoting and cybersecurity tools.",
+   "people": [
+    {
+     "name": "Prakash Talreja",
+     "title": "Chief Technology Officer (from January 1, 2027; currently EVP of Engineering)",
+     "url": "https://www.connectwise.com/company/press/releases/connectwise-appoints-prakash-talreja-as-chief-technology-officer",
+     "why": "Newly appointed CTO taking over the technology and engineering organisation"
+    },
+    {
+     "name": "Manny Rivelo",
+     "title": "CEO and interim Chief Product Officer",
+     "url": "https://www.connectwise.com/company/press/releases/connectwise-appoints-prakash-talreja-as-chief-technology-officer",
+     "why": "Acting CPO while the permanent CPO search runs, so he owns product roadmap decisions in the meantime"
+    }
+   ]
+  },
+  {
+   "id": "cur:orca-computing",
+   "company": "ORCA Computing",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "United Kingdom",
+   "size": "startup",
+   "employees": "51-100",
+   "signal": "leadership",
+   "date": "2026-12-17",
+   "detail": "ORCA Computing closed a £32m Series B led by Quantonation and Moulton Goodies Limited (with NSSIF, Verve Ventures, Paeonia and TISI), bringing its total raised to £56.3m, and appointed Graham Cairns (ex-Managing Director of Sharp Devices Europe; most recently at Envisics) as CTO to move its photonic quantum systems toward volume production.",
+   "angle": "ORCA has new funding and a CTO hired for his record of taking optical and photonic hardware into mass production. It has also deployed its PT-3 system at Digital Realty's London site. Moving from a dozen deployed systems toward more data-centre installations usually adds work on control software, firmware, remote monitoring and system integration. CHI's Embedded practice could offer one or two specialists to support that work alongside ORCA's own team.",
+   "score": 55,
+   "url": "https://thequantuminsider.com/2026/12/17/orca-computing-raises-32-million-series-b-funding/",
+   "source": "research",
+   "site": "https://orcacomputing.com",
+   "linkedin": "",
+   "hq": "United Kingdom",
+   "founded": "2019",
+   "about": "Oxford University spin-out building photonic quantum computers (PT-2, PT-3) for on-premises and data-centre deployment.",
+   "people": [
+    {
+     "name": "Graham Cairns",
+     "title": "Chief Technology Officer",
+     "url": "https://www.datacenterdynamics.com/en/news/quantum-firm-orca-computing-raises-32m-in-series-b-round-appoints-new-cto/",
+     "why": "Newly appointed CTO with nearly 30 years of bringing optical and photonic technologies to mass production (Sharp, Envisics)"
+    }
+   ]
+  },
+  {
+   "id": "cur:ttec-digital",
+   "company": "TTEC Digital",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": "about 2,000 technologists",
+   "signal": "office",
+   "date": "2026-12-03",
+   "detail": "TTEC Digital opened a new location in Pune, India and a digital delivery center in Krakow, Poland (agentic AI and automation, data engineering and analytics, software and application engineering) for EMEA clients; on 2026-12-14 it was named 2026 AWS Public Sector Rising Star Consulting Partner of the Year (Global).",
+   "angle": "TTEC Digital is building delivery capacity for EMEA in data engineering, software engineering and agentic AI, and its AWS public-sector business won a growth award on 14 December. While the Krakow center ramps up, a CHI Software dedicated team in data/AI or software engineering could take on overflow work under TTEC Digital's delivery leadership, or deliver white-label. Worth a short conversation with the EMEA head of delivery about where demand is running ahead of hiring.",
+   "score": 74,
+   "url": "https://investors.ttec.com/news-releases/news-release-details/ttec-digital-expands-global-delivery-capabilities-through-growth",
+   "source": "research",
+   "site": "https://www.ttec.com",
+   "linkedin": "",
+   "hq": "Austin, Texas, USA (release dateline)",
+   "founded": "",
+   "about": "Customer-experience technology consultancy and the digital arm of TTEC Holdings, serving 1,000+ clients across North America, Europe and Asia Pacific.",
+   "people": [
+    {
+     "name": "Mahadevan Meikum Perumal",
+     "title": "Vice President and Head of Delivery and Client Success, TTEC Digital, EMEA",
+     "url": "https://investors.ttec.com/news-releases/news-release-details/ttec-digital-expands-global-delivery-capabilities-through-growth",
+     "why": "Owns EMEA delivery and the Krakow ramp-up; the natural contact for extra delivery capacity"
+    },
+    {
+     "name": "Chris Brown",
+     "title": "President, TTEC Digital",
+     "url": "https://www.globenewswire.com/news-release/2026/12/14/3421218/0/en/ttec-digital-named-2026-aws-public-sector-rising-star-partner-of-the-year.html",
+     "why": "Quoted on both the delivery expansion and the AWS award"
+    }
+   ]
+  },
+  {
+   "id": "cur:caylent",
+   "company": "Caylent",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "cloud",
+   "country": "United States",
+   "size": "mid",
+   "employees": "206 (Built In profile)",
+   "signal": "award",
+   "date": "2026-11-30",
+   "detail": "Caylent, an AWS Premier Tier Services Partner, won five 2026 AWS Partner of the Year awards, including North America Consulting Partner of the Year and Global Data, Security, and Migration and Modernization Consulting Partner of the Year.",
+   "angle": "Five AWS awards, including North America Consulting Partner of the Year, tend to bring more inbound demand for migration, data and AI work. CHI Software's cloud and data engineers could join Caylent as a dedicated team or as white-label capacity on AWS migration and data-platform projects, working under Caylent's methods and delivery leads, so the firm can take on more of that demand without slowing its own hiring standards.",
+   "score": 70,
+   "url": "https://caylent.com/press/caylent-awarded-five-2026-aws-partner-of-the-year-awards",
+   "source": "research",
+   "site": "https://caylent.com",
+   "linkedin": "",
+   "hq": "Irvine, California, USA",
+   "founded": "2015",
+   "about": "AWS Premier Tier Services Partner for cloud migration, data, security and generative AI; acquired Trek10 (2025) and Pronetx (2026).",
+   "people": [
+    {
+     "name": "Valerie Henderson",
+     "title": "CEO, Caylent",
+     "url": "https://caylent.com/press/caylent-awarded-five-2026-aws-partner-of-the-year-awards",
+     "why": "CEO, quoted on the awards"
+    }
+   ]
+  },
+  {
+   "id": "cur:diva-e-conclusion",
+   "company": "diva-e Conclusion",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "enterprise",
+   "country": "Germany",
+   "size": "mid",
+   "employees": "about 900 in DACH; 4,500+ in the Conclusion group",
+   "signal": "ma",
+   "date": "2026-12-18",
+   "detail": "diva-e Conclusion took over the Zurich branch of Datalogue in December 2026. It is the firm's first Swiss office, operating as Conclusion Experience Schweiz, and plans to expand its Adobe and Salesforce work there; the NPM Capital-backed group targets €2bn revenue by 2030.",
+   "angle": "diva-e is opening a new Swiss market with an inherited local team and plans to grow its Adobe and Salesforce work there, with clients such as Weleda and Schindler. Delivery capacity is the usual constraint when a new branch is building its client base. CHI Software can add a dedicated nearshore team or white-label engineers for Salesforce, Adobe and commerce integration work, so the Zurich team can say yes to projects while it hires.",
+   "score": 72,
+   "url": "https://www.itreseller.ch/Artikel/106846/Diva-e_Conclusion_uebernimmt_Zuercher_Datalogue.html",
+   "source": "research",
+   "site": "https://www.diva-e.com",
+   "linkedin": "https://www.linkedin.com/company/divaedigitalvalueexcellence/",
+   "hq": "Germany",
+   "founded": "",
+   "about": "German digital experience and commerce agency (merged with Dutch Conclusion in 2024) with offices across Germany, a nearshore site in Sofia and a US office in Cincinnati.",
+   "people": [
+    {
+     "name": "Sirko Schneppe",
+     "title": "CEO, diva-e Conclusion",
+     "url": "https://www.channelpartner.de/article/4264330/digitaldienstleister-diva-e-expandiert-in-die-schweiz.html",
+     "why": "CEO, quoted on the Swiss expansion"
+    }
+   ]
+  },
+  {
+   "id": "cur:procentrix",
+   "company": "Procentrix",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "285 (Built In profile)",
+   "signal": "ma",
+   "date": "2026-12-01",
+   "detail": "Macquarie Capital-backed federal technology contractor Procentrix (Herndon, VA) agreed to buy selected HumanIT assets, adding Oracle ERP, case management, AWS and Appian skills plus Air Force and NASA work; closing is subject to regulatory approvals.",
+   "angle": "Procentrix is absorbing HumanIT as an internal unit, adding AWS, Appian and Oracle work to its Microsoft/Azure base, which holds several Microsoft Azure Advanced Specializations. CHI Software could support with a dedicated team of Azure/AWS modernisation engineers on suitable commercial-side or non-restricted workstreams while the teams integrate. Federal eligibility rules should be checked before scoping any work.",
+   "score": 60,
+   "url": "https://www.govconwire.com/articles/procentrix-acquires-humanit-assets-aws-appian-oracle",
+   "source": "research",
+   "site": "",
+   "linkedin": "",
+   "hq": "Herndon, Virginia, USA",
+   "founded": "2006",
+   "about": "Federal technology provider focused on AI, automation and modernisation with deep Microsoft/Azure expertise; customers include ICE, FERC and the SEC.",
+   "people": [
+    {
+     "name": "Mike Hughes",
+     "title": "President and CEO, Procentrix",
+     "url": "https://www.govconwire.com/articles/procentrix-acquires-humanit-assets-aws-appian-oracle",
+     "why": "CEO, led the HumanIT deal"
+    }
+   ]
+  },
+  {
+   "id": "cur:freja-transport-logistics",
+   "company": "FREJA Transport & Logistics",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "practice": "enterprise",
+   "country": "Denmark",
+   "size": "mid",
+   "employees": "about 1,200",
+   "signal": "ma",
+   "date": "2026-12-17",
+   "detail": "Kuehne+Nagel signed an agreement to acquire 100% of FREJA Transport & Logistics Holding A/S, a Danish road logistics group (about 1,200 employees, CHF 715 million revenue for FY May 2025-April 2026, seven countries), subject to regulatory approvals.",
+   "angle": "FREJA is moving into Kuehne+Nagel's network. K+N describes the deal in terms of cross-selling, network efficiencies and an LTL-FTL roundtrip platform, so FREJA's teams will have to connect their transport, booking and customs data to the new owner. CHI's Enterprise practice can run a short integration readiness review of FREJA's TMS, interfaces and data flows before the deal closes, so the cut-over plan is clear on both sides. The timing works because the deal was only just signed.",
+   "score": 78,
+   "url": "https://newsroom.kuehne-nagel.com/kuehnenagel-to-acquire-freja-a-strategic-investment-strengthening-the-road-network-in-the-nordics-to-accelerate-profitable-growth/",
+   "source": "research",
+   "site": "https://en.freja.com/",
+   "linkedin": "",
+   "hq": "Denmark",
+   "founded": "1985",
+   "about": "Danish road logistics group (LTL, FTL, groupage, contract logistics, air, sea and project forwarding) operating in the Nordics, Poland, China and the Netherlands.",
+   "people": [
+    {
+     "name": "Søren Schmidt",
+     "title": "EVP Road Logistics, Kuehne+Nagel International AG",
+     "url": "https://newsroom.kuehne-nagel.com/kuehnenagel-to-acquire-freja-a-strategic-investment-strengthening-the-road-network-in-the-nordics-to-accelerate-profitable-growth/",
+     "why": "Buyer-side executive who owns the road network that FREJA will be integrated into"
+    },
+    {
+     "name": "Torben Østergaard-Nielsen",
+     "title": "Chairman, SDK FREJA (Co-owner and Chairman of USTC)",
+     "url": "https://newsroom.kuehne-nagel.com/kuehnenagel-to-acquire-freja-a-strategic-investment-strengthening-the-road-network-in-the-nordics-to-accelerate-profitable-growth/",
+     "why": "Seller-side chairman quoted on the deal"
+    }
+   ]
+  },
+  {
+   "id": "cur:si-sustainable-intelligence",
+   "company": "SI (Sustainable Intelligence) Group",
+   "seg": "proptech",
+   "icp": "PRP-1",
+   "practice": "embedded",
+   "country": "Sweden",
+   "size": "mid",
+   "employees": "about 700",
+   "signal": "ma",
+   "date": "2026-12-22",
+   "detail": "SI Group (about 700 employees, 40+ offices in Sweden, Norway, Finland and Germany, about EUR 130M turnover) is acquiring Arex Automation Group GmbH, parent of German building and industrial automation firms Online IAT (Braunschweig, 38 staff) and SIGA (Wolfsburg, 16 staff).",
+   "angle": "SI sells energy optimisation and property automation software (SI Connect, SI Energy, SI Smartware, BMS and control systems) and is now adding two German automation integrators. Bringing new BMS and HVAC installations into SI's software products means connecting new controllers, protocols and building data feeds. CHI's Embedded and IoT engineers can add capacity for connectors, data ingestion and the smart-building product roadmap while the German teams are being brought in.",
+   "score": 80,
+   "url": "https://wearesi.se/en/press-release/arex-automation-group-bestaende-av-online-iat-och-siga-blir-en-del-av-si-koncernen",
+   "source": "research",
+   "site": "https://wearesi.se/en/",
+   "linkedin": "",
+   "hq": "Sweden (founded in Varberg)",
+   "founded": "1998",
+   "about": "Nordic energy optimisation and property automation group with BMS, control systems and building data software.",
+   "people": [
+    {
+     "name": "Mikael Norlander",
+     "title": "CEO, SI",
+     "url": "https://wearesi.se/en/press-release/arex-automation-group-bestaende-av-online-iat-och-siga-blir-en-del-av-si-koncernen",
+     "why": "Leads the acquisition and SI's buy-and-build growth"
+    },
+    {
+     "name": "Ingo Naber",
+     "title": "Managing Director, Arex Automation Group",
+     "url": "https://wearesi.se/en/press-release/arex-automation-group-bestaende-av-online-iat-och-siga-blir-en-del-av-si-koncernen",
+     "why": "Leads the acquired German automation companies, stays on and co-invests"
+    }
+   ]
+  },
+  {
+   "id": "cur:fetch-pet-insurance",
+   "company": "Fetch Pet Insurance",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "practice": "enterprise",
+   "country": "United States",
+   "size": "mid",
+   "employees": "350+ (Built In)",
+   "signal": "ma",
+   "date": "2026-12-18",
+   "detail": "Progressive agreed to acquire Fetch Pet Insurance, a tech-enabled pet insurance MGA covering more than 600,000 pets, from Warburg Pincus for about $1.2 billion in cash, subject to regulatory approvals.",
+   "angle": "Fetch is an MGA whose policies are underwritten by AXIS, and it is now joining Progressive, which wants to offer Fetch's products to more of its own customers. That kind of cross-sell usually depends on connecting quote, policy and claims data with the buyer's systems. CHI's Enterprise and data teams can support integration planning, API work and data mapping during the sign-to-close period, without disrupting Fetch's own customer and partner channels.",
+   "score": 72,
+   "url": "https://investors.progressive.com/financials/financial-news-releases/news-details/2026/Progressive-Announces-Agreement-to-Acquire-Fetch-Pet-Insurance/default.aspx",
+   "source": "research",
+   "site": "https://www.fetchpet.com/",
+   "linkedin": "",
+   "hq": "New York, NY, USA",
+   "founded": "2003",
+   "about": "Tech-enabled pet insurance MGA (formerly Petplan US) selling online and through shelters, breeders and vet partners; underwritten by AXIS.",
+   "people": [
+    {
+     "name": "Paul Guyardo",
+     "title": "CEO, Fetch Pet Insurance",
+     "url": "https://investors.progressive.com/financials/financial-news-releases/news-details/2026/Progressive-Announces-Agreement-to-Acquire-Fetch-Pet-Insurance/default.aspx",
+     "why": "Leads Fetch through the acquisition"
+    },
+    {
+     "name": "Dan Witalec",
+     "title": "Chief Strategy Officer, Progressive",
+     "url": "https://investors.progressive.com/financials/financial-news-releases/news-details/2026/Progressive-Announces-Agreement-to-Acquire-Fetch-Pet-Insurance/default.aspx",
+     "why": "Buyer-side executive who frames the deal as a way to serve more of Progressive's customers"
+    }
+   ]
+  },
+  {
+   "id": "cur:buehlers-fresh-foods",
+   "company": "Buehler's Fresh Foods",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "practice": "enterprise",
+   "country": "United States",
+   "size": "mid",
+   "employees": "about 2,100 (Wikipedia, 2020)",
+   "signal": "leadership",
+   "date": "2026-12-04",
+   "detail": "Employee-owned Ohio grocer Buehler's Fresh Foods promoted Paul Stefaniuk (ex-Lidl US, Aldi US) to COO, effective Dec 6, 2026. In October it signed an asset purchase agreement to acquire three Sander's Markets stores (Cadiz, Carrollton, Jefferson).",
+   "angle": "Buehler's has a new COO who oversees store operations, merchandising and food service, and it is adding three Sander's stores that will keep their name for now. Bringing new stores onto the chain's POS, merchandising and reporting systems is a natural first project for a new operations leader. CHI's Enterprise practice can offer a short review of store-systems and data integration for the incoming stores.",
+   "score": 74,
+   "url": "https://theshelbyreport.com/2026/12/04/buehlers-fresh-foods-promotes-paul-stefaniuk-to-coo/",
+   "source": "research",
+   "site": "https://www.buehlers.com/",
+   "linkedin": "",
+   "hq": "Wooster, Ohio, USA",
+   "founded": "1929",
+   "about": "Employee-owned (ESOP) supermarket chain with 14 stores in Northeast/North-Central Ohio.",
+   "people": [
+    {
+     "name": "Paul Stefaniuk",
+     "title": "Chief Operating Officer",
+     "url": "https://www.grocerydive.com/news/buehlers-fresh-foods-names-chief-operating-officer/876546/",
+     "why": "Newly promoted COO who oversees store operations, merchandising and food service"
+    },
+    {
+     "name": "Mike Davidson",
+     "title": "President and CEO",
+     "url": "https://theshelbyreport.com/2026/12/04/buehlers-fresh-foods-promotes-paul-stefaniuk-to-coo/",
+     "why": "CEO behind the store acquisition and the ESOP growth"
+    }
+   ]
+  },
+  {
+   "id": "cur:infios-global-solutions",
+   "company": "Infios Global Solutions business (being acquired by Körber)",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "practice": "modern",
+   "country": "Germany",
+   "size": "mid",
+   "employees": "about 600 (Global Solutions unit, across Europe)",
+   "signal": "ma",
+   "date": "2026-12-16",
+   "detail": "Körber signed a binding agreement to acquire the Global Solutions business of Infios (its 2022 JV with KKR), which makes independent WMS and WCS software for highly automated warehouses and has about 600 employees across Europe. It will join Körber's Business Area Supply Chain, subject to antitrust clearance.",
+   "angle": "The WMS/WCS unit is being carved out of Infios and moved back into Körber Supply Chain. Körber says it will keep its hardware-agnostic product and existing customers, and combine it with Körber's consulting, integration and automation services. Carve-outs like this often need extra engineering capacity for separating systems and keeping the product roadmap on track. CHI can offer a dedicated or white-label team for WMS/WCS modules, integrations and testing during the transition.",
+   "score": 64,
+   "url": "https://www.koerber.com/en/about-us/news-and-press/acquisition-infios-global-solutions-business",
+   "source": "research",
+   "site": "https://www.koerber.com/",
+   "linkedin": "",
+   "hq": "Hamburg, Germany (Körber dateline)",
+   "founded": "",
+   "about": "WMS/WCS software business for highly automated warehouses, originally part of Körber's supply chain software, branded Infios since 2022.",
+   "people": [
+    {
+     "name": "Dr. Helena Garriga",
+     "title": "Executive Board Member, Business Area Supply Chain, Körber",
+     "url": "https://www.koerber.com/en/about-us/news-and-press/acquisition-infios-global-solutions-business",
+     "why": "Owns the business area that the WMS/WCS unit is moving into"
+    },
+    {
+     "name": "Stefan Kirschke",
+     "title": "CFO of Körber and CEO of Infios",
+     "url": "https://www.koerber.com/en/about-us/news-and-press/acquisition-infios-global-solutions-business",
+     "why": "Leads the separation on the Infios side"
+    }
+   ]
+  },
   {
    "id": "cur:blue-sky-bank",
    "company": "Blue Sky Bank (N.B.C. Bancshares in Pawhuska, Inc.)",
@@ -1292,41 +2035,6 @@
      "title": "Co-founder and CEO",
      "url": "https://www.massdevice.com/neurobell-earns-fda-clearance-for-ai-powered-neonatal-brain-monitoring-tech/",
      "why": "Leads commercialization after clearance."
-    }
-   ]
-  },
-  {
-   "id": "cur:path-robotics",
-   "company": "Path Robotics",
-   "seg": "industrial",
-   "icp": "IND-1",
-   "practice": "embedded",
-   "country": "United States",
-   "size": "mid",
-   "employees": "not stated in source (Thomasnet: 750 planned jobs would more than triple the current workforce)",
-   "signal": "expansion",
-   "date": "2026-12-14",
-   "detail": "Path Robotics plans to invest $150 million in the Columbus region and create 750 new jobs by the end of 2031, growing R&D, manufacturing and facilities; this follows a $300 million round in November at a $2.45 billion valuation.",
-   "angle": "A planned build-out of R&D and production for AI welding robots, on top of fresh funding, is a natural time to add outside engineering capacity. CHI can offer 1-2 embedded specialists (firmware, Linux/Yocto, robot-cell connectivity, OTA) or a short Embedded & Cyber Resilience Act review as the product scales to more customers.",
-   "score": 70,
-   "url": "https://abc6onyourside.com/news/local/ohio-robotics-company-plans-750-jobs-as-demand-for-manufacturing-ai-grows",
-   "source": "research",
-   "site": "https://www.path-robotics.com",
-   "hq": "Columbus, Ohio, USA",
-   "founded": "2018",
-   "about": "Maker of AI-driven robotic welding systems, with a 200,000 sq ft manufacturing facility in West Columbus.",
-   "people": [
-    {
-     "name": "Alex Lonsberry",
-     "title": "Co-founder and CTO",
-     "url": "https://abc6onyourside.com/news/local/ohio-robotics-company-plans-750-jobs-as-demand-for-manufacturing-ai-grows",
-     "why": "Owns the technology roadmap behind the R&D expansion"
-    },
-    {
-     "name": "Andy Lonsberry",
-     "title": "Co-founder and CEO",
-     "url": "https://abc6onyourside.com/news/local/ohio-robotics-company-plans-750-jobs-as-demand-for-manufacturing-ai-grows",
-     "why": "Announced the $150M expansion and sets hiring priorities"
     }
    ]
   },
@@ -7706,36 +8414,6 @@
      "title": "Solo General Partner, Browder Capital; Founder and CEO, DoNotPay",
      "url": "https://dealroom.co/news/179053-joshua-browder-raises-100m-fund-to-back-first-time-founders/",
      "why": "Sole decision-maker on the fund and its portfolio support"
-    }
-   ]
-  },
-  {
-   "id": "cur:ttec-digital",
-   "company": "TTEC Digital",
-   "seg": "partners",
-   "icp": "PRT",
-   "country": "United States",
-   "size": "enterprise",
-   "signal": "partner",
-   "date": "2026-12-01",
-   "detail": "TTEC Digital reached ServiceNow Elite Partner status in consulting and implementation, building on its Validated Practice status in Customer Service Management and Field Service Management.",
-   "angle": "A higher ServiceNow tier brings larger CSM and FSM implementations that need certified capacity quickly. Offer ServiceNow and integration engineers as a dedicated or white-label team under its practice.",
-   "score": 55,
-   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412835/0/en/ttec-digital-achieves-servicenow-elite-partner-status.html",
-   "source": "research",
-   "about": "CX technology partner and the digital arm of TTEC; release datelined Austin, Texas.",
-   "people": [
-    {
-     "name": "Rob Couldrey",
-     "title": "Global ServiceNow practice leader, TTEC Digital",
-     "url": "https://www.globenewswire.com/news-release/2026/12/01/3412835/0/en/ttec-digital-achieves-servicenow-elite-partner-status.html",
-     "why": "Owns the ServiceNow practice and its delivery capacity"
-    },
-    {
-     "name": "Chris Brown",
-     "title": "President, TTEC Digital",
-     "url": "https://www.globenewswire.com/news-release/2026/12/01/3412835/0/en/ttec-digital-achieves-servicenow-elite-partner-status.html",
-     "why": "Business-unit head"
     }
    ]
   },
