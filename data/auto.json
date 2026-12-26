@@ -1,113 +1,113 @@
 {
-"updated": "2026-12-26 20:16 UTC",
+"updated": "2026-12-26 23:48 UTC",
 "sources": {
 "FDIC (US banks)": {
 "found": 186,
 "new": 1,
 "ok": true,
-"checked": "2026-12-26 20:07 UTC"
+"checked": "2026-12-26 23:40 UTC"
 },
 "Banks in financial centres (Wikidata)": {
 "found": 0,
 "new": 0,
 "ok": true,
-"checked": "2026-12-26 20:07 UTC"
+"checked": "2026-12-26 23:40 UTC"
 },
 "Company news from the base": {
 "found": 0,
 "new": 0,
 "ok": true,
-"checked": "2026-12-26 20:08 UTC"
+"checked": "2026-12-26 23:40 UTC"
 },
 "CPSC electronics recalls": {
 "found": 13,
 "new": 4,
 "ok": true,
-"checked": "2026-12-26 20:08 UTC"
+"checked": "2026-12-26 23:40 UTC"
 },
 "openFDA recalls": {
 "found": 165,
 "new": 0,
 "ok": true,
-"checked": "2026-12-26 20:08 UTC"
+"checked": "2026-12-26 23:40 UTC"
 },
 "openFDA PMA (software)": {
 "found": 60,
 "new": 33,
 "ok": true,
-"checked": "2026-12-26 20:08 UTC"
+"checked": "2026-12-26 23:40 UTC"
 },
 "NVD (CVE)": {
 "found": 2,
 "new": 2,
 "ok": true,
-"checked": "2026-12-26 20:08 UTC"
+"checked": "2026-12-26 23:41 UTC"
 },
 "USAspending (US contracts)": {
 "found": 15,
 "new": 15,
 "ok": true,
-"checked": "2026-12-26 20:08 UTC"
+"checked": "2026-12-26 23:41 UTC"
 },
 "openFDA 510(k)": {
 "found": 242,
 "new": 187,
 "ok": true,
-"checked": "2026-12-26 20:08 UTC"
+"checked": "2026-12-26 23:41 UTC"
 },
 "CISA ICS": {
 "found": 60,
 "new": 1,
 "ok": true,
-"checked": "2026-12-26 20:08 UTC"
+"checked": "2026-12-26 23:41 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 301,
 "new": 222,
 "ok": true,
-"checked": "2026-12-26 20:08 UTC"
+"checked": "2026-12-26 23:41 UTC"
 },
 "NIH SBIR": {
 "found": 500,
 "new": 212,
 "ok": true,
-"checked": "2026-12-26 20:09 UTC"
+"checked": "2026-12-26 23:41 UTC"
 },
 "SEC Form D": {
 "found": 122,
 "new": 30,
 "ok": false,
-"checked": "2026-12-26 20:12 UTC"
+"checked": "2026-12-26 23:44 UTC"
 },
 "TED awards": {
 "found": 611,
 "new": 239,
 "ok": true,
-"checked": "2026-12-26 20:12 UTC"
+"checked": "2026-12-26 23:44 UTC"
 },
 "Google News": {
 "found": 154,
-"new": 19,
+"new": 2,
 "ok": true,
-"checked": "2026-12-26 20:13 UTC"
+"checked": "2026-12-26 23:45 UTC"
 },
 "Clutch partners": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-26 20:13 UTC"
+"checked": "2026-12-26 23:45 UTC"
 },
 "Company job openings": {
 "found": 1,
-"new": 1,
+"new": 0,
 "ok": true,
-"checked": "2026-12-26 20:16 UTC"
+"checked": "2026-12-26 23:47 UTC"
 },
 "SEC filings: leaders, incidents, IT control weaknesses": {
 "found": 11,
 "new": 0,
 "ok": true,
-"checked": "2026-12-26 20:16 UTC"
+"checked": "2026-12-26 23:48 UTC"
 }
 },
 "errors": [
@@ -32946,6 +32946,24 @@
 "firstSeen": "2026-12-26"
 },
 {
+"id": "news:chipsoft-ransomware-incident-hits-dutch-healthcare-systems",
+"company": "",
+"seg": "healthtech",
+"icp": "HLT-1",
+"signal": "regulation",
+"date": "2026-12-25",
+"detail": "ChipSoft Ransomware Incident Hits Dutch Healthcare Systems",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1aV93aUprZEpUaEV1bWVwOF9GdVg3YXBLbjk0bGJHcDhFaGREd0xMXzhweWMtc2FpWDcxUE5POFR4ZzFxNGd1bUhTOTFhc2k0MTJ4ZTZFN0pWN3NGS2pJbTRkdnpwc3pK0gFoQVVfeXFMUHVpX3dpSmtkSlRoRXVtZXA4X0Z1WDdhcEtuOTRsYkdwOEVoZER3TExfOHB5Yy1zYWlYNzFQTk84VHhnMXE0Z3VtSFM5MWFzaTQxMnhlNkU3SlY3c0ZLakltNGR2enBzeko?oc=5",
+"angle": "New clearance: scale, integrations, validation",
+"score": 54,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "The Cyber Express",
+"firstSeen": "2026-12-26"
+},
+{
 "id": "news_co:fidelity-bank:first-citizens-acquires-failed",
 "company": "FIDELITY BANK",
 "seg": "fintech",
@@ -51068,6 +51086,24 @@
 "firstSeen": "2026-12-26"
 },
 {
+"id": "news:noteworthy-etf-inflows-bug-okta-s-akam",
+"company": "",
+"seg": "healthtech",
+"icp": "HLT-1",
+"signal": "regulation",
+"date": "2026-12-23",
+"detail": "Noteworthy ETF Inflows: BUG, OKTA, S, AKAM",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KM3FnV0hzTDFUSjJMRVEwM3pTZUphZkx6aG1maUNLRWZPUl9kT1RoX1JXMTgzQWsyX05McERPc0toR1ZkeWduRmg0cTNaVE1HQ2ZDVXJ2VWdWV2RKXzBiZDVBcV8ycl8wcWIxQTB3VWNPV1VpOC0xY2t3?oc=5",
+"angle": "New clearance: scale, integrations, validation",
+"score": 51,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Nasdaq",
+"firstSeen": "2026-12-26"
+},
+{
 "id": "cpsc:hultafors-group-north-america-inc-of-mequon-wisconsin:cpsc-hultafors-group-north-ame",
 "company": "Hultafors Group North America, Inc., of Mequon, Wisconsin",
 "seg": "industrial",
@@ -59542,24 +59578,6 @@
 "auto": true,
 "news": true,
 "domain": "shattered.io",
-"firstSeen": "2026-12-25"
-},
-{
-"id": "news:abbott-abt-the-quiet-medical-device-giant",
-"company": "",
-"seg": "healthtech",
-"icp": "HLT-1",
-"signal": "regulation",
-"date": "2026-12-21",
-"detail": "Abbott (ABT): The Quiet Medical Device Giant",
-"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NMl9aLWxScnNuUG1vMzdLbl9BTDhHT21PZ1RWTGh4MWNjNFNXMzBrejA0cGZRYlJfNE5ZWXlNM3YzZF9YbDhVd1BaQ05zVmZNYkxCNy0tRmFHRXdydWEySXdQOXBvblNwUUE?oc=5",
-"angle": "New clearance: scale, integrations, validation",
-"score": 50,
-"size": "",
-"source": "news",
-"auto": true,
-"news": true,
-"domain": "Securities.io",
 "firstSeen": "2026-12-25"
 },
 {
@@ -70295,6 +70313,24 @@
 "news": true,
 "domain": "quasa.io",
 "firstSeen": "2026-12-24"
+},
+{
+"id": "news:abbott-abt-the-quiet-medical-device-giant",
+"company": "",
+"seg": "healthtech",
+"icp": "HLT-1",
+"signal": "regulation",
+"date": "2026-12-21",
+"detail": "Abbott (ABT): The Quiet Medical Device Giant",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NMl9aLWxScnNuUG1vMzdLbl9BTDhHT21PZ1RWTGh4MWNjNFNXMzBrejA0cGZRYlJfNE5ZWXlNM3YzZF9YbDhVd1BaQ05zVmZNYkxCNy0tRmFHRXdydWEySXdQOXBvblNwUUE?oc=5",
+"angle": "New clearance: scale, integrations, validation",
+"score": 49,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Securities.io",
+"firstSeen": "2026-12-25"
 },
 {
 "id": "news:egypt-s-axis-raises-usd-34-5-mln-series-a-led-by-ebrd",
