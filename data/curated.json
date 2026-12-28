@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 07:04 Madrid",
+ "updated": "2026-12-28 07:01 Madrid",
  "items": [
   {
    "id": "cur:bcu",
@@ -12364,6 +12364,906 @@
      "why": "Leads commercial strategy and growth, quoted on the Yardi selection."
     }
    ]
+  },
+  {
+   "id": "cur:availity",
+   "company": "Availity",
+   "seg": "healthtech",
+   "icp": "HLT-3",
+   "practice": "cloud",
+   "country": "United States",
+   "size": "mid",
+   "employees": 1441,
+   "signal": "leadership",
+   "date": "2026-12-02",
+   "detail": "Availity, which calls itself the nation's largest real-time health information network, named Tim Tompkins Chief Information Security Officer; he previously held leadership roles at CVS Health and Aetna.",
+   "angle": "A new CISO usually reviews the security and integration architecture behind the payer-provider data exchange in their first months. That is a natural time to offer CHI's cloud and data-platform engineering capacity (workflow/data-platform review) to back the new security leader's roadmap.",
+   "score": 74,
+   "url": "https://www.bastillepost.com/global/article/6417689-availity-names-tim-tompkins-chief-information-security-officer-2",
+   "source": "research",
+   "site": "https://www.availity.com",
+   "linkedin": "",
+   "hq": "Jacksonville, United States",
+   "founded": "2001",
+   "about": "Real-time health information network connecting payers and providers (over 95% of health plans, 4.5M+ providers).",
+   "people": [
+    {
+     "name": "Tim Tompkins",
+     "title": "Chief Information Security Officer",
+     "url": "https://www.bastillepost.com/global/article/6417689-availity-names-tim-tompkins-chief-information-security-officer-2",
+     "why": "Newly appointed CISO (Business Wire release, Dec 2, 2026)"
+    },
+    {
+     "name": "Russ Thomas",
+     "title": "Chief Executive Officer",
+     "url": "https://www.bastillepost.com/global/article/6417689-availity-names-tim-tompkins-chief-information-security-officer-2",
+     "why": "CEO quoted in the appointment release"
+    }
+   ]
+  },
+  {
+   "id": "cur:mitek-systems",
+   "company": "Mitek Systems",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": 573,
+   "signal": "leadership",
+   "date": "2026-12-01",
+   "detail": "Mitek Systems appointed Jordan Riek as Chief Information and Security Officer, effective November 30, 2026, to lead its global technology and cybersecurity teams; he was most recently acting CISO at Comerica Bank.",
+   "angle": "Riek now runs both IT and security at an identity-verification and fraud-prevention vendor used by financial institutions, and he is Mitek's third senior hire in recent months. A first-90-days plan is a natural opening for CHI's data/AI and platform engineering teams as extra delivery capacity.",
+   "score": 76,
+   "url": "https://finviz.com/news/428854/mitek-appoints-jordan-riek-as-chief-information-and-security-officer",
+   "source": "research",
+   "site": "https://www.miteksystems.com",
+   "linkedin": "",
+   "hq": "San Diego, United States",
+   "founded": "1986",
+   "about": "Digital identity verification, mobile check deposit and fraud prevention software relied on by more than 7,000 organizations.",
+   "people": [
+    {
+     "name": "Jordan Riek",
+     "title": "Chief Information and Security Officer",
+     "url": "https://finviz.com/news/428854/mitek-appoints-jordan-riek-as-chief-information-and-security-officer",
+     "why": "Newly appointed; leads global technology and cybersecurity teams"
+    },
+    {
+     "name": "Garrett Gafke",
+     "title": "Chief Operating Officer",
+     "url": "https://finviz.com/news/428854/mitek-appoints-jordan-riek-as-chief-information-and-security-officer",
+     "why": "Riek reports to him; quoted in the release"
+    }
+   ]
+  },
+  {
+   "id": "cur:yext",
+   "company": "Yext",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "cloud",
+   "country": "United States",
+   "size": "mid",
+   "employees": 1100,
+   "signal": "leadership",
+   "date": "2026-12-23",
+   "detail": "Yext, which calls itself the enterprise agentic marketing platform, appointed Dan Garcia as Chief Information Security Officer; he was previously CISO at EnterpriseDB.",
+   "angle": "A new CISO at a 1,100-person SaaS platform usually reviews its cloud and product-security engineering roadmap early. That is a natural time to offer CHI's cloud engineering capacity as a dedicated team.",
+   "score": 66,
+   "url": "https://www.businesswire.com/news/home/20261223724553/en/Yext-Appoints-Dan-Garcia-as-Chief-Information-Security-Officer",
+   "source": "research",
+   "site": "https://www.yext.com",
+   "linkedin": "",
+   "hq": "New York, United States",
+   "founded": "",
+   "about": "Enterprise agentic marketing platform (NYSE: YEXT).",
+   "people": [
+    {
+     "name": "Dan Garcia",
+     "title": "Chief Information Security Officer",
+     "url": "https://www.businesswire.com/news/home/20261223724553/en/Yext-Appoints-Dan-Garcia-as-Chief-Information-Security-Officer",
+     "why": "Newly appointed CISO, ex-CISO of EnterpriseDB"
+    },
+    {
+     "name": "Michael Walrath",
+     "title": "Chief Executive Officer",
+     "url": "https://www.businesswire.com/news/home/20261223724553/en/Yext-Appoints-Dan-Garcia-as-Chief-Information-Security-Officer",
+     "why": "CEO named in the release"
+    }
+   ]
+  },
+  {
+   "id": "cur:bitsight",
+   "company": "Bitsight",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": 800,
+   "signal": "leadership",
+   "date": "2026-12-15",
+   "detail": "Bitsight, a cyber risk intelligence provider with more than 3,500 customers, appointed Beth Cartier as Chief Information Security Officer, effective Dec. 15, 2026; she was previously Principal, Digital Risks at Control Risks and CISO at Headspace.",
+   "angle": "A new CISO at a data-heavy cyber-risk platform is a natural moment to offer CHI's data/AI engineering and dedicated-team capacity to support internal security and platform work.",
+   "score": 64,
+   "url": "https://www.prnewswire.com/news-releases/bitsight-appoints-beth-cartier-as-chief-information-security-officer-302967227.html",
+   "source": "research",
+   "site": "https://www.bitsight.com",
+   "linkedin": "",
+   "hq": "Boston, United States",
+   "founded": "2011",
+   "about": "Cyber risk intelligence platform; 3,500+ customers and 65,000 organizations active on the platform.",
+   "people": [
+    {
+     "name": "Beth Cartier",
+     "title": "Chief Information Security Officer",
+     "url": "https://www.prnewswire.com/news-releases/bitsight-appoints-beth-cartier-as-chief-information-security-officer-302967227.html",
+     "why": "Newly appointed CISO"
+    },
+    {
+     "name": "John Clancy",
+     "title": "Chief Executive Officer",
+     "url": "https://www.prnewswire.com/news-releases/bitsight-appoints-beth-cartier-as-chief-information-security-officer-302967227.html",
+     "why": "CEO named in the release"
+    }
+   ]
+  },
+  {
+   "id": "cur:sirion",
+   "company": "Sirion",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "cloud",
+   "country": "United States",
+   "size": "mid",
+   "employees": 939,
+   "signal": "leadership",
+   "date": "2026-12-04",
+   "detail": "Sirion, an AI-native contract lifecycle management (CLM) platform, appointed Deshawn Jackson as Chief Information Security Officer; he was previously CISO and SVP, Cloud at Calabrio.",
+   "angle": "Jackson's background spans security and cloud, and a new CISO at a CLM platform handling 7M+ contracts usually sets cloud-security priorities early. That fits CHI's cloud engineering practice as dedicated delivery capacity.",
+   "score": 63,
+   "url": "https://www.globenewswire.com/news-release/2026/12/04/3415576/0/en/sirion-appoints-deshawn-jackson-as-chief-information-security-officer.html",
+   "source": "research",
+   "site": "https://www.sirion.ai",
+   "linkedin": "",
+   "hq": "Lehi, United States",
+   "founded": "2012",
+   "about": "AI-native contract lifecycle management platform applying agentic AI to enterprise contracts.",
+   "people": [
+    {
+     "name": "Deshawn Jackson",
+     "title": "Chief Information Security Officer",
+     "url": "https://www.globenewswire.com/news-release/2026/12/04/3415576/0/en/sirion-appoints-deshawn-jackson-as-chief-information-security-officer.html",
+     "why": "Newly appointed CISO, ex-CISO and SVP Cloud at Calabrio"
+    }
+   ]
+  },
+  {
+   "id": "cur:intellicheck",
+   "company": "Intellicheck",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "product",
+   "country": "United States",
+   "size": "startup",
+   "employees": "",
+   "signal": "leadership",
+   "date": "2026-12-01",
+   "detail": "Intellicheck appointed Jim Ducharme as Chief Technology Officer, effective November 30, 2026; he was most recently CTO of ClearData and earlier COO of Outseer and a senior leader at RSA.",
+   "angle": "The new CTO is tasked with expanding capabilities and simplifying integrations as synthetic identity and deepfake fraud evolve. That is a natural opening for CHI's product engineering team as extra capacity.",
+   "score": 50,
+   "url": "https://finviz.com/news/428806/intellicheck-appoints-jim-ducharme-chief-technology-officer",
+   "source": "research",
+   "site": "https://www.intellicheck.com",
+   "linkedin": "",
+   "hq": "Melville, United States",
+   "founded": "",
+   "about": "Identity company offering on-demand digital and physical identification verification.",
+   "people": [
+    {
+     "name": "Jim Ducharme",
+     "title": "Chief Technology Officer",
+     "url": "https://finviz.com/news/428806/intellicheck-appoints-jim-ducharme-chief-technology-officer",
+     "why": "Newly appointed CTO, ex-CTO of ClearData"
+    },
+    {
+     "name": "Bryan Lewis",
+     "title": "President and Chief Executive Officer",
+     "url": "https://finviz.com/news/428806/intellicheck-appoints-jim-ducharme-chief-technology-officer",
+     "why": "CEO quoted in the release"
+    }
+   ]
+  },
+  {
+   "id": "cur:hanseatic-bank",
+   "company": "Hanseatic Bank",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "Germany",
+   "size": "mid",
+   "employees": 517,
+   "signal": "outage",
+   "date": "2026-12-23",
+   "detail": "Hanseatic Bank took its online banking portal ('Meine Hanseatic Bank'), mobile app and online application system offline from around 20-21 December 2026, citing 'technical updates' to improve the security and robustness of its digital services; no restoration date was given beyond 'after the Christmas holidays'.",
+   "angle": "With digital channels offline for an extended period and a stated need to strengthen security and resilience, the bank is likely to review its digital-banking stack and integration layer in early 2027; CHI's Core & Integration Modernisation Assessment (modern/cloud practice) fits that post-incident review timing.",
+   "score": 72,
+   "url": "https://www.teltarif.de/en/hanseatic-bank-stoerung-online-banking-app/news/108833.html",
+   "source": "research",
+   "site": "https://www.hanseaticbank.de",
+   "linkedin": "",
+   "hq": "Hamburg, Germany",
+   "founded": "1969",
+   "about": "Hamburg consumer bank (credit cards, loans, savings) with over 1 million customers; 75% owned by Société Générale, 25% by Otto Group.",
+   "people": [],
+   "sources_secondary": [
+    "https://borncity.com/blog/2026/12/25/update-zu-vorfaellen-bei-hanseatic-bank-easybank-und-mehr/",
+    "https://insight.tmcnet.com/insight/online-banking-outage-at-hanseatic-bank-extends-over-christmas-8a1547",
+    "https://www.hanseaticbank.de/ueber-uns"
+   ]
+  },
+  {
+   "id": "cur:oceanfirst-bank",
+   "company": "OceanFirst Bank (OceanFirst Financial Corp.)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "enterprise",
+   "country": "United States",
+   "size": "mid",
+   "employees": 878,
+   "signal": "platform",
+   "date": "2026-12-16",
+   "detail": "OceanFirst Bank, a regional bank with about $23.4 billion in assets, selected FIS Commercial Loan Servicing to automate loan servicing and support origination and servicing of large, complex loans, including syndicated transactions where it is lead lender.",
+   "angle": "A new commercial loan servicing platform brings integration, data migration and workflow work around origination, servicing and syndication; CHI's Lending & Credit Workflow Review (enterprise/data_ai practice) fits the implementation phase now starting.",
+   "score": 70,
+   "url": "https://www.fisglobal.com/about-us/media-room/press-release/2026/oceanfirst-bank-selects-fis-commercial-loan-servicing",
+   "source": "research",
+   "site": "https://www.oceanfirst.com",
+   "linkedin": "",
+   "hq": "Red Bank, NJ, United States",
+   "founded": "",
+   "about": "Regional bank serving individuals, families and businesses across the Northeast and Mid-Atlantic (about $23.4bn assets).",
+   "people": [
+    {
+     "name": "Joseph J. Lebel III",
+     "title": "President and Chief Operating Officer, OceanFirst Bank",
+     "url": "https://www.fisglobal.com/about-us/media-room/press-release/2026/oceanfirst-bank-selects-fis-commercial-loan-servicing",
+     "why": "Quoted executive sponsor of the FIS commercial loan servicing selection."
+    },
+    {
+     "name": "Anthony Giordano III",
+     "title": "Executive VP & Chief of Banking Operations",
+     "url": "https://au.finance.yahoo.com/quote/OCFC/profile?p=OCFC",
+     "why": "Operations leader likely involved in servicing platform rollout."
+    }
+   ],
+   "sources_secondary": [
+    "https://www.businesswire.com/news/home/20261216548013/en/oceanfirst-bank-selects-fis-commercial-loan-servicing-to-support-growth-of-its-commercial-lending-business/"
+   ]
+  },
+  {
+   "id": "cur:redwood-bank",
+   "company": "Redwood Bank",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "enterprise",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "Near 150 (company site); 117 (Built In)",
+   "signal": "ma",
+   "date": "2026-12-18",
+   "detail": "Cambridge & Counties Bank agreed to acquire and merge with specialist business bank Redwood Bank; completion is expected in the first half of 2027 subject to regulatory approval, with both banks expected to keep separate banking licences for at least 12 months after completion.",
+   "angle": "A pending merger of two specialist lenders with a planned period of separate licences points to later systems and data integration decisions; CHI's Core & Integration Modernisation Assessment and Compliance & Data Readiness Sprint (enterprise practice) fit the pre-completion planning window. Note: acquirer Cambridge & Counties Bank is already on the radar.",
+   "score": 62,
+   "url": "https://fstech.co.uk/fst/Cambridge_Counties_Bank_To_Acquire_Redwood_Bank.php",
+   "source": "research",
+   "site": "https://www.redwoodbank.co.uk",
+   "linkedin": "",
+   "hq": "Letchworth Garden City, United Kingdom",
+   "founded": "2017",
+   "about": "UK specialist business bank (business lending and savings), launched 2017.",
+   "people": [
+    {
+     "name": "Gary Wilkinson",
+     "title": "CEO and co-founder",
+     "url": "https://redwoodbank.co.uk/about-us",
+     "why": "Leads the bank through the sale and integration."
+    },
+    {
+     "name": "David Kennedy",
+     "title": "COO",
+     "url": "https://redwoodbank.co.uk/about-us",
+     "why": "Operations owner for any integration/migration work."
+    },
+    {
+     "name": "Barry Panju",
+     "title": "Head of IT",
+     "url": "https://redwoodbank.co.uk/about-us",
+     "why": "Technology lead for systems integration."
+    }
+   ],
+   "sources_secondary": [
+    "https://www.troutman.com/experience/troutman-pepper-locke-advises-redwood-financial-partners-limited-on-conditional-sale-of-redwood-bank-to-cambridge-counties-bank/",
+    "https://www.fintechfutures.com/m-a/cambridge-and-counties-bank-to-acquire-redwood-bank"
+   ]
+  },
+  {
+   "id": "cur:perk",
+   "company": "Perk (formerly TravelPerk)",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "product",
+   "country": "Spain",
+   "size": "mid",
+   "employees": "about 1,800 (Built In)",
+   "signal": "leadership",
+   "date": "2026-12-16",
+   "detail": "Perk, an AI-native travel and spend management platform operating across Travel, Spend and Events, appointed Jordi Gudiol, former COO of Qonto, as Chief Operating Officer.",
+   "angle": "A new COO joining as Perk scales its multi-product (travel, spend, events) platform is a natural moment to review operations and delivery capacity; CHI's product practice (dedicated engineering teams) fits.",
+   "score": 70,
+   "url": "https://financialit.net/news/people-moves/perk-appoints-jordi-gudiol-chief-operating-officer",
+   "source": "research",
+   "site": "https://www.perk.com",
+   "linkedin": "",
+   "hq": "Barcelona, Spain (Built In lists Boston and London)",
+   "founded": "2015",
+   "about": "AI-native platform for business travel and spend management.",
+   "people": [
+    {
+     "name": "Jordi Gudiol",
+     "title": "Chief Operating Officer",
+     "url": "https://financialit.net/news/people-moves/perk-appoints-jordi-gudiol-chief-operating-officer",
+     "why": "Newly appointed COO; previously COO at Qonto for five years."
+    },
+    {
+     "name": "Jean Christophe Taunay-Bucalo",
+     "title": "Group President",
+     "url": "https://financialit.net/news/people-moves/perk-appoints-jordi-gudiol-chief-operating-officer",
+     "why": "Quoted on the appointment and Perk's multi-product growth."
+    }
+   ]
+  },
+  {
+   "id": "cur:wealthify",
+   "company": "Wealthify",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "modern",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "not disclosed",
+   "signal": "platform",
+   "date": "2026-12-10",
+   "detail": "Aviva-owned Wealthify migrated its SIPP pension book onto Seccl's platform, with the existing book bulk-migrated at the end of November 2026 (including drawdown accounts, direct debits, model portfolios and underlying assets); Seccl Custody Limited is now pension administrator, replacing Embark (now Scottish Widows).",
+   "angle": "Right after a custodian/administrator switch, wealth firms typically consolidate integrations, reporting and data across the new platform; CHI's Wealth Platform Health Check (modern/data_ai practice) fits the post-migration stabilisation phase.",
+   "score": 62,
+   "url": "https://www.fintechfutures.com/digital-wealth-management/wealthify-pensions-book-migration-seccl",
+   "source": "research",
+   "site": "https://www.wealthify.com",
+   "linkedin": "",
+   "hq": "Penarth (Cardiff), United Kingdom",
+   "founded": "2016",
+   "about": "UK digital investment and pension provider owned by Aviva, serving over 100,000 customers.",
+   "people": [
+    {
+     "name": "Colleen Keith",
+     "title": "Head of Product and Platform, Wealthify",
+     "url": "https://www.fintechfutures.com/digital-wealth-management/wealthify-pensions-book-migration-seccl",
+     "why": "Led the pension platform migration."
+    }
+   ],
+   "sources_secondary": [
+    "https://tradeandinvest.wales/inside-story/wealthify"
+   ]
+  },
+  {
+   "id": "cur:viscom",
+   "company": "Viscom SE",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Germany",
+   "size": "mid",
+   "employees": "about 500",
+   "signal": "partner",
+   "date": "2026-12-22",
+   "detail": "Viscom and Mycronic announced a strategic partnership under which Mycronic transfers its GenI generative AOI-programming technology to Viscom for integration into Viscom's latest AOI inspection platforms (vAI ProVision suite).",
+   "angle": "Integrating a third-party inspection-intelligence technology into Viscom's own AOI software platform is an integration and roadmap moment; a natural time to offer 1-2 embedded/software specialists for the integration work and an Embedded & Cyber Resilience Act review of the connected inspection systems (embedded practice).",
+   "score": 68,
+   "url": "https://mfn.se/a/mycronic/viscom-and-mycronic-partner-to-bring-state-of-the-art-inspection-to-high-mix-electronics-manufacturers",
+   "source": "research",
+   "site": "https://www.viscom.com",
+   "linkedin": "",
+   "hq": "Hannover, Germany",
+   "founded": "1984",
+   "about": "German maker of automated optical, solder-paste and X-ray inspection systems (AOI, SPI, AXI) for electronics manufacturing.",
+   "people": [
+    {
+     "name": "Carsten Salewski",
+     "title": "Member of the Executive Board (COO) for Sales and Operations, Viscom SE",
+     "url": "https://mfn.se/a/mycronic/viscom-and-mycronic-partner-to-bring-state-of-the-art-inspection-to-high-mix-electronics-manufacturers",
+     "why": "Quoted executive owning the Mycronic partnership"
+    }
+   ]
+  },
+  {
+   "id": "cur:sealsq",
+   "company": "SEALSQ Corp",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Switzerland",
+   "size": "mid",
+   "employees": 185,
+   "signal": "expansion",
+   "date": "2026-12-17",
+   "detail": "SEALSQ announced plans to redomicile its US subsidiary SEALSQ USA to Texas with US headquarters in Dallas, following long-term purchase, license and development agreements its subsidiary SealSQ France SAS signed with Texas Instruments on December 9, 2026.",
+   "angle": "Two fresh signals in December (Texas Instruments agreements and a new Dallas US base growing through 2027) mean new engineering workstreams around secure semiconductors for connected devices; timely to offer embedded specialists or a dedicated team to support US build-out and CRA-related secure-element work (embedded practice).",
+   "score": 70,
+   "url": "https://finviz.com/news/434732/sealsq-announces-plans-to-redomicile-its-us-subsidiary-to-dallas-texas-accelerating-its-made-in-usa-semiconductor-strategy",
+   "source": "research",
+   "site": "https://www.sealsq.com",
+   "linkedin": "",
+   "hq": "Geneva, Switzerland",
+   "founded": "",
+   "about": "Semiconductor and post-quantum security company (secure chips, PKI) listed on NASDAQ (LAES) and Euronext Growth Paris.",
+   "people": [
+    {
+     "name": "Carlos Moreira",
+     "title": "Chairman and CEO, SEALSQ",
+     "url": "https://finviz.com/news/434732/sealsq-announces-plans-to-redomicile-its-us-subsidiary-to-dallas-texas-accelerating-its-made-in-usa-semiconductor-strategy",
+     "why": "Leads the Made-in-USA strategy and Dallas move"
+    },
+    {
+     "name": "Loïc Hamon",
+     "title": "Chief Operating Officer, SEALSQ USA",
+     "url": "https://finviz.com/news/434732/sealsq-announces-plans-to-redomicile-its-us-subsidiary-to-dallas-texas-accelerating-its-made-in-usa-semiconductor-strategy",
+     "why": "Runs the US subsidiary being built out in Dallas"
+    }
+   ]
+  },
+  {
+   "id": "cur:lacroix",
+   "company": "LACROIX Group",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "France",
+   "size": "mid",
+   "employees": 2807,
+   "signal": "expansion",
+   "date": "2026-12-22",
+   "detail": "Lacroix set up Lacroix Deutschland GmbH in Cologne (operations from January 1, 2027) to grow its water-network automation and intelligent public-lighting business in Germany, after announcing on December 15, 2026 an expansion of its Kwidzyn, Poland electronics plant focused on automation, robotics and R&D.",
+   "angle": "Two December expansion moves in connected industrial IoT (water telemetry, SCADA, smart lighting control) put more connected products in front of German utilities and municipalities; natural moment for an Embedded & Cyber Resilience Act review or 1-2 embedded specialists to support the roadmap (embedded practice).",
+   "score": 74,
+   "url": "https://evertiq.com/design/2026-12-22-lacroix-establishes-new-company-in-germany",
+   "source": "research",
+   "site": "https://www.lacroix-group.com",
+   "linkedin": "",
+   "hq": "France",
+   "founded": "",
+   "about": "French electronics and industrial IoT group: EMS (Lacroix Electronics), water and energy network telemetry, smart lighting control.",
+   "people": []
+  },
+  {
+   "id": "cur:garo",
+   "company": "GARO AB",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Sweden",
+   "size": "mid",
+   "employees": 346,
+   "signal": "expansion",
+   "date": "2026-12-15",
+   "detail": "GARO completed, on schedule, the transfer of its production from Poland to its Swedish sites in Gnosjö and Hillerstorp, closing the Polish plant; it expects annual net savings of at least SEK 25 million, with remaining warehouse operations moving in early 2027.",
+   "angle": "Production now sits next to product development in Sweden for its wallboxes and charging stations; a natural point to discuss an Embedded & Cyber Resilience Act review of connected EV-charging products or 1-2 embedded specialists to support the product roadmap (embedded practice).",
+   "score": 62,
+   "url": "https://evertiq.com/news/2026-12-16-garo-completes-production-relocation-from-poland-to-sweden",
+   "source": "research",
+   "site": "https://www.garo.se",
+   "linkedin": "",
+   "hq": "Gnosjö, Sweden",
+   "founded": "",
+   "about": "Swedish developer and manufacturer of electrical installation products including wallboxes, EV charging stations and energy meters.",
+   "people": [
+    {
+     "name": "Tobias Byfeldt",
+     "title": "CEO, GARO",
+     "url": "https://evertiq.com/news/2026-12-16-garo-completes-production-relocation-from-poland-to-sweden",
+     "why": "Quoted on completion of the production relocation"
+    }
+   ]
+  },
+  {
+   "id": "cur:powercell-group",
+   "company": "PowerCell Sweden AB (PowerCell Group)",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Sweden",
+   "size": "mid",
+   "employees": "151 (Dec 31, 2023)",
+   "signal": "partner",
+   "date": "2026-12-22",
+   "detail": "PowerCell signed a definitive strategic collaboration agreement with Bosch for large-scale power generation, granting Bosch additional IP licensing rights for compensation of about SEK 56.5 million, expected as Q4 2026 revenue.",
+   "angle": "A new definitive Bosch agreement for large-scale power generation (including data-center fuel cell systems) widens PowerCell's system scope; timely to offer embedded/control-software specialists or a dedicated team for system integration work (embedded practice).",
+   "score": 60,
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70448839-powercell-sweden-ab-powercell-signs-strategic-collaboration-agreement-to-accelerate-growth-within-large-scale-power-generation-399.htm",
+   "source": "research",
+   "site": "https://powercellgroup.com",
+   "linkedin": "",
+   "hq": "Gothenburg, Sweden",
+   "founded": "",
+   "about": "Swedish developer and manufacturer of PEM fuel cell stacks and systems, listed on Nasdaq Stockholm.",
+   "people": [
+    {
+     "name": "Richard Berkling",
+     "title": "CEO, PowerCell Group",
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70448839-powercell-sweden-ab-powercell-signs-strategic-collaboration-agreement-to-accelerate-growth-within-large-scale-power-generation-399.htm",
+     "why": "Leads the Bosch collaboration"
+    },
+    {
+     "name": "Anders Düring",
+     "title": "CFO, PowerCell",
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70448839-powercell-sweden-ab-powercell-signs-strategic-collaboration-agreement-to-accelerate-growth-within-large-scale-power-generation-399.htm",
+     "why": "Contact on the release"
+    }
+   ]
+  },
+  {
+   "id": "cur:cicor",
+   "company": "Cicor Group (Cicor Technologies)",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "embedded",
+   "country": "Switzerland",
+   "size": "mid",
+   "employees": "about 4,800",
+   "signal": "ma",
+   "date": "2026-12-18",
+   "detail": "Cicor signed an agreement to acquire 100% of VHE Group Holding B.V. (Eindhoven, Netherlands; about 170 employees; projected 2026 sales above EUR 35 million), a system-integration and cable-assembly specialist for high-tech equipment makers; closing expected in H1 2027.",
+   "angle": "The EMS group is entering the Netherlands and semiconductor-equipment system integration; integration and growth phases are a natural time to offer white-label embedded/software engineering or a dedicated team that Cicor can bundle with its manufacturing services (partners angle).",
+   "score": 72,
+   "url": "https://cms.law/en/deu/news-information/cms-advises-cicor-on-the-acquisition-of-vhe-group-to-strengthen-cicor-s-position-in-the-semiconductor-equipment-market",
+   "source": "research",
+   "site": "https://www.cicor.com",
+   "linkedin": "",
+   "hq": "Bronschhofen, Switzerland",
+   "founded": "",
+   "about": "SIX-listed electronics manufacturing services group serving medical, industrial, aerospace and defence customers in 14 countries.",
+   "people": [
+    {
+     "name": "Alexander Hagemann",
+     "title": "CEO, Cicor Group",
+     "url": "https://iconnect007.com//article/99400/cicor-names-alexander-hagemann-new-ceo/99403/pcb",
+     "why": "CEO driving Cicor's acquisition strategy"
+    }
+   ]
+  },
+  {
+   "id": "cur:scanfil",
+   "company": "Scanfil Oyj",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "embedded",
+   "country": "Finland",
+   "size": "mid",
+   "employees": "4,719 (Sep 30, 2026)",
+   "signal": "partner",
+   "date": "2026-12-21",
+   "detail": "Scanfil established a strategic partnership with Dräger's Medical and Safety divisions, expanding from PCB assembly to box build and module assembly, with Suzhou (China) supporting the Safety division and Malmö (Sweden) providing rapid prototyping from 2027.",
+   "angle": "Moving up from PCBA to box build and prototyping for a major medtech/safety OEM raises demand for test, firmware and product-engineering capacity; a fit for a white-label engineering or dedicated-team partnership alongside Scanfil's manufacturing (partners angle).",
+   "score": 68,
+   "url": "https://www.sttinfo.fi/tiedote/72610612/scanfil-establishes-strategic-partnership-with-dragers-medical-and-safety-divisions?publisherId=69819303&lang=en",
+   "source": "research",
+   "site": "https://www.scanfil.com",
+   "linkedin": "",
+   "hq": "Sievi, Finland",
+   "founded": "",
+   "about": "One of the largest European EMS companies, with 16 production facilities across four continents.",
+   "people": [
+    {
+     "name": "Andreas Bohner",
+     "title": "Global Sales Manager, Medtech & Life Science, Scanfil",
+     "url": "https://www.sttinfo.fi/tiedote/72610612/scanfil-establishes-strategic-partnership-with-dragers-medical-and-safety-divisions?publisherId=69819303&lang=en",
+     "why": "Named Scanfil contact on the Dräger partnership"
+    }
+   ]
+  },
+  {
+   "id": "cur:bv-tech",
+   "company": "BV Tech S.p.A.",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "enterprise",
+   "country": "Italy",
+   "size": "mid",
+   "employees": "over 1,300",
+   "signal": "ma",
+   "date": "2026-12-23",
+   "detail": "BV Tech, a cybersecurity and IT group backed by PX3 Partners, acquired D.S.C. Digital System Computers (Legnano, Milan; over 45 staff), which provides cybersecurity and IT systems management to hospitals and health facilities in Lombardy.",
+   "angle": "A growing IT/cybersecurity integrator adding a healthcare IT business and regional public-health contracts; timely to offer outstaffing or a white-label dedicated team for software and integration delivery as it scales (partners angle).",
+   "score": 66,
+   "url": "https://www.teleborsa.it/News/2026/12/23/bv-tech-acquisisce-dsc-e-si-rafforza-nella-sanita-digitale-75.html",
+   "source": "research",
+   "site": "https://www.bvtech.com",
+   "linkedin": "",
+   "hq": "Italy",
+   "founded": "2005",
+   "about": "Italian cybersecurity and ICT group (2024 revenue EUR 185.4 million), minority-backed by PX3 Partners.",
+   "people": [
+    {
+     "name": "Raffaele Boccardo",
+     "title": "Chairman and CEO, BV Tech",
+     "url": "https://financecommunity.it/bv-tech-px3-partners-acquisisce-dsc-tutti-gli-advisor/",
+     "why": "Founder and CEO leading the acquisition strategy"
+    }
+   ]
+  },
+  {
+   "id": "cur:be-cloud-qualityhosting",
+   "company": "Be-Cloud & QualityHosting Group",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "cloud",
+   "country": "France / Germany",
+   "size": "mid",
+   "employees": "about 230 (combined, per ChannelPartner)",
+   "signal": "ma",
+   "date": "2026-12-08",
+   "detail": "The German-French Microsoft MSP group formed by Be-Cloud and QualityHosting in October 2026 acquired IT sure (Neu-Ulm, Germany; about 50 staff), a Microsoft partner with eight specializations focused on Azure, Modern Work and Data & AI; terms not disclosed.",
+   "angle": "First add-on after the October combination signals a buy-and-build Microsoft partner expanding Azure and Data & AI delivery in DACH; a natural time to offer white-label delivery or a dedicated engineering team to absorb project demand (partners angle, cloud/data_ai).",
+   "score": 70,
+   "url": "https://www.channelinsider.com/channel-business/mergers-and-acquisitions/news-it-sure-be-cloud-qualityhosting-germany-emea/",
+   "source": "research",
+   "site": "",
+   "linkedin": "",
+   "hq": "France / Germany",
+   "founded": "",
+   "about": "Microsoft-focused MSP and cloud distribution group serving about 50,000 SMB customers and 2,000+ partners across France, Germany, Austria, Switzerland and Benelux.",
+   "people": [
+    {
+     "name": "Christian Heit",
+     "title": "Co-CEO of the group",
+     "url": "https://www.channelpartner.de/article/4257905/deutsch-franzosischer-msp-bekommt-zuwachs.html",
+     "why": "Group co-CEO driving add-on acquisitions"
+    },
+    {
+     "name": "Manuel Staiger",
+     "title": "Founder and CEO of IT sure (stays on as managing director)",
+     "url": "https://www.channelpartner.de/article/4257905/deutsch-franzosischer-msp-bekommt-zuwachs.html",
+     "why": "Leads the acquired Azure/Data & AI team"
+    }
+   ]
+  },
+  {
+   "id": "cur:the-hanover-insurance-group",
+   "company": "The Hanover Insurance Group",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "practice": "modern",
+   "country": "United States",
+   "size": "enterprise",
+   "employees": 4900,
+   "signal": "leadership",
+   "date": "2026-12-15",
+   "detail": "Ahead of Richard W. Lavey becoming CEO on Dec 31, 2026, The Hanover named Daniel C. Halsey to a newly created EVP, Enterprise Transformation, Personal Lines and Marketing role to drive its business-led transformation strategy with CIIO Willard T. Lee, effective Jan 1, 2027.",
+   "angle": "A new CEO plus a newly created enterprise transformation role, partnered with the CIIO, mark the start of a stated programme to evolve operating models and agent, customer and employee experiences; a natural moment to offer a Modernisation/Product team for agent- and customer-facing platforms or data/AI workstreams as the 2027 roadmap is set.",
+   "score": 72,
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70430885-the-hanover-insurance-group-inc-the-hanover-announces-executive-leadership-appointments-to-support-next-phase-of-growth-and-transformation-008.htm",
+   "source": "research",
+   "site": "https://www.hanover.com",
+   "linkedin": "",
+   "hq": "Worcester, Massachusetts, United States",
+   "founded": "",
+   "about": "Holding company for P&C insurers selling through independent agents and brokers to small and mid-sized businesses and households.",
+   "people": [
+    {
+     "name": "Daniel C. Halsey",
+     "title": "EVP, Enterprise Transformation, Personal Lines and Marketing (newly created role, from Jan 1, 2027)",
+     "url": "https://www.insurancejournal.com/news/east/2026/12/21/896335.htm",
+     "why": "Newly appointed owner of the enterprise transformation strategy"
+    },
+    {
+     "name": "Willard T. Lee",
+     "title": "EVP, Chief Information and Innovation Officer",
+     "url": "https://www.insurancejournal.com/news/east/2026/12/21/896335.htm",
+     "why": "Technology partner on the transformation strategy"
+    },
+    {
+     "name": "Richard W. Lavey",
+     "title": "CEO-elect (CEO from Dec 31, 2026), EVP and COO",
+     "url": "https://www.insurancejournal.com/news/east/2026/12/21/896335.htm",
+     "why": "Incoming CEO shaping the new leadership team"
+    }
+   ]
+  },
+  {
+   "id": "cur:thinventory",
+   "company": "Thinventory",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "practice": "enterprise",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": 430,
+   "signal": "ma",
+   "date": "2026-12-16",
+   "detail": "Francisco Partners agreed to sell UK field-service logistics provider Thinventory to Axcel; Thinventory is expected to join Axcel portfolio company DANX Carousel to form a European time-critical logistics provider (Thinventory deal expected to close before year-end 2026, combination in Q1 2027).",
+   "angle": "A planned combination of two logistics networks (Thinventory's 1,500+ locker locations and DANX Carousel's pan-European service) makes systems integration and platform consolidation a natural 2027 topic; fit for an Enterprise/Modernisation integration assessment or a dedicated team for tracking, inventory and customer-portal software.",
+   "score": 72,
+   "url": "https://www.morningstar.com/news/business-wire/20261216366094/francisco-partners-announces-sale-of-thinventory",
+   "source": "research",
+   "site": "https://thinventory.com",
+   "linkedin": "",
+   "hq": "Slough, United Kingdom",
+   "founded": "",
+   "about": "UK field service logistics and inventory management provider delivering parts to engineers via a network of 46,000+ locker doors across 1,500+ locations; FY25 revenue GBP 108.2m.",
+   "people": [
+    {
+     "name": "Adam Smith",
+     "title": "Chief Executive Officer",
+     "url": "https://thinventory.com/?p=11122",
+     "why": "CEO leading Thinventory into the DANX Carousel combination"
+    },
+    {
+     "name": "Stuart Miller",
+     "title": "Founder",
+     "url": "https://www.morningstar.com/news/business-wire/20261216366094/francisco-partners-announces-sale-of-thinventory",
+     "why": "Founder quoted on the transaction"
+    }
+   ]
+  },
+  {
+   "id": "cur:nordtech-group",
+   "company": "Nordtech Group AB",
+   "seg": "proptech",
+   "icp": "PRP-1",
+   "practice": "product",
+   "country": "Sweden",
+   "size": "mid",
+   "employees": 405,
+   "signal": "ma",
+   "date": "2026-12-01",
+   "detail": "Nasdaq Stockholm-listed Nordtech Group acquired all shares in Real anno 1991 AB, maker of the web-based property management system Real (1,100+ customers, ~SEK 27m expected 2026 net sales), to sit in its Business Platforms segment alongside Akribi.",
+   "angle": "A fresh PropTech acquisition added to a 21-company Nordic software portfolio gives a natural opening to offer product engineering capacity (dedicated team / outstaff) for Real and Akribi roadmaps, such as integrations with banks and accounting systems, without changing local management.",
+   "score": 62,
+   "url": "https://mfn.se/a/stockholm-nordtech-group/nordtech-group-acquires-real-property-management-software-for-small-and-mid-sized-property-owners-and-managers",
+   "source": "research",
+   "site": "",
+   "linkedin": "",
+   "hq": "Stockholm, Sweden",
+   "founded": "",
+   "about": "Acquirer of Nordic B2B software companies with mission-critical niche solutions; 21 portfolio companies in Business Platforms, Operational Solutions and Public Infrastructure segments.",
+   "people": [
+    {
+     "name": "Nils Bergman",
+     "title": "CEO and co-founder, Nordtech Group",
+     "url": "https://mfn.se/a/stockholm-nordtech-group/nordtech-group-acquires-real-property-management-software-for-small-and-mid-sized-property-owners-and-managers",
+     "why": "Leads acquisition strategy"
+    },
+    {
+     "name": "Per Asplund",
+     "title": "CFO and Deputy CEO, Nordtech Group",
+     "url": "https://mfn.se/a/stockholm-nordtech-group/nordtech-group-acquires-real-property-management-software-for-small-and-mid-sized-property-owners-and-managers",
+     "why": "Press contact for the deal"
+    },
+    {
+     "name": "Stefan Johansson",
+     "title": "CEO, Real",
+     "url": "https://mfn.se/a/stockholm-nordtech-group/nordtech-group-acquires-real-property-management-software-for-small-and-mid-sized-property-owners-and-managers",
+     "why": "Runs the acquired property management software company"
+    }
+   ]
+  },
+  {
+   "id": "cur:commerce-com",
+   "company": "Commerce.com, Inc. (BigCommerce, Feedonomics, Makeswift)",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "practice": "product",
+   "country": "United States",
+   "size": "mid",
+   "employees": 1079,
+   "signal": "ma",
+   "date": "2026-12-23",
+   "detail": "Commerce.com (Nasdaq: CMRC), parent of BigCommerce, Feedonomics and Makeswift, agreed to be acquired by Haveli Investments for $4.15 per share in cash (about $380 million enterprise value), with closing expected in Q1 2027.",
+   "angle": "A take-private by a software-focused investor is a natural point at which roadmaps and delivery models for the BigCommerce/Feedonomics platforms are re-planned; fit for a dedicated product engineering team or white-label delivery capacity under the new owner.",
+   "score": 62,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001626450/000119312526508832/d213038dex991.htm",
+   "source": "research",
+   "site": "https://www.commerce.com",
+   "linkedin": "",
+   "hq": "Austin, Texas, United States",
+   "founded": "",
+   "about": "AI-driven commerce ecosystem; parent company of BigCommerce, Feedonomics and Makeswift.",
+   "people": [
+    {
+     "name": "Travis Hess",
+     "title": "Chief Executive Officer",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001626450/000119312526508832/d213038dex991.htm",
+     "why": "CEO quoted on the take-private"
+    },
+    {
+     "name": "Sumit Pande",
+     "title": "Senior Managing Director, Haveli Investments",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001626450/000119312526508832/d213038dex991.htm",
+     "why": "Acquirer-side lead"
+    }
+   ]
+  },
+  {
+   "id": "cur:outset-medical",
+   "company": "Outset Medical",
+   "seg": "healthtech",
+   "icp": "HLT-1",
+   "practice": "embedded",
+   "country": "United States",
+   "size": "mid",
+   "employees": 310,
+   "signal": "fda_recall",
+   "date": "2026-12-03",
+   "detail": "FDA issued an Early Alert (Dec 3, 2026) on Outset Medical's corrections to Tablo Hemodialysis System consoles (ultrafilter management, RO membranes, internal connectors); the recall was later classified Class I covering 5,412 consoles, with one issue tied to software v4.10 not counting heat-disinfection cycles run during chemical disinfection.",
+   "angle": "A Class I correction that includes a software-logic issue on a connected home/clinic dialysis console makes this a natural moment to offer the FDA Cyber & Software Gap Review or embedded software specialists for console firmware verification.",
+   "score": 66,
+   "url": "https://content.govdelivery.com/accounts/USFDA/bulletins/434f035",
+   "source": "research",
+   "site": "https://www.outsetmedical.com",
+   "linkedin": "",
+   "hq": "San Jose, California, United States",
+   "founded": "",
+   "about": "Medical technology company behind the Tablo Hemodialysis System.",
+   "people": [
+    {
+     "name": "Brett Fogg",
+     "title": "SVP, R&D and Operations",
+     "url": "https://www.outsetmedical.com/about",
+     "why": "Owns R&D, including console software"
+    },
+    {
+     "name": "Dinamarie Stefani",
+     "title": "SVP, Regulatory Affairs and Quality Assurance",
+     "url": "https://www.outsetmedical.com/about",
+     "why": "Owns recall/correction and FDA interactions"
+    },
+    {
+     "name": "Isaac Stockwell",
+     "title": "VP, Information Technology",
+     "url": "https://www.outsetmedical.com/about",
+     "why": "IT lead"
+    },
+    {
+     "name": "Leslie Trigg",
+     "title": "Chair and CEO",
+     "url": "https://www.outsetmedical.com/about",
+     "why": "Chief executive"
+    }
+   ]
+  },
+  {
+   "id": "cur:olea-medical",
+   "company": "Olea Medical (Canon Group)",
+   "seg": "healthtech",
+   "icp": "HLT-1",
+   "practice": "product",
+   "country": "France",
+   "size": "mid",
+   "employees": "not stated",
+   "signal": "fda_recall",
+   "date": "2026-12-15",
+   "detail": "FDA posted a Class 2 recall (Z-0690-2027) of Olea Medical's Functional MR V1.0 software on Olea Sphere V3.0 (patches SP2–SP4.6) for a defect that can switch activation-area display colors and give inconsistent condition numbering; 48 units, worldwide distribution.",
+   "angle": "A software-defect recall in radiological image-processing software used for neurosurgical planning is a natural trigger for the FDA Cyber & Software Gap Review (software verification, release QA) or extra product engineering capacity for the Olea Sphere platform.",
+   "score": 58,
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=224145",
+   "source": "research",
+   "site": "https://www.olea-medical.com",
+   "linkedin": "",
+   "hq": "La Ciotat, France",
+   "founded": "2008",
+   "about": "MRI and CT post-processing software maker (Olea Sphere), part of the Canon Medical Systems group.",
+   "people": []
   }
  ]
 }
