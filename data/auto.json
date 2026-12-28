@@ -1,120 +1,119 @@
 {
-"updated": "2026-12-28 06:11 UTC",
+"updated": "2026-12-28 06:38 UTC",
 "sources": {
 "FDIC (US banks)": {
 "found": 184,
-"new": 1,
+"new": 2,
 "ok": true,
-"checked": "2026-12-28 06:01 UTC"
+"checked": "2026-12-28 06:29 UTC"
 },
 "Banks in financial centres (Wikidata)": {
 "found": 0,
 "new": 0,
 "ok": true,
-"checked": "2026-12-28 06:01 UTC"
+"checked": "2026-12-28 06:29 UTC"
 },
 "Company news from the base": {
 "found": 2,
 "new": 1,
 "ok": true,
-"checked": "2026-12-28 06:02 UTC"
+"checked": "2026-12-28 06:30 UTC"
 },
 "CPSC electronics recalls": {
 "found": 13,
 "new": 4,
 "ok": true,
-"checked": "2026-12-28 06:02 UTC"
+"checked": "2026-12-28 06:30 UTC"
 },
 "openFDA recalls": {
 "found": 165,
-"new": 66,
+"new": 92,
 "ok": true,
-"checked": "2026-12-28 06:02 UTC"
+"checked": "2026-12-28 06:30 UTC"
 },
 "openFDA PMA (software)": {
 "found": 56,
-"new": 31,
+"new": 32,
 "ok": true,
-"checked": "2026-12-28 06:02 UTC"
+"checked": "2026-12-28 06:30 UTC"
 },
 "NVD (CVE)": {
 "found": 2,
 "new": 2,
 "ok": true,
-"checked": "2026-12-28 06:03 UTC"
+"checked": "2026-12-28 06:30 UTC"
 },
 "USAspending (US contracts)": {
 "found": 16,
 "new": 16,
 "ok": true,
-"checked": "2026-12-28 06:03 UTC"
+"checked": "2026-12-28 06:31 UTC"
 },
 "openFDA 510(k)": {
 "found": 237,
 "new": 184,
 "ok": true,
-"checked": "2026-12-28 06:03 UTC"
+"checked": "2026-12-28 06:31 UTC"
 },
 "CISA ICS": {
 "found": 60,
 "new": 1,
 "ok": true,
-"checked": "2026-12-28 06:03 UTC"
+"checked": "2026-12-28 06:31 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 277,
-"new": 206,
+"new": 207,
 "ok": true,
-"checked": "2026-12-28 06:03 UTC"
+"checked": "2026-12-28 06:31 UTC"
 },
 "NIH SBIR": {
 "found": 500,
-"new": 214,
+"new": 241,
 "ok": true,
-"checked": "2026-12-28 06:03 UTC"
+"checked": "2026-12-28 06:31 UTC"
 },
 "SEC Form D": {
 "found": 118,
 "new": 29,
 "ok": false,
-"checked": "2026-12-28 06:05 UTC"
+"checked": "2026-12-28 06:34 UTC"
 },
 "TED awards": {
 "found": 615,
-"new": 326,
+"new": 255,
 "ok": true,
-"checked": "2026-12-28 06:06 UTC"
+"checked": "2026-12-28 06:34 UTC"
 },
 "Google News": {
-"found": 102,
-"new": 17,
+"found": 107,
+"new": 3,
 "ok": true,
-"checked": "2026-12-28 06:06 UTC"
+"checked": "2026-12-28 06:35 UTC"
 },
 "Clutch partners": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-28 06:06 UTC"
+"checked": "2026-12-28 06:35 UTC"
 },
 "Company job openings": {
 "found": 2,
 "new": 0,
 "ok": true,
-"checked": "2026-12-28 06:11 UTC"
+"checked": "2026-12-28 06:38 UTC"
 },
 "SEC filings: leaders, incidents, IT control weaknesses": {
 "found": 10,
 "new": 0,
-"ok": false,
-"checked": "2026-12-28 06:11 UTC"
+"ok": true,
+"checked": "2026-12-28 06:38 UTC"
 }
 },
 "errors": [
 "sec idx 2026-12-25: HTTP Error 403: Forbidden",
 "sec idx 2026-12-24: HTTP Error 403: Forbidden",
-"Clutch partners: CLUTCH_PASS secret not set, partner monitoring skipped",
-"sec fts '\"Chief Information Security Officer\"': HTTP Error 500: Internal Server Error"
+"Clutch partners: CLUTCH_PASS secret not set, partner monitoring skipped"
 ],
 "items": [
 {
@@ -24795,6 +24794,24 @@
 "firstSeen": "2026-12-28"
 },
 {
+"id": "news:baker-mckenzie-advises-munters-on-sek-2-7-billion-carve-out-",
+"company": "",
+"seg": "retail",
+"icp": "RTL-1",
+"signal": "carveout",
+"date": "2026-12-28",
+"detail": "Baker McKenzie advises Munters on SEK 2.7 billion carve-out divestment of its FoodTech business area Speria",
+"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTkxnVzdBZlJvU1NkR3VkTDdXNHoxQ3BUVXdrMVhJQ1A0VDd0RWlnU0Q1dzlhbjdieElEcTh0ckwyeUtmTVNhTDhuZEpyQmNCTzdXMnpxazdrdmx3N2NvZ1gtNjVEMDVvbkVnTnlwQUZlUGs4cWg5TC0wc054RUVVOU5jd0d2MVpycmdyOWtna1NJWlZGQnZveXE1MnAyMDZCMnAzWW84cG1KbXBuMkJmMWhVNWFZeTJzNGtmZWZmSi1vRlVwRm5KS0lqX1k?oc=5",
+"angle": "Carve-out: separate storefront, ERP and data from the former parent",
+"score": 55,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Legal Desire",
+"firstSeen": "2026-12-28"
+},
+{
 "id": "news:limestone-county-school-gets-book-vending-machine",
 "company": "",
 "seg": "industrial",
@@ -32436,6 +32453,24 @@
 "auto": true,
 "news": true,
 "domain": "Nation Thailand",
+"firstSeen": "2026-12-28"
+},
+{
+"id": "news:parkway",
+"company": "",
+"seg": "logistics",
+"icp": "LOG-1",
+"signal": "pe_buyout",
+"date": "2026-12-27",
+"detail": "Parkway",
+"url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBsMU9VVTQ5bVFRSEJUcUdUdG9GaHA4clN1eTk3VlVfanpOWHlrd3puWmNXQlNmRE1vaExhM0JneUM?oc=5",
+"angle": "New private-equity owner: 100-day plan, systems consolidation, add-on integrations",
+"score": 54,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "yespress.io",
 "firstSeen": "2026-12-28"
 },
 {
@@ -47403,24 +47438,6 @@
 "firstSeen": "2026-12-24"
 },
 {
-"id": "news:mutual-of-enumclaw-selects-zestyai-s-zorro-discover-to-advan",
-"company": "",
-"seg": "insurance",
-"icp": "INS-1",
-"signal": "vendor_select",
-"date": "2026-12-22",
-"detail": "Mutual of Enumclaw Selects ZestyAI's ZORRO Discover™ to Advance Its Growth Strategy",
-"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTzZ1WFFoMWFhbG9qcWNoZ3BiRzlIRVBQN29ROEItLXRDZVduRm5SZUE3NWZOQ3RJVElOZktMMEo1RV9yQ21QMjVCVk5kQ3NCM1RxY1lpdnBRWHRwRjNlUDFuWVpqaFNDa0o0Sjctd3ZSdG9GdVI3WXR6eUNLVnRZNkpZcS0wbnNsR1RxeUpCMV9VM0EwNzBoNDk4LVZIREhrcC1TVw?oc=5",
-"angle": "Selected a core insurance platform: integration, data migration and testing capacity",
-"score": 51,
-"size": "",
-"source": "news",
-"auto": true,
-"news": true,
-"domain": "Yahoo Finance",
-"firstSeen": "2026-12-22"
-},
-{
 "id": "news:jg-summit-to-take-49-stake-in-dhl-supply-chain-philippines",
 "company": "",
 "seg": "logistics",
@@ -57857,24 +57874,6 @@
 "firstSeen": "2026-12-23"
 },
 {
-"id": "news:weekly-recap-djt-closes-tae-merger-and-appoints-co-ceos",
-"company": "",
-"seg": "insurance",
-"icp": "INS-1",
-"signal": "carveout",
-"date": "2026-12-21",
-"detail": "Weekly Recap: DJT closes TAE merger and appoints co-CEOs",
-"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQlFkYVo0VU9nR2ZhOEFmSEVBZGVxeHBXb3ExdDNwRnpHY0ttU0h0d0k4UWNfNmhFb211ckhQc3Z4cUh5Y1RfbXNEOEpiQ2VGS0JscjM2UFBHSUNQNW9qMDNqcGxjVGhRYjNGcFRkQnpQU00waWFNbTQ0R0FrV0h2NzBGX2lpMWRKR1B1TzdTa19BX2xlbE9wci13OE9taVJlZVNRQThya0tKYmZ3bnhVYjlIRG55d0Q2?oc=5",
-"angle": "Carve-out: systems separation and TSA exit on a fixed timeline",
-"score": 50,
-"size": "",
-"source": "news",
-"auto": true,
-"news": true,
-"domain": "TradingView",
-"firstSeen": "2026-12-23"
-},
-{
 "id": "news:driving-ubers-tending-bars-annie-potts-reveals-hollywood-cri",
 "company": "",
 "seg": "insurance",
@@ -60176,24 +60175,6 @@
 "auto": true,
 "news": true,
 "domain": "Elets BFSI",
-"firstSeen": "2026-12-23"
-},
-{
-"id": "news:innovatus-technology-consulting-awarded-u-s-navy-pilot-integ",
-"company": "",
-"seg": "partners",
-"icp": "PRT",
-"signal": "award",
-"date": "2026-12-23",
-"detail": "Innovatus Technology Consulting awarded U.S. Navy Pilot Integration Team (PIT) Microsoft Support task",
-"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT1VocG4td0NUNHZsd0xSQzNJZVhRQ1Fhcmg4VEhlYnd4anNXdFcybHhnMTBTS1p1MDBNS1BiTnZaT19ZQnlqSnZEMERTQlFlRVYza3A2alhTMWpoeTFTSWpiV0VrVkdIWktUNjNaRDgwekh0S3dPTGl6UU1UR25Hdy15R0RLM0NkcGRCQnoydU1IN25DRV9XS19weUxKVE9WbXNKd0c2QVVVSGJZMVdmQ3FJcHJEb0FhWmJibmNyc2Q?oc=5",
-"angle": "New large contract: outstaffing to meet deadlines",
-"score": 50,
-"size": "",
-"source": "news",
-"auto": true,
-"news": true,
-"domain": "OrangeSlices AI",
 "firstSeen": "2026-12-23"
 },
 {
@@ -73398,6 +73379,24 @@
 "news": true,
 "domain": "TechPana",
 "firstSeen": "2026-12-27"
+},
+{
+"id": "news:innovatus-technology-consulting-awarded-u-s-navy-pilot-integ",
+"company": "",
+"seg": "partners",
+"icp": "PRT",
+"signal": "award",
+"date": "2026-12-23",
+"detail": "Innovatus Technology Consulting awarded U.S. Navy Pilot Integration Team (PIT) Microsoft Support task",
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT1VocG4td0NUNHZsd0xSQzNJZVhRQ1Fhcmg4VEhlYnd4anNXdFcybHhnMTBTS1p1MDBNS1BiTnZaT19ZQnlqSnZEMERTQlFlRVYza3A2alhTMWpoeTFTSWpiV0VrVkdIWktUNjNaRDgwekh0S3dPTGl6UU1UR25Hdy15R0RLM0NkcGRCQnoydU1IN25DRV9XS19weUxKVE9WbXNKd0c2QVVVSGJZMVdmQ3FJcHJEb0FhWmJibmNyc2Q?oc=5",
+"angle": "New large contract: outstaffing to meet deadlines",
+"score": 49,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "OrangeSlices AI",
+"firstSeen": "2026-12-23"
 },
 {
 "id": "news:bri-transfers-brins-sharia-insurance-business-to-jasindo-sya",
@@ -91038,6 +91037,24 @@
 "firstSeen": "2026-12-27"
 },
 {
+"id": "news:mutual-of-enumclaw-selects-zestyai-s-zorro-discover-to-advan",
+"company": "",
+"seg": "insurance",
+"icp": "INS-1",
+"signal": "vendor_select",
+"date": "2026-12-22",
+"detail": "Mutual of Enumclaw Selects ZestyAI's ZORRO Discover™ to Advance Its Growth Strategy",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTzZ1WFFoMWFhbG9qcWNoZ3BiRzlIRVBQN29ROEItLXRDZVduRm5SZUE3NWZOQ3RJVElOZktMMEo1RV9yQ21QMjVCVk5kQ3NCM1RxY1lpdnBRWHRwRjNlUDFuWVpqaFNDa0o0Sjctd3ZSdG9GdVI3WXR6eUNLVnRZNkpZcS0wbnNsR1RxeUpCMV9VM0EwNzBoNDk4LVZIREhrcC1TVw?oc=5",
+"angle": "Selected a core insurance platform: integration, data migration and testing capacity",
+"score": 48,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Yahoo Finance",
+"firstSeen": "2026-12-22"
+},
+{
 "id": "news:tender-board-awards-tenders-additional-works-worth-over-ro-1",
 "company": "",
 "seg": "partners",
@@ -106170,6 +106187,24 @@
 "news": true,
 "domain": "New Age BD",
 "firstSeen": "2026-12-27"
+},
+{
+"id": "news:weekly-recap-djt-closes-tae-merger-and-appoints-co-ceos",
+"company": "",
+"seg": "insurance",
+"icp": "INS-1",
+"signal": "carveout",
+"date": "2026-12-21",
+"detail": "Weekly Recap: DJT closes TAE merger and appoints co-CEOs",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQlFkYVo0VU9nR2ZhOEFmSEVBZGVxeHBXb3ExdDNwRnpHY0ttU0h0d0k4UWNfNmhFb211ckhQc3Z4cUh5Y1RfbXNEOEpiQ2VGS0JscjM2UFBHSUNQNW9qMDNqcGxjVGhRYjNGcFRkQnpQU00waWFNbTQ0R0FrV0h2NzBGX2lpMWRKR1B1TzdTa19BX2xlbE9wci13OE9taVJlZVNRQThya0tKYmZ3bnhVYjlIRG55d0Q2?oc=5",
+"angle": "Carve-out: systems separation and TSA exit on a fixed timeline",
+"score": 47,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "TradingView",
+"firstSeen": "2026-12-23"
 },
 {
 "id": "news:weekly-recap-fis-targets-cut-by-truist-and-baird-and-oceanfi",
@@ -146870,38 +146905,6 @@
 "date": "2026-09-01",
 "detail": "NIH SBIR/STTR $1,057,841: Leveraging Coded Ptychography to Deliver AI-powered Rapid Analysis of Unstained Lung Biopsy Samples at the Point of Care",
 "url": "https://reporter.nih.gov/project-details/11310522",
-"angle": "Small company with a development grant: needs an engineering team for the project",
-"score": 5,
-"size": "",
-"source": "nih",
-"auto": true,
-"firstSeen": "2026-12-08"
-},
-{
-"id": "nih:quantum-simulation-technologies-inc:nih-sbir-sttr-1-022-908-bindin",
-"company": "Quantum Simulation Technologies, Inc.",
-"seg": "healthtech",
-"icp": "HLT-3",
-"signal": "grant",
-"date": "2026-09-01",
-"detail": "NIH SBIR/STTR $1,022,908: Binding free energy predictions for peptide drugs: A novel machine learning-based peptide simulation model for high-throughput computational lead optimization with quantum mechanical accuracy.",
-"url": "https://reporter.nih.gov/project-details/11408484",
-"angle": "Small company with a development grant: needs an engineering team for the project",
-"score": 5,
-"size": "",
-"source": "nih",
-"auto": true,
-"firstSeen": "2026-12-08"
-},
-{
-"id": "nih:data4systemschange-inc:nih-sbir-sttr-349-640-nutri-de",
-"company": "Data4Systemschange, Inc",
-"seg": "healthtech",
-"icp": "HLT-3",
-"signal": "grant",
-"date": "2026-09-01",
-"detail": "NIH SBIR/STTR $349,640: Nutri-DeepDish: Enhancing AI-Powered Dietary Assessment for Accurate, Real-World Food Intake Measurement",
-"url": "https://reporter.nih.gov/project-details/11315970",
 "angle": "Small company with a development grant: needs an engineering team for the project",
 "score": 5,
 "size": "",
