@@ -1,6 +1,1011 @@
 {
- "updated": "2026-12-28 07:01 Madrid",
+ "updated": "2026-12-29 07:12 Madrid",
  "items": [
+  {
+   "id": "cur:klosterfrau-group",
+   "company": "Klosterfrau Group",
+   "seg": "healthtech",
+   "icp": "HLT-3",
+   "practice": "enterprise",
+   "country": "Germany",
+   "size": "mid",
+   "employees": "about 1,500 (11 European sites)",
+   "signal": "leadership",
+   "date": "2026-11-30",
+   "detail": "Cologne-based pharma group Klosterfrau (Consumer Healthcare, Medical, Contract Manufacturing, Cosmetics) appointed Stefan Tittel as Chief Information Officer from 1 Nov 2026; predecessor Frank Roth (Head of Corporate IT) retires 31 Dec 2026.",
+   "angle": "A new CIO who has worked as interim CIO/CDO and led workplace modernisation at Symrise usually reviews the IT and data landscape in the first months, and the handover from a 25-year IT head adds to that. A 2-week workflow/data-platform review covering contract manufacturing and consumer health operations fits as a low-commitment first step.",
+   "score": 82,
+   "url": "https://www.cio.de/article/4254591/vom-berater-zum-cio-stefan-tittel-steuert-die-klosterfrau-it.html",
+   "source": "research",
+   "profile": {
+    "site": "https://www.klosterfrau.de",
+    "linkedin": "",
+    "hq": "Cologne, Germany",
+    "founded": "1826",
+    "about": "Pharmaceutical group with Consumer Healthcare, Medical, Contract Manufacturing and Cosmetics businesses across eleven European sites."
+   },
+   "people": [
+    {
+     "name": "Stefan Tittel",
+     "title": "Chief Information Officer",
+     "url": "https://www.cio.de/article/4254591/vom-berater-zum-cio-stefan-tittel-steuert-die-klosterfrau-it.html",
+     "why": "New CIO since 1 Nov 2026; former interim CIO/CDO and ex-CIO at Symrise and other industrial, chemical and logistics groups."
+    }
+   ]
+  },
+  {
+   "id": "cur:epical",
+   "company": "Epical",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "data_ai",
+   "country": "Finland",
+   "size": "mid",
+   "employees": "about 400 (Finland and Sweden)",
+   "signal": "leadership",
+   "date": "2026-11-20",
+   "detail": "Nordic data consultancy Epical (subsidiary of Enfo Oy / KPY Group) named Kimmo Kaskikallio, formerly of EY and IBM, as Chief Technology Officer to lead its technology strategy, with a focus on secure, AI-driven business development.",
+   "angle": "A new CTO building out offerings and competencies in data, security and AI at a roughly 400-person consultancy is a natural moment to talk about white-label or dedicated-team delivery capacity (data engineering, AI, integrations) to back new service lines without hiring ahead of demand.",
+   "score": 78,
+   "url": "https://it-kanalen.se/epical-utser-kimmo-kaskikallio-till-cto-for-att-paskynda-saker-ai-driven-verksamhetsutveckling/",
+   "source": "research",
+   "profile": {
+    "site": "https://www.epicalgroup.com",
+    "linkedin": "",
+    "hq": "Finland (operates in Finland and Sweden)",
+    "founded": "",
+    "about": "Nordic data consultancy for data and analytics, security, applications and integrations; part of Enfo Oy / KPY Group."
+   },
+   "people": [
+    {
+     "name": "Kimmo Kaskikallio",
+     "title": "Chief Technology Officer",
+     "url": "https://it-kanalen.se/epical-utser-kimmo-kaskikallio-till-cto-for-att-paskynda-saker-ai-driven-verksamhetsutveckling/",
+     "why": "Newly appointed CTO (ex-EY, ex-IBM) leading technology strategy."
+    },
+    {
+     "name": "Märit Sareyko",
+     "title": "CEO",
+     "url": "https://news.cision.com/se/epical/r/marit-sareyko-appointed-as-the-ceo-of-epical,c3948683",
+     "why": "CEO, quoted on the CTO appointment; decision-maker for partnership and delivery capacity."
+    }
+   ]
+  },
+  {
+   "id": "cur:moonpig-group",
+   "company": "Moonpig Group",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "practice": "data_ai",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "676 (as of 30 Apr 2026, per stockanalysis.com)",
+   "signal": "leadership",
+   "date": "2026-11-24",
+   "detail": "Online cards and gifting retailer Moonpig hired Michael Schaefer, previously Senior Manager, Data Science at Burberry for 8.5 years, as Head of Machine Learning and AI.",
+   "angle": "A new Head of ML & AI at a data-heavy online retailer is a natural point to scope AI search, recommendations and personalisation work; CHI can offer ML engineering capacity or a focused personalisation/AI-search build alongside the in-house team.",
+   "score": 74,
+   "url": "https://www.retailtechinnovationhub.com/home/2026/11/24/data-science-and-ai-technology-specialist-michael-schaefer-departs-burberry-and-heads-to-moonpig",
+   "source": "research",
+   "profile": {
+    "site": "https://www.moonpig.group",
+    "linkedin": "",
+    "hq": "London, United Kingdom",
+    "founded": "2000",
+    "about": "LSE-listed online greeting cards and gifting group."
+   },
+   "people": [
+    {
+     "name": "Michael Schaefer",
+     "title": "Head of Machine Learning and AI",
+     "url": "https://www.retailtechinnovationhub.com/home/2026/11/24/data-science-and-ai-technology-specialist-michael-schaefer-departs-burberry-and-heads-to-moonpig",
+     "why": "New head of ML/AI, joined from Burberry data science."
+    }
+   ]
+  },
+  {
+   "id": "cur:xceedance",
+   "company": "Xceedance",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "enterprise",
+   "employees": "5,500+ (press release boilerplate)",
+   "signal": "leadership",
+   "date": "2026-12-09",
+   "detail": "P&C insurance technology and services firm Xceedance named Praveen Nagpal Chief Technology Officer and Vikas Acharya Chief Product Officer; both came from ChainThat, integrated into Xceedance earlier in 2026. The release ties the moves to its IAN AI agent studio (150+ microagents).",
+   "angle": "New CTO/CPO who are integrating an acquired platform (ChainThat) and scaling an AI agent product is a natural moment to offer white-label engineering capacity for integration and agent development. Headcount is just above the 5,000 ICP band, so this is partner-type outreach rather than a core prospect.",
+   "score": 55,
+   "url": "https://via.tt.se/pressmeddelande/4682756/xceedance-names-cpo-and-cto-as-ai-strategy-delivers-35percent-efficiency-gains?publisherId=259167",
+   "source": "research",
+   "profile": {
+    "site": "https://www.xceedance.com",
+    "linkedin": "",
+    "hq": "",
+    "founded": "2013",
+    "about": "Provider of AI-driven business and technology solutions exclusively for the property and casualty insurance industry (Americas, EMEA, APAC; 350+ clients)."
+   },
+   "people": [
+    {
+     "name": "Praveen Nagpal",
+     "title": "Chief Technology Officer",
+     "url": "https://via.tt.se/pressmeddelande/4682756/xceedance-names-cpo-and-cto-as-ai-strategy-delivers-35percent-efficiency-gains?publisherId=259167",
+     "why": "New CTO overseeing technology vision, engineering strategy and architecture."
+    },
+    {
+     "name": "Vikas Acharya",
+     "title": "Chief Product Officer",
+     "url": "https://via.tt.se/pressmeddelande/4682756/xceedance-names-cpo-and-cto-as-ai-strategy-delivers-35percent-efficiency-gains?publisherId=259167",
+     "why": "New CPO leading product strategy and the IAN platform roadmap."
+    },
+    {
+     "name": "Arun Balakrishnan",
+     "title": "Group Chairman and CEO",
+     "url": "https://via.tt.se/pressmeddelande/4682756/xceedance-names-cpo-and-cto-as-ai-strategy-delivers-35percent-efficiency-gains?publisherId=259167",
+     "why": "CEO quoted on the appointments."
+    }
+   ]
+  },
+  {
+   "id": "cur:rush-enterprises",
+   "company": "Rush Enterprises (Rush Truck Centers)",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "enterprise",
+   "employees": "not stated in release (160+ locations in 24 US states and Ontario)",
+   "signal": "leadership",
+   "date": "2026-12-28",
+   "detail": "Rush Enterprises, owner of the largest commercial vehicle dealership network in North America, appointed Justin Newcom (ex-AWS Head of CPG Solutions Architecture, former Omnitracs CIO) as Vice President, Chief Information Officer effective 4 Jan 2027, succeeding retiring SVP & CIO Robert McLemore.",
+   "angle": "A new CIO who comes from AWS and Omnitracs (telematics), picked for cloud, data analytics and AI, starting in January is a natural moment to offer telematics/IoT data or cloud data-platform work across the dealer, parts and service network. The company is larger than the core ICP, so keep this a lower priority.",
+   "score": 50,
+   "url": "https://www.globenewswire.com/news-release/2026/12/28/3427858/8005/en/rush-enterprises-announces-retirement-of-chief-information-officer-robert-mclemore-and-appointment-of-justin-newcom-as-successor.html",
+   "source": "research",
+   "profile": {
+    "site": "https://www.rushenterprises.com",
+    "linkedin": "",
+    "hq": "New Braunfels, Texas, USA",
+    "founded": "",
+    "about": "NASDAQ-listed owner of Rush Truck Centers: commercial truck and bus sales, parts, service, collision repair, financing, insurance, leasing and rental."
+   },
+   "people": [
+    {
+     "name": "Justin Newcom",
+     "title": "Vice President, Chief Information Officer (effective 4 Jan 2027)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/28/3427858/8005/en/rush-enterprises-announces-retirement-of-chief-information-officer-robert-mclemore-and-appointment-of-justin-newcom-as-successor.html",
+     "why": "Incoming CIO; ex-AWS, ex-Omnitracs CIO."
+    },
+    {
+     "name": "Jody Pollard",
+     "title": "Chief Operating Officer",
+     "url": "https://www.globenewswire.com/news-release/2026/12/28/3427858/8005/en/rush-enterprises-announces-retirement-of-chief-information-officer-robert-mclemore-and-appointment-of-justin-newcom-as-successor.html",
+     "why": "The new CIO reports to the COO."
+    }
+   ]
+  },
+  {
+   "id": "cur:ofg-bancorp",
+   "company": "OFG Bancorp (Oriental Bank)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "Puerto Rico (United States)",
+   "size": "mid",
+   "employees": "2,156 (as of Sept 30, 2026, per stockanalysis.com)",
+   "signal": "leadership",
+   "date": "2026-11-20",
+   "detail": "OFG Bancorp named Mari Evelyn Rodríguez (Chief Retail Banking Officer since May 2023, formerly CEO of Marsh McLennan's Puerto Rico office) Chief Operating Officer effective January 1, 2027. She will report to Chairman and CEO José R. Fernández and oversee company strategy and operations. OFG reported $9.66bn customer deposits and $8.45bn loans held for investment in 3Q26.",
+   "angle": "A new COO who owns strategy and operations from January 2027, at a bank that publicly describes a 'digital bank with a human touch' strategy, is a natural moment for an outside view of the operating and integration landscape. Offer the Core & Integration Modernisation Assessment as an input to her first-100-days plan, framed as a fixed-scope review rather than a transformation pitch.",
+   "score": 78,
+   "url": "https://www.businesswire.com/news/home/20261120312861/en/OFG-Bancorp-Announces-Appointment-of-Mari-Evelyn-Rodrguez-as-Chief-Operating-Officer",
+   "source": "research",
+   "profile": {
+    "site": "https://www.ofgbancorp.com",
+    "linkedin": "",
+    "hq": "San Juan, Puerto Rico",
+    "founded": "c.1964 (press release says OFG is 'in its 62nd year')",
+    "about": "Diversified financial holding company (Oriental Bank, Oriental Financial Services, Oriental Insurance) offering retail and commercial banking, lending and wealth management, mainly in Puerto Rico and the US Virgin Islands."
+   },
+   "people": [
+    {
+     "name": "Mari Evelyn Rodríguez",
+     "title": "Chief Operating Officer (effective Jan 1, 2027)",
+     "url": "https://www.businesswire.com/news/home/20261120312861/en/OFG-Bancorp-Announces-Appointment-of-Mari-Evelyn-Rodrguez-as-Chief-Operating-Officer",
+     "why": "Newly appointed COO overseeing strategy and operations"
+    },
+    {
+     "name": "José R. Fernández",
+     "title": "Chairman and CEO",
+     "url": "https://www.businesswire.com/news/home/20261120312861/en/OFG-Bancorp-Announces-Appointment-of-Mari-Evelyn-Rodrguez-as-Chief-Operating-Officer",
+     "why": "COO reports directly to him; sponsor of the digital strategy"
+    }
+   ]
+  },
+  {
+   "id": "cur:community-national-bank-trust-of-texas",
+   "company": "Community National Bank & Trust of Texas",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "240 (Q3 2026 call-report data via visbanking.com)",
+   "signal": "leadership",
+   "date": "2026-12-17",
+   "detail": "Corsicana, Texas-based Community National Bank & Trust of Texas (about $1.70bn assets at Q3 2026, 18 offices) hired Greg Lawson, a banker with 30+ years in banking technology, as Chief Information Officer and loan officer, announced by CEO Rusty Hitt; the bank absorbed CapTex Bank (about $331m assets) in mid-2025.",
+   "angle": "A newly hired CIO at a $1.7bn bank that recently folded in an acquired bank is a natural point to take stock of core, integrations and data after the CapTex combination. Offer the Core & Integration Modernisation Assessment (fixed scope) or a Compliance & Data Readiness Sprint as a first-quarter input for the new CIO.",
+   "score": 80,
+   "url": "https://bankersdigest.com/community-national-bank-trust-of-texas-hires-new-chief-information-officer-and-senior-vice-president/",
+   "source": "research",
+   "profile": {
+    "site": "",
+    "linkedin": "",
+    "hq": "Corsicana, Texas, USA",
+    "founded": "1960",
+    "about": "Community bank with 18 banking offices in North and Central Texas; acquired Fort Worth-based CapTex Bank in 2025, reaching about $1.7bn in assets."
+   },
+   "people": [
+    {
+     "name": "Greg Lawson",
+     "title": "Chief Information Officer and Loan Officer",
+     "url": "https://bankersdigest.com/community-national-bank-trust-of-texas-hires-new-chief-information-officer-and-senior-vice-president/",
+     "why": "Newly hired CIO"
+    },
+    {
+     "name": "Rusty Hitt",
+     "title": "CEO",
+     "url": "https://bankersdigest.com/community-national-bank-trust-of-texas-hires-new-chief-information-officer-and-senior-vice-president/",
+     "why": "Announced the hire; executive sponsor"
+    }
+   ]
+  },
+  {
+   "id": "cur:aib-group-uk",
+   "company": "AIB Group (UK) p.l.c. (AIB UK)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "enterprise",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "about 702 full-time staff (per FinTech Futures)",
+   "signal": "leadership",
+   "date": "2026-12-01",
+   "detail": "AIB's UK division promoted Caralyn Scales (UK head of first-line risk since May 2025, ex-PwC UK risk and regulatory director and ex-Lloyds head of operational risk in group digital and transformation) to Chief Operating Officer, effective immediately, succeeding Georgina Silvester; the Belfast-based unit had £10.3bn total assets and £7.6bn customer deposits in 2025.",
+   "angle": "A new COO with an operational-risk and controls background, at a UK regional bank that is refocusing on corporate and property lending, is a natural trigger for a short, fixed-scope look at lending operations and control workflows. Offer the Lending & Credit Workflow Review or a Compliance & Data Readiness Sprint.",
+   "score": 74,
+   "url": "https://www.fintechfutures.com/job-cuts-new-hires/aib-group-caralyn-scales-coo-appointment",
+   "source": "research",
+   "profile": {
+    "site": "https://aib.ie",
+    "linkedin": "",
+    "hq": "Belfast, Northern Ireland, UK",
+    "founded": "",
+    "about": "UK division of Allied Irish Banks Group, operating from Belfast with a focus on corporate and property lending (about £10.3bn total assets in 2025)."
+   },
+   "people": [
+    {
+     "name": "Caralyn Scales",
+     "title": "Chief Operating Officer, AIB Group (UK)",
+     "url": "https://www.fintechfutures.com/job-cuts-new-hires/aib-group-caralyn-scales-coo-appointment",
+     "why": "Newly appointed COO"
+    },
+    {
+     "name": "Conor McGrath",
+     "title": "Managing Director, AIB UK (since May 2026)",
+     "url": "https://www.fintechfutures.com/job-cuts-new-hires/aib-group-caralyn-scales-coo-appointment",
+     "why": "Head of the UK division"
+    }
+   ]
+  },
+  {
+   "id": "cur:evolve-bank-trust",
+   "company": "Evolve Bank & Trust",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "cloud",
+   "country": "United States",
+   "size": "mid",
+   "employees": "359 (Q3 2026 call-report data via visbanking.com)",
+   "signal": "regulation",
+   "date": "2026-12-15",
+   "detail": "The New York Attorney General secured $1.1 million in penalties and costs from West Memphis, Arkansas-based Evolve Bank & Trust (about $1.20bn assets at Q3 2026) over a breach that exposed data of more than 900,000 New Yorkers, requiring encryption of private information, monitoring and detection controls, annual independent third-party risk assessments and an incident response plan.",
+   "angle": "The settlement sets specific, time-bound security obligations (encryption, monitoring, independent annual assessments, incident response) for a bank that runs fintech partner programmes, so delivery capacity for remediation and data controls is a timely topic. Offer the Compliance & Data Readiness Sprint, framed around meeting the settlement's stated requirements.",
+   "score": 70,
+   "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-11-million-and-cybersecurity-reforms-evolve-bank",
+   "source": "research",
+   "profile": {
+    "site": "https://www.getevolved.com",
+    "linkedin": "",
+    "hq": "West Memphis, Arkansas, USA",
+    "founded": "1925",
+    "about": "Arkansas-chartered bank combining community banking with technology-led partner banking for fintechs."
+   },
+   "people": []
+  },
+  {
+   "id": "cur:premier-miton-group",
+   "company": "Premier Miton Group plc",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "enterprise",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "not stated in sources checked",
+   "signal": "ma",
+   "date": "2026-12-21",
+   "detail": "Premier Miton (AUM £7.8bn at end-November 2026) agreed to buy Guernsey-based global equity manager Longview Partners (about $7.3bn AUM) for 16.1m new shares (about £4.8m) plus up to $8.3m deferred contingent cash; Longview keeps its investment process but will use Premier Miton's operational infrastructure and distribution, with completion expected from late February/March 2027 subject to FCA and Guernsey approval.",
+   "angle": "Bringing an acquired manager onto the group's operational infrastructure ahead of a Q1 2027 completion is a natural moment to map data, reporting and operations platforms. Offer the Wealth Platform Health Check (3 weeks, fixed price) scoped to the Longview integration.",
+   "score": 72,
+   "url": "https://portfolio-adviser.com/premier-miton-strikes-deal-to-buy-longview-partners/",
+   "source": "research",
+   "profile": {
+    "site": "https://www.premiermiton.com",
+    "linkedin": "",
+    "hq": "United Kingdom",
+    "founded": "2020 (merger of Premier Asset Management and Miton Group)",
+    "about": "UK-listed active asset manager (LSE: PMI) running equity, multi-asset and fixed income funds."
+   },
+   "people": [
+    {
+     "name": "Mike O'Shea",
+     "title": "CEO, Premier Miton",
+     "url": "https://portfolio-adviser.com/premier-miton-strikes-deal-to-buy-longview-partners/",
+     "why": "Deal sponsor"
+    },
+    {
+     "name": "Marina Lund",
+     "title": "CEO, Longview Partners (to join Premier Miton Executive Committee)",
+     "url": "https://portfolio-adviser.com/premier-miton-strikes-deal-to-buy-longview-partners/",
+     "why": "Will be responsible for the Longview business after the deal"
+    },
+    {
+     "name": "Alex Philipps",
+     "title": "Chief Investment Officer, Longview Partners",
+     "url": "https://portfolio-adviser.com/premier-miton-strikes-deal-to-buy-longview-partners/",
+     "why": "Continues as CIO through the integration"
+    }
+   ]
+  },
+  {
+   "id": "cur:cresset",
+   "company": "Cresset",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": "not stated (Family Office Services group alone has nearly 200 professionals)",
+   "signal": "ma",
+   "date": "2026-12-16",
+   "detail": "Chicago-based multi-family office Cresset (more than $260bn in assets under management and advisement as of Oct. 1, 2026) announced a strategic combination with Bellevue, Washington CPA and family office firm Kovarik & Kim, PLLC, adding tax expertise to its Family Office Services group.",
+   "angle": "Folding a CPA practice into a 25-office multi-family office raises practical questions about client data, tax workflow and reporting integration, and Cresset already has a CTO in place (Dheeraj Soni, named mid-2026). Offer the Wealth Platform Health Check (3 weeks, fixed price) focused on onboarding the Kovarik & Kim clients and workflows.",
+   "score": 68,
+   "url": "https://cressetcapital.com/articles/news/cresset-kovarik-kim-strategic-combination/",
+   "source": "research",
+   "profile": {
+    "site": "https://cressetcapital.com",
+    "linkedin": "",
+    "hq": "Chicago, Illinois, USA",
+    "founded": "",
+    "about": "Independent, client- and employee-owned multi-family office with 25 US offices and more than $260bn in assets under management and advisement."
+   },
+   "people": [
+    {
+     "name": "Susie Cranston",
+     "title": "CEO, Cresset",
+     "url": "https://cressetcapital.com/articles/news/cresset-kovarik-kim-strategic-combination/",
+     "why": "Announced the combination"
+    },
+    {
+     "name": "Dheeraj Soni",
+     "title": "Chief Technology Officer, Cresset (named 2026)",
+     "url": "https://www.wealthmanagement.com/career-moves/people-moves-modera-hires-state-street-alum-as-cio-also-adds-coo",
+     "why": "Owns the technology integration"
+    },
+    {
+     "name": "Scott Kim",
+     "title": "CEO and President, Kovarik & Kim",
+     "url": "https://cressetcapital.com/articles/news/cresset-kovarik-kim-strategic-combination/",
+     "why": "Leader of the firm being integrated"
+    }
+   ]
+  },
+  {
+   "id": "cur:sensys-gatso-group",
+   "company": "Sensys Gatso Group",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Sweden",
+   "size": "mid",
+   "employees": "263 (as of 30 Sep 2026, per stockanalysis.com)",
+   "signal": "tender_win",
+   "date": "2026-11-25",
+   "detail": "Won a Canadian contract through a competitive RFP worth up to CAD 12.2 million (about SEK 87 million). It covers in-vehicle (Motiva) and Edge intersection safety cameras on the FLUX platform, and runs an initial 3 years plus up to three 3-year extensions, subject to a successful proof of concept. A USD 2.6 million (about SEK 27 million), 5-year school-zone speed enforcement contract in Amsterdam, NY followed on 3 Dec 2026.",
+   "angle": "Two new North American camera-system contracts in two weeks, and the new CTO (Johan Norrman, in post since August 2026, leading product development, IT and R&D) is about four months into the role. That makes it a natural time to offer 1-2 embedded specialists for Edge and Motiva device firmware and integration work, or the 2-3 week Embedded & Cyber Resilience Act review for the connected camera line it sells in the EU.",
+   "score": 72,
+   "url": "https://news.cision.com/sensys-gatso-group-ab/r/sensys-gatso-group-awarded-significant-canadian-contract-valued-at-up-to-sek-87-million,c4429011",
+   "source": "research",
+   "profile": {
+    "site": "https://www.sensysgatso.com",
+    "linkedin": "",
+    "hq": "Jönköping, Sweden",
+    "founded": "",
+    "about": "Traffic safety technology group (enforcement cameras, in-vehicle systems, FLUX software platform) listed on Nasdaq Stockholm (SGG)."
+   },
+   "people": [
+    {
+     "name": "Johan Norrman",
+     "title": "Chief Technology Officer",
+     "url": "https://news.cision.com/sensys-gatso-group-ab/r/sensys-gatso-appoints-johan-norrman-as-chief-technology-officer,c4365965",
+     "why": "New CTO (announced 22 Jun 2026, started Aug 2026); leads technology strategy, product development, IT and R&D"
+    },
+    {
+     "name": "Belinda Olivares",
+     "title": "Vice President of Sales & Growth",
+     "url": "https://news.cision.com/sensys-gatso-group-ab/r/sensys-gatso-group-awarded-significant-canadian-contract-valued-at-up-to-sek-87-million,c4429011",
+     "why": "Quoted on the Canadian contract win"
+    },
+    {
+     "name": "Brett Peze",
+     "title": "Managing Director, Sensys Gatso USA",
+     "url": "https://news.cision.com/sensys-gatso-group-ab/r/sensys-gatso-receives-sek-27-million-contract-for-school-zone-speed-services-in-amsterdam--ny,c4432495",
+     "why": "Leads the US business behind the Amsterdam, NY deployment"
+    }
+   ]
+  },
+  {
+   "id": "cur:lagercrantz-group",
+   "company": "Lagercrantz Group",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Sweden",
+   "size": "mid",
+   "employees": "about 4,000 (company boilerplate)",
+   "signal": "ma",
+   "date": "2026-12-21",
+   "detail": "Through its subsidiary Nikodan Process Equipment, it acquired 100% of Norway's Advanced Machine Company AS (dairy and food automation; 6 employees; turnover slightly over NOK 15 million) on 21 Dec 2026. On 1 Dec 2026 it bought Germany's EKV GmbH (control-cabinet and power-distribution components; about EUR 9 million in revenue).",
+   "angle": "Two add-on acquisitions in December for a tech group of about 90 niche companies, across the Control and Electrify divisions. That is a natural point to offer division heads a 2-3 week Embedded & Cyber Resilience Act review for portfolio companies that ship products with digital elements into the EU, or 1-2 embedded specialists placed with individual subsidiaries.",
+   "score": 70,
+   "url": "https://mfn.se/a/lagercrantz-group/lagercrantz-acquires-advanced-machine-company-as",
+   "source": "research",
+   "profile": {
+    "site": "https://www.lagercrantz.com",
+    "linkedin": "",
+    "hq": "Stockholm, Sweden",
+    "founded": "1906",
+    "about": "Tech group that buys and builds niche technology businesses (about 90 companies, SEK 11.6bn revenue), active in nine Northern European countries plus the USA, China and India; listed on Nasdaq Stockholm."
+   },
+   "people": [
+    {
+     "name": "Jörgen Wigh",
+     "title": "President and CEO",
+     "url": "https://mfn.se/a/lagercrantz-group/lagercrantz-acquires-advanced-machine-company-as",
+     "why": "Group CEO quoted on the acquisition"
+    },
+    {
+     "name": "Andreas Heder",
+     "title": "Head of Control division",
+     "url": "https://mfn.se/a/lagercrantz-group/lagercrantz-acquires-advanced-machine-company-as",
+     "why": "Division receiving the AMC add-on"
+    },
+    {
+     "name": "Daniel Andersson",
+     "title": "Head of Division Electrify",
+     "url": "https://www.inderes.dk/en/releases/lagercrantz-acquires-ekv-gmbh",
+     "why": "Division receiving EKV GmbH"
+    },
+    {
+     "name": "Lars Nottehed",
+     "title": "Managing Director, Lagercrantz Germany",
+     "url": "https://www.inderes.dk/en/releases/lagercrantz-acquires-ekv-gmbh",
+     "why": "Leads the German footprint where EKV is integrated"
+    }
+   ]
+  },
+  {
+   "id": "cur:norbit",
+   "company": "NORBIT ASA",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Norway",
+   "size": "mid",
+   "employees": "about 750 (company boilerplate)",
+   "signal": "expansion",
+   "date": "2026-12-23",
+   "detail": "Received a new repeat order from an existing, unnamed client for GNSS On-Board Units (Connectivity segment), with an estimated total value of NOK 180 million; deliveries start in March 2027.",
+   "angle": "A large repeat order for GNSS on-board units (connected devices with firmware), with deliveries starting in March 2027, plus the company's own product innovation and realization business. A natural time to offer 1-2 embedded specialists for OBU firmware or connectivity work, or the 2-3 week Embedded & Cyber Resilience Act review for connected units sold in the EU.",
+   "score": 66,
+   "url": "https://www.globenewswire.com/news-release/2026/12/23/3426644/0/en/new-nok-180-million-order-for-gnss-on-board-units.html",
+   "source": "research",
+   "profile": {
+    "site": "https://norbit.com",
+    "linkedin": "",
+    "hq": "Trondheim, Norway",
+    "founded": "",
+    "about": "Technology provider with three segments (Oceans, Connectivity, Product Innovation & Realization) and manufacturing in Europe and North America."
+   },
+   "people": [
+    {
+     "name": "Per Jørgen Weisethaunet",
+     "title": "CEO",
+     "url": "https://www.globenewswire.com/news-release/2026/12/23/3426644/0/en/new-nok-180-million-order-for-gnss-on-board-units.html",
+     "why": "Quoted on the order; top decision-maker"
+    }
+   ]
+  },
+  {
+   "id": "cur:kempower",
+   "company": "Kempower",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Finland",
+   "size": "mid",
+   "employees": "800 (as of 30 Sep 2026, per stockanalysis.com)",
+   "signal": "layoffs",
+   "date": "2026-12-07",
+   "detail": "Concluded change negotiations in Finland and announced a new operating model from 1 Jan 2027: three regions plus global Aftermarket, Product & Marketing, Technology and Operations functions. About 90 roles will be eliminated globally (about 60 in Finland).",
+   "angle": "The EV-charger maker is reorganising around a global Technology function from January 2027 while cutting about 90 roles. Flexible capacity fits that moment: 1-2 embedded specialists for charger firmware and connectivity backlogs without permanent hires, or the 2-3 week Embedded & Cyber Resilience Act review for its connected charging products.",
+   "score": 64,
+   "url": "https://investors.kempower.com/releases/kempower-renews-its-operating-model-to-accelerate-its-strategy-execution-and-concludes-change-negotiations-in-finland/",
+   "source": "research",
+   "profile": {
+    "site": "https://kempower.com",
+    "linkedin": "",
+    "hq": "Lahti, Finland",
+    "founded": "",
+    "about": "Maker of DC fast-charging systems for electric vehicles, listed on Nasdaq Helsinki."
+   },
+   "people": [
+    {
+     "name": "Janne Kuivalainen",
+     "title": "Chief Technology Officer",
+     "url": "https://investors.kempower.com/releases/kempower-renews-its-operating-model-to-accelerate-its-strategy-execution-and-concludes-change-negotiations-in-finland/",
+     "why": "Leads the global Technology function in the new model"
+    },
+    {
+     "name": "Sami Teininen",
+     "title": "Chief Information Officer",
+     "url": "https://investors.kempower.com/releases/kempower-renews-its-operating-model-to-accelerate-its-strategy-execution-and-concludes-change-negotiations-in-finland/",
+     "why": "IT owner in the new operating model"
+    },
+    {
+     "name": "Jussi Vanhanen",
+     "title": "Chief Product & Marketing Officer",
+     "url": "https://investors.kempower.com/releases/kempower-renews-its-operating-model-to-accelerate-its-strategy-execution-and-concludes-change-negotiations-in-finland/",
+     "why": "New combined product role from 1 Jan 2027"
+    }
+   ]
+  },
+  {
+   "id": "cur:wyze",
+   "company": "Wyze",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "United States",
+   "size": "mid",
+   "employees": "350 (Built In Seattle profile)",
+   "signal": "product",
+   "date": "2026-12-28",
+   "detail": "Launched the Wyze Muscle Scale ($119.98), a Wi-Fi and Bluetooth smart scale with 8-electrode segmental measurement, 50+ metrics, a 4.3-inch colour display and auto-upload to the Wyze app.",
+   "angle": "The smart-home device maker (13 million+ households) keeps adding connected hardware with app and cloud sync. Offer 1-2 embedded or IoT specialists for device firmware and app integration on new product lines. For any EU sales, the Embedded & Cyber Resilience Act review is the relevant entry point.",
+   "score": 60,
+   "url": "https://www.businesswire.com/news/home/20261228371023/en/Wyze-Launches-Muscle-Scale-to-Protect-Against-Muscle-Loss-and-Monitor-Fat-Loss-at-Home",
+   "source": "research",
+   "profile": {
+    "site": "https://www.wyze.com",
+    "linkedin": "",
+    "hq": "Kirkland, Washington, USA",
+    "founded": "2017",
+    "about": "Direct-to-consumer smart home technology company (cameras, sensors, health devices) used by more than 13 million households."
+   },
+   "people": [
+    {
+     "name": "Alex Niu",
+     "title": "Sr. Director, Product Management",
+     "url": "https://www.businesswire.com/news/home/20261228371023/en/Wyze-Launches-Muscle-Scale-to-Protect-Against-Muscle-Loss-and-Monitor-Fat-Loss-at-Home",
+     "why": "Product owner quoted on the launch"
+    }
+   ]
+  },
+  {
+   "id": "cur:acp-group",
+   "company": "ACP Group",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "modern",
+   "country": "Austria",
+   "size": "mid",
+   "employees": "more than 2,600 (company facts & figures, FY 2024/25)",
+   "signal": "ma",
+   "date": "2026-11-25",
+   "detail": "Acquired braincon GmbH (Dieburg, Germany; about 70 staff; Citrix Platinum partner and Microsoft Solutions Partner for Modern Work), merging it into ACP IT Solutions AG in Bad Homburg.",
+   "angle": "A Microsoft/Citrix IT services group (revenue EUR 1.05bn) integrating a Modern Work specialist in Germany. Offer white-label or dedicated-team delivery capacity (application development, Azure and integration work) that ACP can resell to its customers while the merged team is set up.",
+   "score": 66,
+   "url": "https://www.channelpartner.de/article/4253135/acp-gruppe-ubernimmt-braincon.html",
+   "source": "research",
+   "profile": {
+    "site": "https://www.acp-gruppe.com",
+    "linkedin": "",
+    "hq": "Vienna, Austria",
+    "founded": "1993",
+    "about": "IT services and systems-house group in Austria and Germany (EUR 1.05bn revenue FY 2024/25)."
+   },
+   "people": [
+    {
+     "name": "Günther Schiller",
+     "title": "Board member, ACP Group; Managing Director, ACP Holding Deutschland GmbH",
+     "url": "https://www.channelpartner.de/article/4253135/acp-gruppe-ubernimmt-braincon.html",
+     "why": "Group executive behind the German acquisition"
+    },
+    {
+     "name": "Dominik Dienst",
+     "title": "Board member, ACP IT Solutions AG",
+     "url": "https://www.channelpartner.de/article/4253135/acp-gruppe-ubernimmt-braincon.html",
+     "why": "Co-leads the combined organisation"
+    },
+    {
+     "name": "Andreas Huther",
+     "title": "Co-founder and Managing Director, braincon; joining ACP IT Solutions AG board",
+     "url": "https://www.channelpartner.de/article/4253135/acp-gruppe-ubernimmt-braincon.html",
+     "why": "Co-leads the combined organisation"
+    },
+    {
+     "name": "Sascha Zimmer",
+     "title": "Co-founder and Managing Director, braincon; joining ACP IT Solutions AG board",
+     "url": "https://www.channelpartner.de/article/4253135/acp-gruppe-ubernimmt-braincon.html",
+     "why": "Co-leads the combined organisation"
+    }
+   ]
+  },
+  {
+   "id": "cur:kitron",
+   "company": "Kitron",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "embedded",
+   "country": "Norway",
+   "size": "mid",
+   "employees": "more than 3,000 (company boilerplate)",
+   "signal": "expansion",
+   "date": "2026-12-08",
+   "detail": "At its capital markets update, the EMS provider set 2027 revenue targets of EUR 1,250-1,350 million with an EBIT margin above 9%, and said its EUR 1.5 billion medium-term ambition could be reached as early as 2028. It runs 14 plants on three continents.",
+   "angle": "A fast-growing Scandinavian EMS group, driven by defence and aerospace, has publicly committed to strong 2027 growth. Offer white-label embedded and firmware engineering capacity, or a dedicated team, that Kitron can provide to OEM customers alongside its manufacturing services.",
+   "score": 62,
+   "url": "https://globenewswire.com/news-release/2026/12/08/3416916/0/en/kitron-targeting-continued-strong-growth.html",
+   "source": "research",
+   "profile": {
+    "site": "https://www.kitron.com",
+    "linkedin": "",
+    "hq": "Norway",
+    "founded": "",
+    "about": "Scandinavian electronics manufacturing services company with operations in 11 countries including Norway, Sweden, Denmark, Lithuania, Germany, Poland, Czech Republic and the US."
+   },
+   "people": [
+    {
+     "name": "Peter Nilsson",
+     "title": "President and CEO",
+     "url": "https://globenewswire.com/news-release/2026/12/08/3416916/0/en/kitron-targeting-continued-strong-growth.html",
+     "why": "Quoted on the growth targets"
+    },
+    {
+     "name": "Hans Petter Thomassen",
+     "title": "VP North America (from 1 Jan 2027), leads strategic development of Defence/Aerospace",
+     "url": "https://iconnect007.com/article/152760/kitron-expands-group-management/152757/smt",
+     "why": "Group management member driving the growth sector"
+    },
+    {
+     "name": "Rickard Vahlberg",
+     "title": "VP Nordics (from 1 Jan 2027)",
+     "url": "https://iconnect007.com/article/152760/kitron-expands-group-management/152757/smt",
+     "why": "Newly added to group management (announced 15 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "cur:monterro",
+   "company": "Monterro",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "product",
+   "country": "Sweden",
+   "size": "mid",
+   "employees": "",
+   "signal": "funding",
+   "date": "2026-11-26",
+   "detail": "Closed its new B1 fund at a EUR 150m hard cap, oversubscribed, after just over two months. B1 builds AI-native B2B software companies from the ground up with domain-expert founders.",
+   "angle": "A fund whose model is to build new software companies from scratch needs product engineering capacity for each new venture. Offer a dedicated team or white-label delivery capacity for B1 portfolio builds. Note that Monterro already runs its own development centre in Hanoi, so position this as extra or specialist capacity.",
+   "score": 60,
+   "url": "https://www.monterro.com/news/monterro-launches-new-fund-to-create-ai-native-b2b-software-companies-1/",
+   "source": "research",
+   "profile": {
+    "site": "https://www.monterro.com",
+    "linkedin": "",
+    "hq": "Stockholm, Sweden",
+    "founded": "",
+    "about": "Nordic B2B software investor with offices in Stockholm, Oslo, Copenhagen, Helsinki, London and a development centre in Hanoi."
+   },
+   "people": [
+    {
+     "name": "Gustav Lagercrantz",
+     "title": "CEO",
+     "url": "https://www.monterro.com/news/monterro-launches-new-fund-to-create-ai-native-b2b-software-companies-1/",
+     "why": "Firm CEO quoted on B1"
+    },
+    {
+     "name": "Oscar Höglund",
+     "title": "Chairman of B1 portfolio companies",
+     "url": "https://www.monterro.com/news/monterro-launches-new-fund-to-create-ai-native-b2b-software-companies-1/",
+     "why": "Leads the B1 company-building programme"
+    }
+   ]
+  },
+  {
+   "id": "cur:mudita-venture-partners",
+   "company": "Mudita Venture Partners",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "product",
+   "country": "United States",
+   "size": "startup",
+   "employees": "",
+   "signal": "funding",
+   "date": "2026-12-03",
+   "detail": "Held the final close of its $120M Fund II, three times its debut fund, for early-stage AI-first B2B software. 80% goes to venture investments and 20% to companies built by its sister studio Mudita Studios; 16 Fund II investments so far and about 20 more planned over three years.",
+   "angle": "A new fund with about 20 more investments planned and an in-house venture studio that builds companies. Offer dedicated-team or white-label product engineering capacity to Mudita Studios builds and to portfolio companies after their seed or Series A rounds.",
+   "score": 55,
+   "url": "https://www.accessnewswire.com/newsroom/en/utilities/mudita-venture-partners-closes-120-million-fund-ii-tripling-its-debut-fund-to-back-ai-fir-1256552",
+   "source": "research",
+   "profile": {
+    "site": "https://muditavp.com",
+    "linkedin": "",
+    "hq": "Detroit, Michigan, USA",
+    "founded": "2020",
+    "about": "Early-stage VC backing AI-first B2B software ($160M across two funds, 29 active companies), with the affiliated venture studio Mudita Studios."
+   },
+   "people": [
+    {
+     "name": "Josh Linkner",
+     "title": "Co-founder and Managing Partner",
+     "url": "https://www.accessnewswire.com/newsroom/en/utilities/mudita-venture-partners-closes-120-million-fund-ii-tripling-its-debut-fund-to-back-ai-fir-1256552",
+     "why": "Leads the firm"
+    },
+    {
+     "name": "Ruchira Dasgupta",
+     "title": "COO",
+     "url": "https://www.accessnewswire.com/newsroom/en/utilities/mudita-venture-partners-closes-120-million-fund-ii-tripling-its-debut-fund-to-back-ai-fir-1256552",
+     "why": "Operations lead; likely owner of portfolio-support relationships"
+    },
+    {
+     "name": "Ethan Linkner",
+     "title": "Co-founder and Managing Partner",
+     "url": "https://www.dbusiness.com/daily-news/mudita-venture-partners-in-detroit-closes-120m-fund-ii-focus-on-transformative-ai/",
+     "why": "Co-founder"
+    }
+   ]
+  },
+  {
+   "id": "cur:mutual-of-enumclaw",
+   "company": "Mutual of Enumclaw",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": "more than 350 (per press release boilerplate)",
+   "signal": "ai_launch",
+   "date": "2026-12-22",
+   "detail": "Mutual of Enumclaw (MOE), a regional P&C mutual founded in 1898 in Enumclaw, Washington, selected ZestyAI's agentic AI platform ZORRO Discover for market intelligence and rate/form filing research; MOE says it has expanded its Product Management team and is investing in farm, home and auto products.",
+   "angle": "A regional mutual that has just adopted an agentic AI tool for product and filing research, while expanding its product team, may be thinking about how AI outputs connect to its own rating, underwriting and policy data. CHI's INS-1 offer on AI underwriting and core policy/integration work fits as a short conversation about data plumbing around new AI tools; no assumptions about current gaps.",
+   "score": 68,
+   "url": "https://www.prnewswire.com/news-releases/mutual-of-enumclaw-selects-zestyais-zorro-discover-to-advance-its-growth-strategy-302973690.html",
+   "source": "research",
+   "profile": {
+    "site": "https://www.mutualofenumclaw.com",
+    "linkedin": "",
+    "hq": "Enumclaw, Washington, USA",
+    "founded": "1898",
+    "about": "Regional mutual insurer offering personal, business, farm and ranch insurance through independent agents in the Northwest."
+   },
+   "people": [
+    {
+     "name": "Craig Jones",
+     "title": "Vice President of Product Management",
+     "url": "https://www.prnewswire.com/news-releases/mutual-of-enumclaw-selects-zestyais-zorro-discover-to-advance-its-growth-strategy-302973690.html",
+     "why": "Quoted sponsor of the ZORRO Discover selection; owns product and filing strategy."
+    }
+   ]
+  },
+  {
+   "id": "cur:ws-holdco",
+   "company": "WS Holdco Limited (William Stobart logistics group)",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "practice": "enterprise",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "Group headcount not disclosed; acquired M&H Carriers alone employs more than 500; combined group expected to have annual revenues above £450 million",
+   "signal": "ma",
+   "date": "2026-12-24",
+   "detail": "WS Holdco, a portfolio company of Logistics Development Group plc led by CEO William Stobart, acquired Scottish logistics business M & H Carriers North Limited (500+ staff, 300+ vehicles, five regional hubs and 14 satellite depots); it is WS Holdco's seventh strategic acquisition, following EV Cargo's UK logistics arm, Walkers Transport and Madex Logistics.",
+   "angle": "A buy-and-build logistics group that has completed seven acquisitions will typically face decisions on whether to keep or consolidate TMS, WMS, telematics and customer portals across acquired operators. CHI's LOG-1 offer for integration after acquisitions and TMS/WMS/telematics work is a natural topic for a conversation with the group's leadership.",
+   "score": 72,
+   "url": "https://www.ticker.app/lse/LDG/rns/2026-12-24/portfolio-company-update-acquisition/7074I",
+   "source": "research",
+   "profile": {
+    "site": "",
+    "linkedin": "",
+    "hq": "United Kingdom",
+    "founded": "",
+    "about": "William Stobart-led UK logistics consolidation platform (LDG portfolio company) built through acquisitions incl. EV Cargo's UK managed transport/contract logistics arm, Walkers Transport, Madex Logistics and M&H Carriers."
+   },
+   "people": [
+    {
+     "name": "William Stobart",
+     "title": "Chief Executive Officer, WS Holdco",
+     "url": "https://www.ticker.app/lse/LDG/rns/2026-12-24/portfolio-company-update-acquisition/7074I",
+     "why": "Leads the acquisition strategy and integration of the group."
+    },
+    {
+     "name": "Fraser MacLean",
+     "title": "Managing Director, M&H Carriers",
+     "url": "https://www.ticker.app/lse/LDG/rns/2026-12-24/portfolio-company-update-acquisition/7074I",
+     "why": "Continues to run the acquired business; stakeholder in post-deal systems integration."
+    }
+   ]
+  },
+  {
+   "id": "cur:dwelly",
+   "company": "Dwelly",
+   "seg": "proptech",
+   "icp": "PRP-1",
+   "practice": "data_ai",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "300 total headcount (per co-founder Dan Lifshits, The Next Web, 23 Nov 2026)",
+   "signal": "ma",
+   "date": "2026-12-16",
+   "detail": "AI-first lettings platform Dwelly acquired the lettings division of Manchester agency NPP Residential (about 495 managed properties), its 15th acquisition of 2026, taking its portfolio to about 16,845 properties; the team and portfolio are being integrated into Settio, Dwelly's Manchester business. Separately, Dwelly says its AI agents complete about 55% of letting steps and it plans to roll out a 'Company Brain' across all agencies next year.",
+   "angle": "Dwelly is buying traditional agencies and moving them onto its own software at pace (15 deals in 2026, $170M round in July), with stated AI-automation targets for Q1 2027. That combination of migration volume and AI rollout makes PRP-1 platform/integration capacity (dedicated team for data migration, CRM/ERP integration and AI workflow engineering) a timely topic.",
+   "score": 70,
+   "url": "https://thenegotiator.co.uk/news/agencies-people-news/dwelly-acquires-npp-residential-lettings-division/",
+   "source": "research",
+   "profile": {
+    "site": "",
+    "linkedin": "",
+    "hq": "London, United Kingdom",
+    "founded": "2023",
+    "about": "UK AI-enabled lettings and property management platform that acquires traditional letting agencies and runs them on its own software."
+   },
+   "people": [
+    {
+     "name": "Dan Lifshits",
+     "title": "Co-founder and Chief Product Officer",
+     "url": "https://thenextweb.com/news/dwelly-ai-agents-55-percent-tenancy-steps-lifshits",
+     "why": "Owns the product and AI-agent roadmap across acquired agencies."
+    },
+    {
+     "name": "Sam Humphreys",
+     "title": "Head of M&A",
+     "url": "https://thenegotiator.co.uk/news/agencies-people-news/dwelly-acquires-npp-residential-lettings-division/",
+     "why": "Runs the acquisition programme that drives onboarding/migration volume."
+    },
+    {
+     "name": "Ilia Drozdov",
+     "title": "Co-founder and CEO",
+     "url": "https://businesscloud.co.uk/news/proptech-announces-sixth-deal-of-2026/",
+     "why": "Company leader for strategic partnerships."
+    }
+   ]
+  },
+  {
+   "id": "cur:freemans",
+   "company": "Freemans (Freemans Grattan Holdings)",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "practice": "product",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "Not confirmed for 2026; Wikipedia (Grattan plc infobox) gives about 2,600 for the Grattan/FGH business — treat as indicative only",
+   "signal": "market_entry",
+   "date": "2026-12-02",
+   "detail": "Bradford-based online retailer Freemans launched its first B2B wholesale/dropship business, with George at Asda as first partner selling a 114-piece edit of its 365 by Freemans collection on George.com; it follows the May 2026 marketplace launch that added 200 brands and more than 18,000 products.",
+   "angle": "Running a third-party marketplace and now dropshipping own-brand ranges into a partner's site means new catalogue syndication, order routing and partner integration flows. CHI's RTL-1 commerce offer (marketplace/OMS/PIM integration, replatforming) fits as a timely conversation; note the parent reported pre-tax losses and a possible sale in its latest accounts (TheBusinessDesk, Sep 2026), so timing and decision-making may be affected.",
+   "score": 60,
+   "url": "https://www.retailgazette.co.uk/blog/2026/12/freemans-launches-114-piece-womenswear-range-with-george-at-asda/",
+   "source": "research",
+   "profile": {
+    "site": "https://www.freemans.com",
+    "linkedin": "",
+    "hq": "Bradford, United Kingdom",
+    "founded": "",
+    "about": "UK online fashion and home retailer (Freemans Grattan Holdings) with an own-brand range and a third-party brand marketplace."
+   },
+   "people": [
+    {
+     "name": "Ann Steer",
+     "title": "Chief Executive",
+     "url": "https://fashionunited.uk/news/business/freemans-enters-wholesale-market-with-george-at-asda-launch/2026120291674",
+     "why": "Quoted on the B2B/dropship launch; sets commercial and digital direction."
+    }
+   ]
+  },
+  {
+   "id": "cur:mimedx",
+   "company": "MIMEDX Group",
+   "seg": "healthtech",
+   "icp": "HLT-1",
+   "practice": "enterprise",
+   "country": "United States",
+   "size": "mid",
+   "employees": "837 full-time employees (as of Dec 31, 2024, per FY2024 Form 10-K)",
+   "signal": "ma",
+   "date": "2026-12-28",
+   "detail": "MIMEDX completed its acquisition of Sanara MedTech (Fort Worth, Texas); the cash portion was financed with cash on hand and a $300 million term loan from Hayfin Capital Management, bringing Sanara's CellerateRX Surgical Powder and BIASURGE into MIMEDX's portfolio, with Sanara's OsStic BioAdhesive (FDA Breakthrough Device designation) targeted for 2027 launch.",
+   "angle": "Closing an acquisition that adds surgical products and a Breakthrough-designated device in development is a natural moment to review how acquired product software, quality and cybersecurity documentation will line up with FDA expectations. CHI's FDA Cyber & Software Gap Review (2 weeks, fixed price) fits as a post-close checkpoint; no claims about current compliance state.",
+   "score": 72,
+   "url": "https://www.globenewswire.com/news-release/2026/12/28/3427821/0/en/mimedx-completes-acquisition-of-sanara-medtech.html",
+   "source": "research",
+   "profile": {
+    "site": "https://www.mimedx.com",
+    "linkedin": "",
+    "hq": "Marietta, Georgia, USA",
+    "founded": "",
+    "about": "Regenerative medicine company with placental-based therapies (AMNIOFIX, EPIFIX) and, after the Sanara deal, CellerateRX and BIASURGE surgical products."
+   },
+   "people": [
+    {
+     "name": "Joseph H. Capper",
+     "title": "Chief Executive Officer",
+     "url": "https://www.globenewswire.com/news-release/2026/12/28/3427821/0/en/mimedx-completes-acquisition-of-sanara-medtech.html",
+     "why": "Executive sponsor of the acquisition and integration."
+    },
+    {
+     "name": "Seth Yon",
+     "title": "Chief Executive Officer, Sanara MedTech",
+     "url": "https://www.globenewswire.com/news-release/2026/12/28/3427821/0/en/mimedx-completes-acquisition-of-sanara-medtech.html",
+     "why": "Leader of the acquired business and its OsStic device programme."
+    }
+   ]
+  },
+  {
+   "id": "cur:helix",
+   "company": "Helix",
+   "seg": "healthtech",
+   "icp": "HLT-3",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": "200 (per Built In company profile)",
+   "signal": "ai_launch",
+   "date": "2026-12-10",
+   "detail": "Helix launched Helix Explorer, an AI-enabled enterprise genomic analysis platform combining cohort discovery (Helix Cohort Builder), a Trusted Research Environment (Helix Research Workspaces), the Nettie AI assistant and a forthcoming Helix Study Manager, running on its GenoSphere dataset of more than 600,000 linked de-identified records.",
+   "angle": "A new population-scale genomics platform with agentic AI features usually means a growing backlog of data pipelines, governance and research-workflow features. CHI's HLT-3 two-week workflow/data-platform review, or added data/AI engineering capacity, fits the timing after launch; no assumptions about internal capacity.",
+   "score": 66,
+   "url": "https://finance.yahoo.com/healthcare/articles/helix-launches-helix-explorer-ai-131500047.html",
+   "source": "research",
+   "profile": {
+    "site": "https://www.helix.com",
+    "linkedin": "",
+    "hq": "San Mateo, California, USA",
+    "founded": "",
+    "about": "Enterprise genomics and precision health company running the Helix Research Network and GenoSphere clinicogenomic dataset."
+   },
+   "people": [
+    {
+     "name": "James Lu",
+     "title": "CEO and co-founder",
+     "url": "https://finance.yahoo.com/healthcare/articles/helix-launches-helix-explorer-ai-131500047.html",
+     "why": "Quoted on the Helix Explorer launch; sets platform strategy."
+    }
+   ]
+  },
   {
    "id": "cur:bcu",
    "company": "BCU (Baxter Credit Union)",
