@@ -1,120 +1,121 @@
 {
-"updated": "2026-12-30 06:17 UTC",
+"updated": "2026-12-30 06:31 UTC",
 "sources": {
 "FDIC (US banks)": {
 "found": 184,
 "new": 8,
 "ok": true,
-"checked": "2026-12-30 06:08 UTC"
+"checked": "2026-12-30 06:23 UTC"
 },
 "Banks in financial centres (Wikidata)": {
 "found": 0,
 "new": 0,
 "ok": true,
-"checked": "2026-12-30 06:09 UTC"
+"checked": "2026-12-30 06:23 UTC"
 },
 "Company news from the base": {
 "found": 1,
-"new": 1,
+"new": 0,
 "ok": true,
-"checked": "2026-12-30 06:09 UTC"
+"checked": "2026-12-30 06:24 UTC"
 },
 "CPSC electronics recalls": {
 "found": 12,
 "new": 3,
 "ok": true,
-"checked": "2026-12-30 06:09 UTC"
+"checked": "2026-12-30 06:24 UTC"
 },
 "openFDA recalls": {
 "found": 165,
-"new": 110,
+"new": 118,
 "ok": true,
-"checked": "2026-12-30 06:09 UTC"
+"checked": "2026-12-30 06:24 UTC"
 },
 "openFDA PMA (software)": {
 "found": 48,
 "new": 35,
 "ok": true,
-"checked": "2026-12-30 06:09 UTC"
+"checked": "2026-12-30 06:24 UTC"
 },
 "NVD (CVE)": {
 "found": 4,
 "new": 3,
 "ok": true,
-"checked": "2026-12-30 06:10 UTC"
+"checked": "2026-12-30 06:24 UTC"
 },
 "USAspending (US contracts)": {
 "found": 16,
 "new": 16,
 "ok": true,
-"checked": "2026-12-30 06:10 UTC"
+"checked": "2026-12-30 06:24 UTC"
 },
 "openFDA 510(k)": {
 "found": 235,
 "new": 201,
 "ok": true,
-"checked": "2026-12-30 06:10 UTC"
+"checked": "2026-12-30 06:24 UTC"
 },
 "CISA ICS": {
 "found": 60,
 "new": 1,
 "ok": true,
-"checked": "2026-12-30 06:10 UTC"
+"checked": "2026-12-30 06:24 UTC"
 },
 "ClinicalTrials.gov": {
 "found": 280,
 "new": 205,
 "ok": true,
-"checked": "2026-12-30 06:10 UTC"
+"checked": "2026-12-30 06:24 UTC"
 },
 "NIH SBIR": {
 "found": 500,
 "new": 416,
 "ok": true,
-"checked": "2026-12-30 06:10 UTC"
+"checked": "2026-12-30 06:24 UTC"
 },
 "SEC Form D": {
 "found": 129,
 "new": 25,
 "ok": false,
-"checked": "2026-12-30 06:13 UTC"
+"checked": "2026-12-30 06:27 UTC"
 },
 "TED awards": {
 "found": 615,
 "new": 255,
 "ok": true,
-"checked": "2026-12-30 06:13 UTC"
+"checked": "2026-12-30 06:27 UTC"
 },
 "Google News": {
-"found": 138,
-"new": 46,
+"found": 135,
+"new": 1,
 "ok": true,
-"checked": "2026-12-30 06:14 UTC"
+"checked": "2026-12-30 06:28 UTC"
 },
 "Clutch partners": {
 "found": 0,
 "new": 0,
 "ok": false,
-"checked": "2026-12-30 06:14 UTC"
+"checked": "2026-12-30 06:28 UTC"
 },
 "Company job openings": {
 "found": 1,
 "new": 0,
 "ok": true,
-"checked": "2026-12-30 06:16 UTC"
+"checked": "2026-12-30 06:30 UTC"
 },
 "SEC filings: leaders, incidents, IT control weaknesses": {
 "found": 9,
 "new": 0,
-"ok": true,
-"checked": "2026-12-30 06:17 UTC"
+"ok": false,
+"checked": "2026-12-30 06:31 UTC"
 }
 },
 "errors": [
 "sec idx 2026-12-29: HTTP Error 403: Forbidden",
 "sec idx 2026-12-25: HTTP Error 403: Forbidden",
 "sec idx 2026-12-24: HTTP Error 403: Forbidden",
-"Clutch partners: CLUTCH_PASS secret not set, partner monitoring skipped"
+"Clutch partners: CLUTCH_PASS secret not set, partner monitoring skipped",
+"sec fts '\"Chief Data Officer\"': HTTP Error 500: Internal Server Error"
 ],
 "items": [
 {
@@ -32012,24 +32013,6 @@
 "firstSeen": "2026-12-18"
 },
 {
-"id": "news:demonetisation-of-higher-currency-is-not-new-to-india",
-"company": "",
-"seg": "fintech",
-"icp": "FIN-1",
-"signal": "leadership",
-"date": "2026-12-18",
-"detail": "Demonetisation of higher currency is not new to India",
-"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMG1Rd2pLbGhSOEFOT0xSdURzX1NNOTVCWmx1LTQwSEM0VTZMODlzSENaUGVEalgyR2h0aVlzTGlxOU1HMFB6Wm03UDhLaVpmcE84cFdBR2VlU0dFYlotSWRHNlkwR3R0YmZXaDhYRDEtWVozQkdZUjlSQlFtOWNBOU5McXo5dGtDR0ZJ?oc=5",
-"angle": "New CTO/CIO: first 100 days, platform and vendor review",
-"score": 54,
-"size": "",
-"source": "news",
-"auto": true,
-"news": true,
-"domain": "Elets BFSI",
-"firstSeen": "2026-12-18"
-},
-{
 "id": "news:mani-palvesan-assumes-charge-as-managing-director-of-sbi-hyd",
 "company": "",
 "seg": "fintech",
@@ -47353,24 +47336,6 @@
 "firstSeen": "2026-12-25"
 },
 {
-"id": "news:lithuanian-central-bank-issues-banking-licence-to-fast-growi",
-"company": "",
-"seg": "fintech",
-"icp": "FIN-1",
-"signal": "license",
-"date": "2026-12-12",
-"detail": "Lithuanian central bank issues banking licence to fast-growing fintech company Revolut",
-"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZFRLQmJUSTU1bFk0SDJ2bHdjdnBDMGRHUDJhRGEwN01QVGFNUzhLSTVnOGF1NkdQNDhQZ2FEY2NHWkt2Tkc0Y3dCUFlPeU9vM01vM2VwUnpIV3lNQk93bFJZSmVjbVFiTHdNbElOMWM2OFZ2ZFRnSXUwWUh4SVJSTFhZai1ld3hvNVlKRml6NU4tQVl4RFlidFY2NEdHWXpkb2xzRDVvU25qZUxkdWNOc2JmY2FORE9VWjhtVXJ3cw?oc=5",
-"angle": "Fresh licence: build-out of platform, reporting and compliance under regulator scrutiny",
-"score": 51,
-"size": "",
-"source": "news",
-"auto": true,
-"news": true,
-"domain": "IntelliNews",
-"firstSeen": "2026-12-14"
-},
-{
 "id": "news:massive-blast-at-serbian-explosives-factory",
 "company": "",
 "seg": "fintech",
@@ -52499,6 +52464,42 @@
 "news": true,
 "domain": "Everything-PR",
 "firstSeen": "2026-12-29"
+},
+{
+"id": "news:demonetisation-of-higher-currency-is-not-new-to-india",
+"company": "",
+"seg": "insurance",
+"icp": "INS-1",
+"signal": "leadership",
+"date": "2026-12-27",
+"detail": "Demonetisation of higher currency is not new to India",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMG1Rd2pLbGhSOEFOT0xSdURzX1NNOTVCWmx1LTQwSEM0VTZMODlzSENaUGVEalgyR2h0aVlzTGlxOU1HMFB6Wm03UDhLaVpmcE84cFdBR2VlU0dFYlotSWRHNlkwR3R0YmZXaDhYRDEtWVozQkdZUjlSQlFtOWNBOU5McXo5dGtDR0ZJ?oc=5",
+"angle": "New tech leader at an insurer: congratulate, then talk priorities (core modernisation, data, AI claims)",
+"score": 51,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Elets BFSI",
+"firstSeen": "2026-12-18"
+},
+{
+"id": "news:lithuanian-central-bank-issues-banking-licence-to-fast-growi",
+"company": "",
+"seg": "fintech",
+"icp": "FIN-1",
+"signal": "license",
+"date": "2026-12-27",
+"detail": "Lithuanian central bank issues banking licence to fast-growing fintech company Revolut",
+"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZFRLQmJUSTU1bFk0SDJ2bHdjdnBDMGRHUDJhRGEwN01QVGFNUzhLSTVnOGF1NkdQNDhQZ2FEY2NHWkt2Tkc0Y3dCUFlPeU9vM01vM2VwUnpIV3lNQk93bFJZSmVjbVFiTHdNbElOMWM2OFZ2ZFRnSXUwWUh4SVJSTFhZai1ld3hvNVlKRml6NU4tQVl4RFlidFY2NEdHWXpkb2xzRDVvU25qZUxkdWNOc2JmY2FORE9VWjhtVXJ3cw?oc=5",
+"angle": "Fresh licence: build-out of platform, reporting and compliance under regulator scrutiny",
+"score": 51,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "IntelliNews",
+"firstSeen": "2026-12-14"
 },
 {
 "id": "news:ubs-caught-between-a-rock-in-bern-and-a-hard-place-in-washin",
@@ -62027,24 +62028,6 @@
 "date": "2026-12-23",
 "detail": "RBI Governor Sanjay Malhotra Flags Cyber Fraud, Digital Gaps",
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xS0xtQzBfUUpMdmxzbWFzam03Qjd1YTVyTWEtcGU0MXVQOXFXR2luOHdhek1fdFozTkM1NmRudk1VQ3dSWW1ka2dpcnZkUkdkTkdUc25lNXlhNFN3MDd0WmVVbFlqYU5raEZQWFNYUTZjVndxV2c?oc=5",
-"angle": "New CTO/CIO: first 100 days, platform and vendor review",
-"score": 50,
-"size": "",
-"source": "news",
-"auto": true,
-"news": true,
-"domain": "Elets BFSI",
-"firstSeen": "2026-12-27"
-},
-{
-"id": "news:yes-bank-becomes-first-bank-to-operate-in-gift-city",
-"company": "",
-"seg": "fintech",
-"icp": "FIN-1",
-"signal": "leadership",
-"date": "2026-12-23",
-"detail": "Yes Bank becomes first bank to operate in GIFT City",
-"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNXZsWFhNUEhtZ0l1dVpLNWhyeHlBbzFLWE5NRjJmOTFkZmRmX2liNmgxYXRYZGpDTW92MGlMSXlkdGZwVTNzY2Qta3dDRE51YXpTUzJPLXNFNVNKaE5vS0tHbW1iaDVpaGpsaThJM0cwRF9pMi12LWlLWGo2ellqSF9IMF9JYXVS?oc=5",
 "angle": "New CTO/CIO: first 100 days, platform and vendor review",
 "score": 50,
 "size": "",
@@ -75814,6 +75797,24 @@
 "date": "2026-12-25",
 "detail": "Digital Lending App Complaints Hit 8,936 on RBI Sachet Portal",
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40LWlsN1FHWkt6b3EzRTM3b1RGN2Q3Zi1RMmI5eEstb2xzVnpQcUJpYXQyNlB5LWhsTFZyczU2MFBiY1BxUHAtV3daRlUyZFg0ZHVUZjhVODFISldXSTJDbV9lWTVkcUE2ankzT3ZXa1hlMDUzU0E?oc=5",
+"angle": "New tech leader at an insurer: congratulate, then talk priorities (core modernisation, data, AI claims)",
+"score": 49,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Elets BFSI",
+"firstSeen": "2026-12-30"
+},
+{
+"id": "news:rbi-ombudsman-study-digital-payments-top-banking-complaints",
+"company": "",
+"seg": "insurance",
+"icp": "INS-1",
+"signal": "leadership",
+"date": "2026-12-25",
+"detail": "RBI Ombudsman Study: Digital Payments Top Banking Complaints",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QcFg3RE9HcjQ3VTJzckp5aFlNU2lzMUdQVVpoNl9PSWw0MDNYWGJ6Wk16R0taR3VLRUFpbUd6LXhTeC1IX3BKR0g0bkZETVo2LVhELV9YNXhEUlpTbVcyV3ZuVlV3RkYwelRtWFktNHdkaXlibDZ6Zk1mWQ?oc=5",
 "angle": "New tech leader at an insurer: congratulate, then talk priorities (core modernisation, data, AI claims)",
 "score": 49,
 "size": "",
@@ -112088,6 +112089,24 @@
 "firstSeen": "2026-12-29"
 },
 {
+"id": "news:yes-bank-becomes-first-bank-to-operate-in-gift-city",
+"company": "",
+"seg": "insurance",
+"icp": "INS-1",
+"signal": "leadership",
+"date": "2026-12-23",
+"detail": "Yes Bank becomes first bank to operate in GIFT City",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNXZsWFhNUEhtZ0l1dVpLNWhyeHlBbzFLWE5NRjJmOTFkZmRmX2liNmgxYXRYZGpDTW92MGlMSXlkdGZwVTNzY2Qta3dDRE51YXpTUzJPLXNFNVNKaE5vS0tHbW1iaDVpaGpsaThJM0cwRF9pMi12LWlLWGo2ellqSF9IMF9JYXVS?oc=5",
+"angle": "New tech leader at an insurer: congratulate, then talk priorities (core modernisation, data, AI claims)",
+"score": 47,
+"size": "",
+"source": "news",
+"auto": true,
+"news": true,
+"domain": "Elets BFSI",
+"firstSeen": "2026-12-27"
+},
+{
 "id": "news:cargo-crime-has-gone-digital-how-businesses-should-respond-i",
 "company": "",
 "seg": "logistics",
@@ -147975,22 +147994,6 @@
 "score": 5,
 "size": "",
 "source": "openfda",
-"auto": true,
-"firstSeen": "2026-12-08"
-},
-{
-"id": "pma:coopervision-inc:pma-p080011s202-comflicon-a-so",
-"company": "CooperVision, Inc.",
-"seg": "healthtech",
-"icp": "HLT-1",
-"signal": "fda_pma",
-"date": "2026-06-16",
-"detail": "PMA P080011S202 (comflicon A Soft (Hydrophilic) Contact Lenses for Extended Wear): installation of a new gas chromatography (GC) instrument, and associated software, at the CooperVision, Inc. facility located in Hamble, United Kingdom",
-"url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P080011S202",
-"angle": "The company updates its class III device software regularly: it needs a steady software team (weak signal)",
-"score": 5,
-"size": "",
-"source": "pma",
 "auto": true,
 "firstSeen": "2026-12-08"
 }
