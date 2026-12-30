@@ -1,6 +1,833 @@
 {
- "updated": "2026-12-29 07:12 Madrid",
+ "updated": "2026-12-30 07:08 Madrid",
  "items": [
+  {
+   "id": "cur:volksbank-stuttgart",
+   "company": "Volksbank Stuttgart eG",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "Germany",
+   "size": "mid",
+   "employees": "about 1,300 (combined bank after merger with Volksbank Backnang)",
+   "signal": "ma",
+   "date": "2026-12-16",
+   "detail": "Volksbank Stuttgart (about EUR 8.8bn total assets) and Volksbank Backnang (about EUR 2.5bn) plan to merge into a EUR 11.4bn cooperative bank; representative assemblies are set for June 2027, with legal completion possible in October 2027.",
+   "angle": "A merger announced now, with assemblies in June 2027 and possible completion in October 2027, leaves several months to plan how the two banks' systems and processes come together. That timing fits CHI's Core & Integration Modernisation Assessment for merger systems conversion.",
+   "score": 72,
+   "url": "https://www.boersen-zeitung.de/banken-finanzen/volksbanken-stuttgart-und-backnang-wollen-fusionieren",
+   "source": "research",
+   "profile": {
+    "site": "https://www.volksbank-stuttgart.de/",
+    "linkedin": "",
+    "hq": "Stuttgart, Germany",
+    "founded": "",
+    "about": "Cooperative regional bank in the Stuttgart region, about EUR 8.8bn total assets."
+   },
+   "people": [
+    {
+     "name": "Stefan Zeidler",
+     "title": "CEO, Volksbank Stuttgart",
+     "url": "https://www.boersen-zeitung.de/banken-finanzen/volksbanken-stuttgart-und-backnang-wollen-fusionieren",
+     "why": "Leads the acquiring bank in the merger."
+    },
+    {
+     "name": "Jürgen Schwab",
+     "title": "Chairman of the Board (Vorstandsvorsitzender), Volksbank Backnang",
+     "url": "https://www.bkz.de/nachrichten/volksbank-backnang-will-mit-volksbank-stuttgart-fusionieren-358500.html",
+     "why": "Leads the bank being merged in."
+    }
+   ]
+  },
+  {
+   "id": "cur:sparkasse-westmuensterland",
+   "company": "Sparkasse Westmünsterland",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "enterprise",
+   "country": "Germany",
+   "size": "mid",
+   "employees": "about 1,300",
+   "signal": "ma",
+   "date": "2026-12-16",
+   "detail": "The supervisory boards of Sparkasse Westmünsterland (about EUR 11.5bn balance sheet) and Stadtsparkasse Bocholt (about EUR 1.5bn) unanimously agreed key points for a merger into a bank of about EUR 13bn; final decisions are expected in spring 2027.",
+   "angle": "The organisational details of the merger are still to be worked out in the coming months, alongside a CEO handover in April 2027. That makes now a natural time to review integration of the two banks' processes and data. Fit: Core & Integration Modernisation Assessment, focused on process and data integration around the shared Sparkasse IT platform.",
+   "score": 66,
+   "url": "https://www.ihk.de/nordwestfalen/wirtschaftsspiegel-online/unternehmen-und-maerkte/sparkasse-bocholt-westmuensterland-fusion-7270602",
+   "source": "research",
+   "profile": {
+    "site": "https://www.sparkasse-westmuensterland.de/",
+    "linkedin": "",
+    "hq": "Ahaus, Germany",
+    "founded": "",
+    "about": "Public savings bank in western Münsterland, about EUR 11.5bn balance sheet."
+   },
+   "people": [
+    {
+     "name": "Norbert Hypki",
+     "title": "Chairman of the Board (Vorstandsvorsitzender), retiring end of April 2027",
+     "url": "https://www.ihk.de/nordwestfalen/wirtschaftsspiegel-online/unternehmen-und-maerkte/sparkasse-bocholt-westmuensterland-fusion-7270602",
+     "why": "Current CEO overseeing the merger agreement."
+    },
+    {
+     "name": "Jürgen Büngeler",
+     "title": "Designated successor as Chairman of the Board",
+     "url": "https://www.ihk.de/nordwestfalen/wirtschaftsspiegel-online/unternehmen-und-maerkte/sparkasse-bocholt-westmuensterland-fusion-7270602",
+     "why": "Will lead the merged bank through integration."
+    }
+   ]
+  },
+  {
+   "id": "cur:v-bank",
+   "company": "V-Bank AG",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "cloud",
+   "country": "Germany",
+   "size": "mid",
+   "employees": "",
+   "signal": "regulation",
+   "date": "2026-12-22",
+   "detail": "BaFin ordered V-Bank to remedy DORA-related governance deficiencies (ICT third-party risk, ICT risk management framework, ICT risk control function, ICT risk lifecycle) and to hold additional own funds until fixed; the measures have been final since 15 December 2026.",
+   "angle": "The bank plans to finish remediation by the end of 2028 and says it is investing about EUR 30m in IT infrastructure under its V-Bank 2030 programme. That creates a natural window for outside help with DORA ICT risk and third-party governance. Fit: Compliance & Data Readiness Sprint (DORA).",
+   "score": 76,
+   "url": "https://www.boersen-zeitung.de/banken-finanzen/finanzaufsicht-greift-bei-v-bank-durch",
+   "source": "research",
+   "profile": {
+    "site": "https://www.v-bank.com/en",
+    "linkedin": "",
+    "hq": "Munich, Germany",
+    "founded": "2008",
+    "about": "Custodian and settlement bank for independent asset managers, family offices and institutions; about EUR 66bn investment volume (per IT Finanzmagazin, June 2026)."
+   },
+   "people": []
+  },
+  {
+   "id": "cur:c24-bank",
+   "company": "C24 Bank GmbH",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "data_ai",
+   "country": "Germany",
+   "size": "mid",
+   "employees": "about 175",
+   "signal": "regulation",
+   "date": "2026-12-07",
+   "detail": "BaFin published further measures against C24 Bank over serious anti-money-laundering deficiencies (risk assessment, faulty transaction monitoring IT systems, outdated customer data), extended and broadened its special commissioner's mandate, and set new deadlines.",
+   "angle": "BaFin names faulty transaction-monitoring IT and outdated customer data as deficiencies with new deadlines, and C24 reports progress monthly under a measures plan. That makes AML data and monitoring work timely now. Fit: Compliance & Data Readiness Sprint (AML).",
+   "score": 70,
+   "url": "https://www.boersen-zeitung.de/banken-finanzen/bafin-beklagt-weitere-maengel-bei-c24",
+   "source": "research",
+   "profile": {
+    "site": "https://c24.de/",
+    "linkedin": "",
+    "hq": "Frankfurt am Main, Germany",
+    "founded": "2020",
+    "about": "Digital bank wholly owned by the Check24 group; full banking licence since 2020."
+   },
+   "people": []
+  },
+  {
+   "id": "cur:maerki-baumann",
+   "company": "Maerki Baumann & Co. AG",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "cloud",
+   "country": "Switzerland",
+   "size": "mid",
+   "employees": "107",
+   "signal": "breach",
+   "date": "2026-12-01",
+   "detail": "Zurich private bank Maerki Baumann reported a cyberattack via an external digital services provider in which archived client and staff data was stolen; central IT systems and client accounts were not affected, and the bank notified police and FINMA.",
+   "angle": "A breach through an external provider, with forensic analysis still running, makes a review of the bank's vendor and data landscape timely. Fit: Wealth Platform Health Check, with emphasis on third-party integrations and data security.",
+   "score": 68,
+   "url": "https://www.swissinfo.ch/eng/finance-banking/swiss-private-bank-maerki-baumann-hit-by-cyberattack/92469830",
+   "source": "research",
+   "profile": {
+    "site": "https://www.maerki-baumann.ch/",
+    "linkedin": "",
+    "hq": "Zurich, Switzerland",
+    "founded": "1932",
+    "about": "Independent Swiss private bank owned by the Syz family; about CHF 12.8bn assets under management (2025)."
+   },
+   "people": []
+  },
+  {
+   "id": "cur:fundment",
+   "company": "Fundment",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "product",
+   "country": "United Kingdom",
+   "size": "startup",
+   "employees": "",
+   "signal": "market_entry",
+   "date": "2026-12-16",
+   "detail": "London wealth-tech platform and custodian Fundment is expanding into the US with a new New York office and expects to onboard its first US customers by end of January or February 2027; its US broker-dealer Fundment LLC is FINRA-approved and registered in 49 states and territories.",
+   "angle": "Launching a platform in a new market, with first US customers due in early 2027, points to extra product and engineering work. Fit: dedicated product engineering capacity, or a Wealth Platform Health Check ahead of the US onboarding.",
+   "score": 58,
+   "url": "https://www.investmentnews.com/ria-news/uk-wealth-tech-and-custodian-fundment-makes-leap-into-us/269341",
+   "source": "research",
+   "profile": {
+    "site": "https://www.fundment.com/",
+    "linkedin": "",
+    "hq": "London, United Kingdom",
+    "founded": "2018",
+    "about": "All-in-one investment platform and custodian for financial advisers; works with over 1,500 UK firms (per InvestmentNews)."
+   },
+   "people": [
+    {
+     "name": "Ola Abdul",
+     "title": "Chief Executive Officer",
+     "url": "https://files.brokercheck.finra.org/firm/firm_333140.pdf",
+     "why": "Founder-CEO leading the US expansion."
+    },
+    {
+     "name": "Chris Booker",
+     "title": "Chief Technology Officer, Fundment LLC",
+     "url": "https://files.brokercheck.finra.org/firm/firm_333140.pdf",
+     "why": "Owns the technology for the US platform build-out."
+    }
+   ]
+  },
+  {
+   "id": "cur:stiebel-eltron",
+   "company": "Stiebel Eltron",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Germany",
+   "size": "enterprise",
+   "employees": "about 5,000",
+   "signal": "leadership",
+   "date": "2026-11-17",
+   "detail": "Stiebel Eltron Group appointed Dr. Alexander Janzen, head of its heat pump profit center since 2022, as Managing Director for Technology (CTO) on an enlarged four-member group management board, effective 1 January 2027.",
+   "angle": "A new CTO takes office on 1 January 2027 with a background in heat pump, room heater and control technology R&D, and the company presented a new R290 indoor heat pump to trade press on 26 November 2026. The CTO's first months are a natural point to offer an Embedded & Cyber Resilience Act review (2-3 weeks) of heat pump controls and connected firmware, or 1-2 embedded specialists.",
+   "score": 82,
+   "url": "https://hlk.co.at/heizung/dr-alexander-janzen-wird-neuer-geschaeftsfuehrer-technik",
+   "source": "research",
+   "profile": {
+    "site": "https://www.stiebel-eltron.de",
+    "linkedin": "",
+    "hq": "Holzminden, Germany",
+    "founded": "",
+    "about": "German maker of heat pumps, water heaters, room heating and ventilation equipment."
+   },
+   "people": [
+    {
+     "name": "Dr. Alexander Janzen",
+     "title": "Managing Director Technology (CTO), effective 1 January 2027",
+     "url": "https://hlk.co.at/heizung/dr-alexander-janzen-wird-neuer-geschaeftsfuehrer-technik",
+     "why": "Newly appointed CTO; formerly led R&D for water heaters, room heaters and control technology, then the heat pump profit center."
+    },
+    {
+     "name": "Dr. Kai Schiefelbein",
+     "title": "Chairman of the Management Board (CEO)",
+     "url": "https://cci-dialog.de/stiebel-eltron-gruppe-erweitert-geschaeftsfuehrung-cci_branchenticker-2/",
+     "why": "CEO; quoted on the appointment."
+    }
+   ]
+  },
+  {
+   "id": "cur:bartec",
+   "company": "BARTEC",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Germany",
+   "size": "mid",
+   "employees": "more than 1,000",
+   "signal": "leadership",
+   "date": "2026-12-01",
+   "detail": "BARTEC Top Holding GmbH announced that Tanja Vainio, former CEO and Country President of Schneider Electric Switzerland, became CEO on 1 December 2026, succeeding Dr. Martin U. Schefter (CEO since 2017), following a change of ownership earlier in 2026 (One Equity Partners).",
+   "angle": "A new CEO since 1 December 2026 under a new owner (One Equity Partners) at a company with a large IIoT and mobile-device portfolio; her first step is to listen to customers and partners, a natural moment to introduce 1-2 embedded specialists or an Embedded & Cyber Resilience Act review (embedded practice).",
+   "score": 70,
+   "url": "https://www.placera.se/pressmeddelanden/leadership-transition-at-bartec-tanja-vainio-to-take-over-as-ceo-on-december-1-2026-20261201",
+   "source": "research",
+   "profile": {
+    "site": "https://bartec.com",
+    "linkedin": "",
+    "hq": "Bad Mergentheim, Germany",
+    "founded": "1975",
+    "about": "Explosion protection and safety technology for hazardous areas, including intrinsically safe mobile devices, industrial communication and IIoT."
+   },
+   "people": [
+    {
+     "name": "Tanja Vainio",
+     "title": "Chief Executive Officer",
+     "url": "https://www.placera.se/pressmeddelanden/leadership-transition-at-bartec-tanja-vainio-to-take-over-as-ceo-on-december-1-2026-20261201",
+     "why": "New CEO since 1 December 2026, previously at ABB and Schneider Electric."
+    },
+    {
+     "name": "Jan Kirschner",
+     "title": "Executive Vice President, Electrical Safety Systems (ESS)",
+     "url": "https://bartec.com/company/about-bartec/",
+     "why": "Runs the unit covering intrinsically safe mobile computing, industrial communication and IIoT."
+    }
+   ]
+  },
+  {
+   "id": "cur:baltimore-aircoil-company",
+   "company": "Baltimore Aircoil Company (BAC)",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "more than 3,500",
+   "signal": "ma",
+   "date": "2026-12-21",
+   "detail": "Trane Technologies agreed to acquire Baltimore Aircoil Company from Amsted Industries for $6.75 billion ($6.23 billion net of tax benefits); closing is expected late in Q2 2027, subject to approvals.",
+   "angle": "Trane says BAC's heat rejection products (cooling towers, dry/adiabatic and hybrid coolers, industrial condensers) will complement its mechanical cooling, air handling and intelligent controls. Pre-close and integration planning is a natural moment to offer integration capacity and an Embedded & Cyber Resilience Act review (2-3 weeks) for product controls that need to work with the acquirer's control systems.",
+   "score": 66,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm",
+   "source": "research",
+   "profile": {
+    "site": "https://baltimoreaircoil.com",
+    "linkedin": "",
+    "hq": "Maryland, United States",
+    "founded": "1938",
+    "about": "Maker of cooling towers, fluid/hybrid/adiabatic coolers and industrial condensers for commercial, industrial and data center markets."
+   },
+   "people": [
+    {
+     "name": "Donald Fetzer",
+     "title": "President, BAC",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm",
+     "why": "Leads BAC through the sale and integration into Trane."
+    }
+   ]
+  },
+  {
+   "id": "cur:enento-group",
+   "company": "Enento Group",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "data_ai",
+   "country": "Finland",
+   "size": "mid",
+   "employees": "about 340",
+   "signal": "leadership",
+   "date": "2026-12-28",
+   "detail": "Enento Group appointed Tuomas Ropponen as Chief Technology Officer and member of the Executive Management Team, reporting to the CEO, effective 1 March 2027; he will lead the company's Nordic-wide technology and AI transformation.",
+   "angle": "Newly created CTO role (announced Oct 2026, filled Dec 2026) with a mandate for Nordic-wide technology and AI transformation and a stated push to strengthen AI expertise; a natural moment to offer a 2-week data-platform review and data/AI engineering capacity for his first 100 days.",
+   "score": 85,
+   "url": "https://www.inderes.fi/en/releases/tuomas-ropponen-appointed-to-enento-groups-executive-management-team-as-chief-technology-officer",
+   "source": "research",
+   "profile": {
+    "site": "https://www.enento.com",
+    "linkedin": "",
+    "hq": "Helsinki, Finland",
+    "founded": "1905",
+    "about": "Nordic knowledge company that turns data into intelligence for businesses and consumers; listed on Nasdaq Helsinki (ENENTO)."
+   },
+   "people": [
+    {
+     "name": "Tuomas Ropponen",
+     "title": "Chief Technology Officer (from 1 March 2027)",
+     "url": "https://www.inderes.fi/en/releases/tuomas-ropponen-appointed-to-enento-groups-executive-management-team-as-chief-technology-officer",
+     "why": "Newly appointed CTO leading Nordic-wide technology and AI transformation."
+    },
+    {
+     "name": "Teppo Paavola",
+     "title": "CEO",
+     "url": "https://www.inderes.fi/en/releases/tuomas-ropponen-appointed-to-enento-groups-executive-management-team-as-chief-technology-officer",
+     "why": "CEO; CTO reports directly to him and he is driving the technology investment."
+    },
+    {
+     "name": "Joel Askelöf",
+     "title": "Interim CTO, returning to Head of CIO/CTO Office",
+     "url": "https://www.inderes.fi/en/releases/tuomas-ropponen-appointed-to-enento-groups-executive-management-team-as-chief-technology-officer",
+     "why": "Runs the CIO/CTO Office; day-to-day technology owner through the transition."
+    }
+   ]
+  },
+  {
+   "id": "cur:interroll",
+   "company": "Interroll",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "enterprise",
+   "country": "Switzerland",
+   "size": "mid",
+   "employees": "2,602 (30 June 2026)",
+   "signal": "leadership",
+   "date": "2026-12-17",
+   "detail": "Interroll appointed Dr. Thomas Cebulla (ex-VP Operations Automotive Bearings, Schaeffler) as Chief Operations Officer and member of the Group Executive Board, effective 1 February 2027, to lead its global operations network.",
+   "angle": "New COO starting Feb 2027 is tasked with scaling operations for growth and rolling out global standards while keeping local units autonomous; his stated expertise includes automation and digitalization. Timing fits an offer of process automation / ERP-integration support or 1-2 embedded specialists for Interroll's material-handling products.",
+   "score": 82,
+   "url": "https://www.pressebox.de/pressemitteilung/interroll-holding-gmbh/interroll-ernennt-thomas-cebulla-zum-chief-operations-officer/boxid/1325430",
+   "source": "research",
+   "profile": {
+    "site": "https://www.interroll.com",
+    "linkedin": "",
+    "hq": "Sant'Antonino, Switzerland",
+    "founded": "",
+    "about": "Swiss-listed maker of material-handling and conveyor solutions (SIX: INRN)."
+   },
+   "people": [
+    {
+     "name": "Thomas Cebulla",
+     "title": "Chief Operations Officer (from 1 February 2027)",
+     "url": "https://www.pressebox.de/pressemitteilung/interroll-holding-gmbh/interroll-ernennt-thomas-cebulla-zum-chief-operations-officer/boxid/1325430",
+     "why": "New COO leading the global operations network and rollout of global standards."
+    },
+    {
+     "name": "Markus Asch",
+     "title": "CEO",
+     "url": "https://www.pressebox.de/pressemitteilung/interroll-holding-gmbh/interroll-ernennt-thomas-cebulla-zum-chief-operations-officer/boxid/1325430",
+     "why": "CEO who made the appointment; sponsor of the operations transformation."
+    }
+   ]
+  },
+  {
+   "id": "cur:mildef-group",
+   "company": "MilDef Group",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Sweden",
+   "size": "mid",
+   "employees": "575 (30 September 2026)",
+   "signal": "leadership",
+   "date": "2026-12-01",
+   "detail": "MilDef added CIO Martin Karlsson, CRO Patrik Carlsson, VP Hardware Jennie Orton and VP Systems Fredrik Sund to its Group Management Team; the CTO function is replaced by the two VP roles and former CTO Fredrik Persson becomes CCO and Deputy CEO.",
+   "angle": "Tech leadership was just restructured during what the CEO calls a phase of rapid expansion: a CIO now sits in group management and hardware and systems got dedicated VPs. Natural moment to offer 1-2 embedded specialists or an Embedded & Cyber Resilience Act review to the new VP Hardware / VP Systems, and integration support to the CIO.",
+   "score": 79,
+   "url": "https://mfn.se/a/mildef-group/mildef-strengthens-group-management-team-to-support-continued-growth-and-enhanced-operational-capabilities",
+   "source": "research",
+   "profile": {
+    "site": "https://www.mildef.com",
+    "linkedin": "",
+    "hq": "Helsingborg, Sweden",
+    "founded": "1997",
+    "about": "Provider of rugged IT solutions, systems integration and services for the defence industry; listed on Nasdaq Stockholm since 2021."
+   },
+   "people": [
+    {
+     "name": "Martin Karlsson",
+     "title": "Chief Information Officer, member of Group Management Team",
+     "url": "https://mfn.se/a/mildef-group/mildef-strengthens-group-management-team-to-support-continued-growth-and-enhanced-operational-capabilities",
+     "why": "CIO newly added to group management."
+    },
+    {
+     "name": "Jennie Orton",
+     "title": "Vice President Hardware",
+     "url": "https://mfn.se/a/mildef-group/mildef-strengthens-group-management-team-to-support-continued-growth-and-enhanced-operational-capabilities",
+     "why": "New VP role that takes over part of the former CTO function; owner of hardware/embedded work."
+    },
+    {
+     "name": "Fredrik Sund",
+     "title": "Vice President Systems",
+     "url": "https://mfn.se/a/mildef-group/mildef-strengthens-group-management-team-to-support-continued-growth-and-enhanced-operational-capabilities",
+     "why": "New VP role covering the systems business; owner of systems integration."
+    },
+    {
+     "name": "Daniel Ljunggren",
+     "title": "President and CEO",
+     "url": "https://mfn.se/a/mildef-group/mildef-strengthens-group-management-team-to-support-continued-growth-and-enhanced-operational-capabilities",
+     "why": "CEO driving the expansion and the management changes."
+    }
+   ]
+  },
+  {
+   "id": "cur:emco-gmbh",
+   "company": "EMCO GmbH",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Austria",
+   "size": "mid",
+   "employees": "about 350 at the Hallein site (January 2025; group total not stated)",
+   "signal": "leadership",
+   "date": "2026-12-02",
+   "detail": "Machine-tool maker EMCO appointed Ralph Christnacht (ex-MD Estun Robotics Germany, ex-Fanuc Europe) as COO for production, quality and procurement from 1 December 2026, succeeding interim COO Jürgen Schäfer.",
+   "angle": "New COO joins to execute 'Project One-EMCO' (production efficiency, pooled purchasing, competitive products) after a restructuring; a fitting time to offer 1-2 embedded specialists or an Embedded & Cyber Resilience Act review for its machine tools, plus production-data/automation support.",
+   "score": 72,
+   "url": "https://mav.industrie.de/artikel/ralph-christnacht-wird-coo-beim-werkzeugmaschinenhersteller-emco/",
+   "source": "research",
+   "profile": {
+    "site": "https://www.emco-world.com",
+    "linkedin": "",
+    "hq": "Hallein, Austria",
+    "founded": "",
+    "about": "Austrian machine-tool manufacturer (a KUHN Holding company) with production sites in Austria, Germany and Italy."
+   },
+   "people": [
+    {
+     "name": "Ralph Christnacht",
+     "title": "Chief Operating Officer",
+     "url": "https://www.gewinn.com/artikel/ralph-christnacht-ist-neuer-coo",
+     "why": "New COO responsible for production, quality and procurement."
+    },
+    {
+     "name": "Jörg Weinkogl",
+     "title": "Managing Director, Sales, Marketing and Development",
+     "url": "https://www.gewinn.com/artikel/ralph-christnacht-ist-neuer-coo",
+     "why": "Owns development (R&D), the entry point for embedded/product engineering work."
+    }
+   ]
+  },
+  {
+   "id": "cur:imperative-care",
+   "company": "Imperative Care",
+   "seg": "healthtech",
+   "icp": "HLT-1",
+   "practice": "embedded",
+   "country": "United States",
+   "size": "mid",
+   "employees": "193",
+   "signal": "leadership",
+   "date": "2026-12-17",
+   "detail": "Imperative Care named CCO Jay Martin President and COO, effective Dec. 28, 2026. He adds device R&D, operations, quality, regulatory affairs and clinical affairs to the stroke and vascular commercial businesses he already leads. He replaces Chuck Alpuche, who retires at year-end.",
+   "angle": "Jay Martin takes over device R&D, operations, quality, regulatory and clinical affairs from 28 Dec 2026, so the first weeks in the new remit are a natural time to introduce CHI. Offer the 2-week fixed-price FDA Cyber & Software Gap Review or 1-2 embedded/firmware engineers for device R&D capacity (embedded practice).",
+   "score": 78,
+   "url": "https://www.mpo-mag.com/breaking-news/imperative-care-taps-cco-jay-martin-as-president-coo-as-alpuche-retires/",
+   "source": "research",
+   "profile": {
+    "site": "https://www.imperativecare.com",
+    "linkedin": "",
+    "hq": "Campbell, California, United States",
+    "founded": "2015",
+    "about": "Silicon Valley medtech company developing stroke intervention and peripheral thrombectomy devices; two 510(k)-cleared product platforms."
+   },
+   "people": [
+    {
+     "name": "Jay Martin",
+     "title": "President and Chief Operating Officer",
+     "url": "https://www.mpo-mag.com/breaking-news/imperative-care-taps-cco-jay-martin-as-president-coo-as-alpuche-retires/",
+     "why": "Newly appointed (effective Dec. 28, 2026); now owns device R&D, operations, quality, regulatory and clinical affairs."
+    },
+    {
+     "name": "Fred Khosravi",
+     "title": "Chairman and CEO",
+     "url": "https://www.mpo-mag.com/breaking-news/imperative-care-taps-cco-jay-martin-as-president-coo-as-alpuche-retires/",
+     "why": "CEO who made the appointment; final sign-off on strategic partners."
+    }
+   ]
+  },
+  {
+   "id": "cur:bankunited",
+   "company": "BankUnited, Inc. (BankUnited, N.A.)",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": "1,803 (as of December 31, 2025)",
+   "signal": "leadership",
+   "date": "2026-12-16",
+   "detail": "BankUnited ($34.6bn assets) announced that General Counsel Kevin Malcolm will move into a newly created position, senior executive vice president, emerging technology strategy, effective January 1, 2027. Anabel Nemrow becomes general counsel.",
+   "angle": "A newly created senior role for emerging technology strategy starts on 1 January 2027; the release gives no scope, so open with a short introduction of CHI's data and AI practice and the Core & Integration Modernisation Assessment as options for the new agenda.",
+   "score": 64,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001504008/000150400826000098/exhibit991-pressrelease121.htm",
+   "source": "research",
+   "profile": {
+    "site": "https://www.bankunited.com",
+    "linkedin": "",
+    "hq": "Miami Lakes, Florida, United States",
+    "founded": "",
+    "about": "National bank (NYSE: BKU) with about $34.6bn in assets, $28.3bn in deposits and 55 banking centers, with operations in Florida, New York, Dallas, Atlanta, New Jersey and Charlotte."
+   },
+   "people": [
+    {
+     "name": "Kevin Malcolm",
+     "title": "Senior Executive Vice President, Emerging Technology Strategy (effective January 1, 2027)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001504008/000150400826000098/exhibit991-pressrelease121.htm",
+     "why": "Newly appointed to the new emerging-technology strategy role."
+    },
+    {
+     "name": "Thomas M. Cornish",
+     "title": "Chief Operating Officer",
+     "url": "https://www.bankunited.com/about-us",
+     "why": "COO; owns operations, where any technology change would land."
+    },
+    {
+     "name": "Rajinder P. Singh",
+     "title": "Chairman, President and Chief Executive Officer",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001504008/000150400826000098/exhibit991-pressrelease121.htm",
+     "why": "CEO who announced the new role."
+    }
+   ]
+  },
+  {
+   "id": "cur:classy-llama",
+   "company": "Classy Llama",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "product",
+   "country": "United States",
+   "size": "mid",
+   "employees": "58",
+   "signal": "ma",
+   "date": "2026-12-06",
+   "detail": "Adobe Commerce agency Classy Llama announced it acquired Wisconsin ecommerce agency FindCanary (effective October 1, 2026), adding Shopify B2B capability; full integration expected by end of 2026.",
+   "angle": "Classy Llama is integrating an acquired agency and widening its platform offer (Adobe Commerce, Shopify, BigCommerce, Shopware) while serving clients through the transition. Natural moment to offer white-label ecommerce engineering or a dedicated team to add delivery capacity (CHI product practice).",
+   "score": 66,
+   "url": "https://www.prweb.com/releases/classy-llama-acquires-findcanary-strengthening-its-position-as-a-leading-ecommerce-agency-302958292.html",
+   "source": "research",
+   "profile": {
+    "site": "https://www.classyllama.com",
+    "linkedin": "https://linkedin.com/company/classy-llama",
+    "hq": "Springfield, Missouri, United States",
+    "founded": "2007",
+    "about": "Digital commerce agency offering consulting, marketing, design, development and support for merchants."
+   },
+   "people": [
+    {
+     "name": "Kurt Theobald",
+     "title": "CEO",
+     "url": "https://www.prweb.com/releases/classy-llama-acquires-findcanary-strengthening-its-position-as-a-leading-ecommerce-agency-302958292.html",
+     "why": "CEO leading the acquisition and growth plan."
+    },
+    {
+     "name": "Paul Ebisch",
+     "title": "President",
+     "url": "https://www.prweb.com/releases/classy-llama-acquires-findcanary-strengthening-its-position-as-a-leading-ecommerce-agency-302958292.html",
+     "why": "Oversees operations during integration."
+    },
+    {
+     "name": "Robert Duffner",
+     "title": "Vice President of Strategy (former FindCanary founder and CEO)",
+     "url": "https://www.prweb.com/releases/classy-llama-acquires-findcanary-strengthening-its-position-as-a-leading-ecommerce-agency-302958292.html",
+     "why": "Engineering background; owns strategy for the combined offer."
+    },
+    {
+     "name": "Scott Robertson",
+     "title": "Chief Revenue Officer",
+     "url": "https://www.prweb.com/releases/classy-llama-acquires-findcanary-strengthening-its-position-as-a-leading-ecommerce-agency-302958292.html",
+     "why": "Owns new business that may need extra delivery capacity."
+    }
+   ]
+  },
+  {
+   "id": "cur:plural",
+   "company": "Plural",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "product",
+   "country": "United Kingdom",
+   "size": "startup",
+   "employees": "",
+   "signal": "funding",
+   "date": "2026-11-16",
+   "detail": "European VC Plural raised €1bn ($1.1bn) in new capital: about two-thirds for its third early-stage fund and the rest for a new opportunities fund for existing portfolio companies.",
+   "angle": "Fresh €1bn fund with a follow-on vehicle for existing companies (energy, AI infrastructure, defence, health). Natural time to offer Plural's portfolio a vetted dedicated-team or outstaff partner for product and embedded engineering capacity (CHI product / embedded practices).",
+   "score": 58,
+   "url": "https://techcrunch.com/2026/11/15/helsing-backer-plural-raises-1-1b-to-fund-europes-next-moonshots/",
+   "source": "research",
+   "profile": {
+    "site": "https://pluralplatform.com",
+    "linkedin": "",
+    "hq": "London, United Kingdom (offices in London, Tallinn and Paris)",
+    "founded": "",
+    "about": "Operator-led European venture firm backing frontier tech such as Helsing, Proxima Fusion and The Exploration Company."
+   },
+   "people": [
+    {
+     "name": "Taavet Hinrikus",
+     "title": "Partner",
+     "url": "https://techcrunch.com/2026/11/15/helsing-backer-plural-raises-1-1b-to-fund-europes-next-moonshots/",
+     "why": "Partner at the new fund; portfolio support contact."
+    },
+    {
+     "name": "Sten Tamkivi",
+     "title": "Partner",
+     "url": "https://techcrunch.com/2026/11/15/helsing-backer-plural-raises-1-1b-to-fund-europes-next-moonshots/",
+     "why": "Partner; operator background in scaling engineering teams."
+    },
+    {
+     "name": "Ian Hogarth",
+     "title": "Partner",
+     "url": "https://techcrunch.com/2026/11/15/helsing-backer-plural-raises-1-1b-to-fund-europes-next-moonshots/",
+     "why": "Partner; AI focus."
+    },
+    {
+     "name": "Khaled Helioui",
+     "title": "Partner",
+     "url": "https://techcrunch.com/2026/11/15/helsing-backer-plural-raises-1-1b-to-fund-europes-next-moonshots/",
+     "why": "Partner; defence and deep tech portfolio."
+    }
+   ]
+  },
+  {
+   "id": "cur:n-brown-group",
+   "company": "N Brown Group",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "practice": "modern",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "over 1,200",
+   "signal": "platform",
+   "date": "2026-11-25",
+   "detail": "N Brown (JD Williams, Simply Be, Jacamo) selected Fynd Boltic as its integration and workflow automation platform. It deploys first at Ambrose Wilson, then rolls out in phases to other brands, with early workflows for orders, customers, dispatches, returns, products and stock.",
+   "angle": "N Brown is rolling the Fynd Boltic integration platform out brand by brand, starting at Ambrose Wilson, so integration work continues across the other brands. CHI's modernisation practice can add integration and data engineering capacity during the phased rollout.",
+   "score": 74,
+   "url": "https://www.fynd.com/press-releases/fynd-partners-with-n-brown-to-connect-and-automate-the-retailer-s-technology-systems",
+   "source": "research",
+   "profile": {
+    "site": "https://www.nbrown.co.uk",
+    "linkedin": "",
+    "hq": "Manchester, United Kingdom",
+    "founded": "",
+    "about": "UK inclusive fashion and home retail platform behind JD Williams, Simply Be, Jacamo and Ambrose Wilson."
+   },
+   "people": [
+    {
+     "name": "Chris Williamson",
+     "title": "Director of Technology, N Brown",
+     "url": "https://www.fynd.com/press-releases/fynd-partners-with-n-brown-to-connect-and-automate-the-retailer-s-technology-systems",
+     "why": "Quoted as owner of the integration platform decision and its rollout."
+    }
+   ]
+  },
+  {
+   "id": "cur:ascot-group",
+   "company": "Ascot Group",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "1,095",
+   "signal": "platform",
+   "date": "2026-12-11",
+   "detail": "Ascot's U.S. CIO told Insurance Innovation Reporter that, after Guidewire ClaimCenter went live, Ascot chose Guidewire PolicyCenter and BillingCenter at the end of Q2 2026 and started implementation in September. Ascot also uses an AI agent that now creates first notices of loss for nearly 95% of claims.",
+   "angle": "Ascot has just started a multi-year U.S. policy and billing replacement after its claims migration and a data warehouse consolidation, so integration, data migration and AI-in-claims work is under way now. CHI's modernisation and data/AI practices can add integration and data engineering capacity around the Guidewire programme.",
+   "score": 76,
+   "url": "https://iireporter.com/ascot-starts-u-s-tech-transformation-with-claims/",
+   "source": "research",
+   "profile": {
+    "site": "https://www.ascotgroup.com",
+    "linkedin": "",
+    "hq": "Bermuda (group); New York, United States (U.S. operations)",
+    "founded": "2001",
+    "about": "Global specialty insurance and reinsurance group writing P&C business through Lloyd's, Bermuda and U.S. platforms."
+   },
+   "people": [
+    {
+     "name": "Andrew MacDonald",
+     "title": "U.S. Chief Information Officer, Ascot",
+     "url": "https://iireporter.com/ascot-starts-u-s-tech-transformation-with-claims/",
+     "why": "Leads the U.S. core system transformation described in the interview."
+    },
+    {
+     "name": "Owen Williams",
+     "title": "Group CIO, Ascot Group",
+     "url": "https://iireporter.com/ascot-starts-u-s-tech-transformation-with-claims/",
+     "why": "Group-level technology owner the U.S. CIO reports to."
+    }
+   ]
+  },
+  {
+   "id": "cur:hartmann-international",
+   "company": "Hartmann International",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "practice": "enterprise",
+   "country": "Germany",
+   "size": "mid",
+   "employees": "about 750",
+   "signal": "platform",
+   "date": "2026-12-28",
+   "detail": "Hartmann International (about 750 employees, 15 locations, about 165,000 m² of warehouse space, 270+ trucks) is linking its warehouse and transport processes with proLogistik's pLG WMS and pLG TMS. A focus is hazardous goods and lithium-ion battery storage through its European Battery Hub.",
+   "angle": "Hartmann has just tied its WMS and TMS together and runs data-heavy battery storage monitoring (thermal drones, temperature and recharge data), so integrating these systems with customer, ERP and telematics data is the natural next step. CHI's enterprise integration and data practices fit.",
+   "score": 70,
+   "url": "https://www.klamm.de/news/hartmann-international-vom-wareneingang-bis-zur-auslieferung-durchgaengige-logistikprozesse-mit-plg-wms-und-4N1325822.html",
+   "source": "research",
+   "profile": {
+    "site": "https://www.hartmann-international.de",
+    "linkedin": "",
+    "hq": "Paderborn, Germany",
+    "founded": "1856",
+    "about": "German family-run logistics provider for contract logistics, general cargo, domestic and international transport, and hazardous goods and battery storage."
+   },
+   "people": [
+    {
+     "name": "Andreas Hartmann",
+     "title": "Managing Partner",
+     "url": "https://www.hartmann-international.de/en/about-us/",
+     "why": "Owner-manager; final decision-maker on IT and logistics investments."
+    },
+    {
+     "name": "Uwe Lachmann",
+     "title": "Managing Director Paderborn",
+     "url": "https://www.hartmann-international.de/en/about-us/",
+     "why": "Runs the main site where warehouse and transport operations sit."
+    }
+   ]
+  },
+  {
+   "id": "cur:hellmann-worldwide-logistics",
+   "company": "Hellmann Worldwide Logistics",
+   "seg": "logistics",
+   "icp": "LOG-1",
+   "practice": "enterprise",
+   "country": "Germany",
+   "size": "enterprise",
+   "employees": "about 12,000",
+   "signal": "expansion",
+   "date": "2026-11-26",
+   "detail": "Hellmann will install Exotec's Skypod robotic goods-to-person system, with about 35,000 storage locations at launch, at the Siemens Smart Infrastructure warehouse it runs in Nuremberg. Operations start in mid-2027.",
+   "angle": "A Skypod go-live in mid-2027 means warehouse software, robot orchestration and customer system integration work happens during 2027. CHI's enterprise integration and data practices can support WMS-to-automation integration and operational analytics for Hellmann's contract logistics unit.",
+   "score": 62,
+   "url": "https://container-news.com/hellmann-and-exotec-to-introduce-robotic-warehouse-system-at-siemens-site/",
+   "source": "research",
+   "profile": {
+    "site": "https://www.hellmann.com",
+    "linkedin": "",
+    "hq": "Osnabrück, Germany",
+    "founded": "",
+    "about": "Family-owned global logistics provider for air and sea freight, road and rail, and contract logistics, operating in 61 countries."
+   },
+   "people": [
+    {
+     "name": "Volker Sauerborn",
+     "title": "Chief Operating Officer Contract Logistics, Hellmann Worldwide Logistics",
+     "url": "https://container-news.com/hellmann-and-exotec-to-introduce-robotic-warehouse-system-at-siemens-site/",
+     "why": "Leads contract logistics and co-developed the automation project."
+    }
+   ]
+  },
+  {
+   "id": "cur:independence-realty-trust",
+   "company": "Independence Realty Trust (IRT)",
+   "seg": "proptech",
+   "icp": "PRP-1",
+   "practice": "enterprise",
+   "country": "United States",
+   "size": "mid",
+   "employees": "952 (2023)",
+   "signal": "ma",
+   "date": "2026-12-24",
+   "detail": "IRT announced that its all-stock merger with Centerspace (about $8.1 billion enterprise value) is expected to close on or about January 4, 2027. The combined REIT has 44,354 apartment units in 163 communities across 17 states, and the parties expect about $24 million in annual run-rate synergies.",
+   "angle": "The merger closes on or about 4 January 2027 and IRT cites leveraging the combined technology and operating systems as a synergy source, so post-close systems integration is a natural topic now. CHI's enterprise integration and data practices fit.",
+   "score": 72,
+   "url": "https://www.stocktitan.net/news/IRT/independence-realty-trust-announces-anticipated-closing-date-of-ec7ucof7x5f4.html",
+   "source": "research",
+   "profile": {
+    "site": "https://investors.irtliving.com",
+    "linkedin": "",
+    "hq": "Philadelphia, United States",
+    "founded": "",
+    "about": "NYSE-listed multifamily REIT owning and operating apartment communities in U.S. non-gateway markets."
+   },
+   "people": [
+    {
+     "name": "Scott Schaeffer",
+     "title": "Chairman and CEO, Independence Realty Trust",
+     "url": "https://www.sec.gov/Archives/edgar/data/1466085/000143774926029903/ex_1014244.htm",
+     "why": "Leads the combined company through post-merger integration."
+    },
+    {
+     "name": "James Sebra",
+     "title": "President and CFO, Independence Realty Trust",
+     "url": "https://www.sec.gov/Archives/edgar/data/1466085/000143774926029903/ex_1014244.htm",
+     "why": "Owns the synergy targets, including technology and operating systems consolidation."
+    }
+   ]
+  },
   {
    "id": "cur:klosterfrau-group",
    "company": "Klosterfrau Group",
