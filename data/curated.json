@@ -1,6 +1,817 @@
 {
- "updated": "2026-12-30 07:08 Madrid",
+ "updated": "2026-12-31 07:10 Madrid",
  "items": [
+  {
+   "id": "cur:sogelink",
+   "company": "Sogelink",
+   "seg": "proptech",
+   "icp": "PRP-1",
+   "practice": "modern",
+   "country": "France",
+   "size": "mid",
+   "employees": "",
+   "signal": "leadership",
+   "date": "2026-12-09",
+   "detail": "Lyon-based construction and infrastructure software group named Maksym Schipka (formerly director of products and technology at Vortexa) as CTO and Executive Committee member, as part of its OneLink plan to bring the group's solutions onto a common platform and speed up AI integration.",
+   "angle": "A new CTO starting a platform-unification plan (OneLink) is a natural moment to offer a short architecture and integration review, or extra engineering capacity for consolidating products onto a common platform.",
+   "score": 74,
+   "url": "https://www.lyon-entreprises.com/actualites/article/sogelink-nomme-maksym-schipka-a-la-direction-technologique-du-groupe",
+   "source": "research",
+   "profile": {
+    "site": "https://www.sogelink.com",
+    "linkedin": "",
+    "hq": "Lyon, France",
+    "founded": "2000",
+    "about": "Digital solutions for construction and infrastructure professionals; over 13,000 clients in Europe."
+   },
+   "people": [
+    {
+     "name": "Maksym Schipka",
+     "title": "Chief Technology Officer",
+     "url": "https://business-times.fr/nomination-maksym-schipka-cto-sogelink/",
+     "why": "Newly appointed CTO who owns the OneLink platform-unification and AI-integration agenda."
+    },
+    {
+     "name": "Antoine Dumurgier",
+     "title": "CEO",
+     "url": "https://www.lyon-entreprises.com/actualites/article/sogelink-nomme-maksym-schipka-a-la-direction-technologique-du-groupe",
+     "why": "Group leader driving the European expansion."
+    }
+   ]
+  },
+  {
+   "id": "cur:proalpha-group",
+   "company": "Proalpha Group",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "data_ai",
+   "country": "Germany",
+   "size": "mid",
+   "employees": "",
+   "signal": "leadership",
+   "date": "2026-12-08",
+   "detail": "ERP provider for SMB manufacturers appointed Michael Wintergerst (ex-IBM Global CTO for its SAP business) as Chief AI Officer on the management board, effective 1 December; he leads company-wide AI strategy, with agentic applications built on ERP data as a stated priority.",
+   "angle": "A new board-level AI owner building AI into the ERP product may need extra AI and data engineering capacity; a dedicated or white-label team for agentic ERP features fits that timing.",
+   "score": 66,
+   "url": "https://www.computer-automation.de/industrial-software/proalpha-michael-wintergerst-to-become-chief-ai-officer.htm",
+   "source": "research",
+   "profile": {
+    "site": "",
+    "linkedin": "",
+    "hq": "",
+    "founded": "",
+    "about": "ERP and business solutions for small and medium-sized manufacturers."
+   },
+   "people": [
+    {
+     "name": "Michael Wintergerst",
+     "title": "Chief AI Officer",
+     "url": "https://www.computerworld.ch/themen/people/michael-wintergerst-wird-chief-ai-officer-in-der-proalpha-group",
+     "why": "Newly appointed board member who owns company-wide AI strategy."
+    },
+    {
+     "name": "Eric Verniaut",
+     "title": "CEO",
+     "url": "https://www.computerworld.ch/themen/people/michael-wintergerst-wird-chief-ai-officer-in-der-proalpha-group",
+     "why": "Sponsors AI as a strategic topic across the company."
+    }
+   ]
+  },
+  {
+   "id": "cur:emed-population-health",
+   "company": "eMed Population Health",
+   "seg": "healthtech",
+   "icp": "HLT-3",
+   "practice": "product",
+   "country": "United States",
+   "size": "mid",
+   "employees": "",
+   "signal": "leadership",
+   "date": "2026-12-02",
+   "detail": "Telehealth, diagnostics and population-health company named Menahem 'Meni' Shikhman (ex-TytoCare, CareDox, Abbott Diagnostics) as Chief Product Officer; he joined on November 30 and reports to CEO Linda Yaccarino.",
+   "angle": "A new CPO at a platform combining telehealth, diagnostics and care navigation is a natural moment to offer a 2-week product workflow or data-platform review, or product engineering capacity.",
+   "score": 62,
+   "url": "https://www.prnewswire.com/news-releases/emed-population-health-names-menahem-shikhman-chief-product-officer-302955582.html",
+   "source": "research",
+   "profile": {
+    "site": "",
+    "linkedin": "",
+    "hq": "Miami, Florida (dateline)",
+    "founded": "",
+    "about": "Technology-enabled healthcare combining telehealth, diagnostics, care navigation and population health."
+   },
+   "people": [
+    {
+     "name": "Menahem Shikhman",
+     "title": "Chief Product Officer",
+     "url": "https://www.prnewswire.com/news-releases/emed-population-health-names-menahem-shikhman-chief-product-officer-302955582.html",
+     "why": "Newly appointed product leader."
+    },
+    {
+     "name": "Linda Yaccarino",
+     "title": "CEO",
+     "url": "https://www.prnewswire.com/news-releases/emed-population-health-names-menahem-shikhman-chief-product-officer-302955582.html",
+     "why": "CPO reports directly to her."
+    }
+   ]
+  },
+  {
+   "id": "cur:purecyber",
+   "company": "PureCyber",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "cloud",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "not stated; workforce doubled since July 2024",
+   "signal": "leadership",
+   "date": "2026-12-17",
+   "detail": "Cardiff-based cyber security consultancy appointed Rob Kitching (ex-Bridewell) as CTO, alongside a Chief Consulting Officer, Head of Sales and Head of Marketing; turnover is up 27% year on year.",
+   "angle": "A growing security consultancy with a new CTO that plans to significantly scale managed security and consultancy may want outstaff or white-label engineering capacity for its platform and tooling work.",
+   "score": 56,
+   "url": "https://itbrief.co.uk/story/purecyber-appoints-four-senior-executives-amid-growth",
+   "source": "research",
+   "profile": {
+    "site": "https://purecyber.com",
+    "linkedin": "",
+    "hq": "Cardiff, Wales, UK",
+    "founded": "2016",
+    "about": "Cyber security consultancy and managed security provider with UK and Dubai offices."
+   },
+   "people": [
+    {
+     "name": "Rob Kitching",
+     "title": "Chief Technology Officer",
+     "url": "https://www.itpro.com/uk/it-leadership/purecyber-strengthens-leadership-bench-amid-strong-growth",
+     "why": "Newly appointed CTO."
+    },
+    {
+     "name": "Damon Rands",
+     "title": "Founder and CEO",
+     "url": "https://www.itpro.com/uk/it-leadership/purecyber-strengthens-leadership-bench-amid-strong-growth",
+     "why": "Leads the stated plan to scale the business."
+    },
+    {
+     "name": "Rhodri Evans",
+     "title": "Chief Consulting Officer",
+     "url": "https://itbrief.co.uk/story/purecyber-appoints-four-senior-executives-amid-growth",
+     "why": "New head of the consulting practice."
+    }
+   ]
+  },
+  {
+   "id": "cur:secomea",
+   "company": "Secomea",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Denmark",
+   "size": "mid",
+   "employees": "128 (CVR register, Aug 2026)",
+   "signal": "ma",
+   "date": "2026-12-22",
+   "detail": "Eurazeo (Elevate strategy, Eurazeo PME V fund) signed an agreement to acquire a majority stake in Secomea, the Copenhagen maker of industrial edge devices and a zero-trust cloud platform for secure remote OT access; funds go to product development, platform resilience and global expansion.",
+   "angle": "A new majority owner backing product development and platform resilience is a natural point to review device firmware and the cloud link against the EU Cyber Resilience Act; an Embedded & CRA review or 1-2 embedded specialists fits the announced roadmap.",
+   "score": 68,
+   "url": "https://www.newswire.ca/fr/news-releases/secomea-welcomes-eurazeo-as-new-growth-partner-829543914.html",
+   "source": "research",
+   "profile": {
+    "site": "https://www.secomea.com",
+    "linkedin": "",
+    "hq": "Copenhagen, Denmark",
+    "founded": "2008",
+    "about": "Secure remote access (edge devices + zero-trust cloud) for machine builders; 8,000+ customers in 100+ countries."
+   },
+   "people": [
+    {
+     "name": "Michael Ferdinandsen",
+     "title": "Co-founder and CEO",
+     "url": "https://www.newswire.ca/fr/news-releases/secomea-welcomes-eurazeo-as-new-growth-partner-829543914.html",
+     "why": "Founder-CEO reinvesting and leading the next growth phase."
+    }
+   ]
+  },
+  {
+   "id": "cur:cellavision",
+   "company": "CellaVision",
+   "seg": "healthtech",
+   "icp": "HLT-1",
+   "practice": "product",
+   "country": "Sweden",
+   "size": "mid",
+   "employees": "252 (as of 30 Sep 2026)",
+   "signal": "fda_510k",
+   "date": "2026-12-10",
+   "detail": "CellaVision's Bone Marrow Aspirate (BMA) Application received FDA 510(k) clearance, extending its digital cell-morphology platform to bone marrow analysis; US launch is expected in H1 2027.",
+   "angle": "With a cleared software application heading into a US launch in H1 2027, a 2-week FDA Cyber & Software Gap Review before launch is a timely, contained offer.",
+   "score": 66,
+   "url": "https://www.placera.se/telegram/avanza/16_1222fd65-cc01-4770-9b27-9fecbe0e2385.html",
+   "source": "research",
+   "profile": {
+    "site": "https://www.cellavision.com",
+    "linkedin": "https://linkedin.com/company/cellavision",
+    "hq": "Lund, Sweden",
+    "founded": "",
+    "about": "Digital cell morphology systems for haematology labs; listed on Nasdaq Stockholm."
+   },
+   "people": [
+    {
+     "name": "Steve Ferguson",
+     "title": "CEO",
+     "url": "https://www.placera.se/telegram/avanza/16_1222fd65-cc01-4770-9b27-9fecbe0e2385.html",
+     "why": "Quoted on the FDA clearance and US launch."
+    }
+   ]
+  },
+  {
+   "id": "cur:oura",
+   "company": "Oura",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "product",
+   "country": "Finland",
+   "size": "enterprise",
+   "employees": "",
+   "signal": "ma",
+   "date": "2026-12-11",
+   "detail": "Oura completed its $625M all-cash acquisition of Counsel Health, an AI-native virtual primary care company; Counsel CEO Muthu Alagappan becomes Oura's chief clinical AI officer.",
+   "angle": "A newly appointed chief clinical AI officer and an acquired care service being folded into the ring app make product and data engineering capacity timely; offer a dedicated product/data team for the integration.",
+   "score": 60,
+   "url": "https://thenextweb.com/news/oura-completes-counsel-health-acquisition",
+   "source": "research",
+   "profile": {
+    "site": "https://ouraring.com",
+    "linkedin": "",
+    "hq": "",
+    "founded": "",
+    "about": "Smart ring wearable maker."
+   },
+   "people": [
+    {
+     "name": "Muthu Alagappan",
+     "title": "Chief Clinical AI Officer (Counsel Health founder and CEO)",
+     "url": "https://techcrunch.com/2026/11/10/oura-to-acquire-ai-native-primary-care-startup-counsel-health-for-625m/",
+     "why": "New AI leader responsible for the clinical AI integration."
+    },
+    {
+     "name": "Tom Hale",
+     "title": "CEO",
+     "url": "https://www.medtechdive.com/news/oura-closes-acquisition-of-counsel-health/877234/",
+     "why": "Leads the company through the integration."
+    }
+   ]
+  },
+  {
+   "id": "cur:vhe-industrial-automation",
+   "company": "VHE Industrial Automation",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Netherlands",
+   "size": "mid",
+   "employees": "about 170",
+   "signal": "ma",
+   "date": "2026-12-18",
+   "detail": "Swiss electronics group Cicor signed an agreement to acquire 100% of VHE, an Eindhoven specialist in machine connectivity and control solutions for high-tech equipment makers (expected 2026 sales above EUR 35m); closing is expected in H1 2027, subject to regulatory approval.",
+   "angle": "The ownership change and VHE's planned role in system integration within Cicor make outside control-software and embedded capacity a natural topic; offer 1-2 embedded specialists or an Embedded & CRA review of its connectivity and control products.",
+   "score": 58,
+   "url": "https://webdisclosure.com/article/cicor-technologies-ltd-etr-cicor-group-expands-into-the-netherlands-with-vhe-acquisition-Z4onRoSHb5T",
+   "source": "research",
+   "profile": {
+    "site": "",
+    "linkedin": "",
+    "hq": "Eindhoven, Netherlands",
+    "founded": "",
+    "about": "Machine connectivity and control solutions, system integration and cable assemblies for high-tech equipment makers."
+   },
+   "people": []
+  },
+  {
+   "id": "cur:mec-aerial-work-platforms",
+   "company": "MEC Aerial Work Platforms",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "United States",
+   "size": "mid",
+   "employees": "",
+   "signal": "expansion",
+   "date": "2026-12-07",
+   "detail": "MEC runs a new 307,000 sq ft production facility in Duncan, South Carolina (production started July 2026), building mast lifts including the new MME30 and the new 9-ton CD-9T carry-deck crane, which began shipping in Q4 2026.",
+   "angle": "A new plant ramping new machine lines is a natural moment to add controls and firmware engineering capacity; offer 1-2 embedded specialists for machine control software.",
+   "score": 58,
+   "url": "https://www.rermag.com/news-analysis/supply-side/article/55423606/mec-expands-us-production-with-new-south-carolina-facility",
+   "source": "research",
+   "profile": {
+    "site": "https://www.mecawp.com",
+    "linkedin": "",
+    "hq": "",
+    "founded": "",
+    "about": "US maker of scissor lifts, mast lifts, booms and carry-deck cranes."
+   },
+   "people": [
+    {
+     "name": "Jack Beck",
+     "title": "Vice President of Operations",
+     "url": "https://www.rermag.com/news-analysis/supply-side/article/55423606/mec-expands-us-production-with-new-south-carolina-facility",
+     "why": "Quoted on the new Duncan production facility."
+    }
+   ]
+  },
+  {
+   "id": "cur:reflexion-medical",
+   "company": "RefleXion Medical",
+   "seg": "healthtech",
+   "icp": "HLT-1",
+   "practice": "product",
+   "country": "United States",
+   "size": "mid",
+   "employees": "",
+   "signal": "funding",
+   "date": "2026-12-14",
+   "detail": "RefleXion raised $130M, including a strategic investment from a multinational healthcare technology company, to launch its next-generation X2 biology-guided radiotherapy platform; its Anchor Point Tracking feature is awaiting 510(k) clearance.",
+   "angle": "With a software-driven treatment system launching and a 510(k) still pending, a 2-week FDA Cyber & Software Gap Review is a timely, contained offer.",
+   "score": 55,
+   "url": "https://www.auntminnie.com/clinical-news/radiation-oncology-therapy/news/16581376/reflexion-raises-130m-to-launch-x2-platform",
+   "source": "research",
+   "profile": {
+    "site": "https://reflexion.com",
+    "linkedin": "",
+    "hq": "Hayward, California",
+    "founded": "",
+    "about": "Biology-guided (PET-directed) radiotherapy systems."
+   },
+   "people": [
+    {
+     "name": "Todd Powell",
+     "title": "President and CEO",
+     "url": "https://techstartups.com/2026/12/14/cancer-treatment-startup-reflexion-medical-raises-130m-to-advance-autonomous-radiotherapy",
+     "why": "Leads the X2 commercial launch."
+    },
+    {
+     "name": "Sam Mazin",
+     "title": "Co-founder and CTO",
+     "url": "https://techstartups.com/2026/12/14/cancer-treatment-startup-reflexion-medical-raises-130m-to-advance-autonomous-radiotherapy",
+     "why": "Technology owner for the platform and pending 510(k) feature."
+    }
+   ]
+  },
+  {
+   "id": "cur:ksb",
+   "company": "KSB SE & Co. KGaA",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "data_ai",
+   "country": "Germany",
+   "size": "enterprise",
+   "employees": "about 16,800",
+   "signal": "ma",
+   "date": "2026-12-21",
+   "detail": "Pump and valve maker KSB is taking 100% ownership of Hamburg AI startup ai-omatic solutions (predictive maintenance from machine sensor data), up from 47%, and making Hamburg its group competence centre for digital monitoring software.",
+   "angle": "A new competence centre for monitoring software, with ai-omatic folded into the group's digital strategy, makes data and integration engineering capacity a natural topic; offer a dedicated data_ai team.",
+   "score": 50,
+   "url": "https://presseportal.de/pm/100499/6414283",
+   "source": "research",
+   "profile": {
+    "site": "https://www.ksb.com",
+    "linkedin": "",
+    "hq": "Frankenthal, Germany",
+    "founded": "",
+    "about": "Global pump and valve manufacturer."
+   },
+   "people": [
+    {
+     "name": "Dr. Stephan Bross",
+     "title": "CTO",
+     "url": "https://ksb.com/en-global/media/press-releases/uebersicht/ksb-increases-its-stake-in-ai-omatic-2458620",
+     "why": "Group technology lead for the digital monitoring build-out."
+    },
+    {
+     "name": "Dr. Stephan Timmermann",
+     "title": "Spokesperson of the Executive Management (CEO)",
+     "url": "https://presseportal.de/pm/100499/6414283",
+     "why": "Announced the full takeover."
+    }
+   ]
+  },
+  {
+   "id": "cur:medi-market-group",
+   "company": "Medi-Market Group",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "practice": "modern",
+   "country": "Belgium",
+   "size": "enterprise",
+   "employees": "about 2,500 (L'Avenir, Apr 2026)",
+   "signal": "platform",
+   "date": "2026-12-28",
+   "detail": "Signed a five-year deal with Pricer to equip more than 400 European stores with electronic shelf labels on the cloud platform Pricer Plaza; rollout starts January 2027.",
+   "angle": "Running prices and promotions centrally across 400+ stores depends on clean links between the shelf-label platform and existing retail and ERP systems; an integration team or a short data-flow review fits as the rollout begins.",
+   "score": 70,
+   "url": "https://mfn.se/all/a/pricer/pricer-pricer-tecknar-avtal-med-den-europeiska-halsokedjan-medi-market-avseende-digitalisering-av-over-400-butiker-92ff67d7",
+   "source": "research",
+   "profile": {
+    "site": "",
+    "linkedin": "",
+    "hq": "Nivelles, Belgium",
+    "founded": "",
+    "about": "Belgian health and wellness (parapharmacy and pharmacy) retail chain in Benelux, Italy and Spain."
+   },
+   "people": [
+    {
+     "name": "Peter Bos",
+     "title": "CIO & Supply Chain Director",
+     "url": "https://retailtechinnovationhub.com/home/2026/12/28/pricer-inks-digital-shelf-edge-solutions-deal-with-european-health-retail-chain-medi-market",
+     "why": "Owns the store digitalisation rollout."
+    },
+    {
+     "name": "Cédric Antoine",
+     "title": "CEO",
+     "url": "https://www.lavenir.net/actu/belgique/2026/04/24/medi-market-veut-ouvrir-une-quinzaine-de-nouveaux-magasins-dans-le-benelux-en-2026-SFHSH3O3DBFLFO4W2XQZVMWKII/",
+     "why": "Leads the expansion strategy."
+    }
+   ]
+  },
+  {
+   "id": "cur:ripe",
+   "company": "Ripe",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "practice": "modern",
+   "country": "United Kingdom",
+   "size": "mid",
+   "employees": "",
+   "signal": "ma",
+   "date": "2026-12-15",
+   "detail": "Stockport-based digital MGA Ripe agreed to buy Armed Forces specialist broker Trinity Insurance (10,000+ policyholders), its fourth acquisition in three years; Trinity will move onto Ripe's Juice platform after completion, subject to regulatory approval.",
+   "angle": "With a fourth acquired book about to migrate onto its Juice platform, extra migration and integration capacity is a natural topic; a dedicated team could help onboard Trinity without slowing the core roadmap.",
+   "score": 66,
+   "url": "https://www.insurancebusinessmag.com/uk/news/mergers-acquisitions/ripe-acquires-armed-forces-insurer-trinity-in-fourth-specialist-deal-601116.aspx",
+   "source": "research",
+   "profile": {
+    "site": "",
+    "linkedin": "",
+    "hq": "Stockport, UK",
+    "founded": "",
+    "about": "Digital MGA backed by Aquiline Capital Partners."
+   },
+   "people": [
+    {
+     "name": "Alan Thomas",
+     "title": "CEO",
+     "url": "https://businesscloud.co.uk/news/insurtech-ripe-makes-fourth-acquisition-since-private-equity-deal/",
+     "why": "Leads the acquisition strategy."
+    },
+    {
+     "name": "Jamie Richards",
+     "title": "Head of M&A",
+     "url": "https://www.insurancebusinessmag.com/uk/news/mergers-acquisitions/ripe-acquires-armed-forces-insurer-trinity-in-fourth-specialist-deal-601116.aspx",
+     "why": "Runs deal flow and post-deal integration."
+    }
+   ]
+  },
+  {
+   "id": "cur:ccit-group",
+   "company": "CCiT Group",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "enterprise",
+   "country": "Denmark",
+   "size": "mid",
+   "employees": "",
+   "signal": "ma",
+   "date": "2026-12-18",
+   "detail": "Pride Capital-backed Danish IT services group agreed to buy Stockholm-area ITS Nordic (about SEK 200m revenue), its first deal outside Denmark; group LTM revenue is above DKK 900m after the deal.",
+   "angle": "A buy-and-build IT group entering a new country often needs flexible delivery capacity behind its local brands; CHI could offer white-label or dedicated teams for ERP, AI and modernisation work.",
+   "score": 62,
+   "url": "https://www.dutchitchannel.nl/news/768069/ccit-group-koopt-its-nordic",
+   "source": "research",
+   "profile": {
+    "site": "",
+    "linkedin": "",
+    "hq": "Denmark",
+    "founded": "",
+    "about": "Danish IT services platform (managed IT, modern workplace, document solutions, ERP), backed by Pride Capital Partners."
+   },
+   "people": [
+    {
+     "name": "Hans Dürke Bloch",
+     "title": "Founder and Group CEO",
+     "url": "https://www.dutchitchannel.nl/news/768069/ccit-group-koopt-its-nordic",
+     "why": "Drives the acquisition and Nordic expansion."
+    },
+    {
+     "name": "Staffan Ybring",
+     "title": "Co-founder and CEO, ITS Nordic",
+     "url": "https://www.dutchitchannel.nl/news/768069/ccit-group-koopt-its-nordic",
+     "why": "Leads the Swedish business."
+    }
+   ]
+  },
+  {
+   "id": "cur:foxtrot-professional-services",
+   "company": "Foxtrot Professional Services",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "startup",
+   "employees": "70+ forward-deployed engineers (Houlihan Lokey)",
+   "signal": "ma",
+   "date": "2026-12-16",
+   "detail": "Washington Harbour Partners acquired Foxtrot, a Palantir-partner enterprise AI engineering firm founded in 2023; current leadership stays and the firm will expand with WHP resources.",
+   "angle": "A newly PE-backed AI engineering firm scaling forward-deployed delivery may need extra data and AI engineers quickly; a white-label or dedicated data/AI team fits that growth phase.",
+   "score": 55,
+   "url": "https://pulse2.com/washington-harbour-partners-acquires-palantir-rooted-ai-engineering-firm-foxtrot/",
+   "source": "research",
+   "profile": {
+    "site": "",
+    "linkedin": "",
+    "hq": "",
+    "founded": "2023",
+    "about": "Enterprise AI engineering firm with Palantir Foundry experience."
+   },
+   "people": [
+    {
+     "name": "Nicole Sanders",
+     "title": "Co-Founder and Co-CEO",
+     "url": "https://pulse2.com/washington-harbour-partners-acquires-palantir-rooted-ai-engineering-firm-foxtrot/",
+     "why": "Leads the business through its expansion."
+    },
+    {
+     "name": "Christine Williams",
+     "title": "Co-Founder and Co-CEO",
+     "url": "https://pulse2.com/washington-harbour-partners-acquires-palantir-rooted-ai-engineering-firm-foxtrot/",
+     "why": "Co-leads delivery and growth."
+    }
+   ]
+  },
+  {
+   "id": "cur:long-journey-ventures",
+   "company": "Long Journey Ventures",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "product",
+   "country": "United States",
+   "size": "startup",
+   "employees": "",
+   "signal": "funding",
+   "date": "2026-12-17",
+   "detail": "Seed-stage VC firm closed its fifth fund at $236,363,636.36, up from a fourth fund of $181,818,181.81.",
+   "angle": "A fresh seed fund means a new group of portfolio companies building first products; CHI could offer a dedicated product team as a resource the fund can introduce.",
+   "score": 50,
+   "url": "https://fortune.com/2026/12/17/exclusive-long-journey-ventures-raised-exactly-236363636-36-to-back-the-magically-weird/",
+   "source": "research",
+   "profile": {
+    "site": "",
+    "linkedin": "",
+    "hq": "San Francisco, USA",
+    "founded": "2020",
+    "about": "Seed-stage venture firm."
+   },
+   "people": [
+    {
+     "name": "Lee Jacobs",
+     "title": "Cofounder and Managing Partner",
+     "url": "https://fortune.com/2026/12/17/exclusive-long-journey-ventures-raised-exactly-236363636-36-to-back-the-magically-weird/",
+     "why": "Leads the firm and the new fund."
+    },
+    {
+     "name": "Cyan Banister",
+     "title": "Cofounder and General Partner",
+     "url": "https://fortune.com/2026/12/17/exclusive-long-journey-ventures-raised-exactly-236363636-36-to-back-the-magically-weird/",
+     "why": "Investing partner."
+    }
+   ]
+  },
+  {
+   "id": "cur:advent-life-sciences",
+   "company": "Advent Life Sciences",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "product",
+   "country": "United Kingdom",
+   "size": "startup",
+   "employees": "",
+   "signal": "funding",
+   "date": "2026-12-07",
+   "detail": "Closed its first growth equity vehicle, Advent Life Sciences Growth Fund, at £162 million, backing UK clinical-stage therapeutics, biotech and medtech companies; LPs include the British Business Bank (£75m).",
+   "angle": "Late-stage biotech and medtech portfolio companies often need software, data-platform or device-software help as they scale; CHI's life sciences and medical device reviews could be offered through the fund.",
+   "score": 50,
+   "url": "https://www.startupmag.co.uk/funding/advent-life-sciences-closes-first-growth-equity-vehicle/",
+   "source": "research",
+   "profile": {
+    "site": "https://www.adventls.com",
+    "linkedin": "",
+    "hq": "UK",
+    "founded": "",
+    "about": "Life sciences venture and growth investor focused on UK therapeutics, biotech and medtech."
+   },
+   "people": [
+    {
+     "name": "Shahzad Malik",
+     "title": "General Partner",
+     "url": "https://www.startupmag.co.uk/funding/advent-life-sciences-closes-first-growth-equity-vehicle/",
+     "why": "Leads the growth fund."
+    },
+    {
+     "name": "Steve Pawsey",
+     "title": "Growth Partner",
+     "url": "https://www.startupmag.co.uk/funding/advent-life-sciences-closes-first-growth-equity-vehicle/",
+     "why": "Works with portfolio companies on scale-up."
+    }
+   ]
+  },
+  {
+   "id": "cur:bootstrap-europe",
+   "company": "Bootstrap Europe",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "product",
+   "country": "United Kingdom",
+   "size": "startup",
+   "employees": "",
+   "signal": "funding",
+   "date": "2026-12-15",
+   "detail": "Venture debt Fund IV reached EUR 183 million from 25 LPs (predecessor fund EUR 130m) and remains open; it targets 30-40 companies with average initial facilities of EUR 10m, mostly in the EU, UK and Switzerland.",
+   "angle": "Venture debt backs revenue-stage tech companies that are scaling; a dedicated or outstaffed engineering team is a practical resource for those portfolio companies.",
+   "score": 46,
+   "url": "https://itbrief.co.uk/story/bootstrap-europe-raises-183-million-for-venture-debt-fund",
+   "source": "research",
+   "profile": {
+    "site": "",
+    "linkedin": "",
+    "hq": "London / Zurich / Luxembourg",
+    "founded": "2015",
+    "about": "European venture debt provider."
+   },
+   "people": [
+    {
+     "name": "Fatou Diagne",
+     "title": "Co-founder and Managing Partner",
+     "url": "https://itbrief.co.uk/story/bootstrap-europe-raises-183-million-for-venture-debt-fund",
+     "why": "Leads the firm and Fund IV."
+    },
+    {
+     "name": "Stéphanie Heller",
+     "title": "Co-founder and Managing Partner",
+     "url": "https://itbrief.co.uk/story/bootstrap-europe-raises-183-million-for-venture-debt-fund",
+     "why": "Leads the firm and Fund IV."
+    }
+   ]
+  },
+  {
+   "id": "cur:rothschild-co",
+   "company": "Rothschild & Co",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "modern",
+   "country": "France",
+   "size": "enterprise",
+   "employees": "about 4,800",
+   "signal": "leadership",
+   "date": "2026-11-12",
+   "detail": "Geoffroy de Ridder (previously Head of Technology and Operations at Lombard Odier) named Group Chief Technology and Operations Officer and CTOO of the Wealth and Asset Management business, effective December 2026.",
+   "angle": "A new CTOO is just starting with a remit covering technology and operations for Wealth and Asset Management; that makes now a natural time to offer a 3-week Wealth Platform Health Check as an independent baseline for his first plan.",
+   "score": 74,
+   "url": "https://www.rothschildandco.com/en/newsroom/press-releases/2026/11/rothschild-co-appoints-geoffroy-de-ridder-as-group-chief-technology-and-operations-officer/",
+   "source": "research",
+   "profile": {
+    "site": "https://www.rothschildandco.com",
+    "linkedin": "",
+    "hq": "",
+    "founded": "",
+    "about": "Independent financial advisory, wealth and asset management group with about 4,800 specialists in over 50 countries."
+   },
+   "people": [
+    {
+     "name": "Geoffroy de Ridder",
+     "title": "Group Chief Technology and Operations Officer",
+     "url": "https://www.rothschildandco.com/en/newsroom/press-releases/2026/11/rothschild-co-appoints-geoffroy-de-ridder-as-group-chief-technology-and-operations-officer/",
+     "why": "Newly appointed; owns technology and operations."
+    },
+    {
+     "name": "François Pérol",
+     "title": "Managing Partner",
+     "url": "https://www.rothschildandco.com/en/newsroom/press-releases/2026/11/rothschild-co-appoints-geoffroy-de-ridder-as-group-chief-technology-and-operations-officer/",
+     "why": "Quoted on technology as a strategic priority."
+    }
+   ]
+  },
+  {
+   "id": "cur:middlesex-savings-bank",
+   "company": "Middlesex Savings Bank",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United States",
+   "size": "mid",
+   "employees": "",
+   "signal": "leadership",
+   "date": "2026-11-24",
+   "detail": "Natick, Massachusetts savings bank announced Jeffrey Bradbury, CISSP, as its new Chief Information Officer.",
+   "angle": "A new CIO usually sets core, digital and integration priorities in the first months; a Core & Integration Modernisation Assessment gives him an outside view to start that work.",
+   "score": 66,
+   "url": "https://www.middlesexbank.com/About/What-s-New/Blog/November-2026/Middlesex-Savings-Bank-Welcomes-Jeffrey-Bradbury-a",
+   "source": "research",
+   "profile": {
+    "site": "https://www.middlesexbank.com",
+    "linkedin": "",
+    "hq": "Natick, Massachusetts",
+    "founded": "",
+    "about": "Massachusetts savings bank headquartered in Natick."
+   },
+   "people": [
+    {
+     "name": "Jeffrey Bradbury",
+     "title": "Chief Information Officer",
+     "url": "https://www.middlesexbank.com/About/What-s-New/Blog/November-2026/Middlesex-Savings-Bank-Welcomes-Jeffrey-Bradbury-a",
+     "why": "Newly appointed CIO."
+    },
+    {
+     "name": "Dana Neshe",
+     "title": "President and CEO",
+     "url": "https://www.middlesexbank.com/About/What-s-New/Blog/November-2026/Middlesex-Savings-Bank-Welcomes-Jeffrey-Bradbury-a",
+     "why": "Quoted on the appointment."
+    }
+   ]
+  },
+  {
+   "id": "cur:first-hawaiian",
+   "company": "First Hawaiian, Inc. / TriCo Bancshares",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "United States",
+   "size": "enterprise",
+   "employees": "",
+   "signal": "ma",
+   "date": "2026-12-11",
+   "detail": "All regulatory approvals received for First Hawaiian's all-stock acquisition of TriCo Bancshares, with closing expected January 1, 2027; the combined bank will have about $34 billion in assets and serve customers under both brands as integration progresses.",
+   "angle": "Once the deal closes on January 1, the work moves to integrating two banks under two brands; a Core & Integration Modernisation Assessment fits the planning stage of that conversion.",
+   "score": 60,
+   "url": "https://www.sec.gov/Archives/edgar/data/0000036377/000110465926136936/tm2631807d1_ex99-1.htm",
+   "source": "research",
+   "profile": {
+    "site": "https://www.fhb.com",
+    "linkedin": "",
+    "hq": "Honolulu, Hawaii",
+    "founded": "",
+    "about": "Hawaii bank holding company acquiring Chico, California-based TriCo Bancshares (Tri Counties Bank)."
+   },
+   "people": [
+    {
+     "name": "Bob Harrison",
+     "title": "Chairman, President and CEO, First Hawaiian, Inc.",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000036377/000110465926136936/tm2631807d1_ex99-1.htm",
+     "why": "Leads the acquirer and the integration."
+    },
+    {
+     "name": "Rick Smith",
+     "title": "President and CEO, TriCo Bancshares",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000036377/000110465926136936/tm2631807d1_ex99-1.htm",
+     "why": "Leads the bank being acquired."
+    }
+   ]
+  },
+  {
+   "id": "cur:vr-teilhaberbank-metropolregion-nuernberg",
+   "company": "VR TeilhaberBank Metropolregion Nürnberg eG / VR-Bank Würzburg",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "modern",
+   "country": "Germany",
+   "size": "mid",
+   "employees": "about 1,100 combined",
+   "signal": "ma",
+   "date": "2026-12-02",
+   "detail": "The two Franconian cooperative banks signed a letter of intent to merge, with combined total assets over EUR 8.3bn and about 290,000 customers; member assemblies vote in 2027.",
+   "angle": "With the merger agreement still being drafted, this is a natural time to plan data migration and process alignment; a Core & Integration Modernisation Assessment fits.",
+   "score": 64,
+   "url": "https://www.fondsprofessionell.de/news/unternehmen/headline/in-bayern-entsteht-ein-neuer-volksbanken-riese-255964/",
+   "source": "research",
+   "profile": {
+    "site": "https://www.vr-teilhaberbank.de",
+    "linkedin": "",
+    "hq": "Nürnberg, Germany",
+    "founded": "",
+    "about": "Cooperative bank in the Nürnberg metropolitan region merging with VR-Bank Würzburg."
+   },
+   "people": [
+    {
+     "name": "Dirk Helmbrecht",
+     "title": "CEO (Vorstandsvorsitzender), VR TeilhaberBank",
+     "url": "https://www.infranken.de/lk/franken/vr-banken-wuerzburg-und-nuernberg-planen-fusion-290000-kunden-betroffen-art-6418671",
+     "why": "Leads the larger merging bank."
+    },
+    {
+     "name": "Claus Reder",
+     "title": "Board member, VR-Bank Würzburg",
+     "url": "https://www.fondsprofessionell.de/news/unternehmen/headline/in-bayern-entsteht-ein-neuer-volksbanken-riese-255964/",
+     "why": "Würzburg-side executive in the merger."
+    }
+   ]
+  },
   {
    "id": "cur:volksbank-stuttgart",
    "company": "Volksbank Stuttgart eG",
