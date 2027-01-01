@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 07:10 Madrid",
+ "updated": "2027-01-01 07:13 Madrid",
  "items": [
   {
    "id": "cur:sogelink",
@@ -8452,21 +8452,6 @@
    "source": "research"
   },
   {
-   "id": "cur:beckman-coulter",
-   "company": "Beckman Coulter",
-   "seg": "healthtech",
-   "icp": "HLT-1",
-   "country": "US",
-   "size": "enterprise",
-   "signal": "fda_recall",
-   "date": "2026-09-02",
-   "detail": "7 software recalls (DxC analysers)",
-   "angle": "Staff augmentation for the analyser line",
-   "score": 64,
-   "url": "https://api.fda.gov/device/recall.json?search=root_cause_description:%22Software+design%22+AND+recalling_firm:%22Beckman+Coulter%22&limit=5",
-   "source": "research"
-  },
-  {
    "id": "cur:philips-north-america",
    "company": "Philips North America",
    "seg": "healthtech",
@@ -15907,6 +15892,707 @@
    "founded": "2008",
    "about": "MRI and CT post-processing software maker (Olea Sphere), part of the Canon Medical Systems group.",
    "people": []
+  },
+  {
+   "id": "cur:first-financial-bankshares",
+   "company": "First Financial Bankshares",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": "",
+   "signal": "leadership",
+   "date": "2026-11-23",
+   "detail": "First Financial Bank (Abilene, Texas; $15.16bn total assets at 30 Sep 2026, 81 Texas locations) promoted Frank Gioia, EVP overseeing Digital Solutions and the Customer Care Center, to the newly created role of Chief Digital and Innovation Officer.",
+   "angle": "New, first-time digital and innovation role at a $15bn Texas bank. The CEO says the position is meant to build on digital progress, and Gioia is tasked with turning emerging technology into practical business solutions. A natural point to offer the Core & Integration Modernisation Assessment or the Compliance & Data Readiness Sprint, covering digital channel integration and data/AI use cases.",
+   "score": 78,
+   "url": "https://www.morningstar.com/news/pr-newswire/20261123da04761/first-financial-announces-promotion-of-frank-gioia-to-chief-digital-and-innovation-officer",
+   "source": "research",
+   "profile": {
+    "site": "https://www.ffin.com",
+    "linkedin": "",
+    "hq": "Abilene, United States",
+    "founded": "",
+    "about": "Texas financial holding company (Nasdaq: FFIN) operating First Financial Bank, First Financial Wealth Management and First Technology Services."
+   },
+   "people": [
+    {
+     "name": "Frank Gioia",
+     "title": "Chief Digital and Innovation Officer",
+     "url": "https://www.morningstar.com/news/pr-newswire/20261123da04761/first-financial-announces-promotion-of-frank-gioia-to-chief-digital-and-innovation-officer",
+     "why": "Newly appointed owner of digital and innovation strategy; joined First Financial in 2015."
+    },
+    {
+     "name": "David Bailey",
+     "title": "President and Chief Executive Officer, First Financial Bank",
+     "url": "https://morningstar.com/news/pr-newswire/20261015da73530/first-financial-bankshares-announces-third-quarter-2026-earnings",
+     "why": "CEO who created the role and sponsors the digital agenda."
+    }
+   ]
+  },
+  {
+   "id": "cur:cross-river-bank",
+   "company": "Cross River Bank",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": "919",
+   "signal": "ai_launch",
+   "date": "2026-12-23",
+   "detail": "Cross River (Fort Lee, NJ; $9.01bn total assets Q3 2026) announced it built CRBi, its internal AI data-intelligence platform, and partnered with Preql AI to add a governed business-context layer over definitions spanning finance, risk, compliance and operations.",
+   "angle": "The bank has just made an internal AI/semantic-layer platform public and is actively extending it with outside partners. That makes it a good time to offer data engineering capacity or the Compliance & Data Readiness Sprint for the source-system integration, data quality and audit trail around CRBi.",
+   "score": 68,
+   "url": "https://www.businesswire.com/news/home/20261223255713/en/Cross-River-Builds-Internal-AI-Data-Intelligence-Platform-CRBi-Leveraging-Preqls-Context-Platform",
+   "source": "research",
+   "profile": {
+    "site": "https://www.crossriver.com",
+    "linkedin": "",
+    "hq": "Fort Lee, United States",
+    "founded": "",
+    "about": "FDIC-member technology bank that offers embedded payments, cards, lending and digital-asset services and is a banking partner to fintechs."
+   },
+   "people": [
+    {
+     "name": "Pravesh Rijal",
+     "title": "Chief AI Officer",
+     "url": "https://www.businesswire.com/news/home/20261223255713/en/Cross-River-Builds-Internal-AI-Data-Intelligence-Platform-CRBi-Leveraging-Preqls-Context-Platform",
+     "why": "Quoted owner of the CRBi internal intelligence platform."
+    }
+   ]
+  },
+  {
+   "id": "cur:as-citadele-banka",
+   "company": "AS Citadele banka",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "enterprise",
+   "country": "Latvia",
+   "size": "mid",
+   "employees": "1,288 (2025)",
+   "signal": "ma",
+   "date": "2026-12-21",
+   "detail": "Lion Finance Group PLC (LSE) agreed to buy up to 90% of Riga-based Citadele (EUR 5.63bn total assets at 30 Sep 2026; 416,900 active customers) for about EUR 580m in cash from a Ripplewood-led consortium. Closing is expected by the end of Q3 2027, subject to ECB and Baltic supervisory approval.",
+   "angle": "Change of ownership at a pan-Baltic bank, with a long pre-closing period ahead. Reports say Citadele keeps its licence, brand, management and core banking platform, so the fit is not a core migration. It is group reporting, integration and data alignment with the new parent: pitch the Compliance & Data Readiness Sprint or a Core & Integration Modernisation Assessment focused on interfaces.",
+   "score": 66,
+   "url": "https://www.londonstockexchange.com/en/news/article/BGEO/lfg-signs-the-acquisition-of-citadele-banka/1a49-59-83-36-b4-44a2a9",
+   "source": "research",
+   "profile": {
+    "site": "https://www.cblgroup.com",
+    "linkedin": "",
+    "hq": "Riga, Latvia",
+    "founded": "2010",
+    "about": "Latvia's third-largest bank, serving retail and business customers in Latvia, Estonia and Lithuania."
+   },
+   "people": [
+    {
+     "name": "Rūta Ežerskienė",
+     "title": "CEO and Chairwoman of the Management Board",
+     "url": "https://lrt.lt/en/news-in-english/19/3151108/uk-listed-lion-finance-group-to-acquire-citadele-bank-for-eur580-million",
+     "why": "Citadele CEO, quoted on the deal; owns post-signing integration."
+    }
+   ]
+  },
+  {
+   "id": "cur:capital-city-bank-group",
+   "company": "Capital City Bank Group",
+   "seg": "fintech",
+   "icp": "FIN-2",
+   "practice": "enterprise",
+   "country": "United States",
+   "size": "mid",
+   "employees": "927",
+   "signal": "regulation",
+   "date": "2026-12-29",
+   "detail": "Capital City Bank (Tallahassee, FL; about $4.4bn assets) set up a Risk Division from 1 Jan 2027 that combines Corporate Compliance, Corporate Security, Enterprise Risk Management, Internal Controls and Human Capital Management. It appointed Ashley Leggett, previously Chief People Officer, to the newly created Chief Risk Officer role.",
+   "angle": "A brand-new enterprise risk organisation is being stood up from January, under a first-time CRO. That is a natural moment for the Compliance & Data Readiness Sprint, covering risk and control data, reporting and workflow automation across the merged functions.",
+   "score": 58,
+   "url": "https://www.morningstar.com/news/globe-newswire/9903043/capital-city-bank-establishes-risk-division-to-support-enterprise-wide-risk-management",
+   "source": "research",
+   "profile": {
+    "site": "https://www.ccbg.com",
+    "linkedin": "",
+    "hq": "Tallahassee, United States",
+    "founded": "1895",
+    "about": "Florida-based bank holding company (Nasdaq: CCBG) operating Capital City Bank."
+   },
+   "people": [
+    {
+     "name": "Ashley Leggett",
+     "title": "Chief Risk Officer (from 1 Jan 2027)",
+     "url": "https://www.morningstar.com/news/globe-newswire/9903043/capital-city-bank-establishes-risk-division-to-support-enterprise-wide-risk-management",
+     "why": "Newly appointed head of the new Risk Division."
+    },
+    {
+     "name": "Beth Corum",
+     "title": "President, Capital City Bank",
+     "url": "https://www.morningstar.com/news/globe-newswire/9903043/capital-city-bank-establishes-risk-division-to-support-enterprise-wide-risk-management",
+     "why": "Bank president, quoted on the reorganisation."
+    },
+    {
+     "name": "Lynne Jensen",
+     "title": "Senior Vice President and Chief Technology Officer",
+     "url": "https://stockanalysis.com/stocks/ccbg/company/",
+     "why": "Technology owner for any risk-data or workflow tooling."
+    }
+   ]
+  },
+  {
+   "id": "cur:paybis",
+   "company": "Paybis",
+   "seg": "fintech",
+   "icp": "FIN-1",
+   "practice": "product",
+   "country": "Latvia",
+   "size": "mid",
+   "employees": "about 200",
+   "signal": "leadership",
+   "date": "2026-11-25",
+   "detail": "Crypto payments infrastructure provider Paybis (Bank of Latvia MiCA CASP and PSD2 payment-institution licences) appointed Tony Lees, formerly CPO of Wirex and VP of product at ICEO, as Chief Product Officer, effective immediately. He oversees B2C, B2B and core infrastructure.",
+   "angle": "New CPO given one product vision across consumer and business lines right after the EU licences. A good time to offer dedicated product-engineering capacity or an architecture review of the B2B infrastructure.",
+   "score": 60,
+   "url": "https://www.fintechfutures.com/job-cuts-new-hires/exclusive-paybis-tony-lees-chief-product-officer-appointment",
+   "source": "research",
+   "profile": {
+    "site": "https://paybis.com",
+    "linkedin": "",
+    "hq": "Latvia",
+    "founded": "2014",
+    "about": "Crypto on/off-ramp and payments infrastructure serving about 7 million users and hundreds of businesses."
+   },
+   "people": [
+    {
+     "name": "Tony Lees",
+     "title": "Chief Product Officer",
+     "url": "https://www.fintechfutures.com/job-cuts-new-hires/exclusive-paybis-tony-lees-chief-product-officer-appointment",
+     "why": "Newly appointed; owns product across B2C, B2B and core infrastructure."
+    },
+    {
+     "name": "Innokenty Isers",
+     "title": "Founder and CEO",
+     "url": "https://www.fintechfutures.com/job-cuts-new-hires/exclusive-paybis-tony-lees-chief-product-officer-appointment",
+     "why": "CEO, quoted on the appointment."
+    }
+   ]
+  },
+  {
+   "id": "cur:munters",
+   "company": "Munters",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "data_ai",
+   "country": "Sweden",
+   "size": "mid",
+   "employees": "about 5,000",
+   "signal": "ma",
+   "date": "2026-12-02",
+   "detail": "Munters agreed to acquire Exergenics Pty (Melbourne; 10 employees, ~AUD1.5m revenue), maker of AI-driven optimisation software for chilled water plants; it will join Munters' Data Center Technologies division, with closing expected at end of 2026.",
+   "angle": "Munters is adding a software/ML layer to its cooling equipment and says it will roll it out across its products; integrating a small software team into a hardware-and-controls portfolio is a natural moment to offer 1-2 embedded/data engineers or the 2-3 week Embedded & Cyber Resilience Act review of controllers and connected units that will carry the new software.",
+   "score": 66,
+   "url": "https://www.coolingpost.com/world-news/munters-to-acquire-cooling-software-firm/",
+   "source": "research",
+   "profile": {
+    "site": "https://www.munters.com",
+    "linkedin": "",
+    "hq": "Kista, Sweden",
+    "founded": "1955",
+    "about": "Climate-control technology group (humidity control, air and liquid cooling, air purification, controllers and software) organised in AirTech, Data Center Technologies and FoodTech."
+   },
+   "people": [
+    {
+     "name": "Frank Pellegrino",
+     "title": "President, Data Center Technologies division, Munters",
+     "url": "https://www.datacenterdynamics.com/en/news/munters-acquires-chiller-optimization-software-provider-exergenics/",
+     "why": "Owns the division absorbing Exergenics and is quoted on adding a new layer of intelligence to Munters' products."
+    },
+    {
+     "name": "Iain Stewart",
+     "title": "CEO, Exergenics",
+     "url": "https://www.datacenterdynamics.com/en/news/munters-acquires-chiller-optimization-software-provider-exergenics/",
+     "why": "Founder of the acquired software company; leads R&D roll-out to existing sites after the deal."
+    }
+   ]
+  },
+  {
+   "id": "cur:g-ntner-group",
+   "company": "Güntner Group",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "modern",
+   "country": "Germany",
+   "size": "enterprise",
+   "employees": "nearly 7,000",
+   "signal": "ma",
+   "date": "2026-12-07",
+   "detail": "Koç Holding signed an agreement to acquire an indirect 75% stake in Güntner Group from A-HEAT (which keeps 25%) at a €1.685bn equity value; Güntner expects ~€920m revenue in FY2026 (+30% y/y) and closing is expected in H1 2027.",
+   "angle": "An ownership change with closing in H1 2027 and strong data-centre cooling growth usually triggers integration and product-roadmap work; Güntner already has a Head of Digital Transformation, so offer 1-2 embedded specialists or an Embedded & Cyber Resilience Act review for any controllers/connected units in the portfolio (to be confirmed in discovery).",
+   "score": 58,
+   "url": "https://macaubusiness.com/koc-holding-signs-agreement-to-acquire-a-majority-stake-in-guntner-group/",
+   "source": "research",
+   "profile": {
+    "site": "https://www.guntner.com",
+    "linkedin": "",
+    "hq": "Fürstenfeldbruck, Germany",
+    "founded": "1931",
+    "about": "German heat-exchange and cooling manufacturer (dry coolers, air coolers, condensers, gas and hybrid coolers) for food cooling, HVAC, data centres and energy."
+   },
+   "people": [
+    {
+     "name": "Michael Freiherr",
+     "title": "Head of Technologies & Innovation; MD, Güntner Group Europe",
+     "url": "https://www.guntner.com/about-us",
+     "why": "Technology owner for product development across the group."
+    },
+    {
+     "name": "Anca Copariu",
+     "title": "Head of Digital Transformation",
+     "url": "https://www.guntner.com/about-us",
+     "why": "Leads digital transformation, relevant to post-deal integration and connected offerings."
+    },
+    {
+     "name": "Horst Schmalz",
+     "title": "Global Chief Operations Officer; MD, Güntner Group Europe",
+     "url": "https://www.guntner.com/about-us",
+     "why": "Runs global operations across five manufacturing hubs during the ownership change."
+    }
+   ]
+  },
+  {
+   "id": "cur:invisio",
+   "company": "INVISIO",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "data_ai",
+   "country": "Denmark",
+   "size": "mid",
+   "employees": "336",
+   "signal": "leadership",
+   "date": "2026-12-01",
+   "detail": "Alan Hunter joined INVISIO on 1 December 2026 as Chief Information Officer and new member of group management (announced 28 October 2026), leading secure IT operations, AI and automation, business resilience and digital support for growth.",
+   "angle": "A newly seated CIO setting the group's AI, automation and IT-security agenda in his first months is a natural time to offer data/AI engineering capacity, and 1-2 embedded specialists for the headset, control-unit and software product lines; note that defence-only products may fall outside the Cyber Resilience Act, so lead with capacity rather than a CRA review.",
+   "score": 62,
+   "url": "https://www.placera.se/telegram/avanza/16_6610f579-4f2f-4516-9a53-fb8f39625ed5.html",
+   "source": "research",
+   "profile": {
+    "site": "https://corp.invisio.com",
+    "linkedin": "",
+    "hq": "Copenhagen, Denmark",
+    "founded": "",
+    "about": "Nasdaq Stockholm-listed maker of communication and hearing-protection systems (headsets, control units, intercoms, hubs, software) for defence and public-safety professionals."
+   },
+   "people": [
+    {
+     "name": "Alan Hunter",
+     "title": "Chief Information Officer, member of group management",
+     "url": "https://www.placera.se/telegram/avanza/16_6610f579-4f2f-4516-9a53-fb8f39625ed5.html",
+     "why": "New CIO from 1 December 2026, owns IT, AI/automation and security agenda."
+    },
+    {
+     "name": "Lars Højgård Hansen",
+     "title": "CEO",
+     "url": "https://www.placera.se/telegram/avanza/16_6610f579-4f2f-4516-9a53-fb8f39625ed5.html",
+     "why": "CEO who made the appointment and framed IT, security and AI as central to strategy."
+    }
+   ]
+  },
+  {
+   "id": "cur:ebm-papst-group",
+   "company": "ebm-papst Group",
+   "seg": "industrial",
+   "icp": "IND-1",
+   "practice": "embedded",
+   "country": "Germany",
+   "size": "enterprise",
+   "employees": "more than 13,000",
+   "signal": "ma",
+   "date": "2026-12-18",
+   "detail": "Madison Air Solutions (NYSE: MAIR) completed its acquisition of ebm-papst (announced August 2026 at a €5.1bn enterprise value); ebm-papst stays headquartered in Mulfingen and the deal targets ~$160m annual run-rate synergies by year three.",
+   "angle": "Closing starts the integration phase across fans, motors, electronics, controls and software (incl. the NEXAIRA data-centre platform); post-merger product alignment is a natural point to offer 1-2 embedded specialists or a 2-3 week Embedded & Cyber Resilience Act review of connected fan/controls products sold into the EU.",
+   "score": 52,
+   "url": "https://finviz.com/news/435111/madison-air-and-ebm-papst-begin-new-chapter-following-acquisition",
+   "source": "research",
+   "profile": {
+    "site": "https://www.ebmpapst.com",
+    "linkedin": "",
+    "hq": "Mulfingen, Germany",
+    "founded": "",
+    "about": "Fan, blower and motor technology maker with electronics, controls, software and services for HVAC and cooling; now part of Madison Air."
+   },
+   "people": [
+    {
+     "name": "Dr. Klaus Geißdörfer",
+     "title": "CEO, ebm-papst",
+     "url": "https://finviz.com/news/435111/madison-air-and-ebm-papst-begin-new-chapter-following-acquisition",
+     "why": "Leads ebm-papst through the integration into Madison Air."
+    },
+    {
+     "name": "Jill Wyant",
+     "title": "President and CEO, Madison Air",
+     "url": "https://finviz.com/news/435111/madison-air-and-ebm-papst-begin-new-chapter-following-acquisition",
+     "why": "Acquirer CEO driving synergy and integration plan."
+    }
+   ]
+  },
+  {
+   "id": "cur:ignite-group",
+   "company": "Ignite Group",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "data_ai",
+   "country": "Netherlands",
+   "size": "mid",
+   "employees": "300+",
+   "signal": "leadership",
+   "date": "2026-12-22",
+   "detail": "Ignite Group, a European public-funding consultancy with 300+ employees across offices in Germany and the Netherlands, appointed Lars Heymeier to the newly created role of Group Chief Technology & AI Officer (22 Dec 2026); on 17 Dec 2026 it opened a Hamburg Tech Center as a base for its AI Competence Center, and on 10 Dec 2026 it acquired Rotterdam-based WBSO adviser Innocision.",
+   "angle": "A newly created CTO/AI role, a new Hamburg Tech Center for the AI Competence Center and an acquisition, all in one month, make December a natural time to offer a dedicated data/AI engineering team or outstaffed specialists who work inside the new tech center's roadmap.",
+   "score": 72,
+   "url": "https://www.consultancy.eu/news/14869/ignite-group-appoints-lars-heymeier-as-chief-technology-ai-officer",
+   "source": "research",
+   "profile": {
+    "site": "https://ignite-group.com",
+    "linkedin": "",
+    "hq": "Netherlands / Germany (offices in both; HQ city not confirmed)",
+    "founded": "",
+    "about": "European public-funding and grants consultancy (grant desks, grant administration systems, Funding Scan, Horizon Europe/EIC) with 300+ specialists."
+   },
+   "people": [
+    {
+     "name": "Lars Heymeier",
+     "title": "Group Chief Technology & AI Officer",
+     "url": "https://ignite-group.com/news/ignite-group-expands-technology-and-ai-investment-with-new-hamburg-location/",
+     "why": "Newly appointed to a newly created role; leads the AI Competence Center and the new Hamburg Tech Center."
+    },
+    {
+     "name": "Manuel Ebner",
+     "title": "CEO, Ignite Group",
+     "url": "https://www.consultancy.eu/news/14869/ignite-group-appoints-lars-heymeier-as-chief-technology-ai-officer",
+     "why": "CEO who is quoted on the appointment and drives the group's buy-and-build growth."
+    }
+   ]
+  },
+  {
+   "id": "cur:telelink-business-services-group-tbs",
+   "company": "Telelink Business Services Group (TBS)",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "enterprise",
+   "country": "Bulgaria",
+   "size": "mid",
+   "employees": "357 (31 Dec 2023, per StockAnalysis)",
+   "signal": "ma",
+   "date": "2026-12-17",
+   "detail": "Telelink Business Services Group AD, listed on the Bulgarian Stock Exchange, signed on 17 Dec 2026 to acquire three Romanian Microsoft Dynamics ERP/CRM and UiPath/Microsoft RPA firms (Linksoft BSD, Cloud Perform Software and Beedigital Solutions). Capital.bg, as reported by Dealroom, gives the price as EUR 25.34M for 100%, paid in three stages with full ownership by 2029.",
+   "angle": "A multi-country acquisition run (the UK's Ideal in 2026, and now Romania) adds Microsoft Dynamics and RPA practices that must be integrated and scaled. That makes it a natural time to offer white-label or dedicated Dynamics/Power Platform and integration engineers as extra delivery capacity.",
+   "score": 62,
+   "url": "https://chambers.com/articles/rtpr-advises-telelink-business-services-on-acquisition-of-linksoft-cloud-perform-and-beedigital",
+   "source": "research",
+   "profile": {
+    "site": "https://www.tbs.tech",
+    "linkedin": "",
+    "hq": "Bulgaria",
+    "founded": "2006",
+    "about": "Bulgarian IT services and systems integration group (IT infrastructure, hardware/software, services) expanding across Europe by acquisition."
+   },
+   "people": []
+  },
+  {
+   "id": "cur:nestit-group",
+   "company": "Nestit Group",
+   "seg": "partners",
+   "icp": "PRT",
+   "practice": "enterprise",
+   "country": "Sweden",
+   "size": "mid",
+   "employees": "not disclosed (21 group companies, combined turnover > SEK 1.2bn)",
+   "signal": "ma",
+   "date": "2026-12-18",
+   "detail": "MVI-owned Nestit Group acquired Dynapro AS, a Microsoft Dynamics 365 Business Central partner in Asker, Norway (18 Dec 2026). It is Nestit's third Norwegian company, bringing the group to 21 companies with combined turnover above SEK 1.2 billion against a SEK 2 billion target.",
+   "angle": "Nestit is adding business-systems capability and says it wants to push AI in ERP. That is a natural time to offer dedicated Business Central/Power Platform and integration developers, or white-label delivery capacity, across its 21 companies.",
+   "score": 60,
+   "url": "https://news.cision.com/se/nestit-group/r/nestit-group-forvarvar-dynapro-och-starker-sin-satsning-pa-ai-inom-affarssystem,c4438574",
+   "source": "research",
+   "profile": {
+    "site": "https://www.nestitgroup.com",
+    "linkedin": "",
+    "hq": "Sweden",
+    "founded": "2024",
+    "about": "Nordic buy-and-build group of IT and office-solutions providers for SMBs, owned by investment company MVI."
+   },
+   "people": [
+    {
+     "name": "Johannes Boson",
+     "title": "CEO, Nestit Group",
+     "url": "https://news.cision.com/se/nestit-group/r/nestit-group-forvarvar-dynapro-och-starker-sin-satsning-pa-ai-inom-affarssystem,c4438574",
+     "why": "Group CEO driving the acquisitions and the AI push in business systems."
+    },
+    {
+     "name": "Geir Støen",
+     "title": "CEO, Dynapro",
+     "url": "https://news.cision.com/se/nestit-group/r/nestit-group-forvarvar-dynapro-och-starker-sin-satsning-pa-ai-inom-affarssystem,c4438574",
+     "why": "Leads the acquired Business Central practice, which keeps its brand."
+    },
+    {
+     "name": "Tor Asbjørn Øvrebø",
+     "title": "Managing Director Norway, Nestit Group",
+     "url": "https://news.cision.com/se/nestit-group/r/nestit-group-strengthens-its-norwegian-presence-through-the-acquisition-of-digital-radgivning-dira,c4355059",
+     "why": "Runs the Norwegian cluster that Dynapro joins."
+    }
+   ]
+  },
+  {
+   "id": "cur:primerica",
+   "company": "Primerica",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "practice": "enterprise",
+   "country": "United States",
+   "size": "mid",
+   "employees": "2,301",
+   "signal": "leadership",
+   "date": "2026-12-15",
+   "detail": "Primerica announced on 2026-12-15 (Business Wire / SEC 8-K Ex.99.1) a senior leadership reshuffle effective January 1, 2027: Chief Insurance Officer Nick Craven becomes COO responsible for operations of all lines of business, COO Bobby Peterman becomes President, and Julie Seman becomes President, Marketing and Distribution.",
+   "angle": "A new COO who owns operations across all lines of business from Jan 1, 2027, and a CEO who frames the change as groundwork for the 'next 50 years', make early 2027 a natural time to offer an operations and workflow review (policy admin, agent/field tooling, process automation) under CHI's enterprise practice, with a 2-3 week assessment as the entry point.",
+   "score": 62,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001475922/000119312526496806/pri-ex99_1.htm",
+   "source": "research",
+   "profile": {
+    "site": "https://www.primerica.com",
+    "linkedin": "",
+    "hq": "Duluth, Georgia, United States",
+    "founded": "1927",
+    "about": "Financial services distribution company selling term life insurance, mutual funds, managed accounts, annuities and loans to middle-income households in the US and Canada; #3 issuer of term life insurance in North America in 2025."
+   },
+   "people": [
+    {
+     "name": "Nick (Nicholas) E. Craven",
+     "title": "Chief Operating Officer (effective Jan 1, 2027; previously Chief Insurance Officer)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001475922/000119312526496806/pri-ex99_1.htm",
+     "why": "Newly appointed COO responsible for operations of all lines of business."
+    },
+    {
+     "name": "Robert (Bobby) H. Peterman, Jr.",
+     "title": "President (effective Jan 1, 2027; previously COO)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001475922/000119312526496806/pri-ex99_1.htm",
+     "why": "Craven reports to him; oversees overall business operations."
+    },
+    {
+     "name": "Glenn J. Williams",
+     "title": "Chief Executive Officer",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001475922/000119312526496806/pri-ex99_1.htm",
+     "why": "CEO who announced the leadership changes."
+    }
+   ]
+  },
+  {
+   "id": "cur:hci-group",
+   "company": "HCI Group",
+   "seg": "insurance",
+   "icp": "INS-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": "594",
+   "signal": "expansion",
+   "date": "2026-12-10",
+   "detail": "HCI Group (NYSE: HCI) created a new Reinsurance Division and named Robert McKenzie Jr., most recently President for Sales and Segments, North America at Marsh Re, as its President (GlobeNewswire, Tampa, 2026-12-10).",
+   "angle": "Standing up a new reinsurance division is a natural moment to offer data and integration work for the new business line (submission intake, exposure and treaty data pipelines, reporting). Note that HCI has an in-house insurtech affiliate (Exzeo, NYSE: XZO), so position CHI as extra engineering capacity or data-engineering support, not a platform replacement.",
+   "score": 52,
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419024/12000/en/hci-group-names-reinsurance-veteran-robert-mckenzie-jr-president-of-newly-created-reinsurance-division.html",
+   "source": "research",
+   "profile": {
+    "site": "https://www.hcigroup.com",
+    "linkedin": "",
+    "hq": "Tampa, Florida, United States",
+    "founded": "2006",
+    "about": "Diversified holding company in homeowners insurance, reinsurance, real estate, claims services and insurance technology; in the Russell 2000 and S&P SmallCap 600."
+   },
+   "people": [
+    {
+     "name": "Robert McKenzie Jr.",
+     "title": "President, Reinsurance Division",
+     "url": "https://www.globenewswire.com/news-release/2026/12/10/3419024/12000/en/hci-group-names-reinsurance-veteran-robert-mckenzie-jr-president-of-newly-created-reinsurance-division.html",
+     "why": "Newly appointed head of the newly created division."
+    },
+    {
+     "name": "Paresh Patel",
+     "title": "Chairman and Chief Executive Officer",
+     "url": "https://www.globenewswire.com/news-release/2026/12/10/3419024/12000/en/hci-group-names-reinsurance-veteran-robert-mckenzie-jr-president-of-newly-created-reinsurance-division.html",
+     "why": "CEO driving the reinsurance expansion."
+    }
+   ]
+  },
+  {
+   "id": "cur:riverain-technologies",
+   "company": "Riverain Technologies",
+   "seg": "healthtech",
+   "icp": "HLT-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "startup",
+   "employees": "11-50",
+   "signal": "fda_510k",
+   "date": "2026-12-10",
+   "detail": "Riverain Technologies received FDA 510(k) clearance for ClearRead CT Aorta, AI software that automatically measures ascending, descending and abdominal aortic diameters on CT scans ordered for other reasons; it joins the ClearRead CT suite and is available now.",
+   "angle": "A new FDA-cleared AI software module going to market within radiologists' existing workflow. Right after clearance the software and cybersecurity documentation for the next release is being planned, so the 2-week FDA Cyber & Software Gap Review fits the timing.",
+   "score": 45,
+   "url": "https://www.auntminnie.com/clinical-news/ct/news/16581045/riverain-technologies-riverain-gets-fda-clearance-for-clearread-ct-aorta",
+   "source": "research",
+   "profile": {
+    "site": "https://www.riveraintech.com",
+    "linkedin": "",
+    "hq": "Miamisburg, United States",
+    "founded": "2004",
+    "about": "Developer of the ClearRead AI software suite for chest and CT imaging (lung nodules, coronary calcium, aorta)."
+   },
+   "people": [
+    {
+     "name": "Steve Worrell",
+     "title": "Chief Executive Officer",
+     "url": "https://www.diagnosticimaging.com/view/newly-fda-cleared-ct-ai-software-improve-detection-incidental-aortic-dilation-",
+     "why": "CEO quoted on the ClearRead CT Aorta clearance."
+    }
+   ]
+  },
+  {
+   "id": "cur:sitecore",
+   "company": "Sitecore",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": "1,762",
+   "signal": "leadership",
+   "date": "2026-12-03",
+   "detail": "Sitecore named Chris Andrew, co-founder and CEO of Scrunch (the AI search visibility platform Sitecore acquired on Jun 3, 2026) and former CPO of Hearsay Systems, as its next Chief Product Officer; Scrunch co-founder Robert MacCloy is now listed as Sitecore CTO.",
+   "angle": "A new CPO and CTO, both from the acquired Scrunch team, now run product and technology for the combined DXP + AI search platform. Folding an acquired product into the core platform is when extra engineering capacity and integration/architecture help are needed, so CHI's dedicated product-engineering team or AI search/integration work fits.",
+   "score": 72,
+   "url": "https://www.cmswire.com/the-wire/chris-andrew-named-sitecores-next-chief-product-officer/",
+   "source": "research",
+   "profile": {
+    "site": "https://www.sitecore.com",
+    "linkedin": "",
+    "hq": "San Francisco, United States",
+    "founded": "2001",
+    "about": "Digital experience platform vendor (SitecoreAI content, commerce, DAM), now including Scrunch AI search visibility."
+   },
+   "people": [
+    {
+     "name": "Chris Andrew",
+     "title": "Chief Product Officer",
+     "url": "https://sitecore.com/company/leadership",
+     "why": "Newly named CPO who owns the product roadmap after the Scrunch acquisition."
+    },
+    {
+     "name": "Robert MacCloy",
+     "title": "Chief Technology Officer",
+     "url": "https://sitecore.com/company/leadership",
+     "why": "CTO and Scrunch co-founder; owns engineering and platform architecture."
+    },
+    {
+     "name": "Eric Stine",
+     "title": "Chief Executive Officer",
+     "url": "https://sitecore.com/company/leadership",
+     "why": "CEO; executive sponsor for platform strategy."
+    },
+    {
+     "name": "Dave Tilbury",
+     "title": "Chief Operating Officer",
+     "url": "https://sitecore.com/company/leadership",
+     "why": "COO; oversees operations and delivery."
+    }
+   ]
+  },
+  {
+   "id": "cur:alchemer",
+   "company": "Alchemer",
+   "seg": "retail",
+   "icp": "RTL-1",
+   "practice": "data_ai",
+   "country": "United States",
+   "size": "mid",
+   "employees": "165",
+   "signal": "leadership",
+   "date": "2026-12-09",
+   "detail": "Alchemer (Louisville, Colo.; KKR portfolio company; 11,000+ organizations on its platform) named Peter Zaidel, previously its VP of Product Management and 15 years at KPA, Chief Technology Officer (Business Wire).",
+   "angle": "A new CTO stepping up from product management to run technology for an AI-powered CX/feedback SaaS platform. His first roadmap is when build-vs-augment decisions are made, so a dedicated product-engineering or data/AI team for the platform fits the timing.",
+   "score": 64,
+   "url": "https://www.cmswire.com/the-wire/alchemer-names-peter-zaidel-chief-technology-officer/",
+   "source": "research",
+   "profile": {
+    "site": "https://www.alchemer.com",
+    "linkedin": "",
+    "hq": "Louisville, United States",
+    "founded": "2006",
+    "about": "Customer experience and survey/feedback SaaS platform (formerly SurveyGizmo), KKR portfolio company."
+   },
+   "people": [
+    {
+     "name": "Peter Zaidel",
+     "title": "Chief Technology Officer",
+     "url": "https://www.cmswire.com/the-wire/alchemer-names-peter-zaidel-chief-technology-officer/",
+     "why": "Newly appointed CTO who owns engineering and the AI roadmap."
+    },
+    {
+     "name": "Martin Mrugal",
+     "title": "Chief Executive Officer",
+     "url": "https://www.cmswire.com/the-wire/alchemer-names-peter-zaidel-chief-technology-officer/",
+     "why": "CEO quoted on the appointment."
+    }
+   ]
+  },
+  {
+   "id": "cur:nnit",
+   "company": "NNIT",
+   "seg": "healthtech",
+   "icp": "HLT-3",
+   "practice": "enterprise",
+   "country": "Denmark",
+   "size": "mid",
+   "employees": "1,500",
+   "signal": "leadership",
+   "date": "2026-12-03",
+   "detail": "NNIT (Copenhagen; ~1,500 staff; life-sciences digital transformation) named Thomas Brun (ex-Capgemini) COO for Life Sciences International, Jelle Klapwijk VP for global accounts and Maja Forssell head of a new Strategy & Transformation Office, under a new operating model effective Jan 1, 2027 (OneNNIT 2030).",
+   "angle": "A new COO who connects delivery, capabilities and operations across regions, and a new operating model starting Jan 1, 2027, are natural triggers to review delivery capacity. CHI fits as a white-label or dedicated engineering partner for NNIT's life-sciences R&D, manufacturing and supply-chain projects.",
+   "score": 70,
+   "url": "https://www.mynewsdesk.com/nnit/pressreleases/nnit-strengthens-leadership-to-execute-onennit-2030-strategy-3485576",
+   "source": "research",
+   "profile": {
+    "site": "https://www.nnit.com",
+    "linkedin": "",
+    "hq": "Copenhagen, Denmark",
+    "founded": "1994",
+    "about": "AI-driven IT and digital transformation specialist for life sciences internationally and regulated industries in Denmark (includes SCALES)."
+   },
+   "people": [
+    {
+     "name": "Thomas Brun",
+     "title": "Chief Operating Officer, Life Sciences International",
+     "url": "https://www.mynewsdesk.com/nnit/pressreleases/nnit-strengthens-leadership-to-execute-onennit-2030-strategy-3485576",
+     "why": "New COO responsible for delivery and operations across geographies."
+    },
+    {
+     "name": "Claus Rydkjær",
+     "title": "Chief Executive Officer",
+     "url": "https://www.mynewsdesk.com/nnit/pressreleases/nnit-strengthens-leadership-to-execute-onennit-2030-strategy-3485576",
+     "why": "CEO leading the OneNNIT 2030 strategy."
+    },
+    {
+     "name": "Maja Forssell",
+     "title": "Head of Strategy & Transformation Office",
+     "url": "https://www.mynewsdesk.com/nnit/pressreleases/nnit-strengthens-leadership-to-execute-onennit-2030-strategy-3485576",
+     "why": "Leads the newly created strategy-execution office."
+    },
+    {
+     "name": "Jelle Klapwijk",
+     "title": "Vice President, Life Sciences International global accounts",
+     "url": "https://www.mynewsdesk.com/nnit/pressreleases/nnit-strengthens-leadership-to-execute-onennit-2030-strategy-3485576",
+     "why": "New VP for global life-sciences accounts."
+    }
+   ]
   }
  ]
 }
